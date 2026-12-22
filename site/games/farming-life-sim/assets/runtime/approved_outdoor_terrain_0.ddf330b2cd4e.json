@@ -1,0 +1,622 @@
+{
+  "frames": {
+    "tile_outdoor_cliff__v00": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v01": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v02": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v03": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v04": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v05": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v06": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_cliff__v07": {
+      "frame": {
+        "x": 284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v00": {
+      "frame": {
+        "x": 324,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v01": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v02": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v03": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v04": {
+      "frame": {
+        "x": 484,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v05": {
+      "frame": {
+        "x": 524,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v06": {
+      "frame": {
+        "x": 564,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_deck__v07": {
+      "frame": {
+        "x": 604,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v00": {
+      "frame": {
+        "x": 644,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v01": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v02": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v03": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v04": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v05": {
+      "frame": {
+        "x": 844,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v06": {
+      "frame": {
+        "x": 884,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "tile_outdoor_gravel__v07": {
+      "frame": {
+        "x": 924,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_outdoor_terrain_0.ddf330b2cd4e.png",
+    "size": {
+      "w": 960,
+      "h": 40
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "tile_outdoor_cliff__v00",
+        "source": "terrain/tile_outdoor_cliff/v00.png",
+        "sha256": "0a358ea96b63a365e3fe3561e08a81176d9598bdde546c5b0bd83eabfe1b04a7"
+      },
+      {
+        "id": "tile_outdoor_cliff__v01",
+        "source": "terrain/tile_outdoor_cliff/v01.png",
+        "sha256": "99cdf83a7107f09391e1deb4cf505164a31b74280d661cc3ecf8b9f687836b27"
+      },
+      {
+        "id": "tile_outdoor_cliff__v02",
+        "source": "terrain/tile_outdoor_cliff/v02.png",
+        "sha256": "803722fe90bc1f0df61150eed077ae56c65b6ba0153b963555c641a527a7b5a0"
+      },
+      {
+        "id": "tile_outdoor_cliff__v03",
+        "source": "terrain/tile_outdoor_cliff/v03.png",
+        "sha256": "c63e50d61d11a821b4492858592a390d8e346f84a06cc47a3e7fed00167f9f57"
+      },
+      {
+        "id": "tile_outdoor_cliff__v04",
+        "source": "terrain/tile_outdoor_cliff/v04.png",
+        "sha256": "c17020e94e98d65fa455444c446ce128d5e2c2463405aea7d54392acd0736d3c"
+      },
+      {
+        "id": "tile_outdoor_cliff__v05",
+        "source": "terrain/tile_outdoor_cliff/v05.png",
+        "sha256": "da07d389a33a0508f1b499150da17e59f432c84f27c40d0e96bcb2f80d63f954"
+      },
+      {
+        "id": "tile_outdoor_cliff__v06",
+        "source": "terrain/tile_outdoor_cliff/v06.png",
+        "sha256": "2ab0965b9e25348bc671655e5804eadf744facb84bb6a1272be43271239b2521"
+      },
+      {
+        "id": "tile_outdoor_cliff__v07",
+        "source": "terrain/tile_outdoor_cliff/v07.png",
+        "sha256": "226222327091b895323d5a4a22a233e1c48d07d1454582215873190bad03c227"
+      },
+      {
+        "id": "tile_outdoor_deck__v00",
+        "source": "terrain/tile_outdoor_deck/v00.png",
+        "sha256": "fc61cfb6d79c3bf2d5c4cded8ede0bfc92240ca844a2c534be989034870495a5"
+      },
+      {
+        "id": "tile_outdoor_deck__v01",
+        "source": "terrain/tile_outdoor_deck/v01.png",
+        "sha256": "d97f69355244e637f0e9e8caac9eb6634f55d9decb25065ac2fc851b05c537f1"
+      },
+      {
+        "id": "tile_outdoor_deck__v02",
+        "source": "terrain/tile_outdoor_deck/v02.png",
+        "sha256": "96246f305c8f7f1e02c8e3847ff4ffa217f10443c417e2d9abe30c20bb577d2c"
+      },
+      {
+        "id": "tile_outdoor_deck__v03",
+        "source": "terrain/tile_outdoor_deck/v03.png",
+        "sha256": "b94069efaf5945822b037b53a5769cbffed4e46adb7b8193b7e5c72aeb6599e0"
+      },
+      {
+        "id": "tile_outdoor_deck__v04",
+        "source": "terrain/tile_outdoor_deck/v04.png",
+        "sha256": "6d64b2cd23c1f486dda106e6f423217eedf3c8017ee761b79b5059076b7aab08"
+      },
+      {
+        "id": "tile_outdoor_deck__v05",
+        "source": "terrain/tile_outdoor_deck/v05.png",
+        "sha256": "13952470fda17b3bd6765d1c8e2c78990a6df97cff97b49432345ef5b04c3657"
+      },
+      {
+        "id": "tile_outdoor_deck__v06",
+        "source": "terrain/tile_outdoor_deck/v06.png",
+        "sha256": "220708b9f41293b670d608cdd93a21a10a404b80d0f99d1c69705cf19a314226"
+      },
+      {
+        "id": "tile_outdoor_deck__v07",
+        "source": "terrain/tile_outdoor_deck/v07.png",
+        "sha256": "212901d459588f16d8ecd6a4dd70bef49970b7d97662daf90ee70ef1c24884c3"
+      },
+      {
+        "id": "tile_outdoor_gravel__v00",
+        "source": "terrain/tile_outdoor_gravel/v00.png",
+        "sha256": "ff5b5d757a1a0f8f6e5f7681a8d3470999a9bd5283c428ea2280078808173d81"
+      },
+      {
+        "id": "tile_outdoor_gravel__v01",
+        "source": "terrain/tile_outdoor_gravel/v01.png",
+        "sha256": "3af9454fd6ccd0b411f78099db1d24ef66ce9c0812d723241da30e7e1dd1d336"
+      },
+      {
+        "id": "tile_outdoor_gravel__v02",
+        "source": "terrain/tile_outdoor_gravel/v02.png",
+        "sha256": "cfab77e82f1a0a0f36671e6872e3bace52896291d959201bdedc23a492f7e13f"
+      },
+      {
+        "id": "tile_outdoor_gravel__v03",
+        "source": "terrain/tile_outdoor_gravel/v03.png",
+        "sha256": "5b8620498baa5e65ff3207f8a0ba233ba6e24c4286e9fb530f314137a818e46f"
+      },
+      {
+        "id": "tile_outdoor_gravel__v04",
+        "source": "terrain/tile_outdoor_gravel/v04.png",
+        "sha256": "3e292d84a455e8f3d1a3bd4ba4c236b04ff59b0542e9b8e42a4f5a6e78a447f1"
+      },
+      {
+        "id": "tile_outdoor_gravel__v05",
+        "source": "terrain/tile_outdoor_gravel/v05.png",
+        "sha256": "9c3e4049feecfe92e07bb1c64c4585104fa74d3df8cd0262fdddbc1406b61308"
+      },
+      {
+        "id": "tile_outdoor_gravel__v06",
+        "source": "terrain/tile_outdoor_gravel/v06.png",
+        "sha256": "4b8e004cd29c9f798d95ea694b4c829706527956bd7858362e2fd9010a0d71aa"
+      },
+      {
+        "id": "tile_outdoor_gravel__v07",
+        "source": "terrain/tile_outdoor_gravel/v07.png",
+        "sha256": "aabe0db10f01d2e90dd4bb0a2023f91aef6dddf005f09a26aeb75deaf279c876"
+      }
+    ]
+  }
+}

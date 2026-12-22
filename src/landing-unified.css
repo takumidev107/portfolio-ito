@@ -1,0 +1,20 @@
+/* The opening shares the pale cyan, navy, circular accents and precise lines below. */
+.hero .eyebrow { color: #9cdeec; font: 500 14px/1.5 'Oswald', sans-serif; letter-spacing: .25em; }
+.hero .eyebrow > span { width: 7px; height: 7px; border-radius: 50%; background: #52d8e3; box-shadow: 0 0 0 6px #4bd5e314, 0 0 14px #4bd5e320; transform: none; }
+.hero .button--primary { background: linear-gradient(115deg, #54d8df, #1cafd5 62%, #168fc7); border-color: #a2e8f944; box-shadow: 0 5px 25px #20a8d02b, inset 0 1px 1px #ffffff5c; }
+.hero .button--primary:hover { box-shadow: 0 9px 32px #20b3d84a, inset 0 1px 1px #ffffff70; }
+.hero .button--secondary { border-color: #a7d6e365; color: #d1e9f3; background: #c1e5f404; }
+.hero .studio-signature p { letter-spacing: .2em; }
+.hero .shape-index { border-bottom-color: #6cb8cc30; }
+.hero .shape-dots button.is-active::after { border-color: #62d0e66e; }
+.hero .category-card { --cut: 10px; background: linear-gradient(135deg, #c8eafa69, #518ca238 50%, #8ac4d362); }
+.hero .category-interior { background: linear-gradient(180deg, #e5f6ff0c, transparent 55%), radial-gradient(ellipse at 10% 100%, color-mix(in srgb, var(--category-color) 13%, transparent), transparent 75%), linear-gradient(130deg, #102332, #091624); }
+.hero .hero-bottom-note { border-top-color: #84c2d823; color: #8bacc0; }
+.hero .hero-bottom-note a { color: #8ed0e0; }
+.lp-section.lp-concerns::before { content: ''; position: absolute; left: 50%; top: 0; width: 1px; height: 43px; background: linear-gradient(#59cddd50, transparent); pointer-events: none; }
+.lp-about .about-story > .lp-kicker { letter-spacing: .14em; }
+.lp-voice .lp-supporting-copy { margin-top: 22px; }
+@media (max-width: 680px) {
+  .hero .eyebrow { font-size: 11px; letter-spacing: .22em; }
+  .hero .category-card { --cut: 9px; }
+}

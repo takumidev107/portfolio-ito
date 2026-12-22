@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ja" class="title-art-ready">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39;; media-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;none&#39;">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101e29">
+  <title>深層採掘譚 DEEP VEIN</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta name="description" content="小さな採掘機で地下1200mを目指し、鉱石を集めて装備を育てる2D採掘アドベンチャーです。">
+  <script type="module" crossorigin src="./assets/index-DpuuP61X.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Br6mvTgQ.css">
+<meta name="offline-build-id" content="4605bd406a4ca68768181a7b"></head>
+<body>
+  <main>
+    <header><div><span class="eyebrow">DEEP VEIN</span><h1>深層採掘譚</h1></div><span class="edition">採掘と機体強化</span></header>
+    <section id="title" class="intro" aria-labelledby="title-heading">
+      <p class="eyebrow">地底へ、自分だけの道を。</p>
+      <h2 id="title-heading">掘り進め。<br>帰る燃料を残して。</h2>
+      <p>小さな採掘機で土を掘り、銅の反応を探す。<br>ホバーで坑を上がり、地表へ戻ろう。</p>
+      <button id="start" type="button">はじめる</button>
+      <p class="hint">操作は設定から確認・変更できます</p>
+    </section>
+    <section id="game" hidden aria-label="採掘場">
+      <div class="viewport">
+        <canvas id="world-canvas" width="1280" height="720" tabindex="0" aria-label="採掘場"></canvas>
+        <div class="hud resources">
+          <div class="resource" data-state="normal"><label for="hp">HP</label><meter id="hp" min="0" max="100" value="100"></meter><output id="hp-value">100 / 100</output><svg class="gauge" viewBox="0 0 80 44" aria-hidden="true"><path class="gauge-scale" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-lit" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-needle" d="M 40 36 L 40 8"/><circle cx="40" cy="36" r="3"/></svg><span class="warning-lamp" aria-hidden="true"></span></div>
+          <div class="resource" data-state="normal"><label for="fuel">燃料</label><meter id="fuel" min="0" max="100" value="100"></meter><output id="fuel-value">100 / 100</output><svg class="gauge" viewBox="0 0 80 44" aria-hidden="true"><path class="gauge-scale" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-lit" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-needle" d="M 40 36 L 40 8"/><circle cx="40" cy="36" r="3"/></svg><span class="warning-lamp" aria-hidden="true"></span></div>
+          <div class="resource" data-state="normal"><label for="heat">熱</label><meter id="heat" min="0" max="100" value="0"></meter><output id="heat-value">0 / 100</output><svg class="gauge" viewBox="0 0 80 44" aria-hidden="true"><path class="gauge-scale" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-lit" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-needle" d="M 40 36 L 40 8"/><circle cx="40" cy="36" r="3"/></svg><span class="warning-lamp" aria-hidden="true"></span></div>
+        </div>
+        <div class="hud depth">深度 <strong id="depth">0.0 m</strong><span class="odometer" aria-hidden="true"></span><br>貨物 <strong id="cargo-value">0 / 100 kg</strong><br><span id="credits">0 Cr</span></div>
+        <div class="notifications" aria-live="polite"><p id="transaction-message" role="status"></p><p id="warning" role="status"></p><p id="stream-message" role="status"></p></div>
+        <p id="scan" class="hud scan">地層走査</p><p id="target" class="hud target">照準：下</p><p id="objective" class="hud objective"></p>
+        <button id="pause-button" class="secondary" type="button" aria-label="一時停止">Ⅱ</button>
+        <button id="retry-save" type="button" hidden>探索データの保持を再試行</button>
+        <div id="touch-controls" hidden aria-label="タッチ操作"></div><p id="touch-warning" class="hud" hidden></p><p id="interaction-hint" class="hud" hidden></p><p id="return-hint" class="hud" hidden></p>
+        <section id="menus" class="menu-panel" role="dialog" aria-modal="true" aria-label="拠点と貨物" hidden></section>
+        <div id="pause-panel" class="pause-panel" role="dialog" aria-modal="true" aria-labelledby="pause-heading" hidden>
+          <h2 id="pause-heading">一時停止</h2><p id="pause-reason"></p>
+          <p id="controls-guide"></p>
+          <p id="save-status" role="status"></p>
+          <button id="generation-retry" hidden>地形の読み込みを再試行</button>
+          <button id="resume" type="button">再開</button><button id="rescue" class="secondary" type="button">救難を要請</button><button id="pause-settings" type="button">設定</button><button id="pause-cargo" type="button">貨物・機体情報</button><button id="pause-map" type="button">地図</button><button id="pause-history" type="button">通知履歴</button><button id="pause-logbook" type="button">記録帳</button><button id="pause-missions" type="button">任務</button><button id="save-title" class="secondary" type="button">保存してタイトルへ</button>
+        </div>
+      </div>
+    </section>
+    <section id="settings-panel" class="pause-panel" role="dialog" aria-modal="true" aria-label="設定" hidden></section>
+    <section id="backup-panel" class="pause-panel" role="dialog" aria-modal="true" aria-label="記録の書出しと容量管理" hidden></section>
+    <section id="history-panel" class="pause-panel" role="dialog" aria-modal="true" aria-label="通知履歴" hidden></section>
+    <section id="save-problem" class="pause-panel" role="dialog" aria-modal="true" aria-label="保存の問題" hidden>
+      <h2>保存できませんでした</h2><p id="save-loss"></p>
+      <p>未保存の状態を書き出すか、容量を空けて再試行できます。</p>
+      <button id="save-export">未保存の状態を書き出す</button><button id="save-capacity">容量管理</button><button id="save-retry">容量を空けて再試行</button><button id="save-back">最後の保存へ戻る</button>
+      <div id="save-discard" hidden><p>上記の未保存分を破棄します。</p><button id="save-cancel">戻る</button><button id="save-discard-confirm">未保存分を破棄して最後の保存へ</button></div>
+    </section>
+    <button id="audio-enable" class="secondary" hidden>音を有効にする</button>
+  </main>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DriveUp 車部品の日英ECストア（Shopify） — 作品紹介 | proworks</title>
+  <meta name="description" content="日本の車の中古パーツ・中古車・新品の補修部品を、日本語と英語の2言語・日本円で売る「DriveUp」のECストアを、Shopify の公式テーマ Horizon に足して作り込んだ制作例。開くと日本語の店で、英語の店は /en です。カートに入らない見積もり専用の商品の仕組み、車種と部品のデータの形、絞り込み、日本語と英語の文の持ち方、公開したあとに管理画面で販売状況や商品を直せることを、店頭と管理画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .store-access { margin: 22px 0 0; padding: 14px 18px; border: 1px solid var(--accent); font-size: 15px; line-height: 1.8; }
+    .store-access strong { margin: 0 4px; color: var(--accent); font-size: 19px; letter-spacing: .08em; }
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shots.with-phone { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+    .tour-stack { display: grid; gap: 28px; min-width: 0; }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+      .tour-shots.with-phone { grid-template-columns: minmax(0, 1fr); }
+      .tour-shots.with-phone .tour-shot:first-child { max-width: 220px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Shopify <span>／</span> 2言語EC</p>
+        <h1>DriveUp</h1>
+        <p class="case-lead"><span style="white-space:nowrap">中古は見積もりで</span><wbr><span style="white-space:nowrap">新品はカートで</span></p>
+      </div>
+      <div class="case-overview">
+        <p>日本の車の中古パーツと中古車、自社ブランドの新品の補修部品を、日本語と英語で国内外の個人と整備工場へ売る「DriveUp」という設定のECストアです。開くと日本語の店で、ヘッダーの言語の切り替えか /en で英語の店になります。値段はどちらの言語も日本円です。Shopify の公式の無料テーマ Horizon を土台に、セクションとテンプレートを足して作り込みました。新品36点はカートまで本当に使え、中古パーツ72点は見積もり依頼だけ、中古車24台は問い合わせだけの商品です。見積もり依頼・問い合わせ・購入手続きは、どこにも送らない見本です。公開したあとにお店の方が管理画面で販売状況や商品を直せることを軸に、店頭と管理画面を並べて解説します。</p>
+        <a class="work-link" href="https://asura-works-portfolio.myshopify.com/" target="_blank" rel="noopener">ストアを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="store-access">ストアの閲覧にはアクセス認証が必要です。</p>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">テーマを壊さずに</span><wbr><span style="white-space:nowrap">足して作り込む</span></h2>
+        <p>土台は Shopify の公式の無料テーマ Horizon（4.5.0）です。Horizon の Liquid のファイルを直したのは、価格の表示・商品カードのバッジ・絞り込みの名前と値の表示・全ページで読むレイアウト・カートの税の文などの8つだけで、ほかは名前を du で始めたセクション・ブロック・スニペット・CSS・JavaScript を16ファイル足しました。直した場所と理由は一覧にして残し、Horizon を新しい版に替えるときに入れ直せるようにしています。</p>
+        <p>テーマは公開しないテーマ（下書き）に送り、管理画面のプレビューで確かめてから公開しました。商品・車種・コレクション・メニュー・ページは、日本語と英語の文を持つ手元の JSON から Admin API で入れるので、何度流しても同じ結果になり、作り直せます。</p>
+        <p>見た目は同業の輸出の店を調べて決めました。在庫の写真を主役に、白に近い紙の地・墨の文字・オレンジの差し色で組み、見出しは細身の Roboto Condensed の太字、本文は Inter です。写真は Codex で324枚作り、車のエンブレム・ロゴ・ナンバーの文字は出していません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — データの形</p>
+        <h2 id="design-title"><span style="white-space:nowrap">車種は1か所に置き</span><wbr><span style="white-space:nowrap">部品と車から参照する</span></h2>
+        <p>30の車種（メーカー・車種・型式・年式の範囲）を、メタオブジェクトの「車種」として1か所に置きました。中古パーツの適合車種（Fits）は車種のリストで、中古車は1つの車種を参照します。車種を直せば、部品のページの適合の表も中古車のページも変わります。</p>
+        <p>商品には、部品の種類・状態の等級・販売状況・仕様の文を、中古車には年式・走行距離・変速機・燃料・駆動・排気量・ハンドルの位置・色・車台番号の末尾をメタフィールドで持たせました。選択肢のある欄は定義で値を絞ったので、管理画面でも決まった値しか選べません。値は Grade B・Sold・Petrol のような英語のコードで持ち、日本語の店ではテーマの言語のファイルで「Bランク」「売約済み」「ガソリン」と訳して出します。販売元（Vendor）はすべて車のメーカーにそろえ、絞り込みの「メーカー」に使います。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 見積もり専用の商品</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">カートに入らないことを</span><wbr><span style="white-space:nowrap">仕組みで守る</span></h2>
+        <p>中古パーツと中古車は、在庫の管理をオンにして在庫を0にし、在庫切れのときは売らない設定にしました。テンプレートからカートのボタンを外すだけでなく、店頭のカートの API に直接送っても Shopify が断ります。そのままでは売り切れと出るので、商品カードと商品のページには販売状況のバッジを出し、価格は中古パーツを参考価格、中古車を FOB の価格として見せます。価格が0の商品は「価格はお問い合わせください」です。</p>
+        <p>中古パーツのページの「見積もりを依頼する」は、見積もり依頼のフォームの引き出しです。商品名・在庫番号・参考価格・ページの URL は自動で入り、名前・メール・お届け先の国などを入れて送ると、入力のまとめと「見本なので送っていない」旨を出して終わります。中古車の問い合わせ・WhatsApp・お問い合わせのページも同じで、どのフォームも入力した内容をネットワークへは送りません。新品はカートまで本当に使え、購入手続きのボタンを押すと見本の案内が出て止まります。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマホの組み</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">見積もりの引き出しは</span><wbr><span style="white-space:nowrap">スマホでは下から出す</span></h2>
+        <p>見積もりの引き出しは、パソコンでは右から幅520px で出し、スマホでは画面の下から出るシートにしました。開いている間はフォーカスが中にとどまり、Esc と閉じるボタンで閉じます。フォームはパソコンで2列、スマホと引き出しの中では1列です。</p>
+        <p>一覧の商品カードには、中古パーツは型式の札と等級、中古車は年式・走行距離・変速機を出し、スマホの2列でも読めるようにしました。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>2.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>Shopify のテーマの作り込み・商品データの設計と構築・日本語と英語の2言語化</dd></div>
+          <div><dt>使用ツール</dt><dd>Shopify（Horizon 4.5.0・Search &amp; Discovery）・Shopify CLI・Admin GraphQL API・Liquid・JavaScript</dd></div>
+          <div><dt>ページ</dt><dd>トップ・商品一覧（新品の部品・中古パーツ・中古車）・商品詳細3種・カート・ご購入の流れ・会社案内・よくある質問・お問い合わせ・ポリシー4種</dd></div>
+          <div><dt>商品</dt><dd>新品36点・中古パーツ72点・中古車24台、車種30</dd></div>
+          <div><dt>言語</dt><dd>日本語（既定）・英語（/en）。通貨は日本円</dd></div>
+          <div><dt>画面幅</dt><dd>749px 以下・750px 以上</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Shopify ／ DriveUp <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="DriveUp のトップ。上に見本の店であることを伝える帯、ロゴと新品の部品・中古パーツ・中古車・ご購入の流れ・会社案内・お問い合わせのメニュー、言語の切り替え（日本語）・検索・カート。夕方の部品置き場に中古車とパレットに載ったエンジンが並ぶ写真に、題「日本で確かめて。あなたのガレージへ。」と新品の部品・中古パーツ・中古車の3つのボタン" fetchpriority="high">
+        </a>
+        <figcaption><span>夕方の部品置き場を主役にしたトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="中古パーツの一覧を拡大">
+          <img src="./images/design.webp" width="1409" height="763" alt="中古パーツの一覧。題「中古パーツ」と説明の下に、メーカー・部品の種類・適合車種・状態・販売状況・価格の絞り込みと「72個のアイテム」、4列の商品カード。写真の右上に在庫ありや売約済みの札、名前の下に型式の札とランク、参考の値段（¥31,500 など）" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>カードに型式・等級・販売状況を出す一覧</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="中古パーツのページを拡大">
+          <img src="./images/feature.webp" width="1409" height="763" alt="中古パーツのページ。左に大きなヘッドライトの写真、右に題「日産 スカイライン V36 HID ヘッドライト 左」、在庫ありと Bランクの札、在庫番号 DU-7010・部品の種類 灯火類・参考価格 ¥31,500 の表、参考価格に送料が入らない旨の文、見積もりを依頼するのボタン" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>カートのボタンの代わりに見積もりの依頼</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンで見積もりの依頼を開いた画面。下から出たシートに題「見積もりを依頼する」、商品名と在庫番号・参考価格（DU-7010・¥31,500）、お名前・メールアドレス・お届け先の国・郵便番号・型式または車台番号・ご質問の入力欄" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>スマホでは見積もりの引き出しを下から出す</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 仕組みごとのポイント</p>
+      <h2 id="tour-title">店頭と管理画面を並べて</h2>
+      <p>主な仕組みを7つ、店頭の画面と Shopify の管理画面を並べて紹介します。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>テーマとセクション</h3>
+            <p>トップは Horizon のヒーローと特集コレクションに、足したセクション「DriveUp entry tiles」「DriveUp how to buy」を並べました。新品の部品・中古パーツ・中古車への入口の3枚は、写真・題・説明・リンクの文とリンク先をタイルごとに持ち、上の見出しも含めてテーマエディタで書き換えられます。</p>
+            <p>セクションの並べ替えや足し引きもエディタでできます。テーマは公開しない下書きのテーマで組み、管理画面のプレビューで確かめてから公開しました。エディタで書くのは日本語の文で、英語の文は訳として別に持ちます（07）。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/home.webp" data-enlarge><img src="./images/tour/home.webp" width="1280" height="727" alt="トップの入口の3枚。見出し「3つの買い方」「新品の部品・中古パーツ・中古車」の下に、新品の部品（部品を並べた写真と新品の部品を見る）、中古パーツ（棚に並んだ中古の部品と中古パーツを見る）、中古車（駐車場の中古車と中古車を見る）" loading="lazy" decoding="async"></a><figcaption>店頭（トップ）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/admin-editor.webp" data-enlarge><img src="./images/tour/admin-editor.webp" width="1280" height="781" alt="テーマエディタで下書きのテーマ DriveUp staging のトップを開き、左で DriveUp entry tiles のセクションを選んだ画面。Eyebrow に 3つの買い方、Heading に 新品の部品・中古パーツ・中古車。右のプレビューに選んだセクションの枠と入口の3枚" loading="lazy" decoding="async"></a><figcaption>管理画面（テーマエディタ）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>車種と適合</h3>
+            <p>30の車種は、メタオブジェクトの「Vehicle model」に、メーカー・型式・年式の始まりと終わりで1件ずつ置きました。中古パーツの「Fits」はこの車種のリストで、部品のページに「適合する車種」として車種・型式・年式の表で出ます。車種の名前は英語で持ち、日本語の店では「日産 スカイライン」のように訳して出します。</p>
+            <p>管理画面の車種の一覧の「参照」は、その車種を参照している商品の数です。車種の年式を直せば、参照しているすべての部品と中古車のページが変わります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/fits.webp" data-enlarge><img src="./images/tour/fits.webp" width="1280" height="727" alt="中古パーツのページの下のほう。適合する車種に日産 スカイライン・V36・2006–2014、型式か車台番号で適合を確かめる旨の文、仕様に左右・付属品・レンズ・取り外した車・取り外した車の走行距離・発送の表、ランクの見方のリンク" loading="lazy" decoding="async"></a><figcaption>店頭（中古パーツのページ）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/admin-vehicles.webp" data-enlarge><img src="./images/tour/admin-vehicles.webp" width="1280" height="781" alt="管理画面のメタオブジェクト Vehicle model のエントリーの一覧。表示名・Make・Chassis code・Year from・Year to・参照の列（Daihatsu Hijet Truck S500P 2014〜2024 参照4、Suzuki Jimny JB64W 2018〜2025 参照8、Nissan Skyline V36 2006〜2014 参照4 など）" loading="lazy" decoding="async"></a><figcaption>管理画面（メタオブジェクト）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>販売状況を変える</h3>
+            <p>部品が売れたら、管理画面の商品の「商品のメタフィールド」で Stock status を Sold に変えて保存します。店頭の札が「売約済み」（英語の店は Sold）になり、「見積もりを依頼する」が押せなくなって、似た部品を探すリンクが出ます。</p>
+            <p>Stock status（Available・Checking stock・Sold）と Condition（Grade A・B・C・Junk）は、定義で値を絞った選択式です。管理画面でも決まった値しか選べないので、表記の揺れで絞り込みが割れません。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/sold.webp" data-enlarge><img src="./images/tour/sold.webp" width="1280" height="727" alt="売約済みの部品のページ。題「三菱 デリカD:5 CV5W HID ヘッドライト 右」の下に売約済みと Bランクの札、在庫番号 DU-7007・部品の種類 灯火類・参考価格 ¥34,500 の表、灰色で押せない見積もりを依頼するのボタン、「この部品は売約済みです。似た部品を探す」の文" loading="lazy" decoding="async"></a><figcaption>店頭（売約済みの部品）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/admin-status.webp" data-enlarge><img src="./images/tour/admin-status.webp" width="1280" height="781" alt="管理画面の商品のメタフィールド。Specs に 左右: 右・付属品: バラスト、バルブ・取り外した車、Stock status に Sold、Condition に Grade B、Fits に Mitsubishi Delica D:5 CV5W、Part category に Lighting" loading="lazy" decoding="async"></a><figcaption>管理画面（商品のメタフィールド）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>絞り込み</h3>
+            <p>絞り込みは Shopify の無料のアプリ Search &amp; Discovery で、販売元（メーカー）・商品のメタフィールド・価格から8つ作りました。中古パーツの一覧にはメーカー・部品の種類・適合車種・状態・販売状況・価格が出て、適合車種は車種の名前で選べます。中古車の一覧には車種と年式が出ます。</p>
+            <p>絞り込みはストア全体で1つの並びで、そのコレクションに値の無いものは出ません。並び順はアプリでドラッグして変えられます。アプリのラベルと値は英語のまま持ち、テーマが日本語と英語に訳して出すので、アプリでラベルを変えたときはテーマの言語のファイルにも訳を足します。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/filter.webp" data-enlarge><img src="./images/tour/filter.webp" width="1280" height="727" alt="中古パーツの一覧で適合車種の絞り込みを開いた画面。ダイハツ ハイゼットトラック S500P・ホンダ シビック FD1・ホンダ フィット GE6・ホンダ フィット GK3・ホンダ ステップワゴン RK1・ホンダ ヴェゼル RU1・マツダ アクセラ BM5FP・マツダ CX-5 KE2FW のチェックボックス" loading="lazy" decoding="async"></a><figcaption>店頭（中古パーツの一覧）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/admin-filters.webp" data-enlarge><img src="./images/tour/admin-filters.webp" width="1280" height="707" alt="Search &amp; Discovery の絞り込みの一覧。ラベル・ソース・タイプの列に、Make（販売元・標準）、Model（Vehicle）、Category（Part category）、Fits、Condition、Availability status（Stock status）、Year（いずれも商品メタフィールド）、価格（価格・標準）" loading="lazy" decoding="async"></a><figcaption>管理画面（Search &amp; Discovery）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>中古パーツを足す</h3>
+            <p>中古パーツは、商品タイプを Used Part、販売元を車のメーカー、タグを型式にして、テーマテンプレートに used-part を選びます。商品タイプが Used Part の商品は、コレクション「中古パーツ」に自動で入ります。タグの型式は一覧のカードの札に、販売元は絞り込みのメーカーになります。</p>
+            <p>在庫は追跡をオンにして数を0にし、「在庫切れでも販売する」をオフにします。こうすると店頭のカートの API に直接送っても Shopify が断ります。写真・説明・参考価格（円）・メタフィールドを入れて保存すれば、一覧と絞り込みに出ます。題と説明は日本語で入れ、英語は訳として足します。</p>
+          </div>
+          <div class="tour-shots with-phone">
+            <figure class="tour-shot"><a href="./images/tour/list-m.webp" data-enlarge><img src="./images/tour/list-m.webp" width="375" height="812" alt="スマートフォンの中古パーツの一覧。フィルターのボタン、2列の商品カード（日産 スカイライン V36 HID ヘッドライト 左・V36・Bランク・参考 ¥31,500、トヨタ アルファード AGH30 テールランプセット（4個）・AGH30・Aランク・参考 ¥63,000、売約済みの三菱 デリカD:5 CV5W HID ヘッドライト 右 など）" loading="lazy" decoding="async"></a><figcaption>店頭（スマートフォン）</figcaption></figure>
+            <div class="tour-stack">
+              <figure class="tour-shot"><a href="./images/tour/admin-part.webp" data-enlarge><img src="./images/tour/admin-part.webp" width="1280" height="781" alt="管理画面の商品「日産 スカイライン V36 HID ヘッドライト 左」。タイトル・日本語の説明・メディアの写真2枚、右に商品タイプ Used Part、販売元 Nissan、コレクション 中古パーツ、タグ V36、テーマテンプレート used-part" loading="lazy" decoding="async"></a><figcaption>管理画面（商品）</figcaption></figure>
+              <figure class="tour-shot"><a href="./images/tour/admin-inv.webp" data-enlarge><img src="./images/tour/admin-inv.webp" width="1280" height="781" alt="管理画面の同じ商品の価格と在庫。価格 ¥31,500、在庫は追跡されています（オン）、Shop location の販売可能 0、SKU DU-7010、在庫切れでも販売する オフ" loading="lazy" decoding="async"></a><figcaption>管理画面（価格と在庫）</figcaption></figure>
+            </div>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>中古車の掲載</h3>
+            <p>中古車は1台を1つの商品にして、年式・走行距離・車台番号の末尾・変速機・燃料・駆動・排気量・ハンドルの位置・色を商品のメタフィールドに入れます。車種は Vehicle model を1つ参照し、型式はそこから出します。価格は日本の港で渡す FOB の価格（円）です。</p>
+            <p>店頭のページではこれらを表に並べ、走行距離はキロとマイルを併記し、車台番号は末尾だけを出します。燃料やハンドルの位置も英語のコードで持ち、日本語の店ではガソリン・右ハンドルのように出します。写真は1台に4枚です。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/car.webp" data-enlarge><img src="./images/tour/car.webp" width="1280" height="727" alt="中古車のページ。左に白いバンの写真4枚（前・横・後ろ・運転席）、右に「2016年式 トヨタ ハイエース DX」、在庫ありの札、¥2,220,000 FOB（日本の港渡し）、FOB の説明、年式 2016・走行距離 121,500 km (75,500 mi)・型式 TRH200・車台番号 … 5410・変速機 AT・燃料 ガソリン・駆動 2WD・排気量 1,998 cc・ハンドル 右ハンドル の表" loading="lazy" decoding="async"></a><figcaption>店頭（中古車のページ）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/admin-car.webp" data-enlarge><img src="./images/tour/admin-car.webp" width="1280" height="781" alt="管理画面の中古車の商品のメタフィールド。Chassis number (last digits) 5410、Color White、Steering RHD、Engine (cc) 1998、Drive 2WD、Fuel Petrol、Transmission AT、Mileage (km) 121500、Year 2016、Vehicle Toyota Hiace TRH200、Specs に グレード: DX など、Stock status Available" loading="lazy" decoding="async"></a><figcaption>管理画面（商品のメタフィールド）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>07</span>日本語と英語</h3>
+            <p>店の既定の言語を日本語にし、英語を2つ目の言語として公開してストアのドメインに割り当てました。英語の店は /en で、ヘッダーの言語の切り替えで行き来できます。パスワードの画面も /en から開くと英語です。通貨は日本円の1つで、英語の店も円で出します。</p>
+            <p>商品・コレクション・ページ・メニュー・ポリシーは、本体を日本語にして英語を Shopify の翻訳として登録しました。手元の JSON にある日英の文を同期の道具が Admin API で書くので、何度流しても同じ結果になります。テーマのテンプレートの文も英語を訳として登録し、足したブロックの文は Horizon の言語のファイル（ja・en）に置きました。管理画面で英語を直すときは、Shopify の無料のアプリ Translate &amp; Adapt を入れます（このストアには入れていません）。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/lang.webp" data-enlarge><img src="./images/tour/lang.webp" width="1280" height="727" alt="英語の店（/en）の中古パーツのページ。上に英語の見本の店の断りの帯、New Parts・Used Parts・Used Cars・How to Buy・About・Contact のメニューと言語の切り替え English。題 Nissan Skyline V36 HID Headlight Left、Available と Grade B の札、Stock no.・Category Lighting・Reference price ¥31,500 の表、Request a Quote のボタン" loading="lazy" decoding="async"></a><figcaption>店頭（英語の店）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/admin-lang.webp" data-enlarge><img src="./images/tour/admin-lang.webp" width="1280" height="781" alt="管理画面の設定の言語。日本語（デフォルト・公開済み）と英語（公開済み）がそれぞれ1件のドメインに付き、その下に Shopify Translate &amp; Adapt のインストールの案内。左下のアカウントの名前とメールはぼかしている" loading="lazy" decoding="async"></a><figcaption>管理画面（設定の言語）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="https://asura-works-portfolio.myshopify.com/" target="_blank" rel="noopener">DriveUp のストアを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

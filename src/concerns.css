@@ -1,0 +1,95 @@
+/* The reference's white orbital composition, scoped to this section. */
+.lp-section.lp-concerns {
+  --concern-disc: 530px;
+  --concern-badge: 80px;
+  --concern-outer-offset: 90px;
+  --concern-inner-offset: 16px;
+  overflow: hidden;
+  padding: 58px 0 70px;
+  background: #fff;
+  color: #103b53;
+}
+.lp-concerns > .lp-container { position: relative; width: 100%; max-width: none; }
+.concern-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+.concern-heading { position: relative; z-index: 3; text-align: center; padding-inline: 20px; }
+.concern-heading-english { margin: 0; color: #073149; font: 500 54px/1.2 'Oswald', 'Arial Narrow', sans-serif; letter-spacing: .065em; }
+.concern-heading-english::after { content: ''; display: inline-block; width: 29px; height: 5px; margin-left: 5px; background: #c8d1d6; vertical-align: baseline; transform: translateY(2px); }
+.concern-heading h2 { margin: 10px 0 0; color: #073149; font: 700 16px/1.65 'Zen Kaku Gothic New', sans-serif; letter-spacing: .07em; }
+.concern-orbit { position: absolute; width: 1020px; height: 1020px; top: 12px; left: 50%; transform: translateX(-50%); pointer-events: none; z-index: 0; }
+.concern-orbit > i { position: absolute; inset: 0; border: 1.3px solid #dedee0; border-radius: 50%; }
+.concern-orbit > i:nth-child(2) { inset: 128px; border-width: 1px; border-color: #ededee; }
+.concern-orbit-top { position: absolute; width: 19px; height: 19px; left: calc(50% - 9.5px); top: -14px; border-radius: 50%; background: linear-gradient(100deg, #70dbe3, #23abc1); box-shadow: 0 0 0 8px #38c5d035; }
+.concern-orbit-node { position: absolute; width: 12px; height: 12px; border-radius: 50%; background: #e6e6e8; }
+.concern-orbit-node::after { content: ''; position: absolute; inset: -9px; border: 1px solid #e8e8ea; border-radius: 50%; }
+.concern-orbit-node--outer { left: 88.6%; top: 18.7%; }
+.concern-orbit-node--inner { left: 84.8%; top: 36.8%; }
+.concern-map { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) var(--concern-disc) minmax(0, 1fr); align-items: center; width: 100%; max-width: 1440px; height: 600px; margin: 60px auto 0; }
+.concern-column { position: relative; z-index: 2; display: flex; flex-direction: column; gap: 22.5px; min-width: 0; }
+.concern-item { position: relative; display: flex; align-items: center; justify-content: flex-end; width: 100%; height: 80px; min-height: 80px; margin: 0; padding: 8px 60px 8px 18px; border: 0; border-radius: 0; background: #fff; color: #143e56; box-shadow: 0 20px 26px -13px #353b6d20; text-align: right; transition: box-shadow .2s; }
+.concern-copy { display: block; min-width: 0; width: 100%; max-width: 320px; }
+.concern-copy strong { display: block; font-size: 18px; font-weight: 700; line-height: 1.65; text-wrap: balance; }
+.concern-icon { position: absolute; z-index: 1; right: calc(var(--concern-badge) / -2); top: calc(50% - var(--concern-badge) / 2); display: grid; place-items: center; width: var(--concern-badge); height: var(--concern-badge); border: 0; border-radius: 50%; background: #fff; color: #ff8a00; box-shadow: 0 14px 34px #353b6d0e; }
+.concern-icon > svg { width: 34px; height: 34px; }
+.concern-item:hover { box-shadow: 0 20px 30px -11px #353b6d2b; }
+.concern-item.is-active .concern-icon { box-shadow: 0 14px 34px #353b6d12, inset 0 0 0 1px #ff8a0010; }
+.lp-concerns .concern-item:focus-visible { outline: 2px solid #e78018; outline-offset: 7px; }
+.concern-column--left .concern-item:nth-child(1), .concern-column--left .concern-item:nth-child(5) { transform: translateX(var(--concern-outer-offset)); }
+.concern-column--left .concern-item:nth-child(2), .concern-column--left .concern-item:nth-child(4) { transform: translateX(var(--concern-inner-offset)); }
+.concern-column--right .concern-item { justify-content: flex-start; padding: 8px 18px 8px 60px; text-align: left; }
+.concern-column--right .concern-icon { left: calc(var(--concern-badge) / -2); right: auto; }
+.concern-column--right .concern-item:nth-child(1), .concern-column--right .concern-item:nth-child(5) { transform: translateX(calc(-1 * var(--concern-outer-offset))); }
+.concern-column--right .concern-item:nth-child(2), .concern-column--right .concern-item:nth-child(4) { transform: translateX(calc(-1 * var(--concern-inner-offset))); }
+.concern-center { position: relative; z-index: 1; display: grid; place-items: center; width: var(--concern-disc); height: var(--concern-disc); border-radius: 50%; background: #fff; box-shadow: 0 25px 52px #39447426; }
+.concern-illustration { display: block; width: 300px; height: 300px; max-width: 72%; transform: translateY(3px); }
+.concern-selection { position: relative; z-index: 2; width: calc(100% - 48px); max-width: 680px; margin: 66px auto 0; text-align: center; }
+.concern-introduction { margin: 0 0 26px; color: #526f80; font-size: 13px; line-height: 2; }
+.concern-center-label { display: block; margin-bottom: 13px; color: #526f80; font: 800 8px var(--english); letter-spacing: .23em; }
+.concern-detail { min-height: 76px; padding-inline: 20px; }
+.concern-detail > span { color: #1c5c76; font-size: 13px; font-weight: 700; }
+.concern-detail > p { margin: 10px auto 0; max-width: 540px; color: #526f80; font-size: 12px; line-height: 2; }
+.concern-selection .lp-text-link { font-size: 11px; }
+.lp-concerns .lp-market-note { width: calc(100% - 36px); max-width: 680px; margin: 27px auto 0; }
+
+@media (min-width: 901px) and (max-width: 1100px) {
+  .lp-section.lp-concerns { --concern-disc: 460px; --concern-badge: 72px; --concern-outer-offset: 74px; --concern-inner-offset: 14px; }
+  .concern-copy strong { font-size: 16px; }
+  .concern-item { padding-right: 52px; }
+  .concern-column--right .concern-item { padding-left: 52px; }
+  .concern-illustration { width: 275px; height: 275px; }
+}
+@media (max-width: 900px) {
+  .lp-section.lp-concerns { --concern-disc: min(380px, calc(100vw - 48px)); --concern-badge: 56px; padding-top: 48px; }
+  .concern-heading-english { font-size: clamp(32px, 6.6vw, 49px); letter-spacing: .05em; }
+  .concern-heading-english::after { width: 21px; height: 4px; }
+  .concern-heading h2 { font-size: 14px; }
+  .concern-orbit { width: 820px; height: 820px; top: 28px; }
+  .concern-orbit > i:nth-child(2) { inset: 103px; }
+  .concern-map { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 28px; height: auto; padding: 0 24px; margin-top: 55px; }
+  .concern-center { grid-column: 1 / -1; grid-row: 1; justify-self: center; }
+  .concern-illustration { width: 255px; height: 255px; }
+  .concern-column { align-self: start; gap: 18px; }
+  .concern-column .concern-item:nth-child(n) { transform: none; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; height: 164px; min-height: 164px; padding: 13px 16px; gap: 13px; text-align: center; }
+  .concern-column .concern-icon { position: relative; left: auto; right: auto; top: auto; flex-shrink: 0; order: -1; }
+  .concern-icon > svg { width: 29px; height: 29px; }
+  .concern-copy { max-width: 100%; }
+  .concern-copy strong { font-size: 14px; line-height: 1.7; }
+  .concern-selection { margin-top: 48px; }
+  .concern-orbit-node--outer { left: 83%; top: 12%; }
+}
+@media (max-width: 520px) {
+  .lp-section.lp-concerns { padding-top: 43px; }
+  .concern-heading { padding-inline: 14px; }
+  .concern-heading-english { font-size: clamp(24px, 7.3vw, 37px); letter-spacing: .045em; white-space: nowrap; }
+  .concern-heading-english::after { width: 16px; height: 3px; margin-left: 3px; }
+  .concern-heading h2 { max-width: 340px; margin: 12px auto 0; font-size: 12px; line-height: 1.9; letter-spacing: .035em; text-wrap: balance; }
+  .concern-map { padding-inline: 18px; gap: 29px 18px; margin-top: 42px; }
+  .concern-illustration { width: 235px; height: 235px; }
+  .concern-column .concern-item:nth-child(n) { padding: 13px 11px; }
+  .concern-copy strong { font-size: 12px; }
+  .concern-selection { width: calc(100% - 36px); margin-top: 43px; }
+  .concern-introduction { font-size: 11px; }
+  .concern-detail { min-height: 95px; padding-inline: 0; }
+  .concern-detail > span { font-size: 12px; }
+  .concern-detail > p { font-size: 11px; }
+  .lp-concerns .lp-market-note { max-width: 330px; font-size: 8px; }
+}

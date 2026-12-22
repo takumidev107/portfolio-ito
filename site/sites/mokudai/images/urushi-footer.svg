@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="lacquer" x1="160" y1="0" x2="1260" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#261716"/><stop offset=".5" stop-color="#100e0e"/><stop offset="1" stop-color="#30191b"/></linearGradient>
+    <linearGradient id="gloss" x1="0" y1="100" x2="1400" y2="700" gradientUnits="userSpaceOnUse"><stop stop-color="#6d4140" stop-opacity=".2"/><stop offset=".5" stop-color="#ab7964" stop-opacity=".18"/><stop offset="1" stop-color="#573037" stop-opacity=".04"/></linearGradient>
+  </defs>
+  <path fill="url(#lacquer)" d="M0 0h1600v900H0z"/>
+  <g stroke="url(#gloss)">
+    <path stroke-width="95" d="M-250 120C130-180 370 510 840 200S1370 50 1810 290"/>
+    <path stroke-width="2" d="M-160 40C130-190 430 420 830 140S1350-30 1750 210"/>
+    <path stroke-width="3" d="M-180 170C150-110 410 560 860 250S1410 100 1780 340"/>
+    <path stroke-width="72" d="M-200 690C150 280 460 840 880 490S1410 420 1770 630"/>
+    <path stroke-width="2" d="M-170 760C160 330 470 900 920 530S1450 490 1800 700"/>
+    <path stroke-width="42" d="M-50 1050C330 660 720 1170 1170 810S1560 760 1780 810"/>
+  </g>
+</svg>

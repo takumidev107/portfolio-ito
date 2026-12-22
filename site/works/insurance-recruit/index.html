@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>損保オールスターズ（Studio） — 作品紹介 | proworks</title>
+  <meta name="description" content="宮城県仙台市に本社を置く損害保険会社「損保オールスターズ」の中途採用のサイトを、Figma で組んで Studio（studio.design）で仕上げた制作例。送るにつれて星座が灯るトップ、CMS のキャリア事例5人、職種の小窓、送らないエントリーのフォームを、公開した画面とエディタの画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Studio <span>／</span> 採用サイト</p>
+        <h1 aria-label="損保オールスターズ"><span style="white-space: nowrap">損保</span><wbr><span style="white-space: nowrap">オールスターズ</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">送るにつれて星座が灯り</span><br><span style="white-space:nowrap">社員の事例は表から増やせる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>宮城県仙台市に本社を置く損害保険会社「オールスターズ損害保険株式会社」という設定の、中途採用のサイトです。デスクトップの形を Figma で組み、Studio（studio.design）の公式のプラグイン「Figma to Studio」で取り込んで、スマホの組み・CMS・動き・小窓・エントリーのフォームを Studio のエディタで足しました。トップ・人を知る・働く環境・募集要項とエントリー・プライバシーポリシーのページがあり、社員5人のキャリア事例は CMS から表示します。動きは Studio に備わった機能だけで作り、自作のコードは入れていません。公開した画面とエディタの画面を並べて解説します（エントリーは送信されません）。</p>
+        <a class="work-link" href="https://sonpo-allstars.studio.site/" target="_blank" rel="noopener">Studio のサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。Studio の無料プランのため、画面の左下に Studio の小さなバナーが出ます。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">経験が星になる様子を</span><wbr><span style="white-space:nowrap">送る動きで見せる</span></h2>
+        <p>前の仕事で積んだ経験が、この会社で誰かの役に立つ。中途採用の人に向けたこの考えを、星座に例えました。トップを送ると夜空に星が1つずつ灯り、線でつながって星座になります。人を知るのカードの星や年表の点も、画面を通るにつれて灯ります。</p>
+        <p>色は朝の白・夜の藍・星の金の3つで、見出しは Zen Kaku Gothic New、本文は Noto Sans JP、欧文の札と数字は Jost です。5つのページと、キャリア事例の詳細・職種の小窓などの6枠を Figma で組み、Figma to Studio で Studio のプロジェクトにしました。</p>
+        <p>動きは Studio の条件スタイル（出現時・ホバー・スクロール）だけで作りました。カスタムコードは有料プランの機能なので、無料プランのまま、コードを読めない人でもエディタで直せる形にしています。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 更新のしかた</p>
+        <h2 id="design-title"><span style="white-space:nowrap">キャリア事例は</span><wbr><span style="white-space:nowrap">表に1人足せば増える</span></h2>
+        <p>CMS のモデルは「キャリア事例」の1つで、5人が入っています。1人ごとに名前・職種・前職・入社年・写真・経歴・質問の答え・1日の流れなどの欄を持ちます。1人足すと人を知るのページの一覧に並び、/people/〈スラッグ〉の詳細のページができます。</p>
+        <p>トップの人のカード5枚は CMS のリストではなく、それぞれの詳細のページへつないだカードです。</p>
+        <p>Studio の無料プランは CMS のモデルが3つ・公開アイテムが100件までです。この作品は1つ・5件を使っています。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — スマホの組み</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">4つの幅で</span><wbr><span style="white-space:nowrap">並びと大きさを決め直す</span></h2>
+        <p>公開したサイトの組みは 540px 以下・541〜840px・841〜1140px・1141px 以上の4つで切り替わります。取り込みで入ったタブレットとスマホの上書き（文字の 13px など約400件）をすべて消し、見出し・余白・列を幅ごとに入れ直しました。</p>
+        <p>ヘッダーはタブレットの幅から文字のリンクを畳んでメニューのボタンにします。人を知るのカードはタブレットで2列、スマホで1列にし、写真の高さを vw で決めて、どの幅でも縦横 4:5 に近い形を保ちます。スマホのヒーローでも星座が灯ります。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 公開と SEO</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">題の型をそろえ</span> <span style="white-space:nowrap">CMS の欄から題を作る</span></h2>
+        <p>ページの題は「ページ名 ｜ 損保オールスターズ 中途採用」の型です。キャリア事例の詳細のページは CMS の「タイトル」から題と説明文を、「写真」からソーシャルカバーを作ります。Studio の文字は既定で段落（p）なので、各ページの題字を h1 に、章の見出しを h2・h3 に変えました。</p>
+        <p>作品なので全ページに noindex を入れ、Studio の無料の URL で公開しています。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>Figma でのデザインと Studio での構築</dd></div>
+          <div><dt>使用ツール</dt><dd>Figma・Figma to Studio・Studio・Studio CMS</dd></div>
+          <div><dt>ページ</dt><dd>固定のページ5、動的なページ1（キャリア事例5人）、モーダル5</dd></div>
+          <div><dt>画面幅</dt><dd>540px 以下・541〜840px・841〜1140px・1141px 以上</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Studio ／ 損保オールスターズ <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="損保オールスターズのトップ。仙台の夜景の上の天の川に金の星と線の星座が灯り、題字「あなたの経験が誰かの星になる」と募集要項を見るのボタン、上にロゴ・人を知る・働く環境・募集要項・応募する、左下に Studio の小さなバナー" fetchpriority="high">
+        </a>
+        <figcaption><span>夜空に星座が灯るトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="ヒーローの星のスクロールの設定を拡大">
+          <img src="./images/design.webp" width="1320" height="778" alt="Studio のエディタで Home のヒーローの星 star-6 を選び、条件スタイルの「スクロール」を開いた画面。上に「スクロールプレビューモードを解除」、右の欄にタイムライン「ビュー」と、位置 100%・77%・70%・7% ごとの不透明度" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">星の灯り方は</span><wbr><span style="white-space:nowrap">スクロールの位置ごとに決める</span></span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="経歴の行の表示条件を拡大">
+          <img src="./images/feature.webp" width="956" height="500" alt="エディタでキャリア事例の詳細の経歴の2行目を選び、右の「設定」タブを開いた画面。キャンバスに 2013・2019・2024 の3行の経歴、右の表示条件が「経歴2 is set」" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">経歴の2行目は</span><wbr><span style="white-space:nowrap">欄に値があるときだけ出す</span></span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。上にロゴ・応募する・メニューのボタン、夜空に金の星座が灯り、題字「あなたの経験が誰かの星になる」と募集要項を見るのボタン、SCROLL・SENDAI SINCE 1962、左下に Studio のバナー" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>スマートフォンでも星座が灯る</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 仕組みごとのポイント</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">エディタを並べて</span></h2>
+      <p>主な仕組みを6つ、公開したサイトの画面と、Studio のエディタの画面を並べて紹介します。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>送ると灯る星座</h3>
+            <p>トップのヒーローは画面の高さの2倍の箱の中で止まり、送るにつれて7つの星が1つずつ灯って、6本の線でつながります。星と線は条件スタイルの「スクロール」で、ページ全体を送った量（1〜8%）に合わせて、不透明度と線の長さを変えています。</p>
+            <p>エディタのタイムラインの選択肢は「ビュー」と「スクロール」の2つで、どちらもこのヒーローの中では進みません（「スクロール」は、はみ出しを隠すヒーローの箱を基準にするため）。ページ全体を基準にする値は選択肢に無いので、エディタの中の関数を呼んで入れました。欄には「ビュー」と出ますが、選び直さなければ値は変わりません。位置ごとの不透明度はエディタの欄で直せます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/hero.webp" data-enlarge><img src="./images/tour/hero.webp" width="1280" height="800" alt="公開したサイトでトップを少し送った画面。天の川の夜空に金の星と線が灯り始め、左に題字「あなたの経験が誰かの星になる」" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/hero-editor.webp" data-enlarge><img src="./images/tour/hero-editor.webp" width="1320" height="778" alt="エディタでヒーローの星 star-6 を選び、条件スタイルの「スクロール」を開いた画面。左のレイヤーに hero-stars の星と線、右の欄にタイムライン「ビュー」と位置ごとの不透明度" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>人のカードと年表の星</h3>
+            <p>人を知るのカードの上の金の星と線は、カードが画面を通るにつれて灯ります。タイムラインは「ビュー」で、カードが画面の下に入ってから上へ抜けるまでの 15〜27% の間に、星を大きさ 50%・不透明度 25% から元に戻します。年表の点と線、数字の下の金の線も同じ仕組みです。</p>
+            <p>カードに当てると、中の写真が 0.6 秒で 103% に拡大します。親のホバーで子を動かす条件スタイルです。ボタンに当てると矢印が 4px 右へ動き、紺のボタンは地の色も少し明るくなります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/people.webp" data-enlarge><img src="./images/tour/people.webp" width="1280" height="800" alt="公開したサイトのトップの「人を知る」。紺の地に、金の星と線の下に3人の写真のカード、右上に「キャリア事例をすべて見る」" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/people-editor.webp" data-enlarge><img src="./images/tour/people-editor.webp" width="1320" height="778" alt="エディタで人のカードの星 star を選び、条件スタイルの「スクロール」を開いた画面。タイムライン「ビュー」で、27% で大きさと不透明度が 100%、15% で大きさ 50%・不透明度 25%" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>キャリア事例</h3>
+            <p>キャリア事例は CMS のモデル「キャリア事例」の5人で、カードを押すと動的なページ /people/〈スラッグ〉が開きます。名前・職種・前職・写真・経歴・質問の答え・1日の流れを、CMS の欄につないでいます。</p>
+            <p>経歴の2行目と1日の流れの7行目は、表示条件を「欄に値がある（is set）」にして、空の人のページでは行ごと隠します。ページの下の「ほかのキャリア事例」は同じモデルのリストで、「同一アイテムを非表示」で今の人を外して4人を並べます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/career.webp" data-enlarge><img src="./images/tour/career.webp" width="1280" height="800" alt="公開したサイトのキャリア事例の詳細。CAREER の下に名前「小野寺 遥」、損害サービス 仙台損害サービスセンター（自動車の物損）、2022年入社／34歳、電話で話す社員の写真" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/career-editor.webp" data-enlarge><img src="./images/tour/career-editor.webp" width="1320" height="778" alt="エディタでキャリア事例の詳細（Career）の経歴の2行目を選んだ画面。左のレイヤーに career-path・timeline・timeline-row、右の「設定」タブの表示条件が「経歴2 is set」" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>職種の小窓</h3>
+            <p>募集要項の職種のカード3枚はページの種類「モーダル」で作った小窓を開きます。カードのリンクの先を小窓（Job claims など）にすると、カードがボタン（button）になります。小窓は今のページの上に重なるので、閉じると元の位置に戻ります。</p>
+            <p>小窓には仕事の内容・求める経験・雇用の形・勤務地などの表を入れ、仕事の内容と勤務地は、雇い入れたときと変更の範囲を分けて書きました。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/modal.webp" data-enlarge><img src="./images/tour/modal.webp" width="1280" height="800" alt="公開したサイトで募集職種の「損害サービス」のカードを押した後。ページの上に重なる小窓に、仕事の説明と、求める経験・雇用の形・仕事の内容・勤務地の表、右上に CLOSE" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/modal-editor.webp" data-enlarge><img src="./images/tour/modal-editor.webp" width="1320" height="778" alt="エディタで Recruit の募集職種の1枚目のカード position-card を選んだ画面。右の「設定」タブのリンクが「Job claims」、タグが button" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>エントリーのフォーム</h3>
+            <p>エントリーは Studio のフォームの部品で組んだ10項目（氏名・ふりがな・メールアドレス・電話番号・お住まいの都道府県・希望の職種・今の仕事・職務経歴・応募の理由・個人情報の取り扱いへの同意）で、実際に打ち込めます。作品なので、「応募する」の箱のリンクを完了の小窓にし、どこにも送らずに完了の表示だけを出します。</p>
+            <p>Figma から取り込んだのは見た目だけの箱だったので、その箱をフォームに変え、中の入力欄を Studio のフォームの部品に入れ替えました。ヘッダーの「応募する」はこのフォームの位置（/recruit#entry）へ直接つないでいます。本番では「応募する」を送信のボタンに替えれば、回答がダッシュボードのフォームの一覧に届きます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/form.webp" data-enlarge><img src="./images/tour/form.webp" width="1280" height="800" alt="公開したサイトのエントリーで「応募する」を押した後。フォームの上に、THANK YOU・ご応募を受け付けました・閉じるのボタンの小窓" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/form-editor.webp" data-enlarge><img src="./images/tour/form-editor.webp" width="1320" height="778" alt="エディタでエントリーのフォームを選んだ画面。右の「フォーム」タブにフォーム名 entry と、氏名から個人情報の取り扱いへの同意までの10の項目、下に「通知先が未設定です」" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>公開の設定</h3>
+            <p>ページの設定で、題・説明文・ソーシャルカバー・noindex をページごとに決めます。キャリア事例の詳細は CMS の「タイトル」の欄から「〈名前〉のキャリア ｜ 損保オールスターズ 中途採用」という題と説明文を作ります。</p>
+            <p>作品なので、固定と動的の6ページすべてに noindex を入れています（小窓の5つには欄がありません）。本番ではこれを切れば検索の対象になります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/settings-editor.webp" data-enlarge><img src="./images/tour/settings-editor.webp" width="1320" height="778" alt="エディタでキャリア事例の詳細（Career）のページの設定を開いた画面。パス /people/:slug、タイプ 動的ページ、CMS Model キャリア事例、ページタイトルに「タイトル」のチップと「のキャリア ｜ 損保オールスターズ 中途採用」、ページ説明文にも「タイトル」のチップ" loading="lazy" decoding="async"></a><figcaption>エディタ（ページの設定）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="https://sonpo-allstars.studio.site/" target="_blank" rel="noopener">損保オールスターズを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

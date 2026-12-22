@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FBF4E6" />
+    <title>アンシニア | 離れて暮らす親の毎朝の見守り</title>
+    <meta name="description" content="離れて暮らす親のLINEに毎朝メッセージを届け、ボタンの返信を確かめるサービスです。" />
+    <meta property="og:title" content="アンシニア | 離れて暮らす親の毎朝の見守り" />
+    <meta property="og:description" content="離れて暮らす親のLINEに毎朝メッセージを届け、ボタンの返信を確かめるサービスです。" />
+    <meta property="og:image" content="https://portfolio.asura-works.info/web-apps/line-safety-check/img/face-1600.webp" />
+    <link rel="icon" href="/web-apps/line-safety-check/favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="/web-apps/line-safety-check/assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+    <script type="module" crossorigin src="/web-apps/line-safety-check/assets/main-BFHK5CjW.js"></script>
+    <link rel="stylesheet" crossorigin href="/web-apps/line-safety-check/assets/main-B8LjLJqx.css">
+  </head>
+  <body class="intro">
+    
+<header class="intro-header">
+  <a class="logo" href="/web-apps/line-safety-check/"><img src="/web-apps/line-safety-check/logo-light.svg" alt="" width="34" height="34"><span>アンシニア</span></a>
+  <nav aria-label="アンシニア">
+    <a href="/web-apps/line-safety-check/signup/">申し込み</a>
+    <a href="/web-apps/line-safety-check/admin/">運営の画面</a>
+    <a href="/web-apps/line-safety-check/en/" data-lang-switch="en" lang="en">English</a>
+  </nav>
+</header>
+
+<main>
+<section class="mosaic-track" id="mosaic-track">
+  <div class="mosaic-stage">
+    <img src="/web-apps/line-safety-check/img/face-800.webp" srcset="/web-apps/line-safety-check/img/face-800.webp 800w, /web-apps/line-safety-check/img/face-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" decoding="async" class="hero-photo" fetchpriority="high">
+    <canvas class="mosaic-canvas" id="mosaic-canvas" aria-hidden="true"></canvas>
+    <div class="step step--hero" data-step="hero">
+      <p class="hero-brand">高齢者見守りサービス アンシニア</p>
+      <h1><span class="line"><span>毎朝の<wbr>返事が</span></span><span class="line"><span>母の<wbr>顔に<wbr>なる</span></span></h1>
+      <p class="hero-lead">離れて暮らす親のLINEに毎朝メッセージを届け、ボタンの返信を確かめるサービスです。</p>
+    </div>
+    <div class="step step--count" data-step="count">
+      <h2><span class="line"><span>母の<wbr>一年は</span></span><span class="line"><span>365の<wbr>朝で<wbr>できている</span></span></h2>
+      <p>湯呑みの湯気、畑の土、縁側の猫、朝刊。特別なことのない朝が、一枚ずつ積み重なっていきます。</p>
+    </div>
+    <div class="step step--missing" data-step="missing">
+      <h2><span class="line"><span>1枚だけ</span></span><span class="line"><span>抜けている</span></span></h2>
+      <p>その朝だけ、返事がありませんでした。</p>
+    </div>
+    <p class="count" id="count" aria-hidden="true"><b>365</b><span>朝</span></p>
+  </div>
+</section>
+
+<section class="silence-track" id="silence-track">
+  <div class="silence-stage">
+    <div class="silence-photos">
+      <figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-chair-800.webp" srcset="/web-apps/line-safety-check/img/silence-chair-800.webp 800w, /web-apps/line-safety-check/img/silence-chair-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-cup-800.webp" srcset="/web-apps/line-safety-check/img/silence-cup-800.webp 800w, /web-apps/line-safety-check/img/silence-cup-1600.webp 1254w" sizes="100vw" width="1254" height="1254" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-tv-800.webp" srcset="/web-apps/line-safety-check/img/silence-tv-800.webp 800w, /web-apps/line-safety-check/img/silence-tv-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-window-800.webp" srcset="/web-apps/line-safety-check/img/silence-window-800.webp 600w, /web-apps/line-safety-check/img/silence-window-1600.webp 1086w" sizes="100vw" width="1086" height="1448" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-genkan-800.webp" srcset="/web-apps/line-safety-check/img/silence-genkan-800.webp 600w, /web-apps/line-safety-check/img/silence-genkan-1600.webp 1086w" sizes="100vw" width="1086" height="1448" alt="" decoding="async" loading="lazy" class="gray"></figure>
+    </div>
+    <p class="silence-clock" id="silence-clock" aria-hidden="true">8:00</p>
+    <ol class="silence-steps">
+      <li class="silence-step"><h2>8:00</h2><p>いつものメッセージが届きます。</p><div class="msg"><p>おはようございます。今朝の調子はいかがですか。</p><div class="msg-buttons"><span>げんきです</span><span>すこし不調</span></div></div></li><li class="silence-step"><h2>8:30</h2><p>まだ押されていません。いつもなら、とっくに返事がある時間です。</p></li><li class="silence-step"><h2>9:00</h2><p>もう一度お送りします。</p><div class="msg"><p>もう一度お送りします。下のボタンを押していただけますか。</p><div class="msg-buttons"><span>げんきです</span><span>すこし不調</span></div></div></li><li class="silence-step"><h2>10:00</h2><p>娘のスマホに知らせが届きます。アンシニアがするのは、ここまでです。</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="places-track" id="places-track">
+  <div class="places-stage">
+    <figure class="place place--home"><img src="/web-apps/line-safety-check/img/place-home-800.webp" srcset="/web-apps/line-safety-check/img/place-home-800.webp 600w, /web-apps/line-safety-check/img/place-home-1600.webp 1086w" sizes="(min-width: 720px) 50vw, 100vw" width="1086" height="1448" alt="朝もやの山あいに建つ一軒の家と畑" decoding="async" loading="lazy"><figcaption>長野 10:00</figcaption></figure>
+    <figure class="place place--city">
+      <img src="/web-apps/line-safety-check/img/place-tokyo-800.webp" srcset="/web-apps/line-safety-check/img/place-tokyo-800.webp 600w, /web-apps/line-safety-check/img/place-tokyo-1600.webp 1086w" sizes="(min-width: 720px) 50vw, 100vw" width="1086" height="1448" alt="朝の東京のビル街" decoding="async" loading="lazy">
+      <img src="/web-apps/line-safety-check/img/tokyo-meeting-800.webp" srcset="/web-apps/line-safety-check/img/tokyo-meeting-800.webp 800w, /web-apps/line-safety-check/img/tokyo-meeting-1600.webp 1536w" sizes="(min-width: 720px) 50vw, 100vw" width="1536" height="1024" alt="会議室で打ち合わせをする娘" decoding="async" loading="lazy" class="place-meeting">
+      <img src="/web-apps/line-safety-check/img/tokyo-call-800.webp" srcset="/web-apps/line-safety-check/img/tokyo-call-800.webp 600w, /web-apps/line-safety-check/img/tokyo-call-1600.webp 1086w" sizes="(min-width: 720px) 50vw, 100vw" width="1086" height="1448" alt="窓際で電話をかける娘" decoding="async" loading="lazy" class="place-call">
+      <figcaption>東京 10:00</figcaption>
+    </figure>
+    <svg class="places-arc" id="places-arc" aria-hidden="true">
+      <defs><mask id="arc-mask" maskUnits="userSpaceOnUse"><path class="arc-reveal" fill="none" stroke="#fff" stroke-width="12"></path></mask></defs>
+      <path class="arc-dots" fill="none" stroke="#E8A62C" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 11" mask="url(#arc-mask)"></path>
+      <circle class="arc-head" r="7" fill="#E8A62C"></circle>
+    </svg>
+    <div class="places-note">
+      <div class="msg msg--alert"><p>お母さまから今朝の返信がまだありません。</p><div class="msg-buttons"><span>確認しました</span></div></div>
+      <p class="places-body">会議の途中で、スマホが震えました。席を立って電話をかけます。</p>
+    </div>
+  </div>
+</section>
+
+<section class="field-track" id="field-track">
+  <div class="field-stage">
+    <div class="field-photo"><img src="/web-apps/line-safety-check/img/field-wave-800.webp" srcset="/web-apps/line-safety-check/img/field-wave-800.webp 800w, /web-apps/line-safety-check/img/field-wave-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="畑で鍬を手に、こちらへ手を振る母" decoding="async" loading="lazy"></div>
+    <div class="field-text">
+      <h2><span class="line"><span>畑に<wbr>おったよ</span></span></h2>
+      <p>10時12分。電話の向こうの母は、少し息を切らしていました。ポケットのスマホに気づかなかったそうです。</p>
+    </div>
+  </div>
+</section>
+
+<section class="done-track" id="done-track">
+  <div class="done-stage">
+    <canvas class="mosaic-canvas" id="done-canvas" aria-hidden="true"></canvas>
+    <div class="step step--done">
+      <h2><span class="line"><span>畑に<wbr>いただけ。</span></span><span class="line"><span>それが<wbr>分かるだけで<wbr>いい。</span></span></h2>
+      <p>何も起きていない朝のほうが、ずっと多い。それでも、何もなかったと分かることには意味があります。</p>
+    </div>
+    <p class="count count--done" id="done-count" aria-hidden="true"><b>364</b><span>朝</span></p>
+  </div>
+</section>
+
+<section class="how" id="how">
+  
+  <article class="how-card" style="--i:0">
+    <div class="how-photo"><img src="/web-apps/line-safety-check/img/how-morning-800.webp" srcset="/web-apps/line-safety-check/img/how-morning-800.webp 600w, /web-apps/line-safety-check/img/how-morning-1600.webp 1086w" sizes="(min-width: 960px) 45vw, 100vw" width="1086" height="1448" alt="縁側でスマホを見ながら笑う母" decoding="async" loading="lazy"></div>
+    <div class="how-text">
+      <p class="how-kicker">8:00</p>
+      <h2><span class="line"><span>毎朝<wbr>届く</span></span></h2>
+      <p>朝8時に、親のLINEへメッセージが届きます。アプリも機器もいりません。</p>
+      
+    </div>
+  </article>
+  <article class="how-card" style="--i:1">
+    <div class="how-photo"><img src="/web-apps/line-safety-check/img/how-press-800.webp" srcset="/web-apps/line-safety-check/img/how-press-800.webp 600w, /web-apps/line-safety-check/img/how-press-1600.webp 1086w" sizes="(min-width: 960px) 45vw, 100vw" width="1086" height="1448" alt="スマホのボタンを押す手" decoding="async" loading="lazy"></div>
+    <div class="how-text">
+      <p class="how-kicker">ボタンは2つ</p>
+      <h2><span class="line"><span>押すだけ</span></span></h2>
+      <p>大きなボタンは2つだけ。「げんきです」か「すこし不調」を押せば終わりです。文字は打ちません。</p>
+      <div class="how-press" aria-hidden="true"><span class="press-genki">げんきです</span><span>すこし不調</span></div>
+    </div>
+  </article>
+  <article class="how-card" style="--i:2">
+    <div class="how-photo"><img src="/web-apps/line-safety-check/img/how-daughter-800.webp" srcset="/web-apps/line-safety-check/img/how-daughter-800.webp 600w, /web-apps/line-safety-check/img/how-daughter-1600.webp 1086w" sizes="(min-width: 960px) 45vw, 100vw" width="1086" height="1448" alt="駅のホームでスマホを確かめる娘" decoding="async" loading="lazy"></div>
+    <div class="how-text">
+      <p class="how-kicker">9:00と10:00</p>
+      <h2><span class="line"><span>来なければ<wbr>知らせる</span></span></h2>
+      <p>返信がなければ1時間後にもう一度。それでも返信がなければ、ご家族のLINEへお知らせします。</p>
+      
+    </div>
+  </article>
+</section>
+
+<section class="seasons-track" id="seasons-track">
+  <div class="seasons-stage">
+    <div class="seasons-row" id="seasons-row">
+      
+      <article class="season" data-season="spring">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-spring-800.webp" srcset="/web-apps/line-safety-check/img/season-spring-800.webp 800w, /web-apps/line-safety-check/img/season-spring-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="春の畑で種をまく母" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>春</h2>
+          <p>畝を作り、種をまく朝。</p>
+        </div>
+      </article>
+      <article class="season" data-season="summer">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-summer-800.webp" srcset="/web-apps/line-safety-check/img/season-summer-800.webp 800w, /web-apps/line-safety-check/img/season-summer-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="夏の畑で草を取る母" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>夏</h2>
+          <p>涼しいうちに草を取る朝。</p>
+        </div>
+      </article>
+      <article class="season" data-season="autumn">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-autumn-800.webp" srcset="/web-apps/line-safety-check/img/season-autumn-800.webp 800w, /web-apps/line-safety-check/img/season-autumn-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="軒先に柿を干す母" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>秋</h2>
+          <p>柿を干し、栗をむく朝。</p>
+        </div>
+      </article>
+      <article class="season" data-season="winter">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-winter-800.webp" srcset="/web-apps/line-safety-check/img/season-winter-800.webp 800w, /web-apps/line-safety-check/img/season-winter-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="雪かきをする母" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>冬</h2>
+          <p>雪をどけてから、お茶を飲む朝。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="family-track" id="family-track">
+  <div class="family-stage">
+    <div class="family-text">
+      <h2><span class="line"><span>三人で</span></span><span class="line"><span>同じ<wbr>朝を<wbr>見る</span></span></h2>
+      <p>ご家族は3人まで。今朝の返事も、一年分のカレンダーも、同じものを見られます。通知に「確認しました」を押せば、誰が動いたかも分かります。旅行や入院の日は、ご家族の操作でお休みにできます。</p>
+    </div>
+    <div class="family-photo"><img src="/web-apps/line-safety-check/img/family-kitchen-800.webp" srcset="/web-apps/line-safety-check/img/family-kitchen-800.webp 600w, /web-apps/line-safety-check/img/family-kitchen-1600.webp 1086w" sizes="(min-width: 960px) 30vw, 60vw" width="1086" height="1448" alt="台所でスマホを見る娘" decoding="async" loading="lazy"></div>
+    <div class="family-phone" aria-hidden="true">
+      <p class="family-label">今朝の返事</p>
+      <p class="family-reply"><b id="family-time">8:03</b><span>げんきです</span><i class="family-dot"></i></p>
+      <p class="family-label">この一年</p>
+      <div class="year" id="year"></div>
+    </div>
+  </div>
+</section>
+
+<section class="none" id="none">
+  <div class="none-text">
+    <h2><span class="line"><span>カメラも</span></span><span class="line"><span>センサーも</span></span><span class="line"><span>置かない</span></span></h2>
+    <p>位置情報も取りません。記録するのは、返信の有無と時刻と押したボタンだけ。親にとっては、毎朝のあいさつがひとつ増えるだけです。</p>
+  </div>
+  <div class="none-photo"><img src="/web-apps/line-safety-check/img/no-camera-800.webp" srcset="/web-apps/line-safety-check/img/no-camera-800.webp 800w, /web-apps/line-safety-check/img/no-camera-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="朝の縁側で一人お茶を飲む母と、山あいの家" decoding="async" loading="lazy"></div>
+</section>
+
+<section class="voices" id="voices">
+  <h2><span class="line"><span>使っている<wbr>ご家族の<wbr>声</span></span></h2>
+  <div class="voices-grid">
+    <div class="voices-col" data-column="0">
+      <figure class="voice"><h3>電話の<wbr>用事が<wbr>なくても<wbr>様子が<wbr>分かる</h3><blockquote>毎日電話するのはお互いに気が重かったんです。今は朝の通知を見てから仕事に入ります。電話は週末に、用事がなくてもするようになりました。</blockquote><figcaption>T.M.さん（48歳・東京都）、長野県の母</figcaption></figure>
+      <figure class="voice"><h3>釣りに<wbr>出ているだけの<wbr>日も<wbr>ある</h3><blockquote>父は釣りに出ると返信を忘れます。通知が来て電話をして、また釣りかと笑うことが月に何度か。それでいいと思っています。</blockquote><figcaption>K.T.さん（53歳・千葉県）、高知県の父</figcaption></figure></div><div class="voices-col" data-column="1">
+      <figure class="voice"><h3>母が<wbr>嫌がらなかった</h3><blockquote>カメラは絶対に嫌だと言っていた母が、これならいいよと言いました。朝ごはんのあとにボタンを押すのが、もう習慣になっています。</blockquote><figcaption>O.N.さん（54歳・東京都）、新潟県の母</figcaption></figure>
+      <figure class="voice"><h3>すこし不調を<wbr>押してくれた</h3><blockquote>電話だと母はいつも大丈夫と言います。ボタンだと正直に押してくれるようで、不調の日に早めに電話ができました。</blockquote><figcaption>M.K.さん（57歳・福岡県）、熊本県の母</figcaption></figure></div><div class="voices-col" data-column="2">
+      <figure class="voice"><h3>兄弟で<wbr>同じ<wbr>ものを<wbr>見られる</h3><blockquote>弟にも登録してもらいました。通知が来ても、確認しましたの一言でどちらが動いたか分かるので、電話がかぶらなくなりました。</blockquote><figcaption>I.M.さん（50歳・神奈川県）、岐阜県の父</figcaption></figure>
+      <figure class="voice"><h3>うちに<wbr>泊まる<wbr>間は<wbr>お休みに</h3><blockquote>母がうちに泊まりに来ている間はお休みにしています。設定は私のスマホだけで済むので、母は何もしなくていいです。</blockquote><figcaption>H.Y.さん（55歳・兵庫県）、広島県の母</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="enter" id="enter">
+  <div class="enter-text">
+    <h2><span class="line"><span>その<wbr>朝を</span></span><span class="line"><span>試してみる</span></span></h2>
+    <p>親とご家族の2台のスマホを動かせます。ボタンを押す朝も、押さない朝も。</p>
+    <a class="button" href="/web-apps/line-safety-check/demo/">デモを開く</a>
+  </div>
+  <div class="enter-photo"><img src="/web-apps/line-safety-check/img/demo-table-800.webp" srcset="/web-apps/line-safety-check/img/demo-table-800.webp 800w, /web-apps/line-safety-check/img/demo-table-1600.webp 1536w" sizes="(min-width: 960px) 55vw, 100vw" width="1536" height="1024" alt="朝日の差す机に置いたスマホと湯呑み" decoding="async" loading="lazy"></div>
+</section>
+
+<section class="price" id="price">
+  <h2><span class="line"><span>月880円。</span></span><span class="line"><span>最初の<wbr>1か月は<wbr>無料。</span></span></h2>
+  <p>プランはひとつです。初期費用はなく、ご家族は3人まで登録できます。解約はいつでもできます。</p>
+  <dl>
+    <div><dt>月額（税込）</dt><dd>880円</dd></div><div><dt>初期費用</dt><dd>0円</dd></div><div><dt>無料期間</dt><dd>最初の1か月</dd></div><div><dt>ご家族の登録</dt><dd>3人まで</dd></div><div><dt>支払い</dt><dd>クレジットカード</dd></div><div><dt>解約</dt><dd>いつでも。無料期間中の解約は料金がかかりません</dd></div>
+  </dl>
+  <a class="button" href="/web-apps/line-safety-check/signup/">申し込む</a>
+</section>
+
+<section class="flow" id="flow">
+  <h2><span class="line"><span>始め方</span></span></h2>
+  <ol>
+    <li class="flow-rail" aria-hidden="true"></li>
+    <li><span class="flow-number" aria-hidden="true">1</span><h3>お子さんが<wbr>申し込む</h3><p>親御さんのお名前とご家族のお名前を入れて、カードを登録します。最初の1か月は無料です。</p></li><li><span class="flow-number" aria-hidden="true">2</span><h3>親の<wbr>LINEで<wbr>友だち追加</h3><p>届いた案内のQRコードを親御さんのスマホで読み取り、登録コードを送ります。帰省のときに一緒にするか、電話で話しながらできます。</p></li><li><span class="flow-number" aria-hidden="true">3</span><h3>ご家族も<wbr>友だち追加</h3><p>ご家族は3人まで。同じように登録コードを送ると、通知が届くようになります。</p></li><li><span class="flow-number" aria-hidden="true">4</span><h3>翌朝8時から</h3><p>親御さんのLINEにメッセージが届きます。ボタンを押すと、ご家族の見守りページに今朝の返事が記録されます。</p></li>
+  </ol>
+</section>
+
+<section class="faq" id="faq">
+  <h2><span class="line"><span>よく<wbr>ある<wbr>ご質問</span></span></h2>
+  <details><summary>親が<wbr>スマホに<wbr>慣れていなくても<wbr>使えますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>LINEが開ければ使えます。届いたメッセージの大きなボタンを押すだけで、文字を打つ必要はありません。LINEを使えるスマホと通信環境は必要です。</p></details><details><summary>親が<wbr>返信を<wbr>忘れたら<wbr>どうなりますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>1時間後にもう一度お送りし、さらに1時間後にご家族へお知らせします。通知は異変を意味するものではなく、お電話などで確かめていただくためのきっかけです。</p></details><details><summary>何か<wbr>あった<wbr>ときに<wbr>駆けつけてくれますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>いいえ。アンシニアは緊急通報のサービスではなく、駆けつけや、救急・警察への連絡はいたしません。お知らせを受けたあとの確認はご家族にお願いしています。</p></details><details><summary>旅行や<wbr>入院の<wbr>ときは<wbr>どうすればいいですか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>ご家族の見守りページからお休みを設定できます。期間中は朝のメッセージもご家族への通知も止まります。親の操作はいりません。</p></details><details><summary>カメラや<wbr>センサーは<wbr>使いますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>使いません。位置情報も取りません。記録するのは、返信の有無と時刻と押したボタンだけです。</p></details><details><summary>家族は<wbr>何人まで<wbr>登録できますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>3人までです。通知は全員に届き、誰が確認したかも共有されます。</p></details><details><summary>家族も<wbr>LINEが<wbr>必要ですか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>はい。通知はLINEに届きます。</p></details><details><summary>送信の<wbr>時刻は<wbr>選べますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>朝8時にお送りしています。今のところ、ご家庭ごとに時刻を選ぶことはできません。</p></details><details><summary>解約は<wbr>いつでも<wbr>できますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>いつでもできます。最初の1か月の間に解約すれば、料金はかかりません。</p></details><details><summary>親に<wbr>内緒で<wbr>始められますか<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>できません。親のLINEで友だち追加と登録が必要です。親御さんに話してからお申し込みください。</p></details>
+</section>
+
+<section class="closing" id="closing">
+  <div class="closing-photo"><img src="/web-apps/line-safety-check/img/closing-800.webp" srcset="/web-apps/line-safety-check/img/closing-800.webp 800w, /web-apps/line-safety-check/img/closing-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="朝日を眺める母の後ろ姿" decoding="async" loading="lazy"></div>
+  <div class="closing-text">
+    <h2><span class="line"><span>あしたも</span></span><span class="line"><span>8時に<wbr>届く</span></span></h2>
+    <p>今日と同じ朝が来るように。</p>
+    <div class="closing-actions">
+      <a class="button" href="/web-apps/line-safety-check/signup/">申し込む</a>
+      <a class="button button--ghost" href="/web-apps/line-safety-check/demo/">デモを開く</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>高齢者見守りサービス アンシニア</p>
+  <nav aria-label="運営会社">
+    <a href="/web-apps/line-safety-check/demo/">デモ</a>
+    <a href="/web-apps/line-safety-check/company/">運営会社</a>
+    <a href="/web-apps/line-safety-check/privacy/">プライバシーポリシー</a>
+    <a href="/web-apps/line-safety-check/terms/">利用規約</a>
+    <a href="/web-apps/line-safety-check/tokusho/">特定商取引法に基づく表記</a>
+  </nav>
+</footer>
+  </body>
+</html>

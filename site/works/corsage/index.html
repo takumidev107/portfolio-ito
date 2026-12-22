@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hair Salon Corsage — 作品紹介 | proworks</title>
+  <meta name="description" content="Hair Salon Corsageの制作例。WebGPUで毛流れを動かすトップページ、担当・メニュー・日時を一つずつ選ぶ予約票、スタイリスト紹介までの画面設計を紹介します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ウェブサービス <span>／</span> 美容室・予約管理システム</p>
+        <h1>Hair Salon Corsage</h1>
+        <p class="case-lead"><span style="white-space:nowrap">灯りを落とした</span><wbr><span style="white-space:nowrap">夜会のように</span><br><span style="white-space:nowrap">静かに髪をととのえる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>架空の美容室を題材にした、予約管理システムです。プラム黒の地にシャンパン色の文字を合わせ、WebGPUで毛束を動かすトップページから、担当・メニュー・日時を一つずつ選ぶWeb予約、スタイリスト紹介、店舗側の予約台帳・カルテ・売上集計までを一つのデモにまとめました。</p>
+        <a class="work-link" href="/web-services/corsage/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。予約・会計は模擬で、実際の来店や決済は行いません。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">深夜でも迷わず</span><wbr><span style="white-space:nowrap">最後まで選びきれるように</span></h2>
+        <p>予約の多くがスマートフォンから、しかも深夜や早朝に行われる前提で組み立てています。担当・メニュー・日時・お客様情報・確認の5段階に分け、一画面で一つだけ決める形にしました。決めた段は一行にたたまれ、次の段だけが開きます。</p>
+        <p>公開側ではサロンの空気を先に伝え、店舗側には同じ予約データを扱う台帳とカルテを置いています。利用者と店舗スタッフ、どちらの側からも試せます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">プラム黒の地に</span><br><span style="white-space:nowrap">シャンパン色の</span><wbr><span style="white-space:nowrap">文字を静かに置く</span></h2>
+        <p>地の色をプラム黒、文字をシャンパン色にそろえ、差し色にワインローズを一色だけ使っています。見出しはShippori Mincho B1、本文はZen Kaku Gothic New、数字と英字の小見出しにはCormorant Garamond Italicを使いました。</p>
+        <p>スタイリスト紹介は1人1画面の左右分割で、写真を60%まで大きく使い、ランク・指名料・得意分野をその隣に添えています。ページを送るたびに次の担当へ切り替わり、そのまま指名予約へ進めます。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">選んだ内容が</span><wbr><span style="white-space:nowrap">右の予約票に残ったまま</span></h2>
+        <p>予約は担当・メニュー・日時・お客様情報・確認の5段階に分かれ、決めた段は一行にたたまれます。右側には予約票が置かれ、担当・メニュー・日時・所要時間・料金が選ぶたびに埋まっていきます。</p>
+        <p>日時は7日×15分刻みの週グリッドで空きを示し、平日昼割は自動で適用されます。完了画面では予約票をCanvasでPNGに書き出し、.ics形式での保存も試せます。会計は模擬で、実際の来店や課金は行いません。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマートフォンへの対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">小さな画面でも</span><wbr><span style="white-space:nowrap">毛流れの静けさそのままに</span></h2>
+        <p>スマートフォンでは左下に並ぶ縦の目次を「目次」ボタンへたたみ、見出しと写真を縦に並べます。予約ボタンは画面の右上に残し、動きを減らす設定では毛流れのアニメーションも静止画に切り替わります。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サービス</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・デザイン・実装</dd></div>
+          <div><dt>使用技術</dt><dd>HTML / CSS / JavaScript<br>Vite / Node.js / SQLite<br>WebGPU / WebGL2</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/desktop.webp" data-enlarge aria-label="トップ画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Corsage <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/desktop.webp" width="1409" height="763" alt="プラム黒の地に無数の毛束が線となって揺れ、左下に「髪をととのえる時間はいちばん静かな自分に戻る時間」というコピーを置いたトップ画面" fetchpriority="high">
+        </a>
+        <figcaption><span>毛流れが揺れる夜会のはじまり</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/stylists.webp" data-enlarge aria-label="スタイリスト紹介画面を拡大">
+          <img src="./images/stylists.webp" width="1409" height="763" alt="スタイリストの写真を画面の60%に大きく使い、右にランク・指名料・得意分野と、この担当で予約するというボタンを添えたスタイリスト紹介画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>写真を大きく1人ずつ読ませる</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/reserve.webp" data-enlarge aria-label="Web予約画面を拡大">
+          <img src="./images/reserve.webp" width="1409" height="763" alt="担当とメニューを選んだあとの週グリッドで日時を選ぶと、右の予約票に担当・メニュー・日時・料金が埋まり税込合計が表示されたWeb予約画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>決めるたびに予約票が埋まっていく</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="毛束が揺れるトップ画面を縦に細く収め、見出しと予約ボタンをその中に置いたスマートフォンのトップ画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>小さな画面でも静けさそのままに</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/web-services/corsage/">Hair Salon Corsageを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

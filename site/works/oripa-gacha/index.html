@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>オリパガチャ — 作品紹介 | proworks</title>
+  <meta name="description" content="オリパガチャの制作例。電光掲示板のように排出が流れるトップページ、封入率を公開するオリパ詳細、開封結果から発送依頼・ポイント還元までの画面設計を紹介します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ウェブアプリ <span>／</span> オンラインオリパ・ガチャ</p>
+        <h1>オリパガチャ</h1>
+        <p class="case-lead"><span style="white-space:nowrap">いま誰かが引いた一枚が</span><br><span style="white-space:nowrap">この場に流れてくる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>架空の運営会社を題材にした、トレーディングカードのオンラインオリパです。総口数・残り口数・封入率をすべて公開し、ほかの利用者が引くとトップの掲示板や封入ボードがその場で動きます。引く・開封演出・発送依頼かポイント還元かを選ぶところまでを、ゲストのまま試せるようにしました。</p>
+        <a class="work-link" href="/web-apps/oripa-gacha/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。決済と発送は模擬で、実際の課金や商品の発送は行いません。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">先に数字を見せてから</span><wbr><span style="white-space:nowrap">引いてもらう</span></h2>
+        <p>何が何枚残っているのかを隠さないことを中心に置いています。オリパ詳細では価格と残り口数、最低保証、レアリティごとの残枚数と封入率を、引くボタンより前に並べました。</p>
+        <p>トップからゲストではじめれば、登録なしでポイントを持った状態で試せます。運営者に切り替えると、同じデータを管理画面の側から扱えます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">冷たい黒に</span><wbr><span style="white-space:nowrap">シアンの光だけを置く</span></h2>
+        <p>地を冷たい黒にし、光らせる色をシアン一色に絞りました。見出しはMurecho、本文はM PLUS 1p、数字と単位はM PLUS 1 Codeの等幅で組み、価格・残り口数・還元ポイントを大きな数字で先に見せています。</p>
+        <p>オリパのサムネイルとカードの絵はすべて5:7のパック形にそろえ、レアリティの枠はS=虹・A=金・B=青・C=白の4段で塗り分けました。運営の画面は同じ配色・書体で組みつつ、光の帯やにじみは使いません。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">引いた結果と</span><wbr><span style="white-space:nowrap">そのあとの選択まで</span></h2>
+        <p>1回・10連・100連から選ぶと確認ダイアログをはさみ、確定すると開封演出へ進みます。WebGLが使える環境ではthree.jsのシェーダーでパックの封が光の帯で焼き切れ、非対応の環境と動きを減らす設定ではCSSだけの2D演出に切り替わります。</p>
+        <p>結果画面ではレアリティ順にカードを並べ、1枚ずつ発送依頼かポイント還元かを選べます。獲得から30分以内に手続きしなかったカードは自動でポイント還元されます。決済と発送はどちらも模擬で、実際の請求や商品の発送は行いません。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマートフォンへの対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">電光掲示板を</span><wbr><span style="white-space:nowrap">帯2段に折りたたむ</span></h2>
+        <p>スマートフォンでは電光掲示板の帯とティッカーを2段に分け、帯には必ずサービス名を出します。下部に固定タブは置かず、区分ボタンは帯の下に1行で並べ、幅が足りなければ横にスクロールします。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>未設定</dd></div>
+          <div><dt>種別</dt><dd>架空サービス</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・デザイン・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / React / Next.js<br>three.js / d3.js / SQLite</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/desktop.webp" data-enlarge aria-label="トップ画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> オリパガチャ <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/desktop.webp" width="1409" height="763" alt="電光掲示板の帯の下に本日の開封口数のカウンターと、いま引かれた一枚が、ここに流れる。というコピー、右に注目のオリパ4本を並べたトップ画面" fetchpriority="high">
+        </a>
+        <figcaption><span>口数もレアも隠さず出す</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/oripa.webp" data-enlarge aria-label="オリパ詳細画面を拡大">
+          <img src="./images/oripa.webp" width="1409" height="763" alt="5:7のパック形の商品画像の右に、残り口数のめくり板と1回・10連・100連の価格を並べたオリパ詳細画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>パックの絵と公開された数字</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/result.webp" data-enlarge aria-label="開封結果画面を拡大">
+          <img src="./images/result.webp" width="1409" height="763" alt="獲得したカードを1枚大きく見せ、今回の最高レア度と内訳、発送か還元かを選ぶボタンを置いた開封結果画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>結果とそのあとの選択肢まで</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="電光掲示板の帯とティッカーを2段に分け、本日の開封口数とゲストではじめるボタンを縦に並べたスマートフォンのトップ画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>帯を2段にタブは置かない</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/web-apps/oripa-gacha/">オリパガチャを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

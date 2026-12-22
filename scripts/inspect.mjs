@@ -1,0 +1,21 @@
+import { chromium } from '@playwright/test';
+import fs from 'node:fs/promises';
+
+await fs.mkdir('artifacts', { recursive: true });
+const browser = await chromium.launch({ executablePath: 'C:/Program Files/Google/Chrome/Application/chrome.exe', headless: true, args: ['--enable-webgl', '--use-angle=swiftshader', '--enable-unsafe-swiftshader'] });
+const page = await browser.newPage({ viewport: { width: 1440, height: 1050 }, deviceScaleFactor: 1 });
+const messages = [];
+page.on('pageerror', error => messages.push(error.message));
+page.on('console', message => { if (message.type() === 'error') messages.push(message.text()); });
+await page.goto(process.argv[2] || 'http://localhost:5173/', { waitUntil: 'domcontentloaded' });
+await page.locator('.page-loader').waitFor({ state: 'detached' });
+await page.waitForFunction(() => document.querySelector('canvas')?.dataset.phase === 'holding', undefined, { timeout: 45000 });
+await page.screenshot({ path: 'artifacts/desktop.png', fullPage: true });
+console.log(JSON.stringify({ errors: messages, fallback: await page.locator('.hero').getAttribute('class'), dimensions: await page.evaluate(() => ({ height: document.body.scrollHeight, width: document.body.scrollWidth, canvas: document.querySelector('canvas').getBoundingClientRect().toJSON(), heading: document.querySelector('h1').getBoundingClientRect().toJSON(), works: document.querySelector('#works').getBoundingClientRect().toJSON() })) }));
+await page.setViewportSize({ width: 390, height: 844 });
+await page.reload({ waitUntil: 'domcontentloaded' });
+await page.locator('.page-loader').waitFor({ state: 'detached' });
+await page.waitForFunction(() => document.querySelector('canvas')?.dataset.phase === 'holding', undefined, { timeout: 45000 });
+await page.screenshot({ path: 'artifacts/mobile.png', fullPage: true });
+console.log(JSON.stringify({ mobile: await page.evaluate(() => ({ height: document.body.scrollHeight, width: document.body.scrollWidth, canvasHeight: document.querySelector('canvas').getBoundingClientRect().height, copyTop: document.querySelector('.hero-copy').getBoundingClientRect().top })) }));
+await browser.close();

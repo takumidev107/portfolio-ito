@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    .rail{transform-origin:32px 10px}
+    .claw{animation:claw-descend 3.4s cubic-bezier(.34,1.56,.64,1) infinite}
+    .pincer-l{transform-origin:32px 30px;animation:pincer-l-close 3.4s cubic-bezier(.34,1.56,.64,1) infinite}
+    .pincer-r{transform-origin:32px 30px;animation:pincer-r-close 3.4s cubic-bezier(.34,1.56,.64,1) infinite}
+    @keyframes claw-descend{
+      0%,12%{transform:translateY(0)}
+      42%,62%{transform:translateY(13px)}
+      92%,100%{transform:translateY(0)}
+    }
+    @keyframes pincer-l-close{
+      0%,42%{transform:rotate(-18deg)}
+      55%,80%{transform:rotate(6deg)}
+      92%,100%{transform:rotate(-18deg)}
+    }
+    @keyframes pincer-r-close{
+      0%,42%{transform:rotate(18deg)}
+      55%,80%{transform:rotate(-6deg)}
+      92%,100%{transform:rotate(18deg)}
+    }
+    @media (prefers-reduced-motion: reduce){
+      .claw,.pincer-l,.pincer-r{animation:none}
+    }
+  </style>
+  <rect width="64" height="64" rx="18" fill="#DDE6FF"/>
+  <circle cx="32" cy="40" r="15" fill="#FFFFFF" stroke="#8B4DFF" stroke-width="3"/>
+  <path d="M17 40a15 15 0 0 0 30 0z" fill="#8B4DFF"/>
+  <circle cx="32" cy="40" r="15" fill="none" stroke="#1D2150" stroke-width="1.4" opacity=".18"/>
+  <g class="rail">
+    <line x1="14" y1="10" x2="50" y2="10" stroke="#1D2150" stroke-width="3" stroke-linecap="round"/>
+    <g class="claw">
+      <line x1="32" y1="10" x2="32" y2="27" stroke="#1D2150" stroke-width="3" stroke-linecap="round"/>
+      <path class="pincer-l" d="M32 27 22 34" stroke="#1D2150" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+      <path class="pincer-r" d="M32 27 42 34" stroke="#1D2150" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+    </g>
+  </g>
+</svg>

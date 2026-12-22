@@ -1,0 +1,247 @@
+{
+  "frames": {
+    "building_barn": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 320,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 320,
+        "h": 256
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 256
+      }
+    },
+    "building_clinic": {
+      "frame": {
+        "x": 332,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_coop": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 256,
+        "h": 192
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 256,
+        "h": 192
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 256,
+        "h": 192
+      }
+    },
+    "building_general_store": {
+      "frame": {
+        "x": 988,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_home": {
+      "frame": {
+        "x": 1380,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_house_a": {
+      "frame": {
+        "x": 4,
+        "y": 332,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_house_b": {
+      "frame": {
+        "x": 396,
+        "y": 332,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_house_c": {
+      "frame": {
+        "x": 788,
+        "y": 332,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_smith": {
+      "frame": {
+        "x": 1180,
+        "y": 332,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_building_0.01567e663522.png",
+    "size": {
+      "w": 1768,
+      "h": 656
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "building_barn",
+        "source": "building/building_barn/main.png",
+        "sha256": "4772d97fe9f73b1202d7e3f195415c69957c2b435fe348437151195d33536f89"
+      },
+      {
+        "id": "building_clinic",
+        "source": "building/building_clinic/main.png",
+        "sha256": "884e9331d9f771fa604f6917126c9260944024abfe8ad6dbf14e96d6440b72a5"
+      },
+      {
+        "id": "building_coop",
+        "source": "building/building_coop/main.png",
+        "sha256": "b248362ec050be46dc7225949af7d53abc2967f516ffd3bdfdabd7aae18b28a1"
+      },
+      {
+        "id": "building_general_store",
+        "source": "building/building_general_store/main.png",
+        "sha256": "d2c6ffa4a75047c946b7f0f3a4dfd0102aa8d3af6fd76af757a5a1cbfe9b6f6f"
+      },
+      {
+        "id": "building_home",
+        "source": "building/building_home/main.png",
+        "sha256": "4b00f14a1dc50a5a9338aa6a8dac8b7447d0ebd873e9b704a2eb377f415f9697"
+      },
+      {
+        "id": "building_house_a",
+        "source": "building/building_house_a/main.png",
+        "sha256": "6d5cfd2894869d33db9835e11d8def533c5fb97740e86ef34661d8b7a5006b66"
+      },
+      {
+        "id": "building_house_b",
+        "source": "building/building_house_b/main.png",
+        "sha256": "121b9b736a9fec45fa82b4fca3c31d4bb4475335d360bdab061609a3bfd5c94d"
+      },
+      {
+        "id": "building_house_c",
+        "source": "building/building_house_c/main.png",
+        "sha256": "df3d9bfb1c6d86dff6071d9781c75cc2982212be76e9fd3080f1a336abb52da1"
+      },
+      {
+        "id": "building_smith",
+        "source": "building/building_smith/main.png",
+        "sha256": "2ff713b35706f27226c0200d6e7d745e01914dbc430b65a3ca9aa9a519cb446f"
+      }
+    ]
+  }
+}

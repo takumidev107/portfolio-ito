@@ -1,0 +1,322 @@
+{
+  "frames": {
+    "building_watermill": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 320,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 320,
+        "h": 256
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 256
+      }
+    },
+    "furn_dining_table": {
+      "frame": {
+        "x": 332,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_dresser": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_kitchen_counter": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 96,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 48
+      }
+    },
+    "furn_tansu": {
+      "frame": {
+        "x": 548,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "object_garden_arbor": {
+      "frame": {
+        "x": 620,
+        "y": 4,
+        "w": 96,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 96
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      }
+    },
+    "object_garden_roof": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 448,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 448,
+        "h": 256
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 256
+      }
+    },
+    "object_garden_shelter": {
+      "frame": {
+        "x": 1180,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "object_market_stall_goods": {
+      "frame": {
+        "x": 1316,
+        "y": 4,
+        "w": 96,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 64
+      }
+    },
+    "object_market_stall_rice": {
+      "frame": {
+        "x": 1420,
+        "y": 4,
+        "w": 96,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 64
+      }
+    },
+    "object_market_stall_veg": {
+      "frame": {
+        "x": 1524,
+        "y": 4,
+        "w": 96,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 64
+      }
+    },
+    "object_mill_equipment": {
+      "frame": {
+        "x": 1628,
+        "y": 4,
+        "w": 128,
+        "h": 96
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 96
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 96
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_progression_0.079566defbbd.png",
+    "size": {
+      "w": 1760,
+      "h": 264
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "building_watermill",
+        "source": "building/building_watermill/main.png",
+        "sha256": "a6accb9d19b85c73979c7dd00806683a917ddb52c09937eb40cf40a8938f0057"
+      },
+      {
+        "id": "furn_dining_table",
+        "source": "furniture/furn_dining_table/main.png",
+        "sha256": "b43367b8665abe02b7d0f936abc21b9d714fd3ad64fe10fb42726c6959f7f07b"
+      },
+      {
+        "id": "furn_dresser",
+        "source": "furniture/furn_dresser/main.png",
+        "sha256": "c9a44190b0498969550df5bb245a9c76f2985b041f90f22272d5013a8abdf2fe"
+      },
+      {
+        "id": "furn_kitchen_counter",
+        "source": "furniture/furn_kitchen_counter/main.png",
+        "sha256": "6fb1e55ca26020d769c7aabf382a650d9bbf06acde33588667dc5f212350d7c5"
+      },
+      {
+        "id": "furn_tansu",
+        "source": "furniture/furn_tansu/main.png",
+        "sha256": "96c5f21abac6efacf8e1bd0a7df45dd13fc29a4c7516642a3c1eaf262d9c8025"
+      },
+      {
+        "id": "object_garden_arbor",
+        "source": "object/object_garden_arbor/main.png",
+        "sha256": "833cbb95383e5780f6c9b0e374871dbfe65df0446c5cbf2cf7bdf0542dec12f6"
+      },
+      {
+        "id": "object_garden_roof",
+        "source": "object/object_garden_roof/main.png",
+        "sha256": "70f43b5ceaf592d1bb3505547ff483be8ec1994f9a0c071017b386424f2bc8bd"
+      },
+      {
+        "id": "object_garden_shelter",
+        "source": "object/object_garden_shelter/main.png",
+        "sha256": "04b7d10df4e4cf67959148c1d65ad71357c35340fbaa9bde1eb8b307f50eafd5"
+      },
+      {
+        "id": "object_market_stall_goods",
+        "source": "object/object_market_stall_goods/main.png",
+        "sha256": "81314cf0f13f0a6406a68d8c2af433a325024e80269ab4bccbac77887fe4b8df"
+      },
+      {
+        "id": "object_market_stall_rice",
+        "source": "object/object_market_stall_rice/main.png",
+        "sha256": "06b0304f5113099766107f7bf9f386c3f1d9802a22c642008349fc7b55f85339"
+      },
+      {
+        "id": "object_market_stall_veg",
+        "source": "object/object_market_stall_veg/main.png",
+        "sha256": "a7221e6498a7b58a16bd0a472ab33b3d41ede51206fcea53b144f0fd2188cd0c"
+      },
+      {
+        "id": "object_mill_equipment",
+        "source": "object/object_mill_equipment/main.png",
+        "sha256": "ff22feda0d08b23645b8bf3e9fde03f117ffbc21d609ef9cfa9b828d0dbe9877"
+      }
+    ]
+  }
+}

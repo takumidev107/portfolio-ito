@@ -1,0 +1,5822 @@
+{
+  "frames": {
+    "char_n05_toma__s_idle_00": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__s_idle_01": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__s_walk_00": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__s_walk_01": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__s_walk_02": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__s_walk_03": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__w_idle_00": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__w_idle_01": {
+      "frame": {
+        "x": 284,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__w_walk_00": {
+      "frame": {
+        "x": 324,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__w_walk_01": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__w_walk_02": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__w_walk_03": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__e_idle_00": {
+      "frame": {
+        "x": 484,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__e_idle_01": {
+      "frame": {
+        "x": 524,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__e_walk_00": {
+      "frame": {
+        "x": 564,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__e_walk_01": {
+      "frame": {
+        "x": 604,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__e_walk_02": {
+      "frame": {
+        "x": 644,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__e_walk_03": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__n_idle_00": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__n_idle_01": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__n_walk_00": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__n_walk_01": {
+      "frame": {
+        "x": 844,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__n_walk_02": {
+      "frame": {
+        "x": 884,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n05_toma__n_walk_03": {
+      "frame": {
+        "x": 924,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__s_idle_00": {
+      "frame": {
+        "x": 964,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__s_idle_01": {
+      "frame": {
+        "x": 1004,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__s_walk_00": {
+      "frame": {
+        "x": 1044,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__s_walk_01": {
+      "frame": {
+        "x": 1084,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__s_walk_02": {
+      "frame": {
+        "x": 1124,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__s_walk_03": {
+      "frame": {
+        "x": 1164,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__w_idle_00": {
+      "frame": {
+        "x": 1204,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__w_idle_01": {
+      "frame": {
+        "x": 1244,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__w_walk_00": {
+      "frame": {
+        "x": 1284,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__w_walk_01": {
+      "frame": {
+        "x": 1324,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__w_walk_02": {
+      "frame": {
+        "x": 1364,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__w_walk_03": {
+      "frame": {
+        "x": 1404,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__e_idle_00": {
+      "frame": {
+        "x": 1444,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__e_idle_01": {
+      "frame": {
+        "x": 1484,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__e_walk_00": {
+      "frame": {
+        "x": 1524,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__e_walk_01": {
+      "frame": {
+        "x": 1564,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__e_walk_02": {
+      "frame": {
+        "x": 1604,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__e_walk_03": {
+      "frame": {
+        "x": 1644,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__n_idle_00": {
+      "frame": {
+        "x": 1684,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__n_idle_01": {
+      "frame": {
+        "x": 1724,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__n_walk_00": {
+      "frame": {
+        "x": 1764,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__n_walk_01": {
+      "frame": {
+        "x": 1804,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__n_walk_02": {
+      "frame": {
+        "x": 1844,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n06_yui__n_walk_03": {
+      "frame": {
+        "x": 1884,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__s_idle_00": {
+      "frame": {
+        "x": 1924,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__s_idle_01": {
+      "frame": {
+        "x": 1964,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__s_walk_00": {
+      "frame": {
+        "x": 2004,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__s_walk_01": {
+      "frame": {
+        "x": 4,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__s_walk_02": {
+      "frame": {
+        "x": 44,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__s_walk_03": {
+      "frame": {
+        "x": 84,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__w_idle_00": {
+      "frame": {
+        "x": 124,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__w_idle_01": {
+      "frame": {
+        "x": 164,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__w_walk_00": {
+      "frame": {
+        "x": 204,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__w_walk_01": {
+      "frame": {
+        "x": 244,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__w_walk_02": {
+      "frame": {
+        "x": 284,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__w_walk_03": {
+      "frame": {
+        "x": 324,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__e_idle_00": {
+      "frame": {
+        "x": 364,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__e_idle_01": {
+      "frame": {
+        "x": 404,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__e_walk_00": {
+      "frame": {
+        "x": 444,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__e_walk_01": {
+      "frame": {
+        "x": 484,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__e_walk_02": {
+      "frame": {
+        "x": 524,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__e_walk_03": {
+      "frame": {
+        "x": 564,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__n_idle_00": {
+      "frame": {
+        "x": 604,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__n_idle_01": {
+      "frame": {
+        "x": 644,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__n_walk_00": {
+      "frame": {
+        "x": 684,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__n_walk_01": {
+      "frame": {
+        "x": 724,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__n_walk_02": {
+      "frame": {
+        "x": 764,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n07_gen__n_walk_03": {
+      "frame": {
+        "x": 804,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__s_idle_00": {
+      "frame": {
+        "x": 844,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__s_idle_01": {
+      "frame": {
+        "x": 884,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__s_walk_00": {
+      "frame": {
+        "x": 924,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__s_walk_01": {
+      "frame": {
+        "x": 964,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__s_walk_02": {
+      "frame": {
+        "x": 1004,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__s_walk_03": {
+      "frame": {
+        "x": 1044,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__w_idle_00": {
+      "frame": {
+        "x": 1084,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__w_idle_01": {
+      "frame": {
+        "x": 1124,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__w_walk_00": {
+      "frame": {
+        "x": 1164,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__w_walk_01": {
+      "frame": {
+        "x": 1204,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__w_walk_02": {
+      "frame": {
+        "x": 1244,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__w_walk_03": {
+      "frame": {
+        "x": 1284,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__e_idle_00": {
+      "frame": {
+        "x": 1324,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__e_idle_01": {
+      "frame": {
+        "x": 1364,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__e_walk_00": {
+      "frame": {
+        "x": 1404,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__e_walk_01": {
+      "frame": {
+        "x": 1444,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__e_walk_02": {
+      "frame": {
+        "x": 1484,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__e_walk_03": {
+      "frame": {
+        "x": 1524,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__n_idle_00": {
+      "frame": {
+        "x": 1564,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__n_idle_01": {
+      "frame": {
+        "x": 1604,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__n_walk_00": {
+      "frame": {
+        "x": 1644,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__n_walk_01": {
+      "frame": {
+        "x": 1684,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__n_walk_02": {
+      "frame": {
+        "x": 1724,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n08_chiyo__n_walk_03": {
+      "frame": {
+        "x": 1764,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__s_idle_00": {
+      "frame": {
+        "x": 1804,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__s_idle_01": {
+      "frame": {
+        "x": 1844,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__s_walk_00": {
+      "frame": {
+        "x": 1884,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__s_walk_01": {
+      "frame": {
+        "x": 1924,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__s_walk_02": {
+      "frame": {
+        "x": 1964,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__s_walk_03": {
+      "frame": {
+        "x": 2004,
+        "y": 60,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__w_idle_00": {
+      "frame": {
+        "x": 4,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__w_idle_01": {
+      "frame": {
+        "x": 44,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__w_walk_00": {
+      "frame": {
+        "x": 84,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__w_walk_01": {
+      "frame": {
+        "x": 124,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__w_walk_02": {
+      "frame": {
+        "x": 164,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__w_walk_03": {
+      "frame": {
+        "x": 204,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__e_idle_00": {
+      "frame": {
+        "x": 244,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__e_idle_01": {
+      "frame": {
+        "x": 284,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__e_walk_00": {
+      "frame": {
+        "x": 324,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__e_walk_01": {
+      "frame": {
+        "x": 364,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__e_walk_02": {
+      "frame": {
+        "x": 404,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__e_walk_03": {
+      "frame": {
+        "x": 444,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__n_idle_00": {
+      "frame": {
+        "x": 484,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__n_idle_01": {
+      "frame": {
+        "x": 524,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__n_walk_00": {
+      "frame": {
+        "x": 564,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__n_walk_01": {
+      "frame": {
+        "x": 604,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__n_walk_02": {
+      "frame": {
+        "x": 644,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n09_itsu__n_walk_03": {
+      "frame": {
+        "x": 684,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__s_idle_00": {
+      "frame": {
+        "x": 724,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__s_idle_01": {
+      "frame": {
+        "x": 764,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__s_walk_00": {
+      "frame": {
+        "x": 804,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__s_walk_01": {
+      "frame": {
+        "x": 844,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__s_walk_02": {
+      "frame": {
+        "x": 884,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__s_walk_03": {
+      "frame": {
+        "x": 924,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__w_idle_00": {
+      "frame": {
+        "x": 964,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__w_idle_01": {
+      "frame": {
+        "x": 1004,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__w_walk_00": {
+      "frame": {
+        "x": 1044,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__w_walk_01": {
+      "frame": {
+        "x": 1084,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__w_walk_02": {
+      "frame": {
+        "x": 1124,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__w_walk_03": {
+      "frame": {
+        "x": 1164,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__e_idle_00": {
+      "frame": {
+        "x": 1204,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__e_idle_01": {
+      "frame": {
+        "x": 1244,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__e_walk_00": {
+      "frame": {
+        "x": 1284,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__e_walk_01": {
+      "frame": {
+        "x": 1324,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__e_walk_02": {
+      "frame": {
+        "x": 1364,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__e_walk_03": {
+      "frame": {
+        "x": 1404,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__n_idle_00": {
+      "frame": {
+        "x": 1444,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__n_idle_01": {
+      "frame": {
+        "x": 1484,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__n_walk_00": {
+      "frame": {
+        "x": 1524,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__n_walk_01": {
+      "frame": {
+        "x": 1564,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__n_walk_02": {
+      "frame": {
+        "x": 1604,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n10_kanade__n_walk_03": {
+      "frame": {
+        "x": 1644,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__s_idle_00": {
+      "frame": {
+        "x": 1684,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__s_idle_01": {
+      "frame": {
+        "x": 1724,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__s_walk_00": {
+      "frame": {
+        "x": 1764,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__s_walk_01": {
+      "frame": {
+        "x": 1804,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__s_walk_02": {
+      "frame": {
+        "x": 1844,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__s_walk_03": {
+      "frame": {
+        "x": 1884,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__w_idle_00": {
+      "frame": {
+        "x": 1924,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__w_idle_01": {
+      "frame": {
+        "x": 1964,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__w_walk_00": {
+      "frame": {
+        "x": 2004,
+        "y": 116,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__w_walk_01": {
+      "frame": {
+        "x": 4,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__w_walk_02": {
+      "frame": {
+        "x": 44,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__w_walk_03": {
+      "frame": {
+        "x": 84,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__e_idle_00": {
+      "frame": {
+        "x": 124,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__e_idle_01": {
+      "frame": {
+        "x": 164,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__e_walk_00": {
+      "frame": {
+        "x": 204,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__e_walk_01": {
+      "frame": {
+        "x": 244,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__e_walk_02": {
+      "frame": {
+        "x": 284,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__e_walk_03": {
+      "frame": {
+        "x": 324,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__n_idle_00": {
+      "frame": {
+        "x": 364,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__n_idle_01": {
+      "frame": {
+        "x": 404,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__n_walk_00": {
+      "frame": {
+        "x": 444,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__n_walk_01": {
+      "frame": {
+        "x": 484,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__n_walk_02": {
+      "frame": {
+        "x": 524,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n11_shun__n_walk_03": {
+      "frame": {
+        "x": 564,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__s_idle_00": {
+      "frame": {
+        "x": 604,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__s_idle_01": {
+      "frame": {
+        "x": 644,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__s_walk_00": {
+      "frame": {
+        "x": 684,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__s_walk_01": {
+      "frame": {
+        "x": 724,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__s_walk_02": {
+      "frame": {
+        "x": 764,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__s_walk_03": {
+      "frame": {
+        "x": 804,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__w_idle_00": {
+      "frame": {
+        "x": 844,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__w_idle_01": {
+      "frame": {
+        "x": 884,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__w_walk_00": {
+      "frame": {
+        "x": 924,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__w_walk_01": {
+      "frame": {
+        "x": 964,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__w_walk_02": {
+      "frame": {
+        "x": 1004,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__w_walk_03": {
+      "frame": {
+        "x": 1044,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__e_idle_00": {
+      "frame": {
+        "x": 1084,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__e_idle_01": {
+      "frame": {
+        "x": 1124,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__e_walk_00": {
+      "frame": {
+        "x": 1164,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__e_walk_01": {
+      "frame": {
+        "x": 1204,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__e_walk_02": {
+      "frame": {
+        "x": 1244,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__e_walk_03": {
+      "frame": {
+        "x": 1284,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__n_idle_00": {
+      "frame": {
+        "x": 1324,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__n_idle_01": {
+      "frame": {
+        "x": 1364,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__n_walk_00": {
+      "frame": {
+        "x": 1404,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__n_walk_01": {
+      "frame": {
+        "x": 1444,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__n_walk_02": {
+      "frame": {
+        "x": 1484,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "char_n12_aya__n_walk_03": {
+      "frame": {
+        "x": 1524,
+        "y": 172,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "portrait_n05_toma__neutral": {
+      "frame": {
+        "x": 1564,
+        "y": 172,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n05_toma__sad": {
+      "frame": {
+        "x": 1700,
+        "y": 172,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n05_toma__smile": {
+      "frame": {
+        "x": 1836,
+        "y": 172,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n05_toma__surprised": {
+      "frame": {
+        "x": 4,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n05_toma__worried": {
+      "frame": {
+        "x": 140,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n06_yui__neutral": {
+      "frame": {
+        "x": 276,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n06_yui__sad": {
+      "frame": {
+        "x": 412,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n06_yui__smile": {
+      "frame": {
+        "x": 548,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n06_yui__surprised": {
+      "frame": {
+        "x": 684,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n06_yui__worried": {
+      "frame": {
+        "x": 820,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n07_gen__neutral": {
+      "frame": {
+        "x": 956,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n07_gen__sad": {
+      "frame": {
+        "x": 1092,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n07_gen__smile": {
+      "frame": {
+        "x": 1228,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n07_gen__surprised": {
+      "frame": {
+        "x": 1364,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n07_gen__worried": {
+      "frame": {
+        "x": 1500,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n08_chiyo__neutral": {
+      "frame": {
+        "x": 1636,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n08_chiyo__sad": {
+      "frame": {
+        "x": 1772,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n08_chiyo__smile": {
+      "frame": {
+        "x": 1908,
+        "y": 308,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n08_chiyo__surprised": {
+      "frame": {
+        "x": 4,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n08_chiyo__worried": {
+      "frame": {
+        "x": 140,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n09_itsu__neutral": {
+      "frame": {
+        "x": 276,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n09_itsu__sad": {
+      "frame": {
+        "x": 412,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n09_itsu__smile": {
+      "frame": {
+        "x": 548,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n09_itsu__surprised": {
+      "frame": {
+        "x": 684,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n09_itsu__worried": {
+      "frame": {
+        "x": 820,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n10_kanade__neutral": {
+      "frame": {
+        "x": 956,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n10_kanade__sad": {
+      "frame": {
+        "x": 1092,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n10_kanade__smile": {
+      "frame": {
+        "x": 1228,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n10_kanade__surprised": {
+      "frame": {
+        "x": 1364,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n10_kanade__worried": {
+      "frame": {
+        "x": 1500,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n11_shun__neutral": {
+      "frame": {
+        "x": 1636,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n11_shun__sad": {
+      "frame": {
+        "x": 1772,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n11_shun__smile": {
+      "frame": {
+        "x": 1908,
+        "y": 444,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n11_shun__surprised": {
+      "frame": {
+        "x": 4,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n11_shun__worried": {
+      "frame": {
+        "x": 140,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n12_aya__neutral": {
+      "frame": {
+        "x": 276,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n12_aya__sad": {
+      "frame": {
+        "x": 412,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n12_aya__smile": {
+      "frame": {
+        "x": 548,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n12_aya__surprised": {
+      "frame": {
+        "x": 684,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n12_aya__worried": {
+      "frame": {
+        "x": 820,
+        "y": 580,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_resident_extra_0.e3d8a5536b84.png",
+    "size": {
+      "w": 2040,
+      "h": 712
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "char_n05_toma__s_idle_00",
+        "source": "character/char_n05_toma/s_idle_00.png",
+        "sha256": "b9dd5d88087edd792c64b4e211bfbc71e2284b57c1ff0928d0d130098af7abb8"
+      },
+      {
+        "id": "char_n05_toma__s_idle_01",
+        "source": "character/char_n05_toma/s_idle_01.png",
+        "sha256": "1ecd3ea5c3e49c780ce87a514663f82b3481eb666eced9353e333d2d28341caa"
+      },
+      {
+        "id": "char_n05_toma__s_walk_00",
+        "source": "character/char_n05_toma/s_walk_00.png",
+        "sha256": "968d30bd3a9135e539025e81f7a0307dd7b56ec8e7586e7845fee4e894ce47a7"
+      },
+      {
+        "id": "char_n05_toma__s_walk_01",
+        "source": "character/char_n05_toma/s_walk_01.png",
+        "sha256": "cb59fda7afe75ca5bc7d0e0c8e251913390d4e270dd155c9a290fd6540e94f09"
+      },
+      {
+        "id": "char_n05_toma__s_walk_02",
+        "source": "character/char_n05_toma/s_walk_02.png",
+        "sha256": "58a5e2e01819bfff9fc67ad3e5ba42ee0f49621f247d95f6f7d21944bdce3864"
+      },
+      {
+        "id": "char_n05_toma__s_walk_03",
+        "source": "character/char_n05_toma/s_walk_03.png",
+        "sha256": "bbd21a242f77c4a12f8a40948384d51387e2e02cef9d642318199fbbffd57260"
+      },
+      {
+        "id": "char_n05_toma__w_idle_00",
+        "source": "character/char_n05_toma/w_idle_00.png",
+        "sha256": "31d0c91a48022e5fa6fdc4ece9861b4f3f73240ba2666f948964819646009c7a"
+      },
+      {
+        "id": "char_n05_toma__w_idle_01",
+        "source": "character/char_n05_toma/w_idle_01.png",
+        "sha256": "93dad8b965b7cf91d3aa598eb651183f2bfe379dd87e27fc94346ae8bb974b22"
+      },
+      {
+        "id": "char_n05_toma__w_walk_00",
+        "source": "character/char_n05_toma/w_walk_00.png",
+        "sha256": "aac5e763dc2bf98422f4d96cf45cc5b21db8d49a39df24eb927eed84a0baf195"
+      },
+      {
+        "id": "char_n05_toma__w_walk_01",
+        "source": "character/char_n05_toma/w_walk_01.png",
+        "sha256": "f60cbaf512dc0da2126a303473638a96d2f028f2fa5b1cd9eabbed394d5fa322"
+      },
+      {
+        "id": "char_n05_toma__w_walk_02",
+        "source": "character/char_n05_toma/w_walk_02.png",
+        "sha256": "17912bafe429f52956c5a241250fb4a150c91c7195fcb75f6a48ac8ec3fb3626"
+      },
+      {
+        "id": "char_n05_toma__w_walk_03",
+        "source": "character/char_n05_toma/w_walk_03.png",
+        "sha256": "7f251b42b805fc7d8cb3d06f2eb9b76fc2a392f11112736e63599e8d7f3260e4"
+      },
+      {
+        "id": "char_n05_toma__e_idle_00",
+        "source": "character/char_n05_toma/e_idle_00.png",
+        "sha256": "4dc43be1834163821b27c357c8d5979c00f05d6dab5d7c6335000a56d648c425"
+      },
+      {
+        "id": "char_n05_toma__e_idle_01",
+        "source": "character/char_n05_toma/e_idle_01.png",
+        "sha256": "83fa3b07d7b72fa066a5b95d6ae05db8b039b5ac2fa62f843b61942c9215ea06"
+      },
+      {
+        "id": "char_n05_toma__e_walk_00",
+        "source": "character/char_n05_toma/e_walk_00.png",
+        "sha256": "53eb2f8b87e736113b1ca634e5db4e19779dad3461da4868d9fd5bead24e378c"
+      },
+      {
+        "id": "char_n05_toma__e_walk_01",
+        "source": "character/char_n05_toma/e_walk_01.png",
+        "sha256": "8d162f0b928d30d55b279a49f3ec5d00851d101f705ee4fd1ef9e19ddb2787db"
+      },
+      {
+        "id": "char_n05_toma__e_walk_02",
+        "source": "character/char_n05_toma/e_walk_02.png",
+        "sha256": "da159e844f025dddab5a183e6e6902ea79b6ff06b3535bcf587536de96802adc"
+      },
+      {
+        "id": "char_n05_toma__e_walk_03",
+        "source": "character/char_n05_toma/e_walk_03.png",
+        "sha256": "fccfccc590485b2a64148a2829b0ea3ab9fa55b90f3741d627907106dc5b5027"
+      },
+      {
+        "id": "char_n05_toma__n_idle_00",
+        "source": "character/char_n05_toma/n_idle_00.png",
+        "sha256": "da88837f20b4d8ad29ad8be8d4eef822c0b08603e0cecb7d0fdee3a18f4733a4"
+      },
+      {
+        "id": "char_n05_toma__n_idle_01",
+        "source": "character/char_n05_toma/n_idle_01.png",
+        "sha256": "fb179d30c8ed070dc705171ffae1c2f12469e126088c79abe490e9405b00fa17"
+      },
+      {
+        "id": "char_n05_toma__n_walk_00",
+        "source": "character/char_n05_toma/n_walk_00.png",
+        "sha256": "33db30ba8e8eb8fb72ba322867f33777a4595b2b061a44df7e97160e9e433a89"
+      },
+      {
+        "id": "char_n05_toma__n_walk_01",
+        "source": "character/char_n05_toma/n_walk_01.png",
+        "sha256": "631bb908bfaee337f316f64298b2d30070f02393c1505a9b09e61d420405ea59"
+      },
+      {
+        "id": "char_n05_toma__n_walk_02",
+        "source": "character/char_n05_toma/n_walk_02.png",
+        "sha256": "cad2196ab9ccb1159a379532aa5d1ebdbb66ba4b73d28b81c2f9682443454faf"
+      },
+      {
+        "id": "char_n05_toma__n_walk_03",
+        "source": "character/char_n05_toma/n_walk_03.png",
+        "sha256": "a20f1878d4c65a739dc7d793681c1786c5aff108df4a668bd4d301c678f2bd28"
+      },
+      {
+        "id": "char_n06_yui__s_idle_00",
+        "source": "character/char_n06_yui/s_idle_00.png",
+        "sha256": "f62740edb5e1eff0ceeb7e393b71a2198844179eb70c0d575dde99e2c5562480"
+      },
+      {
+        "id": "char_n06_yui__s_idle_01",
+        "source": "character/char_n06_yui/s_idle_01.png",
+        "sha256": "754da28396cf477817a161f9ad02d85ba845267033a5b45715f76b7190a97a0d"
+      },
+      {
+        "id": "char_n06_yui__s_walk_00",
+        "source": "character/char_n06_yui/s_walk_00.png",
+        "sha256": "73dc492c9a74b48d816a411f98f10ec7055560d4bbf202c849be44bf7a772c7d"
+      },
+      {
+        "id": "char_n06_yui__s_walk_01",
+        "source": "character/char_n06_yui/s_walk_01.png",
+        "sha256": "e23779f3f3a5e1c0261c5bb3a1cfd0c853ce649b5ba3c0b3dda1f59f91f2175a"
+      },
+      {
+        "id": "char_n06_yui__s_walk_02",
+        "source": "character/char_n06_yui/s_walk_02.png",
+        "sha256": "430ba7ec0b814045a801bd06794a44a98da951ab82196fd08b768b4d6de5eb82"
+      },
+      {
+        "id": "char_n06_yui__s_walk_03",
+        "source": "character/char_n06_yui/s_walk_03.png",
+        "sha256": "ed20fcbd9686a2a08b2275f053144a24830823a5e1b2ed696cf10375218a0a67"
+      },
+      {
+        "id": "char_n06_yui__w_idle_00",
+        "source": "character/char_n06_yui/w_idle_00.png",
+        "sha256": "ee3c29d0491ff2610d94669a73092d1450385f9f4748ea5838df187952087c78"
+      },
+      {
+        "id": "char_n06_yui__w_idle_01",
+        "source": "character/char_n06_yui/w_idle_01.png",
+        "sha256": "7f0608c65e03d748c97077fb0f98af1cfe5a7f3ea0b507ac90acaa32beed03e7"
+      },
+      {
+        "id": "char_n06_yui__w_walk_00",
+        "source": "character/char_n06_yui/w_walk_00.png",
+        "sha256": "b856fdb15392f0b1f33ab7f44f2a6cb686eb625065898f4767ce2fee1fa1fb43"
+      },
+      {
+        "id": "char_n06_yui__w_walk_01",
+        "source": "character/char_n06_yui/w_walk_01.png",
+        "sha256": "a78876ce87cfc5b7303c0369f3b4655f3b2c3db7346c48f3438cd0ea6e8e2d90"
+      },
+      {
+        "id": "char_n06_yui__w_walk_02",
+        "source": "character/char_n06_yui/w_walk_02.png",
+        "sha256": "a6d383e6bc9d48e4e8062415208f4805c3da6759c6ccb0fe885595287525ff20"
+      },
+      {
+        "id": "char_n06_yui__w_walk_03",
+        "source": "character/char_n06_yui/w_walk_03.png",
+        "sha256": "fdf3575986c7cb44e8a266336f85531efc61a61a5717b936262e374d9153608e"
+      },
+      {
+        "id": "char_n06_yui__e_idle_00",
+        "source": "character/char_n06_yui/e_idle_00.png",
+        "sha256": "ec407bdd7def330a51b62b4017673cb0b84a6da3f96a1bc227d63c43e840d6b9"
+      },
+      {
+        "id": "char_n06_yui__e_idle_01",
+        "source": "character/char_n06_yui/e_idle_01.png",
+        "sha256": "c387e117ca1ac3d88e34fc86c69da0d9b42bd4c66152d33d81125a6a9a8485f5"
+      },
+      {
+        "id": "char_n06_yui__e_walk_00",
+        "source": "character/char_n06_yui/e_walk_00.png",
+        "sha256": "24e9acd74583de9f7d8cdd6dfb38396c862e684f434fa7775cd904ba73b9970d"
+      },
+      {
+        "id": "char_n06_yui__e_walk_01",
+        "source": "character/char_n06_yui/e_walk_01.png",
+        "sha256": "43eb3c3c4453a328385029422c98ebee3cfe1657343a723574bea3ca63c47394"
+      },
+      {
+        "id": "char_n06_yui__e_walk_02",
+        "source": "character/char_n06_yui/e_walk_02.png",
+        "sha256": "718dae332d30f6e9b2d45c875c816287df371df6b37b7961ddf1e2a2195f8f71"
+      },
+      {
+        "id": "char_n06_yui__e_walk_03",
+        "source": "character/char_n06_yui/e_walk_03.png",
+        "sha256": "3c77b746dba38e20fbf92d5feb6c8adec117beeb8244e646595a5ddc103b979c"
+      },
+      {
+        "id": "char_n06_yui__n_idle_00",
+        "source": "character/char_n06_yui/n_idle_00.png",
+        "sha256": "636bc5d8043626b71539259e00053fbe04015030ebb7062a69d61af39fc29d15"
+      },
+      {
+        "id": "char_n06_yui__n_idle_01",
+        "source": "character/char_n06_yui/n_idle_01.png",
+        "sha256": "012b89c5426de964b44e7d169860758a7801f5dbd9640a538575fc8de42eb109"
+      },
+      {
+        "id": "char_n06_yui__n_walk_00",
+        "source": "character/char_n06_yui/n_walk_00.png",
+        "sha256": "afd5fab8ab2af9e8e27df42587f09dc4dda03c0abdee9f0ba75e817c651943a0"
+      },
+      {
+        "id": "char_n06_yui__n_walk_01",
+        "source": "character/char_n06_yui/n_walk_01.png",
+        "sha256": "53fce69372fe512b3419fc81a56803f3ccd39731d2f9c2adf356b21bf644a70f"
+      },
+      {
+        "id": "char_n06_yui__n_walk_02",
+        "source": "character/char_n06_yui/n_walk_02.png",
+        "sha256": "242756f37c269eae9e93f2f3881ff0b056c0e39b8799715604992b042b8e80c1"
+      },
+      {
+        "id": "char_n06_yui__n_walk_03",
+        "source": "character/char_n06_yui/n_walk_03.png",
+        "sha256": "f8855eacc012b368ffede0c3a55d6623db46d6d077d4e2c06335de4b6948b9b2"
+      },
+      {
+        "id": "char_n07_gen__s_idle_00",
+        "source": "character/char_n07_gen/s_idle_00.png",
+        "sha256": "ea12026451d38e1755c8415b403a74b54e77bf1c0e3ad28ef72b216c48a216e8"
+      },
+      {
+        "id": "char_n07_gen__s_idle_01",
+        "source": "character/char_n07_gen/s_idle_01.png",
+        "sha256": "d8ed6d961bda11756721316448f1e92439671def3afcee69b64eeb62d2723511"
+      },
+      {
+        "id": "char_n07_gen__s_walk_00",
+        "source": "character/char_n07_gen/s_walk_00.png",
+        "sha256": "4daa176d90a9f7353c282e225cce73d1ebd2640be463851856be9d1f01242de1"
+      },
+      {
+        "id": "char_n07_gen__s_walk_01",
+        "source": "character/char_n07_gen/s_walk_01.png",
+        "sha256": "43fefdf7fe2aa97716fcec12979d369d8009cc068a08c0bc6f6076365df493b2"
+      },
+      {
+        "id": "char_n07_gen__s_walk_02",
+        "source": "character/char_n07_gen/s_walk_02.png",
+        "sha256": "0ab676024757177cc883e99706f44f283e7f5dcb8624140325f2e74125f6b34a"
+      },
+      {
+        "id": "char_n07_gen__s_walk_03",
+        "source": "character/char_n07_gen/s_walk_03.png",
+        "sha256": "836c126558d7f0fdc4434d14c691b0aad1e192c2e201aae91be7ccb54a699d2d"
+      },
+      {
+        "id": "char_n07_gen__w_idle_00",
+        "source": "character/char_n07_gen/w_idle_00.png",
+        "sha256": "15869280f66104c96dfb8048add1491737b637859369dd82c22dbf710d437643"
+      },
+      {
+        "id": "char_n07_gen__w_idle_01",
+        "source": "character/char_n07_gen/w_idle_01.png",
+        "sha256": "b157d736418f20fa41b2db67026935d08c9aa4a19a8f142a2410f1ccfd0fa3eb"
+      },
+      {
+        "id": "char_n07_gen__w_walk_00",
+        "source": "character/char_n07_gen/w_walk_00.png",
+        "sha256": "be7519e977b5653050b4cb72f8f863942120a042e5305c6f4c95e22798e1588d"
+      },
+      {
+        "id": "char_n07_gen__w_walk_01",
+        "source": "character/char_n07_gen/w_walk_01.png",
+        "sha256": "68872122f21df04bbc9a8a2d69cb37b0d3fe1789edb83e51e42bfc2807e4c57e"
+      },
+      {
+        "id": "char_n07_gen__w_walk_02",
+        "source": "character/char_n07_gen/w_walk_02.png",
+        "sha256": "8a0faab2982904c6314953a53ab11e172fe4571e0ecf055b964ad996b6dee8d1"
+      },
+      {
+        "id": "char_n07_gen__w_walk_03",
+        "source": "character/char_n07_gen/w_walk_03.png",
+        "sha256": "74b9695de63caa146f33dc5af2176fc9c39b457ec9ba0108e83e10f8793af9bd"
+      },
+      {
+        "id": "char_n07_gen__e_idle_00",
+        "source": "character/char_n07_gen/e_idle_00.png",
+        "sha256": "144de151c7d5d49d5630eba6d4fab9e2bf4fc9468d6560ba6323bc7da675882b"
+      },
+      {
+        "id": "char_n07_gen__e_idle_01",
+        "source": "character/char_n07_gen/e_idle_01.png",
+        "sha256": "9461c12cf651b0f08c928cd5409448a517d32754c43b52a125b468a0b412cca1"
+      },
+      {
+        "id": "char_n07_gen__e_walk_00",
+        "source": "character/char_n07_gen/e_walk_00.png",
+        "sha256": "9a09941af19c51b5b2e138da9dc044bf52a0a6eec9a8db4b0b438249720e20f3"
+      },
+      {
+        "id": "char_n07_gen__e_walk_01",
+        "source": "character/char_n07_gen/e_walk_01.png",
+        "sha256": "9a031e7c462a00fc945adee8f8a3fb3066daddf835f92848482748cd12197caa"
+      },
+      {
+        "id": "char_n07_gen__e_walk_02",
+        "source": "character/char_n07_gen/e_walk_02.png",
+        "sha256": "38095913cf941510693307848826d1e01c5d197117e1bc83527f77394bc5fbad"
+      },
+      {
+        "id": "char_n07_gen__e_walk_03",
+        "source": "character/char_n07_gen/e_walk_03.png",
+        "sha256": "4324f6b0ac05a0fdbf23867aa59854a81a298f2efd66b4ad4bd2eaf002a55dd2"
+      },
+      {
+        "id": "char_n07_gen__n_idle_00",
+        "source": "character/char_n07_gen/n_idle_00.png",
+        "sha256": "fdfcf3fac5a5bd756dbd969de20e638e57abea86af3173991d3f3b3f0c363229"
+      },
+      {
+        "id": "char_n07_gen__n_idle_01",
+        "source": "character/char_n07_gen/n_idle_01.png",
+        "sha256": "947d54c5f9012ab15a80a47c226f6eb927a3dd0ea28c3986829b207283c0e43f"
+      },
+      {
+        "id": "char_n07_gen__n_walk_00",
+        "source": "character/char_n07_gen/n_walk_00.png",
+        "sha256": "2f693590e9f3c5ba8568236ab2d85a0404b921c79bc143fb430c7901eb3dd62c"
+      },
+      {
+        "id": "char_n07_gen__n_walk_01",
+        "source": "character/char_n07_gen/n_walk_01.png",
+        "sha256": "5658307a1ce1ac51b5fb3d82770bf19372a483aadcb929302670434d1e151eb3"
+      },
+      {
+        "id": "char_n07_gen__n_walk_02",
+        "source": "character/char_n07_gen/n_walk_02.png",
+        "sha256": "c00782b896426326adc10d5fcc2532bb4380ff1b68b64e06a3aa6e83bbb8498e"
+      },
+      {
+        "id": "char_n07_gen__n_walk_03",
+        "source": "character/char_n07_gen/n_walk_03.png",
+        "sha256": "a18438a086cab15b844422577bf9cf9bfff37ba867043126f3851d91e91faec3"
+      },
+      {
+        "id": "char_n08_chiyo__s_idle_00",
+        "source": "character/char_n08_chiyo/s_idle_00.png",
+        "sha256": "1fe42724fd2c4ddc5fe1d1266e40484982eec970a1414483f12ea6fd0fa18d42"
+      },
+      {
+        "id": "char_n08_chiyo__s_idle_01",
+        "source": "character/char_n08_chiyo/s_idle_01.png",
+        "sha256": "e48c21f14676381b9f6ead9286bfc82fe12c07c12c33c4006ae791886b655410"
+      },
+      {
+        "id": "char_n08_chiyo__s_walk_00",
+        "source": "character/char_n08_chiyo/s_walk_00.png",
+        "sha256": "12c466b9b3b7f711d7b783ec4da07b3bfd7bb4bf7b5411df00391e2a8ef70eae"
+      },
+      {
+        "id": "char_n08_chiyo__s_walk_01",
+        "source": "character/char_n08_chiyo/s_walk_01.png",
+        "sha256": "78324225a1c710ff8d9a2df8c940e55836054f4d6041cf31b335eeaae1f5fdd5"
+      },
+      {
+        "id": "char_n08_chiyo__s_walk_02",
+        "source": "character/char_n08_chiyo/s_walk_02.png",
+        "sha256": "e3381453449cbb760bb34b4a0b6397ebda4a9039ce97ee2437c014e4b6493b90"
+      },
+      {
+        "id": "char_n08_chiyo__s_walk_03",
+        "source": "character/char_n08_chiyo/s_walk_03.png",
+        "sha256": "f17c7dc117959d323352a130f7056bf0f7e581433dadfced88266f9c6c143403"
+      },
+      {
+        "id": "char_n08_chiyo__w_idle_00",
+        "source": "character/char_n08_chiyo/w_idle_00.png",
+        "sha256": "2cf6ebdfc58f2db40d665c220aba2d7531d8daa895a08c971a1c6847ca320935"
+      },
+      {
+        "id": "char_n08_chiyo__w_idle_01",
+        "source": "character/char_n08_chiyo/w_idle_01.png",
+        "sha256": "d5bada77dfcb5762906859e6591b771f0698bb85b0944888c785cbf78ebaa252"
+      },
+      {
+        "id": "char_n08_chiyo__w_walk_00",
+        "source": "character/char_n08_chiyo/w_walk_00.png",
+        "sha256": "8b5d7d8ec8ad346263b17ed3f223176d9cdc5cfaeb6bbefdd22e4e30d8531858"
+      },
+      {
+        "id": "char_n08_chiyo__w_walk_01",
+        "source": "character/char_n08_chiyo/w_walk_01.png",
+        "sha256": "8ca1a418c5367299b6f2d7be55ce79655550eba8e946ec1b0dd6b8c13b17318d"
+      },
+      {
+        "id": "char_n08_chiyo__w_walk_02",
+        "source": "character/char_n08_chiyo/w_walk_02.png",
+        "sha256": "5d1acf5b97acbfbfdfc5ed6bb2321a2052df35be55395acc2d7e9fcc508fea24"
+      },
+      {
+        "id": "char_n08_chiyo__w_walk_03",
+        "source": "character/char_n08_chiyo/w_walk_03.png",
+        "sha256": "472c6ff9bdb178e8f5f7de84bf367781495424bf7bae80da1f58041012e036af"
+      },
+      {
+        "id": "char_n08_chiyo__e_idle_00",
+        "source": "character/char_n08_chiyo/e_idle_00.png",
+        "sha256": "5a5aeb038bcc6c701cf187d6cd9a22bc61efb135eab23b619f4a55535e7d599c"
+      },
+      {
+        "id": "char_n08_chiyo__e_idle_01",
+        "source": "character/char_n08_chiyo/e_idle_01.png",
+        "sha256": "239bc8b597903610c3aeb69dec54214b2c26277b69b86a10187628cc1fa6b094"
+      },
+      {
+        "id": "char_n08_chiyo__e_walk_00",
+        "source": "character/char_n08_chiyo/e_walk_00.png",
+        "sha256": "46a4f97547aa889d95846c428c62a2ab07e81b72922192b03244558553ef6e66"
+      },
+      {
+        "id": "char_n08_chiyo__e_walk_01",
+        "source": "character/char_n08_chiyo/e_walk_01.png",
+        "sha256": "43fc0f1b1af797176109ecea154e119c42e1f01199f437561a40d030d40e5b66"
+      },
+      {
+        "id": "char_n08_chiyo__e_walk_02",
+        "source": "character/char_n08_chiyo/e_walk_02.png",
+        "sha256": "d944ef03163decd3479ad639b98ed4c0c1720291d942ae3188c2715981562eef"
+      },
+      {
+        "id": "char_n08_chiyo__e_walk_03",
+        "source": "character/char_n08_chiyo/e_walk_03.png",
+        "sha256": "e689cc5f950121640e528b2f3fe05be189bd075d0ecd8f766fe422ac6ba3c765"
+      },
+      {
+        "id": "char_n08_chiyo__n_idle_00",
+        "source": "character/char_n08_chiyo/n_idle_00.png",
+        "sha256": "eac2a10050c558c9c6e2e6f16174796b67bde7b89cd8b0b0d651f7daf084363d"
+      },
+      {
+        "id": "char_n08_chiyo__n_idle_01",
+        "source": "character/char_n08_chiyo/n_idle_01.png",
+        "sha256": "76cee96f2d145c36aafcfcb32a0914dabdf74b945774c2cd25add03bbdcb49ad"
+      },
+      {
+        "id": "char_n08_chiyo__n_walk_00",
+        "source": "character/char_n08_chiyo/n_walk_00.png",
+        "sha256": "c22c457788d149a06d71747c36cbe46295d3356b23afdef9a5622171ced108b8"
+      },
+      {
+        "id": "char_n08_chiyo__n_walk_01",
+        "source": "character/char_n08_chiyo/n_walk_01.png",
+        "sha256": "e0e2eba16877be4da7ac66599d239f4f1769bf553d1aad2f054f4e6a67fa32ff"
+      },
+      {
+        "id": "char_n08_chiyo__n_walk_02",
+        "source": "character/char_n08_chiyo/n_walk_02.png",
+        "sha256": "64ca56822f0e895afea2b384b9ac4a02901921abed7b0fc881d2f7180bb673c2"
+      },
+      {
+        "id": "char_n08_chiyo__n_walk_03",
+        "source": "character/char_n08_chiyo/n_walk_03.png",
+        "sha256": "700a43561dc75ca356afa857eb14fffe8f5a62ef7977442fd91dbbd3179d4122"
+      },
+      {
+        "id": "char_n09_itsu__s_idle_00",
+        "source": "character/char_n09_itsu/s_idle_00.png",
+        "sha256": "5d39906ebe9417ef1b6be706e154271215c1db7efd686dc3f546c40900cbf039"
+      },
+      {
+        "id": "char_n09_itsu__s_idle_01",
+        "source": "character/char_n09_itsu/s_idle_01.png",
+        "sha256": "adb99d1dad4ea097caed5ab0d138a80148f1fac13c58df179939ac7c627bca8a"
+      },
+      {
+        "id": "char_n09_itsu__s_walk_00",
+        "source": "character/char_n09_itsu/s_walk_00.png",
+        "sha256": "ba7bacf53a82130dee8689fc8908944216a2dc727357d8808a289ebab447691d"
+      },
+      {
+        "id": "char_n09_itsu__s_walk_01",
+        "source": "character/char_n09_itsu/s_walk_01.png",
+        "sha256": "dc1d895d370da54f97365856ea5d2cb7b265bbd8e63ffad3a08d7691eb03da61"
+      },
+      {
+        "id": "char_n09_itsu__s_walk_02",
+        "source": "character/char_n09_itsu/s_walk_02.png",
+        "sha256": "45b3776af69c5b86b513daba9435b06e487c127033ddacc2518aa858c362e45b"
+      },
+      {
+        "id": "char_n09_itsu__s_walk_03",
+        "source": "character/char_n09_itsu/s_walk_03.png",
+        "sha256": "8702fba309f4cbdeb83a730400498bef154dfb5ede471fe9c040b2ef924af001"
+      },
+      {
+        "id": "char_n09_itsu__w_idle_00",
+        "source": "character/char_n09_itsu/w_idle_00.png",
+        "sha256": "f5e3f3552d05108d883fdc680242c86554f69f5983c65571a4a2eb9f79bfd94d"
+      },
+      {
+        "id": "char_n09_itsu__w_idle_01",
+        "source": "character/char_n09_itsu/w_idle_01.png",
+        "sha256": "f6032398cb2fb72bf8275a95fc511414da5ab6847ebbbf196c8e5b45e64e9e92"
+      },
+      {
+        "id": "char_n09_itsu__w_walk_00",
+        "source": "character/char_n09_itsu/w_walk_00.png",
+        "sha256": "229bbc7bb694c0f40e433095471a902c5758c72b6fcc123ab33794daa56eeb6d"
+      },
+      {
+        "id": "char_n09_itsu__w_walk_01",
+        "source": "character/char_n09_itsu/w_walk_01.png",
+        "sha256": "9eb903f3f506fd2c95488706953e4d19bb690390826ccc7cd001eaf4a6894aa9"
+      },
+      {
+        "id": "char_n09_itsu__w_walk_02",
+        "source": "character/char_n09_itsu/w_walk_02.png",
+        "sha256": "c975dd8ca740e69c2285d14f19c0d589683c39e13df690551fa50affa2196869"
+      },
+      {
+        "id": "char_n09_itsu__w_walk_03",
+        "source": "character/char_n09_itsu/w_walk_03.png",
+        "sha256": "b6f8f153b71e2af4d989edda123fa583746e2915bc979a63e37dc2f497be1232"
+      },
+      {
+        "id": "char_n09_itsu__e_idle_00",
+        "source": "character/char_n09_itsu/e_idle_00.png",
+        "sha256": "4fdfe7699f71a5098c0043f79f95cdac9aee716f5886adc0b366a2432e6e96b2"
+      },
+      {
+        "id": "char_n09_itsu__e_idle_01",
+        "source": "character/char_n09_itsu/e_idle_01.png",
+        "sha256": "6aaa18b954429e566d2cea77ec47a51857bb708b55d5e5133750546d073ca529"
+      },
+      {
+        "id": "char_n09_itsu__e_walk_00",
+        "source": "character/char_n09_itsu/e_walk_00.png",
+        "sha256": "d6638bd9d0d93eb373557bc0e0578a31bfe72f707a7f7802d7ea9a318e2e0edd"
+      },
+      {
+        "id": "char_n09_itsu__e_walk_01",
+        "source": "character/char_n09_itsu/e_walk_01.png",
+        "sha256": "19fd7d4f4ead19730d00f5a824f1c45796e50b448935643e070dfb8444574e0e"
+      },
+      {
+        "id": "char_n09_itsu__e_walk_02",
+        "source": "character/char_n09_itsu/e_walk_02.png",
+        "sha256": "70ad21f80fe35e97104870b6ca50f6d4c8a51cfd6abbdfe2bbee513edee72178"
+      },
+      {
+        "id": "char_n09_itsu__e_walk_03",
+        "source": "character/char_n09_itsu/e_walk_03.png",
+        "sha256": "de00718297c2ede523a5c046d6f115799ade429d45bd372affb40cab07b256ec"
+      },
+      {
+        "id": "char_n09_itsu__n_idle_00",
+        "source": "character/char_n09_itsu/n_idle_00.png",
+        "sha256": "6a7b511a704e4724e40766ce2381ba4d5ee3f0cbdc46bee0f20eccadd8a92c99"
+      },
+      {
+        "id": "char_n09_itsu__n_idle_01",
+        "source": "character/char_n09_itsu/n_idle_01.png",
+        "sha256": "720b78fee2afd7cdd46a225ef072f50d6c988fa33f10253d2e844b88e5eaaf21"
+      },
+      {
+        "id": "char_n09_itsu__n_walk_00",
+        "source": "character/char_n09_itsu/n_walk_00.png",
+        "sha256": "1e15143b7701bb159c59c6553db3115acdedec7a282250802db6ffff5afcc219"
+      },
+      {
+        "id": "char_n09_itsu__n_walk_01",
+        "source": "character/char_n09_itsu/n_walk_01.png",
+        "sha256": "ff5636a5eddeeaaea5506a55ebc17c70700e743d7b584d5d54df510584733bb6"
+      },
+      {
+        "id": "char_n09_itsu__n_walk_02",
+        "source": "character/char_n09_itsu/n_walk_02.png",
+        "sha256": "0edef26be14aa2bcde10348b868092aabf321565d4847fcc9797ecd4368e055d"
+      },
+      {
+        "id": "char_n09_itsu__n_walk_03",
+        "source": "character/char_n09_itsu/n_walk_03.png",
+        "sha256": "1cd6fb6b767fa723bdfa43a1097581b2a4d58b1a4991eb6feab590cb908aa996"
+      },
+      {
+        "id": "char_n10_kanade__s_idle_00",
+        "source": "character/char_n10_kanade/s_idle_00.png",
+        "sha256": "227ac69e5dc31f8b83e0f9ccfa7e826852bd5666d40caab3237de32adeab6001"
+      },
+      {
+        "id": "char_n10_kanade__s_idle_01",
+        "source": "character/char_n10_kanade/s_idle_01.png",
+        "sha256": "4cc98fcd9da69e4fb2c408433edacbe0db9cf1e2a676e3149e2ae303c817e38f"
+      },
+      {
+        "id": "char_n10_kanade__s_walk_00",
+        "source": "character/char_n10_kanade/s_walk_00.png",
+        "sha256": "a79e1ed5901823d76551c94154a870990f1a501657113a9a607d75013b6cf3ee"
+      },
+      {
+        "id": "char_n10_kanade__s_walk_01",
+        "source": "character/char_n10_kanade/s_walk_01.png",
+        "sha256": "5caf82e6cea83f9bbdfddc3e5d51e504d7ef7650568b67b13268ee27839f0cb1"
+      },
+      {
+        "id": "char_n10_kanade__s_walk_02",
+        "source": "character/char_n10_kanade/s_walk_02.png",
+        "sha256": "f7663b7160ff491f2492ae7531a0944984787794ad26b537ea0d52662b3d5d70"
+      },
+      {
+        "id": "char_n10_kanade__s_walk_03",
+        "source": "character/char_n10_kanade/s_walk_03.png",
+        "sha256": "dc0c52792de9e1b100042f0b06974e477961ceed0ebb84884930f30c7a854eb7"
+      },
+      {
+        "id": "char_n10_kanade__w_idle_00",
+        "source": "character/char_n10_kanade/w_idle_00.png",
+        "sha256": "b9f6675a85ae3de82ec39d4f32f72ff58c74db5195b4bf5e11043e8110ae4f24"
+      },
+      {
+        "id": "char_n10_kanade__w_idle_01",
+        "source": "character/char_n10_kanade/w_idle_01.png",
+        "sha256": "f2f89a8a63838c0919f3ce54c44b54feabc5531ab5a2e1233d5f7edae5e588d0"
+      },
+      {
+        "id": "char_n10_kanade__w_walk_00",
+        "source": "character/char_n10_kanade/w_walk_00.png",
+        "sha256": "8a0cd3c19c4f096e05b7ee2026d8fe9c332786beace36f25929907a21e654978"
+      },
+      {
+        "id": "char_n10_kanade__w_walk_01",
+        "source": "character/char_n10_kanade/w_walk_01.png",
+        "sha256": "053afcf2d9851aca331b09347c1ca4986f817b34a07dcf442e7cf3c86e12aa42"
+      },
+      {
+        "id": "char_n10_kanade__w_walk_02",
+        "source": "character/char_n10_kanade/w_walk_02.png",
+        "sha256": "5bde2af22db30f2dda678c9d96a832248941efd0e83b395c070c2114948fc0eb"
+      },
+      {
+        "id": "char_n10_kanade__w_walk_03",
+        "source": "character/char_n10_kanade/w_walk_03.png",
+        "sha256": "b1b46726926c020a14f45382b1437482138d1418fd2dc0a8fd7eb371d2537654"
+      },
+      {
+        "id": "char_n10_kanade__e_idle_00",
+        "source": "character/char_n10_kanade/e_idle_00.png",
+        "sha256": "ce4e014458fcbfc0759c51c8eec8338e728620b597c3bc9a2133b78e68a70006"
+      },
+      {
+        "id": "char_n10_kanade__e_idle_01",
+        "source": "character/char_n10_kanade/e_idle_01.png",
+        "sha256": "5ee1de548c25beaa37bc22e24fe2c7842bdf8747e3f54456f679cf1522c83704"
+      },
+      {
+        "id": "char_n10_kanade__e_walk_00",
+        "source": "character/char_n10_kanade/e_walk_00.png",
+        "sha256": "d8a1071e9b4a3d5c3ab5ecc71ef7333e9c61651233da59d694f8065384f2994d"
+      },
+      {
+        "id": "char_n10_kanade__e_walk_01",
+        "source": "character/char_n10_kanade/e_walk_01.png",
+        "sha256": "587bad67437d763c4a1d55a52fb3e1ef29f62aaa3b228c958af39874e422a283"
+      },
+      {
+        "id": "char_n10_kanade__e_walk_02",
+        "source": "character/char_n10_kanade/e_walk_02.png",
+        "sha256": "86393a291643c790faca331341412eb0f567d5a781f7b20226174deb4afbeb67"
+      },
+      {
+        "id": "char_n10_kanade__e_walk_03",
+        "source": "character/char_n10_kanade/e_walk_03.png",
+        "sha256": "8bccc0c57ab8ddeae8d6f87a070335f0011cbe5cd65c838b0944ead99c4ebf78"
+      },
+      {
+        "id": "char_n10_kanade__n_idle_00",
+        "source": "character/char_n10_kanade/n_idle_00.png",
+        "sha256": "06296b76f7b5e1e453456c38deea6428951c7b33421d950c0831e41ac2bb5e0d"
+      },
+      {
+        "id": "char_n10_kanade__n_idle_01",
+        "source": "character/char_n10_kanade/n_idle_01.png",
+        "sha256": "27d023a6815a0ccb3826e848540bfe3bc018226d91121f3bf5a79c31147178fe"
+      },
+      {
+        "id": "char_n10_kanade__n_walk_00",
+        "source": "character/char_n10_kanade/n_walk_00.png",
+        "sha256": "49bf6977e3039e98a46058c5d2f21601acf8a2ce9de9c9037f041f73e332fdd3"
+      },
+      {
+        "id": "char_n10_kanade__n_walk_01",
+        "source": "character/char_n10_kanade/n_walk_01.png",
+        "sha256": "d492dec1fed5bbc0e06a1e17336c5976ee0264abbfd51cec2a217e3392fecbfd"
+      },
+      {
+        "id": "char_n10_kanade__n_walk_02",
+        "source": "character/char_n10_kanade/n_walk_02.png",
+        "sha256": "101050397419c87df4ab7f2a61deb96bf06d5836598aae26adb489f33703adc0"
+      },
+      {
+        "id": "char_n10_kanade__n_walk_03",
+        "source": "character/char_n10_kanade/n_walk_03.png",
+        "sha256": "d00fbd7d3f9f21d1fd9e48591db11309608b795f32942f6ae15c63d16f6ff53b"
+      },
+      {
+        "id": "char_n11_shun__s_idle_00",
+        "source": "character/char_n11_shun/s_idle_00.png",
+        "sha256": "7f48d8e0238caa1d9d6cca7407698519b29ac27b341d8f347d655e944582d9c0"
+      },
+      {
+        "id": "char_n11_shun__s_idle_01",
+        "source": "character/char_n11_shun/s_idle_01.png",
+        "sha256": "164623856ab55fdee117abf3c581e4e3aad6fe6987320b3d42025d1ac5c619a2"
+      },
+      {
+        "id": "char_n11_shun__s_walk_00",
+        "source": "character/char_n11_shun/s_walk_00.png",
+        "sha256": "fa6621d2d884efada754dcafebde18319ba86abad296228a71edbc24b7384ef3"
+      },
+      {
+        "id": "char_n11_shun__s_walk_01",
+        "source": "character/char_n11_shun/s_walk_01.png",
+        "sha256": "9445a6c31914950341f9c7f0e82d039f91c883c8a9c51a0dfbee29d46c54d99b"
+      },
+      {
+        "id": "char_n11_shun__s_walk_02",
+        "source": "character/char_n11_shun/s_walk_02.png",
+        "sha256": "47e57330d2c21bc8e63906ce55fe0511b8aa07a380ee1f1f9374d44b8947c0b0"
+      },
+      {
+        "id": "char_n11_shun__s_walk_03",
+        "source": "character/char_n11_shun/s_walk_03.png",
+        "sha256": "f77347d8d0f7fc8800756a78f3130adf83dde3cac1cbdcd38703073dbdef6e50"
+      },
+      {
+        "id": "char_n11_shun__w_idle_00",
+        "source": "character/char_n11_shun/w_idle_00.png",
+        "sha256": "3bba24060fe1e508fa6e258ab9525d024110f8370ff2ad88ca725aff183462e9"
+      },
+      {
+        "id": "char_n11_shun__w_idle_01",
+        "source": "character/char_n11_shun/w_idle_01.png",
+        "sha256": "d0e4ce3a244adaaf4f03f40f94b7594442d6b4eed73b5d22d65f1b4f3096edd8"
+      },
+      {
+        "id": "char_n11_shun__w_walk_00",
+        "source": "character/char_n11_shun/w_walk_00.png",
+        "sha256": "ad4a494dbd5d53cce0424d002a37272f3b766c1f63c4f37d19551a694dd6f627"
+      },
+      {
+        "id": "char_n11_shun__w_walk_01",
+        "source": "character/char_n11_shun/w_walk_01.png",
+        "sha256": "bf580abb504d91f3b896ff50026951a83648358dd37793aede43c8382a1a13a6"
+      },
+      {
+        "id": "char_n11_shun__w_walk_02",
+        "source": "character/char_n11_shun/w_walk_02.png",
+        "sha256": "a51a31115010061d7bdd2890dae5d678d20880999e44cd55db3a2555c442a3de"
+      },
+      {
+        "id": "char_n11_shun__w_walk_03",
+        "source": "character/char_n11_shun/w_walk_03.png",
+        "sha256": "93cdd0db761dd08d3fa15d14ee72ced0a5876aad0dffd195e463bc48a9b2997e"
+      },
+      {
+        "id": "char_n11_shun__e_idle_00",
+        "source": "character/char_n11_shun/e_idle_00.png",
+        "sha256": "2e045ee0a335daccc7c204b94b76e67f8c37c4cf57b6f7f0f1ed195c042e27a7"
+      },
+      {
+        "id": "char_n11_shun__e_idle_01",
+        "source": "character/char_n11_shun/e_idle_01.png",
+        "sha256": "eec866e1ff6a029e3fd8fc1f204bc057a2f62e13e6daa1771fee83fa9a8220ab"
+      },
+      {
+        "id": "char_n11_shun__e_walk_00",
+        "source": "character/char_n11_shun/e_walk_00.png",
+        "sha256": "88fe0997a99eb7f91275c524fcedb4698781d68b4db186d653de83d8e5de69f6"
+      },
+      {
+        "id": "char_n11_shun__e_walk_01",
+        "source": "character/char_n11_shun/e_walk_01.png",
+        "sha256": "2ca564c4d2df36c274c86b3f24f7fc2e5b60d4dfc1c461a08b9459bf6610eb6d"
+      },
+      {
+        "id": "char_n11_shun__e_walk_02",
+        "source": "character/char_n11_shun/e_walk_02.png",
+        "sha256": "3a7a23703b0d981f26c8821197f8c37ff06c9e97c1f55ab19d6f5994ec9f0b5c"
+      },
+      {
+        "id": "char_n11_shun__e_walk_03",
+        "source": "character/char_n11_shun/e_walk_03.png",
+        "sha256": "8eeeecb1262b5f81f6e0323568f8fcc0a13c5301a3d0682151dc13d2dc3da92b"
+      },
+      {
+        "id": "char_n11_shun__n_idle_00",
+        "source": "character/char_n11_shun/n_idle_00.png",
+        "sha256": "f0b3e8a4dc213e7b19f58b14011ca95dfc5d07b13fa46c8422bf7601eae9e26a"
+      },
+      {
+        "id": "char_n11_shun__n_idle_01",
+        "source": "character/char_n11_shun/n_idle_01.png",
+        "sha256": "7da8758dbec6442d2d1e3a788cafae229903dd7f1377e3d749c3b2a416bdaaee"
+      },
+      {
+        "id": "char_n11_shun__n_walk_00",
+        "source": "character/char_n11_shun/n_walk_00.png",
+        "sha256": "4ad2250fe0e8f7ce03e4ed7536e83f018a9dd1dceff3ad8729470c740e919ceb"
+      },
+      {
+        "id": "char_n11_shun__n_walk_01",
+        "source": "character/char_n11_shun/n_walk_01.png",
+        "sha256": "22aa6668429416b74f090a228122f89b840837e5e9fb512af5930e43e25c46e4"
+      },
+      {
+        "id": "char_n11_shun__n_walk_02",
+        "source": "character/char_n11_shun/n_walk_02.png",
+        "sha256": "1cc504c5d1142902976a4a7640c7cd33e9bf0446feba12589c50a538fd228926"
+      },
+      {
+        "id": "char_n11_shun__n_walk_03",
+        "source": "character/char_n11_shun/n_walk_03.png",
+        "sha256": "951f8b98ff843b103e9bb6b65d07e18ab2ad853b2c40ceea1731f4da69145b48"
+      },
+      {
+        "id": "char_n12_aya__s_idle_00",
+        "source": "character/char_n12_aya/s_idle_00.png",
+        "sha256": "4305e7406f5dbf538e95b304e71ea37e18612d425309fb3c64a60e0041859d92"
+      },
+      {
+        "id": "char_n12_aya__s_idle_01",
+        "source": "character/char_n12_aya/s_idle_01.png",
+        "sha256": "c0ddcb30f7d14da09bd2d078e6daa0c1a59e3f58b89c548fb44530a6e33eca8a"
+      },
+      {
+        "id": "char_n12_aya__s_walk_00",
+        "source": "character/char_n12_aya/s_walk_00.png",
+        "sha256": "bdefc97909486db66770d21d0c8fd6cb51086227081fad20223bbf98967405ed"
+      },
+      {
+        "id": "char_n12_aya__s_walk_01",
+        "source": "character/char_n12_aya/s_walk_01.png",
+        "sha256": "20e23bf4c0e2de1a9ce7f09e8ae970e724c03e38268397cb0eec839b40c0e151"
+      },
+      {
+        "id": "char_n12_aya__s_walk_02",
+        "source": "character/char_n12_aya/s_walk_02.png",
+        "sha256": "b56c65d8572af7afcc81cd1a9cfaedd9878724c0ab21ac30d0a7e80565ef5d5b"
+      },
+      {
+        "id": "char_n12_aya__s_walk_03",
+        "source": "character/char_n12_aya/s_walk_03.png",
+        "sha256": "a5e2ca31d1fc97e4ec9b3c3b4bdf735f266ca2f053bf20ff66f9b2c74d22222b"
+      },
+      {
+        "id": "char_n12_aya__w_idle_00",
+        "source": "character/char_n12_aya/w_idle_00.png",
+        "sha256": "f6a201c400961cf90b57540a7000e63d01e041361f399f3fcd1dabccc2c38230"
+      },
+      {
+        "id": "char_n12_aya__w_idle_01",
+        "source": "character/char_n12_aya/w_idle_01.png",
+        "sha256": "fc84e7b4dcc0333d9acdf9401ea4772f380378d5dcd51a3e1029a3ee0367f934"
+      },
+      {
+        "id": "char_n12_aya__w_walk_00",
+        "source": "character/char_n12_aya/w_walk_00.png",
+        "sha256": "6156788329fb49b20b80a3dc01d8c3918e886289fc8042ffd5971906578f145f"
+      },
+      {
+        "id": "char_n12_aya__w_walk_01",
+        "source": "character/char_n12_aya/w_walk_01.png",
+        "sha256": "8e671434c71b777543085c324afcf32eaa01928a748e87a9f0d791c8b10e516e"
+      },
+      {
+        "id": "char_n12_aya__w_walk_02",
+        "source": "character/char_n12_aya/w_walk_02.png",
+        "sha256": "8651f8f5f78e68fd74b3775958a1cbefd7a780c7134229caad3e727c94ae15db"
+      },
+      {
+        "id": "char_n12_aya__w_walk_03",
+        "source": "character/char_n12_aya/w_walk_03.png",
+        "sha256": "63e2c8e2cbf780bc951d6b82dde64752f5b6a8312c6f59f5a481d717c9d075bd"
+      },
+      {
+        "id": "char_n12_aya__e_idle_00",
+        "source": "character/char_n12_aya/e_idle_00.png",
+        "sha256": "d2cb83afe283da0a3d4333f3e55902552180359afee5e4e9476dcaa2730430ab"
+      },
+      {
+        "id": "char_n12_aya__e_idle_01",
+        "source": "character/char_n12_aya/e_idle_01.png",
+        "sha256": "b0c0f3e5362a2e89ed3d74eab591557b6ac677b62929263b0366d5c371d32725"
+      },
+      {
+        "id": "char_n12_aya__e_walk_00",
+        "source": "character/char_n12_aya/e_walk_00.png",
+        "sha256": "1c19308d40fe999122f1ac88904eaa718a39a15cbb5851299e1b2d2bab6b2083"
+      },
+      {
+        "id": "char_n12_aya__e_walk_01",
+        "source": "character/char_n12_aya/e_walk_01.png",
+        "sha256": "b41af1d7440b36c711fdf99997804c1eb15613735576b5f546a4b20df6ced6c8"
+      },
+      {
+        "id": "char_n12_aya__e_walk_02",
+        "source": "character/char_n12_aya/e_walk_02.png",
+        "sha256": "d5119fecb1d65d58cc1e591cb0d2b2d2ef2a938d4992aff6f07e676ccad19cf0"
+      },
+      {
+        "id": "char_n12_aya__e_walk_03",
+        "source": "character/char_n12_aya/e_walk_03.png",
+        "sha256": "466402cf795d298f0c6132aac83c4214b3ced73f98d9e719663c9e7dc4b9ae27"
+      },
+      {
+        "id": "char_n12_aya__n_idle_00",
+        "source": "character/char_n12_aya/n_idle_00.png",
+        "sha256": "e3f7ca9021ddca5186bd77298e4272454777fc4cdae1a44365f0749bf2918871"
+      },
+      {
+        "id": "char_n12_aya__n_idle_01",
+        "source": "character/char_n12_aya/n_idle_01.png",
+        "sha256": "e4216227247b99e10e289c4ed947701397ae457bf57ed61fd6028546f3c5faa3"
+      },
+      {
+        "id": "char_n12_aya__n_walk_00",
+        "source": "character/char_n12_aya/n_walk_00.png",
+        "sha256": "5387b3a61b26be95d7909503aee73f5719160a4fcf5504f39d2571a5e5944ab9"
+      },
+      {
+        "id": "char_n12_aya__n_walk_01",
+        "source": "character/char_n12_aya/n_walk_01.png",
+        "sha256": "8e61b48466ef1c2344443011e1d10b8a110aa63f7e55fcd9ad9e599db52a62e2"
+      },
+      {
+        "id": "char_n12_aya__n_walk_02",
+        "source": "character/char_n12_aya/n_walk_02.png",
+        "sha256": "53e801b3bbd83c048b926007811c595483adc491da3c47cdd37df1e73412140c"
+      },
+      {
+        "id": "char_n12_aya__n_walk_03",
+        "source": "character/char_n12_aya/n_walk_03.png",
+        "sha256": "a729b86baf8dc210519a01c5bcf57bc8d5281ee7c0a29cabe1877ce50be0045f"
+      },
+      {
+        "id": "portrait_n05_toma__neutral",
+        "source": "portrait/portrait_n05_toma/neutral.png",
+        "sha256": "8698cf7404c97ece9419e36c7017ec80e767bbfde4f655b9f4798eac3a607c91"
+      },
+      {
+        "id": "portrait_n05_toma__sad",
+        "source": "portrait/portrait_n05_toma/sad.png",
+        "sha256": "6f75ee3436ce57cc4a63a2ea0f140a96d85911b699784dc2d11066a05f0c52b4"
+      },
+      {
+        "id": "portrait_n05_toma__smile",
+        "source": "portrait/portrait_n05_toma/smile.png",
+        "sha256": "c39948e81e7219485c56a2df4edc016f7b0ebac363b3bcd4a0830af3ae8330fd"
+      },
+      {
+        "id": "portrait_n05_toma__surprised",
+        "source": "portrait/portrait_n05_toma/surprised.png",
+        "sha256": "44bb24d20c093bc59d446bca5538e9fd370173a891bd4ebe8e4a4fe5633ee0a4"
+      },
+      {
+        "id": "portrait_n05_toma__worried",
+        "source": "portrait/portrait_n05_toma/worried.png",
+        "sha256": "cb1aaea2de10d2b6eaac796a7c0b94203f89b380cc0775f20f5c1870ad014084"
+      },
+      {
+        "id": "portrait_n06_yui__neutral",
+        "source": "portrait/portrait_n06_yui/neutral.png",
+        "sha256": "01ab2432e1f12741b80aeced9745d74206c84d7afb9c6dbf5640cc8afe2870cd"
+      },
+      {
+        "id": "portrait_n06_yui__sad",
+        "source": "portrait/portrait_n06_yui/sad.png",
+        "sha256": "072c37b57d8a9f05824988cdb3f10e5eaff7c831d2a3dbdc9622819475098979"
+      },
+      {
+        "id": "portrait_n06_yui__smile",
+        "source": "portrait/portrait_n06_yui/smile.png",
+        "sha256": "d11fecaf1185f53eb76edac57fe7b472788048dfd5e7d8064711539a00857886"
+      },
+      {
+        "id": "portrait_n06_yui__surprised",
+        "source": "portrait/portrait_n06_yui/surprised.png",
+        "sha256": "c3b2dfb5bb1a8f2173d17ea7fe67b4daea2a2d9cff925c91e1d38223802c840e"
+      },
+      {
+        "id": "portrait_n06_yui__worried",
+        "source": "portrait/portrait_n06_yui/worried.png",
+        "sha256": "9d7e18d3ed3c63befda1e87b38062c4c6c8cbbd5f914a4f33708a6e2badc1205"
+      },
+      {
+        "id": "portrait_n07_gen__neutral",
+        "source": "portrait/portrait_n07_gen/neutral.png",
+        "sha256": "05dd86512005111cde0cd6ac38a9d079eb5061f0c14b3d1b6a2681f570a83e44"
+      },
+      {
+        "id": "portrait_n07_gen__sad",
+        "source": "portrait/portrait_n07_gen/sad.png",
+        "sha256": "f1bab7f62a7edb189db2c377bd7bc09a621f6624557731fd0bfec57671c1100d"
+      },
+      {
+        "id": "portrait_n07_gen__smile",
+        "source": "portrait/portrait_n07_gen/smile.png",
+        "sha256": "ea8e8e364635ced46e330b1438bee7520a9b0f374aa47a4b668e44d77da6f0f3"
+      },
+      {
+        "id": "portrait_n07_gen__surprised",
+        "source": "portrait/portrait_n07_gen/surprised.png",
+        "sha256": "5cd19adace8e03c8c80ba9890c52102b7b468fd972c227f1533bebdb5004a1eb"
+      },
+      {
+        "id": "portrait_n07_gen__worried",
+        "source": "portrait/portrait_n07_gen/worried.png",
+        "sha256": "5b69d26b031e56b71380e46c78e6e5fa6bc21b31aa9607002f372db49bc705ff"
+      },
+      {
+        "id": "portrait_n08_chiyo__neutral",
+        "source": "portrait/portrait_n08_chiyo/neutral.png",
+        "sha256": "a863317239657617a0dd3291829b5c7eaed0b10733c32220b3eff61e95e1dacd"
+      },
+      {
+        "id": "portrait_n08_chiyo__sad",
+        "source": "portrait/portrait_n08_chiyo/sad.png",
+        "sha256": "1375ca633dffb354edb2964fa21a9e68c282c7bb11ff614ce41336a2b0faee2e"
+      },
+      {
+        "id": "portrait_n08_chiyo__smile",
+        "source": "portrait/portrait_n08_chiyo/smile.png",
+        "sha256": "8f32ba9acab878a2b2a97c3ece037885d33e869d012035a44d6462666f81d4bd"
+      },
+      {
+        "id": "portrait_n08_chiyo__surprised",
+        "source": "portrait/portrait_n08_chiyo/surprised.png",
+        "sha256": "4f0d8daef7618ef9e9e667dbaac3dd1eb0cc292a2b7614b974c4d45f7e99b24e"
+      },
+      {
+        "id": "portrait_n08_chiyo__worried",
+        "source": "portrait/portrait_n08_chiyo/worried.png",
+        "sha256": "9ddc85481fea78da9cfcc3924da2927888d7ba17e0a47f46e625daa427537407"
+      },
+      {
+        "id": "portrait_n09_itsu__neutral",
+        "source": "portrait/portrait_n09_itsu/neutral.png",
+        "sha256": "ec53cf58391e8cb86ae87d07bb87cc8b6604b35ad0b116eef3dd324435a0cb64"
+      },
+      {
+        "id": "portrait_n09_itsu__sad",
+        "source": "portrait/portrait_n09_itsu/sad.png",
+        "sha256": "ec47a5e9a4f4f0b1b779a1e1fa892eea472c9e41ad18addf02c37cc6563fd7c7"
+      },
+      {
+        "id": "portrait_n09_itsu__smile",
+        "source": "portrait/portrait_n09_itsu/smile.png",
+        "sha256": "c6b4756a96c336238b2add899c17eb63fb7dd96ff010be8b136ffbd7535de87e"
+      },
+      {
+        "id": "portrait_n09_itsu__surprised",
+        "source": "portrait/portrait_n09_itsu/surprised.png",
+        "sha256": "7449f885f08525e0f7cff6032596b83c6f00dcca2c81c68ae1a8a6c0663d052b"
+      },
+      {
+        "id": "portrait_n09_itsu__worried",
+        "source": "portrait/portrait_n09_itsu/worried.png",
+        "sha256": "4f03afc3fe8b67c7fd6469f750bd64d3d013e03476bdbac56f30123d7bda1c62"
+      },
+      {
+        "id": "portrait_n10_kanade__neutral",
+        "source": "portrait/portrait_n10_kanade/neutral.png",
+        "sha256": "e9bcac8386df2c343dca2311cf2496843d87eae78a6fbe152ce9ae96c5302207"
+      },
+      {
+        "id": "portrait_n10_kanade__sad",
+        "source": "portrait/portrait_n10_kanade/sad.png",
+        "sha256": "cb5a8eb3b4bb887964156b6f31a1dd68a08f7018726862a942b6bb189db5cf6f"
+      },
+      {
+        "id": "portrait_n10_kanade__smile",
+        "source": "portrait/portrait_n10_kanade/smile.png",
+        "sha256": "b1b12bd84ca1d8d835ea3de1389873c2c4f0064c105e2e85ddde53f16918d583"
+      },
+      {
+        "id": "portrait_n10_kanade__surprised",
+        "source": "portrait/portrait_n10_kanade/surprised.png",
+        "sha256": "79537a7e2d1ebc33b0935ff0c528a298398e581ca2484c623e266c81b362d128"
+      },
+      {
+        "id": "portrait_n10_kanade__worried",
+        "source": "portrait/portrait_n10_kanade/worried.png",
+        "sha256": "ac0e268046f04b4662c9a70d76307a78fae2157b6188a97a8b5d721e5c7482c3"
+      },
+      {
+        "id": "portrait_n11_shun__neutral",
+        "source": "portrait/portrait_n11_shun/neutral.png",
+        "sha256": "e5cae1397ff848c6037acdcc0e26cda526765204cc55deefb207491816f8921e"
+      },
+      {
+        "id": "portrait_n11_shun__sad",
+        "source": "portrait/portrait_n11_shun/sad.png",
+        "sha256": "848d11cc26af816c0a7e0255340943776526bfa16c0532a46525af3b7f593a58"
+      },
+      {
+        "id": "portrait_n11_shun__smile",
+        "source": "portrait/portrait_n11_shun/smile.png",
+        "sha256": "e69b22d01620427198c0a50a58d3c98f877d0e96d20e9afc0b5b12886935cbab"
+      },
+      {
+        "id": "portrait_n11_shun__surprised",
+        "source": "portrait/portrait_n11_shun/surprised.png",
+        "sha256": "7fb30ccbf0ebba011b86c2565fe949be2a64e3f579cb4d103cd3680d5d11e410"
+      },
+      {
+        "id": "portrait_n11_shun__worried",
+        "source": "portrait/portrait_n11_shun/worried.png",
+        "sha256": "8c61ff38800178501e2a32071ff1d444fa2cd1fa3e6f7418242f5d5b4c9d44be"
+      },
+      {
+        "id": "portrait_n12_aya__neutral",
+        "source": "portrait/portrait_n12_aya/neutral.png",
+        "sha256": "a7b810747e6df3d6183a733fd2ce6518e86d6b3f0726eb167910a4f5ab2a7572"
+      },
+      {
+        "id": "portrait_n12_aya__sad",
+        "source": "portrait/portrait_n12_aya/sad.png",
+        "sha256": "6f0e57ffc6e8935d22491bdd2ebf98300f7c01d0a36d4f58e598539aa16d4043"
+      },
+      {
+        "id": "portrait_n12_aya__smile",
+        "source": "portrait/portrait_n12_aya/smile.png",
+        "sha256": "e9b0335f3127b780c73b25a988ff1f976fdd0fdabdd2c607d333bd0870853564"
+      },
+      {
+        "id": "portrait_n12_aya__surprised",
+        "source": "portrait/portrait_n12_aya/surprised.png",
+        "sha256": "3248a403c8250aecd5f653d2966f65c6b640095345d2cd05336c9ae472e8615e"
+      },
+      {
+        "id": "portrait_n12_aya__worried",
+        "source": "portrait/portrait_n12_aya/worried.png",
+        "sha256": "4ef47ac0b2c0527e0b992f2e47dff02c9bb91e88728f19542494b52a30ac32cd"
+      }
+    ]
+  }
+}

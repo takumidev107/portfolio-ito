@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonpo Allstars (Figma) — Project details | proworks</title>
+  <meta name="description" content="The mid-career recruitment website of Sonpo Allstars, a non-life insurer in Sendai, Miyagi, laid out in Figma as frames 1440 pixels wide. Notes on building the constellation so each star can light up on its own in Studio, placing its lines so they stay aligned at any width, and splitting page and window frames.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+  <style>
+    .case-overview > p:first-child a { text-decoration: underline; }
+    .proto-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; min-width: 222px; min-height: 56px; margin-top: 12px; padding: 18px 28px; border: 1px solid var(--accent); border-radius: 4px; color: #fff; font-weight: 700; text-decoration: none; }
+    .proto-link:hover { background: var(--accent); }
+    .case-overview .proto-link { display: flex; width: fit-content; }
+    .case-actions { display: inline-grid; max-width: 100%; }
+    .case-actions .proto-link { width: auto; }
+    .case-actions .work-link { border: 1px solid transparent; }
+    .proto-tour { grid-column: 1 / -1; }
+    .proto-tour > p:not(.section-number) { max-width: 760px; }
+    .proto-screens { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+    .proto-screens figure { margin: 0; }
+    .proto-screens img { display: block; width: 100%; height: auto; border: 1px solid #42453c; }
+    .proto-screens figcaption { margin-top: 12px; color: #c4c6bd; font-size: 14px; line-height: 1.7; }
+    .proto-screens figcaption span { margin-right: 10px; color: var(--accent); font-size: 12px; letter-spacing: .1em; }
+    .board-tour { grid-column: 1 / -1; }
+    .board-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 80px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); column-gap: 64px; align-items: start; padding-top: 48px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { grid-column: 2; grid-row: 1; position: sticky; top: 32px; max-width: 600px; }
+    .tour-shot { grid-column: 1; grid-row: 1; margin: 0; border: 1px solid #42453c; background: #fff; }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .footer-visit { overflow-wrap: anywhere; }
+    .proto-compare { grid-column: 1 / -1; }
+    .proto-compare > p { max-width: 760px; }
+    .compare-panes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+    .compare-pane { margin: 0; min-width: 0; }
+    .compare-pane figcaption { margin-bottom: 12px; color: #c4c6bd; font-size: 14px; letter-spacing: .04em; }
+    .compare-pane iframe { display: block; width: 100%; height: min(78vh, 760px); border: 1px solid #42453c; background: #fff; }
+    @media (max-width: 900px) {
+      .proto-compare { grid-row: 4; }
+      .compare-panes { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 28px; }
+      .compare-pane iframe { height: 560px; }
+      .case-intent { grid-row: 5; }
+      .case-design { grid-row: 6; }
+      .visual-design { grid-row: 7; }
+      .case-feature { grid-row: 8; }
+      .visual-feature { grid-row: 9; }
+      .case-responsive { grid-row: 10; }
+      .visual-responsive { grid-row: 11; }
+      .case-info { grid-row: 12; }
+      .proto-tour { grid-row: 13; }
+      .proto-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+      .board-tour { grid-row: 14; }
+      .tour-list { margin-top: 36px; gap: 48px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 20px; padding-top: 32px; }
+      .tour-text, .tour-shot { grid-column: auto; grid-row: auto; }
+      .tour-text { position: static; }
+      .tour-shot { max-width: 400px; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Figma <span>/</span> Recruitment website</p>
+        <h1>Sonpo Allstars</h1>
+        <p class="case-lead">An insurer&#x27;s recruitment site<br>laid out in 11 frames.</p>
+      </div>
+      <div class="case-overview">
+        <p>The Figma design file behind the mid-career recruitment website of a non-life insurer (<a href="/en/works/insurance-recruit/">Sonpo Allstars, built in Studio</a>). Five pages (home, people, work environment, requirements and entry, and privacy) are frames 1440 pixels wide, set on one canvas with six more frames: a career story, three job windows, the menu and the application confirmation. The three colours are morning white, night indigo and star gold; headings use Zen Kaku Gothic New, body text Noto Sans JP, and Latin labels and figures Jost. The file was imported with Figma to Studio, and responsiveness, the CMS and motion were added on the Studio side.</p>
+        <div class="case-actions">
+          <a class="work-link" href="https://www.figma.com/design/nCnj2PfzlDHUNdX3I7e9J0?node-id=1-1659" target="_blank" rel="noopener">Open in Figma <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <p class="case-note">This work is an original adaptation of a commissioned project. The Figma file is shared view-only and can be opened without signing in.</p>
+      </div>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/insurance-recruit-figma/images/board.webp" data-enlarge aria-label="Enlarge the board laid out in two rows">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Figma / Sonpo Allstars Studio <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/insurance-recruit-figma/images/board.webp" width="1409" height="763" alt="A dark Figma canvas with 11 frames in two rows. The top row is home, people, work environment, requirements and entry, privacy and a career story; the bottom row is the claims, sales and IT job windows, the menu and the application confirmation" fetchpriority="high">
+        </a>
+        <figcaption><span>Six 1440-wide frames and five windows, each cut about 2,400px from the top.</span><span class="figure-index">01 / 03</span></figcaption>
+      </figure>
+    </div>
+    <div class="case-copy">
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Aim</p>
+        <h2 id="intent-title">Built so each star<br>can light up on its own.</h2>
+        <p>This file is the source data for a Studio import. The hero and the people section on the home page carry stars and constellation lines that light up one by one as the page scrolls in Studio. A frame holding only shapes is imported as a single SVG, so its stars could not be moved one by one; the stars and lines are therefore frames, not shapes. The lines are drawn by rotating frames, and the rotation survived the import.</p>
+        <p>The hero is two nested frames: an outer one (hero-scroll) and an inner one 900px tall. In Studio the outer frame is twice the screen height (200vh) and the inner one sticks to the screen while the constellation lights up. Colour and text styles and components arrive empty on import, so none were made; values are entered as they are.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — How it is built</p>
+        <h2 id="design-title">The constellation lines<br>flow with the cards.</h2>
+        <p>At first, the people constellation laid its lines over the cards at px positions taken from the 1440 layout. Card widths change with the screen, so at other widths the stars and lines drifted apart, by about 57px at the second star at 1280. The lines were moved into the cards' own flow: the gap between cards is 0, and a row above each card holds a star and a full-width line that reaches the next card's star. The 32px between cards comes from the right padding of the card text.</p>
+        <p>Diagonal lines across rows cut through the card text, so only horizontal lines within each row (1-2-3 and 4-5) remain. The drift was found in a review after import; since nothing had been done by hand in Studio yet, it was fixed in Figma and imported again.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Pages and windows</p>
+        <h2 id="feature-title">Frames without &quot;/&quot; pasted<br>into windows and details.</h2>
+        <p>The five page frames are named as paths — "/", "/people" — and each became one Studio page through the import's Multi-page Mode. The career story (a CMS dynamic page) and the five windows are frames whose names do not start with "/". Studio cannot turn a static page into a dynamic page or a modal later, so they were created with "+" in Studio and the frames' contents pasted in with Figma to Studio's Copy to Clipboard. This route had not been tested on the first work, and it worked as is.</p>
+        <p>In the pasted frames the heading type fell back to Noto Sans JP, so it was set back to Zen Kaku Gothic New in Studio. Nineteen links were set between the "/" pages. The link in the menu window and the link to the privacy policy in the form arrived as Figma frame IDs, so they were set again in Studio.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — What I found</p>
+        <h2 id="responsive-title">Four things lost<br>in the import.</h2>
+        <p>Measuring the five imported pages at 1280 and 1440 showed no horizontal overflow, but four things had been lost: the 32px right padding of the people card text, the vertical line of the timeline (an absolutely positioned 1px frame), the Fill that evens the heights of the four selection steps, and the width of the second row of cards on the people page (still fixed at 432px). All were fixed during a pass over every page in Studio.</p>
+        <p>After building, the plugin counts horizontal rows wider than 1,126px and headings that would not fit at phone size. Studio switches to the base layout from 1,141px, and on a screen with a scrollbar the inner width at that point is about 1,126px. Both counts were 0 when the file was built (55 headings).</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional website</dd></div>
+          <div><dt>Scope of work</dt><dd>Design in Figma (laid out for a Studio import)</dd></div>
+          <div><dt>Tools</dt><dd>Figma, a custom development plugin and Figma to Studio</dd></div>
+          <div><dt>Board size</dt><dd>Six frames 1440 × 1,418–7,352px, plus five windows</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/insurance-recruit-figma/images/design.webp" data-enlarge aria-label="Enlarge the cuts of the home frame">
+          <img src="/works/insurance-recruit-figma/images/design.webp" width="1409" height="763" alt="Three scenes from the home frame: the hero and about section on the left, jobs and the people constellation in the middle, and the timeline and numbers on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">View all <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Three scenes on the home frame: the hero, the people constellation, and the timeline and numbers.</span><span class="figure-index">02 / 03</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/insurance-recruit-figma/images/feature.webp" data-enlarge aria-label="Enlarge the cuts of the subpages">
+          <img src="/works/insurance-recruit-figma/images/feature.webp" width="1409" height="763" alt="Three subpage frames: people on the left, a career story in the middle and requirements and entry on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">View all <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The subpage pattern: people, a career story and requirements.</span><span class="figure-index">03 / 03</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="https://www.figma.com/design/nCnj2PfzlDHUNdX3I7e9J0?node-id=1-1659" target="_blank" rel="noopener">Open the Sonpo Allstars Figma file <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

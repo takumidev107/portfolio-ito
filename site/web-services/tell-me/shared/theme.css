@@ -1,0 +1,14 @@
+@import url('../fonts/fonts.css');
+:root{--midnight:#0B0E1F;--indigo:#151B3B;--plum:#2B1631;--gold:#C9A45C;--gold-soft:#E6CF9A;--rose:#E7B4A2;--ivory:#F4EEE3;--ink:#1D1A28;--mist:#B9B6CC;--paper:var(--ivory);--panel:#e9e0d2;--soft:#e9e0d2;--line:#b7a78d;--muted:#625668;--accent:var(--midnight);--green:#275443;--red:#8c3544;--serif:'Shippori Mincho B1','Yu Mincho',serif;--display:'Cormorant Garamond',Georgia,serif;font-family:'Hiragino Kaku Gothic ProN','Yu Gothic UI','Yu Gothic','Noto Sans JP',sans-serif;font-synthesis:none;color:var(--ink);background:var(--ivory)}
+*{box-sizing:border-box}body{margin:0;font-size:16px;line-height:1.9}h1,h2,h3{font-family:var(--serif);font-weight:500;word-break:auto-phrase;letter-spacing:.06em}nb{white-space:nowrap}a{color:inherit;text-underline-offset:6px}button,input,select,textarea{font:inherit}button{cursor:pointer}img{max-width:100%;display:block}button,a,input,select,textarea{touch-action:manipulation}:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.brand img{width:200px;height:auto}.eyebrow,.number{font-family:var(--display);letter-spacing:.16em}.skip{position:fixed;top:-100px;left:16px;z-index:200;background:var(--ivory);color:var(--ink);padding:12px}.skip:focus{top:12px}
+.button{display:inline-flex;justify-content:center;align-items:center;min-height:48px;padding:12px 25px;border:1px solid var(--gold);border-radius:28px 28px 4px 4px;background:var(--midnight);color:var(--ivory);text-decoration:none;font-size:14px;line-height:1.6}.button.secondary{background:transparent;color:inherit}.button:hover{background:var(--indigo);color:var(--ivory)}.actions{display:flex;gap:16px;flex-wrap:wrap}.orbit{fill:none;stroke:var(--gold);stroke-width:.7;overflow:visible}.orbit .star{fill:var(--gold-soft);stroke:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation:none!important;transition:none!important}}
+/* A filled primary action and an outlined secondary action on every surface. */
+:root{--text-body:15px;--text-control:14px;--text-caption:13px}
+:root{--gold-ink:#6B5127;--button-border:var(--gold-ink);--button-text:var(--ink);--focus-ring:var(--gold-ink)}
+body .button:not(.secondary):not(.danger){background:linear-gradient(135deg,var(--gold-soft),#D8B87A);color:var(--midnight);border-color:var(--gold-ink);font-size:15px}
+body .button.secondary{background:transparent;color:var(--button-text);border-color:var(--button-border);font-size:15px}
+body .button:not(.secondary):not(.danger):hover{background:var(--ivory);color:var(--midnight);border-color:var(--gold-ink)}
+body .button.secondary:hover{background:var(--midnight);color:var(--ivory);border-color:var(--midnight)}
+body .button:focus-visible{outline:3px solid var(--focus-ring);outline-offset:5px;text-decoration:underline;text-decoration-thickness:2px}
+.arrow-icon{vertical-align:-.125em}.button>.arrow-icon{margin-left:.25em}

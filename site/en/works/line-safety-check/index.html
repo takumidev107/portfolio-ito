@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anshinia — Project details | proworks</title>
+  <meta name="description" content="Anshinia project: a web app that sends a morning LINE message to parents living alone, records their one-tap reply and, when no reply comes, sends a reminder and then notifies the family, with a landing page that builds a mother's face from 365 morning photos.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Apps <span>/</span> LINE check-ins for older parents</p>
+        <h1>Anshinia</h1>
+        <p class="case-lead">Every morning's reply<br>becomes her face.</p>
+      </div>
+      <div class="case-overview">
+        <p>A check-in service for parents who live alone. Every morning it sends a message to the parent's LINE and records the reply from a single button. If no reply comes, it sends the message again after a while, and if there is still no reply it notifies the family on LINE. The project includes a family page and an operator dashboard, and the landing page tells a scroll-driven story in which 365 morning photos form a mother's face.</p>
+        <a class="work-link" href="/web-apps/line-safety-check/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">This work is an original adaptation of a commissioned project. The LINE messages in the demo are reproduced on screen and are not actually sent.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">One tap<br>says she is fine.</h2>
+        <p>A check-in only helps if the parent can keep doing it every day, so the parent has just one thing to remember. The message arrives at 8:00, and they tap either “I'm well” or “Not so well.” A sticker or a typed message also counts as a reply.</p>
+        <p>On a morning without a reply, the message is sent again at 9:00 and the family is notified on LINE at 10:00. The operator can change these times and intervals in the dashboard. “Not so well” is passed to the family right away, and days away for travel or a hospital stay can be paused so nothing is sent. There are no cameras or sensors; the service records only whether and when the parent replied.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">365 mornings<br>make one smile.</h2>
+        <p>As you scroll back from the mother's smile in the hero, her face turns out to be made of 365 morning photos, with one missing. Diving into the gap, the clock on a morning without a reply moves from 8:00 to 10:00 and a notification reaches her daughter's phone at work in Tokyo. When it turns out the mother was simply out in her field, the gap fills in and the face of 365 mornings is complete.</p>
+        <p>The palette is morning gold: a cream base with sunrise gold and persimmon orange, green only at the moment of a reply, and grey for the chapter without one. The 84 photos were created with imagegen. The mosaic arranges 60 morning photos across 365 cells and shifts each cell toward the color of the face, so it reads as a face from a distance and as separate mornings up close.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Parent, family and operator<br>in one demo.</h2>
+        <p>The demo shows the parent's phone and the family's phone side by side and fast-forwards the clock through one day. Choose whether the parent taps a button or leaves the message alone, and the reminder, the family notification, the “Checked” reply and a late answer appear on both screens. The family page shows a year-long calendar of replies, and the operator dashboard lists users, the sending history and the time settings.</p>
+        <p>The project also includes the code for connecting to the real LINE. Messages to the parent use Flex Message buttons, which can be tapped in LINE for PC as well, and the webhook accepts events only after verifying their signature. Sign-up includes code for Stripe test payments; the public version reproduces a completed payment.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">On a phone<br>one screen at a time.</h2>
+        <p>On a smartphone the demo shows one phone at a time, with tabs at the top for the parent and the family. When a message reaches the other phone, a banner appears and takes you there. The landing page uses larger type for readers in their 40s to 60s, and with reduced motion it simply shows the completed face. The English version follows the same flow.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional service</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, architecture, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Vite<br>Fastify / SQLite<br>GSAP / LINE Messaging API</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/line-safety-check/images/desktop.webp" data-enlarge aria-label="Enlarge the desktop opening with the mother's smile and the headline">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Anshinia <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/line-safety-check/images/desktop.webp" width="1409" height="763" alt="Desktop opening in Japanese: a photo of a smiling grey-haired woman in glasses, overlaid with the headline about every morning's reply becoming her face" fetchpriority="high">
+        </a>
+        <figcaption><span>A morning story that starts with her smile.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/line-safety-check/images/design.webp" data-enlarge aria-label="Enlarge the mosaic of 365 morning photos with one missing">
+          <img src="/works/line-safety-check/images/design.webp" width="1409" height="763" alt="Small morning photos arranged in a circle to form the woman's smile, with one grey empty cell; on the left, Japanese text saying one is missing and the count of 364 mornings" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Of 365 mornings, just one is missing.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/line-safety-check/images/feature.webp" data-enlarge aria-label="Enlarge the demo at 10:00 with the parent's phone and the family's phone side by side">
+          <img src="/works/line-safety-check/images/feature.webp" width="1409" height="763" alt="Demo screen in Japanese: a large 10:00 clock with the 8:00, 9:00 and 10:00 steps on the left; on the right, the parent's phone with the morning message and the reminder, and the family's phone with a no-reply notice and a Checked button" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>A morning left alone reaches the family on LINE.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/line-safety-check/images/mobile.webp" data-enlarge aria-label="Enlarge the smartphone view with the mother's smile and the headline">
+            <img src="/works/line-safety-check/images/mobile.webp" width="375" height="812" alt="Smartphone opening in Japanese with the woman's smiling photo, the headline and a short description below it" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>The same morning in portrait orientation.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-apps/line-safety-check/en/">Open Anshinia <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

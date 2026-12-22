@@ -1,0 +1,1122 @@
+{
+  "frames": {
+    "furn_andon": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_anvil": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_bed": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_big_jar": {
+      "frame": {
+        "x": 156,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_bonsai": {
+      "frame": {
+        "x": 196,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_book_stack": {
+      "frame": {
+        "x": 236,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_boot_stand": {
+      "frame": {
+        "x": 276,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_byobu": {
+      "frame": {
+        "x": 316,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_calendar": {
+      "frame": {
+        "x": 388,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_camp_stove": {
+      "frame": {
+        "x": 428,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_clinic_bed": {
+      "frame": {
+        "x": 468,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "furn_clinic_desk": {
+      "frame": {
+        "x": 508,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_cupboard": {
+      "frame": {
+        "x": 580,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_daruma": {
+      "frame": {
+        "x": 652,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_feed_trough": {
+      "frame": {
+        "x": 692,
+        "y": 4,
+        "w": 64,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 32
+      }
+    },
+    "furn_fish_bowl": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_flower_vase": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_forge": {
+      "frame": {
+        "x": 844,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_hearth": {
+      "frame": {
+        "x": 916,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_hibachi": {
+      "frame": {
+        "x": 988,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_kokeshi": {
+      "frame": {
+        "x": 1028,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_kotatsu": {
+      "frame": {
+        "x": 1068,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_low_table": {
+      "frame": {
+        "x": 1140,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_medicine_shelf": {
+      "frame": {
+        "x": 1212,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_nest_box": {
+      "frame": {
+        "x": 1284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_noren": {
+      "frame": {
+        "x": 1324,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_picture_frame": {
+      "frame": {
+        "x": 1396,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_plant": {
+      "frame": {
+        "x": 1436,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_rice_sacks": {
+      "frame": {
+        "x": 1476,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_rug_indigo": {
+      "frame": {
+        "x": 1516,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_rug_round": {
+      "frame": {
+        "x": 1588,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_rug_snow": {
+      "frame": {
+        "x": 1660,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_rug_stripe": {
+      "frame": {
+        "x": 1732,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_seed_rack": {
+      "frame": {
+        "x": 1804,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_shop_counter": {
+      "frame": {
+        "x": 1876,
+        "y": 4,
+        "w": 96,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 48
+      }
+    },
+    "furn_shop_shelf": {
+      "frame": {
+        "x": 1980,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_stool": {
+      "frame": {
+        "x": 4,
+        "y": 76,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_tea_set": {
+      "frame": {
+        "x": 44,
+        "y": 76,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_tool_rack": {
+      "frame": {
+        "x": 84,
+        "y": 76,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_wall_clock": {
+      "frame": {
+        "x": 156,
+        "y": 76,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_wall_shelf": {
+      "frame": {
+        "x": 196,
+        "y": 76,
+        "w": 64,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 32
+      }
+    },
+    "furn_wooden_chair": {
+      "frame": {
+        "x": 268,
+        "y": 76,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "furn_wooden_chest": {
+      "frame": {
+        "x": 308,
+        "y": 76,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "furn_zabuton": {
+      "frame": {
+        "x": 348,
+        "y": 76,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_furniture_0.3c4a9dbd9452.png",
+    "size": {
+      "w": 2048,
+      "h": 128
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "furn_andon",
+        "source": "furniture/furn_andon/main.png",
+        "sha256": "d78ba0be0c6990b2488376e68610ca5003311056f7a21d31ffb4f317e489e5e8"
+      },
+      {
+        "id": "furn_anvil",
+        "source": "furniture/furn_anvil/main.png",
+        "sha256": "ca20ca20974ed64d43221472f973f1e318007228dd0dfda9d83098771584215b"
+      },
+      {
+        "id": "furn_bed",
+        "source": "furniture/furn_bed/main.png",
+        "sha256": "f23166432fcc49b5d184fa851f8e45103e2655d0db444aff14265c4ec41adea7"
+      },
+      {
+        "id": "furn_big_jar",
+        "source": "furniture/furn_big_jar/main.png",
+        "sha256": "0d97e8ffded744966e20365ebc9d0d1791841e20eee1b4fc551ab80b331218bf"
+      },
+      {
+        "id": "furn_bonsai",
+        "source": "furniture/furn_bonsai/main.png",
+        "sha256": "787ec1f9396c9e6768f4693db80320fcda01876f94ea60fb96f24560bd91fcf1"
+      },
+      {
+        "id": "furn_book_stack",
+        "source": "furniture/furn_book_stack/main.png",
+        "sha256": "e3d584253e642facd8af40222108c5cec5f3f206789c210672bba26d548bd089"
+      },
+      {
+        "id": "furn_boot_stand",
+        "source": "furniture/furn_boot_stand/main.png",
+        "sha256": "10d871fc11ec072fdddb0a67e170bbb1ad81632da3f5d5c3d4a55bb34f226dea"
+      },
+      {
+        "id": "furn_byobu",
+        "source": "furniture/furn_byobu/main.png",
+        "sha256": "b123e6a187b4846c5193fb2e0e3bcc3b1e07cf5403148e9a8bfa0dc1f2dc9ce5"
+      },
+      {
+        "id": "furn_calendar",
+        "source": "furniture/furn_calendar/main.png",
+        "sha256": "d90b3a936d320819537ebe1d00f2a1126023ce409a2c51cde36428a3b05dc940"
+      },
+      {
+        "id": "furn_camp_stove",
+        "source": "furniture/furn_camp_stove/main.png",
+        "sha256": "64bbe461748dd335200685e9059a9f1fedf47e68c84faf92d5b116a4ccabde32"
+      },
+      {
+        "id": "furn_clinic_bed",
+        "source": "furniture/furn_clinic_bed/main.png",
+        "sha256": "392ac42b6ba0afd0ade54a9f37e9f69e3cb5208abaf8fba6bb1ec51f8af24525"
+      },
+      {
+        "id": "furn_clinic_desk",
+        "source": "furniture/furn_clinic_desk/main.png",
+        "sha256": "dcf90ea288e32af0feea2c7f2f862dded8bbc60bc58346fde69a12a37792f9cf"
+      },
+      {
+        "id": "furn_cupboard",
+        "source": "furniture/furn_cupboard/main.png",
+        "sha256": "c75fa631f875d94bb34f02bbb2935c994b319815706a1bf903b5f61d863ee2cb"
+      },
+      {
+        "id": "furn_daruma",
+        "source": "furniture/furn_daruma/main.png",
+        "sha256": "c161821fd726e114f2113b9511eefd35fd1a525341b58a88454457f2cf50adb7"
+      },
+      {
+        "id": "furn_feed_trough",
+        "source": "furniture/furn_feed_trough/main.png",
+        "sha256": "8f7612737b2ba265ea2350ebdfd1ac209431a4ff2c60ee3d58df9da9f9ddca47"
+      },
+      {
+        "id": "furn_fish_bowl",
+        "source": "furniture/furn_fish_bowl/main.png",
+        "sha256": "56fb9c31cee109480ddbfbec22762f0df4df685ea5b5dcf9b13c4333e8594f93"
+      },
+      {
+        "id": "furn_flower_vase",
+        "source": "furniture/furn_flower_vase/main.png",
+        "sha256": "dea5c0dbb36b07dfbe1b581e34c5185142c9235b913631e51801abea953b70ba"
+      },
+      {
+        "id": "furn_forge",
+        "source": "furniture/furn_forge/main.png",
+        "sha256": "68b87744c6d6e7fb39656be67d56586eaa93e36f7d8dcfc84274d7974ea68ae5"
+      },
+      {
+        "id": "furn_hearth",
+        "source": "furniture/furn_hearth/main.png",
+        "sha256": "48084baea0a1c22b2801395bcc3a65992edc2a26fe3d6f1930028bf4438db949"
+      },
+      {
+        "id": "furn_hibachi",
+        "source": "furniture/furn_hibachi/main.png",
+        "sha256": "a67e74f3700923c9dd99291378b220cf89b2927b609ec805ac410da06075d149"
+      },
+      {
+        "id": "furn_kokeshi",
+        "source": "furniture/furn_kokeshi/main.png",
+        "sha256": "6367713dba23ea7878473915f6f9b0b5898be37ab76b9cb39b6be276b3a76815"
+      },
+      {
+        "id": "furn_kotatsu",
+        "source": "furniture/furn_kotatsu/main.png",
+        "sha256": "4e1eab3ec95208988463a99853d41d4516a7d23d9c409f15928e1e1d48117946"
+      },
+      {
+        "id": "furn_low_table",
+        "source": "furniture/furn_low_table/main.png",
+        "sha256": "dc6f32a212e3b3351bef066836ac46abd99fa4ee7c8db9edb895e1eb6e6a76f5"
+      },
+      {
+        "id": "furn_medicine_shelf",
+        "source": "furniture/furn_medicine_shelf/main.png",
+        "sha256": "0fc6dac94ff9a35888e6debc0b15f42033c5b0ab01aa5aa908cbf3f6bcc2b4e1"
+      },
+      {
+        "id": "furn_nest_box",
+        "source": "furniture/furn_nest_box/main.png",
+        "sha256": "47a3095604fb00f0a74e4046f7183e5d01a222cc13317772b5491e12730c911f"
+      },
+      {
+        "id": "furn_noren",
+        "source": "furniture/furn_noren/main.png",
+        "sha256": "fc00ab897f1e54d73d425542021de54ebc49f792349ce431ee5b44e71fbe02b7"
+      },
+      {
+        "id": "furn_picture_frame",
+        "source": "furniture/furn_picture_frame/main.png",
+        "sha256": "cf1f1d624ef44237ac0c566b5a3afea5289a921f91c829eb8e9a1c8b075fa00c"
+      },
+      {
+        "id": "furn_plant",
+        "source": "furniture/furn_plant/main.png",
+        "sha256": "e1e086f2e3b577cbf19f94d9eef571bafaebf38e9833f891ba935d2310cf18ef"
+      },
+      {
+        "id": "furn_rice_sacks",
+        "source": "furniture/furn_rice_sacks/main.png",
+        "sha256": "ea0b7ddbfbc4159e3f251f1795844905ce37a8e99783d8903d40f558ebc2e083"
+      },
+      {
+        "id": "furn_rug_indigo",
+        "source": "furniture/furn_rug_indigo/main.png",
+        "sha256": "c6bd20125cf1c55dc39dd104dc1680dfbdd92f49197b7bbfc28ba74c72e071e2"
+      },
+      {
+        "id": "furn_rug_round",
+        "source": "furniture/furn_rug_round/main.png",
+        "sha256": "64563f738b697a22c182d88cb5cad3fa519f09dc3d714ce9231be4ce43b7e9a4"
+      },
+      {
+        "id": "furn_rug_snow",
+        "source": "furniture/furn_rug_snow/main.png",
+        "sha256": "731e2e95fb90287a650c79e8bd02f797e3669acac8204b1de210e1f4433e80ed"
+      },
+      {
+        "id": "furn_rug_stripe",
+        "source": "furniture/furn_rug_stripe/main.png",
+        "sha256": "7ce4bfc2c323773b3eb1958e627e347ef913b533fe6688394636392e4ff1623b"
+      },
+      {
+        "id": "furn_seed_rack",
+        "source": "furniture/furn_seed_rack/main.png",
+        "sha256": "f78e68a63cd82e830bdca82d0caa06d075145c7e1d712db25c3f9559c4423147"
+      },
+      {
+        "id": "furn_shop_counter",
+        "source": "furniture/furn_shop_counter/main.png",
+        "sha256": "2f885d95b8ebd6442e892dc5c0fbd6deb4af0faa8373cd9728bf7ba330742680"
+      },
+      {
+        "id": "furn_shop_shelf",
+        "source": "furniture/furn_shop_shelf/main.png",
+        "sha256": "835e63c3b4bafd37c468919392aa35b68a5027a75db0ae45b8f6cebf8d7b2adf"
+      },
+      {
+        "id": "furn_stool",
+        "source": "furniture/furn_stool/main.png",
+        "sha256": "9a81232844bc0e6db4323abc881936510126124eb5c8e897510fd1711f2b36f0"
+      },
+      {
+        "id": "furn_tea_set",
+        "source": "furniture/furn_tea_set/main.png",
+        "sha256": "6cc03ef0b71f067c193b11a379a183cb2e09371944d47150a248054e00e48a64"
+      },
+      {
+        "id": "furn_tool_rack",
+        "source": "furniture/furn_tool_rack/main.png",
+        "sha256": "52e219fce844a6e08c38890ca1d6cd8064265ef7461f8831a68e78fd27e87946"
+      },
+      {
+        "id": "furn_wall_clock",
+        "source": "furniture/furn_wall_clock/main.png",
+        "sha256": "d4b0778c0c49ec3c86bf58b823e3e7519df35898c2ba4a7f40e2a18266cc48c6"
+      },
+      {
+        "id": "furn_wall_shelf",
+        "source": "furniture/furn_wall_shelf/main.png",
+        "sha256": "6cb17a755556cbbea803d55424e00f61625bd93fb107cbdb678328277ce8184b"
+      },
+      {
+        "id": "furn_wooden_chair",
+        "source": "furniture/furn_wooden_chair/main.png",
+        "sha256": "222d67b6ea7f76eed1c15741b9790b141a16e76bb1ba4c09921c0c6dba5af082"
+      },
+      {
+        "id": "furn_wooden_chest",
+        "source": "furniture/furn_wooden_chest/main.png",
+        "sha256": "caae7a83b681cba3b52725ea5f76718ef4d32e3176bc24a484e0ad82f0f228d5"
+      },
+      {
+        "id": "furn_zabuton",
+        "source": "furniture/furn_zabuton/main.png",
+        "sha256": "54831afafb7e946c143db722de2e9e350bac0411e29cd129ed0b96e5795d3f87"
+      }
+    ]
+  }
+}

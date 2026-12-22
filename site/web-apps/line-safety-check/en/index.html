@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#FBF4E6" />
+    <title>Anshinia | Daily check-ins for parents living alone</title>
+    <meta name="description" content="Anshinia sends a message to your parent's LINE each morning and checks for a tap in reply." />
+    <meta property="og:title" content="Anshinia | Daily check-ins for parents living alone" />
+    <meta property="og:description" content="Anshinia sends a message to your parent's LINE each morning and checks for a tap in reply." />
+    <meta property="og:image" content="https://portfolio.asura-works.info/web-apps/line-safety-check/img/face-1600.webp" />
+    <link rel="icon" href="/web-apps/line-safety-check/favicon.svg" type="image/svg+xml" />
+    <script type="module" crossorigin src="/web-apps/line-safety-check/assets/modulepreload-polyfill-B5Qt9EMX.js"></script>
+    <script type="module" crossorigin src="/web-apps/line-safety-check/assets/main-BFHK5CjW.js"></script>
+    <link rel="stylesheet" crossorigin href="/web-apps/line-safety-check/assets/main-B8LjLJqx.css">
+  </head>
+  <body class="intro">
+    
+<header class="intro-header">
+  <a class="logo" href="/web-apps/line-safety-check/en/"><img src="/web-apps/line-safety-check/logo-light.svg" alt="" width="34" height="34"><span>Anshinia</span></a>
+  <nav aria-label="Anshinia">
+    <a href="/web-apps/line-safety-check/en/signup/">Sign up</a>
+    <a href="/web-apps/line-safety-check/en/admin/">Operator view</a>
+    <a href="/web-apps/line-safety-check/" data-lang-switch="ja" lang="ja">日本語</a>
+  </nav>
+</header>
+
+<main>
+<section class="mosaic-track" id="mosaic-track">
+  <div class="mosaic-stage">
+    <img src="/web-apps/line-safety-check/img/face-800.webp" srcset="/web-apps/line-safety-check/img/face-800.webp 800w, /web-apps/line-safety-check/img/face-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" decoding="async" class="hero-photo" fetchpriority="high">
+    <canvas class="mosaic-canvas" id="mosaic-canvas" aria-hidden="true"></canvas>
+    <div class="step step--hero" data-step="hero">
+      <p class="hero-brand">Anshinia, daily check-ins for parents living alone</p>
+      <h1><span class="line"><span>Every morning's reply</span></span><span class="line"><span>becomes her face.</span></span></h1>
+      <p class="hero-lead">Anshinia sends a message to your parent's LINE each morning and checks for a tap in reply.</p>
+    </div>
+    <div class="step step--count" data-step="count">
+      <h2><span class="line"><span>A year of her life</span></span><span class="line"><span>is 365 mornings.</span></span></h2>
+      <p>Steam from a teacup, soil in the field, a cat on the porch, the morning paper. Ordinary mornings, stacked up one at a time.</p>
+    </div>
+    <div class="step step--missing" data-step="missing">
+      <h2><span class="line"><span>One of them</span></span><span class="line"><span>is missing.</span></span></h2>
+      <p>That morning alone, no reply came.</p>
+    </div>
+    <p class="count" id="count" aria-hidden="true"><b>365</b><span>mornings</span></p>
+  </div>
+</section>
+
+<section class="silence-track" id="silence-track">
+  <div class="silence-stage">
+    <div class="silence-photos">
+      <figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-chair-800.webp" srcset="/web-apps/line-safety-check/img/silence-chair-800.webp 800w, /web-apps/line-safety-check/img/silence-chair-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-cup-800.webp" srcset="/web-apps/line-safety-check/img/silence-cup-800.webp 800w, /web-apps/line-safety-check/img/silence-cup-1600.webp 1254w" sizes="100vw" width="1254" height="1254" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-tv-800.webp" srcset="/web-apps/line-safety-check/img/silence-tv-800.webp 800w, /web-apps/line-safety-check/img/silence-tv-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-window-800.webp" srcset="/web-apps/line-safety-check/img/silence-window-800.webp 600w, /web-apps/line-safety-check/img/silence-window-1600.webp 1086w" sizes="100vw" width="1086" height="1448" alt="" decoding="async" loading="lazy" class="gray"></figure><figure class="silence-photo"><img src="/web-apps/line-safety-check/img/silence-genkan-800.webp" srcset="/web-apps/line-safety-check/img/silence-genkan-800.webp 600w, /web-apps/line-safety-check/img/silence-genkan-1600.webp 1086w" sizes="100vw" width="1086" height="1448" alt="" decoding="async" loading="lazy" class="gray"></figure>
+    </div>
+    <p class="silence-clock" id="silence-clock" aria-hidden="true">8:00</p>
+    <ol class="silence-steps">
+      <li class="silence-step"><h2>8:00</h2><p>The usual message arrives.</p><div class="msg"><p>Good morning. How are you feeling today?</p><div class="msg-buttons"><span>I'm well</span><span>Not so well</span></div></div></li><li class="silence-step"><h2>8:30</h2><p>No tap yet. By this time, she has usually replied.</p></li><li class="silence-step"><h2>9:00</h2><p>One more message goes out.</p><div class="msg"><p>Sending this once more. Could you press a button below?</p><div class="msg-buttons"><span>I'm well</span><span>Not so well</span></div></div></li><li class="silence-step"><h2>10:00</h2><p>A note reaches her daughter's phone. This is where Anshinia's part ends.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="places-track" id="places-track">
+  <div class="places-stage">
+    <figure class="place place--home"><img src="/web-apps/line-safety-check/img/place-home-800.webp" srcset="/web-apps/line-safety-check/img/place-home-800.webp 600w, /web-apps/line-safety-check/img/place-home-1600.webp 1086w" sizes="(min-width: 720px) 50vw, 100vw" width="1086" height="1448" alt="A house and field in a misty mountain valley" decoding="async" loading="lazy"><figcaption>Nagano 10:00</figcaption></figure>
+    <figure class="place place--city">
+      <img src="/web-apps/line-safety-check/img/place-tokyo-800.webp" srcset="/web-apps/line-safety-check/img/place-tokyo-800.webp 600w, /web-apps/line-safety-check/img/place-tokyo-1600.webp 1086w" sizes="(min-width: 720px) 50vw, 100vw" width="1086" height="1448" alt="Office towers in Tokyo in the morning" decoding="async" loading="lazy">
+      <img src="/web-apps/line-safety-check/img/tokyo-meeting-800.webp" srcset="/web-apps/line-safety-check/img/tokyo-meeting-800.webp 800w, /web-apps/line-safety-check/img/tokyo-meeting-1600.webp 1536w" sizes="(min-width: 720px) 50vw, 100vw" width="1536" height="1024" alt="The daughter in a meeting room" decoding="async" loading="lazy" class="place-meeting">
+      <img src="/web-apps/line-safety-check/img/tokyo-call-800.webp" srcset="/web-apps/line-safety-check/img/tokyo-call-800.webp 600w, /web-apps/line-safety-check/img/tokyo-call-1600.webp 1086w" sizes="(min-width: 720px) 50vw, 100vw" width="1086" height="1448" alt="The daughter on the phone beside a window" decoding="async" loading="lazy" class="place-call">
+      <figcaption>Tokyo 10:00</figcaption>
+    </figure>
+    <svg class="places-arc" id="places-arc" aria-hidden="true">
+      <defs><mask id="arc-mask" maskUnits="userSpaceOnUse"><path class="arc-reveal" fill="none" stroke="#fff" stroke-width="12"></path></mask></defs>
+      <path class="arc-dots" fill="none" stroke="#E8A62C" stroke-width="3" stroke-linecap="round" stroke-dasharray="0.1 11" mask="url(#arc-mask)"></path>
+      <circle class="arc-head" r="7" fill="#E8A62C"></circle>
+    </svg>
+    <div class="places-note">
+      <div class="msg msg--alert"><p>No reply from your mother yet this morning.</p><div class="msg-buttons"><span>Checked</span></div></div>
+      <p class="places-body">Her phone buzzes in the middle of a meeting. She steps out and calls.</p>
+    </div>
+  </div>
+</section>
+
+<section class="field-track" id="field-track">
+  <div class="field-stage">
+    <div class="field-photo"><img src="/web-apps/line-safety-check/img/field-wave-800.webp" srcset="/web-apps/line-safety-check/img/field-wave-800.webp 800w, /web-apps/line-safety-check/img/field-wave-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="The mother in her field, hoe in hand, waving" decoding="async" loading="lazy"></div>
+    <div class="field-text">
+      <h2><span class="line"><span>I was out in the field.</span></span></h2>
+      <p>10:12. On the other end of the line, her mother was a little out of breath. She hadn't noticed the phone in her pocket.</p>
+    </div>
+  </div>
+</section>
+
+<section class="done-track" id="done-track">
+  <div class="done-stage">
+    <canvas class="mosaic-canvas" id="done-canvas" aria-hidden="true"></canvas>
+    <div class="step step--done">
+      <h2><span class="line"><span>She was just in the field.</span></span><span class="line"><span>Knowing that is enough.</span></span></h2>
+      <p>Far more mornings pass with nothing wrong at all. Even so, knowing that nothing happened means something.</p>
+    </div>
+    <p class="count count--done" id="done-count" aria-hidden="true"><b>364</b><span>mornings</span></p>
+  </div>
+</section>
+
+<section class="how" id="how">
+  
+  <article class="how-card" style="--i:0">
+    <div class="how-photo"><img src="/web-apps/line-safety-check/img/how-morning-800.webp" srcset="/web-apps/line-safety-check/img/how-morning-800.webp 600w, /web-apps/line-safety-check/img/how-morning-1600.webp 1086w" sizes="(min-width: 960px) 45vw, 100vw" width="1086" height="1448" alt="The mother smiling at her phone on the porch" decoding="async" loading="lazy"></div>
+    <div class="how-text">
+      <p class="how-kicker">8:00</p>
+      <h2><span class="line"><span>It arrives each morning</span></span></h2>
+      <p>At 8:00, a message reaches your parent's LINE. No apps to install and no devices to set up.</p>
+      
+    </div>
+  </article>
+  <article class="how-card" style="--i:1">
+    <div class="how-photo"><img src="/web-apps/line-safety-check/img/how-press-800.webp" srcset="/web-apps/line-safety-check/img/how-press-800.webp 600w, /web-apps/line-safety-check/img/how-press-1600.webp 1086w" sizes="(min-width: 960px) 45vw, 100vw" width="1086" height="1448" alt="A hand pressing a button on a phone" decoding="async" loading="lazy"></div>
+    <div class="how-text">
+      <p class="how-kicker">Two buttons</p>
+      <h2><span class="line"><span>Just one tap</span></span></h2>
+      <p>Only two big buttons: &quot;I'm well&quot; or &quot;Not so well&quot;. There is nothing to type.</p>
+      <div class="how-press" aria-hidden="true"><span class="press-genki">I'm well</span><span>Not so well</span></div>
+    </div>
+  </article>
+  <article class="how-card" style="--i:2">
+    <div class="how-photo"><img src="/web-apps/line-safety-check/img/how-daughter-800.webp" srcset="/web-apps/line-safety-check/img/how-daughter-800.webp 600w, /web-apps/line-safety-check/img/how-daughter-1600.webp 1086w" sizes="(min-width: 960px) 45vw, 100vw" width="1086" height="1448" alt="The daughter checking her phone on a station platform" decoding="async" loading="lazy"></div>
+    <div class="how-text">
+      <p class="how-kicker">9:00 and 10:00</p>
+      <h2><span class="line"><span>No reply, and you hear</span></span></h2>
+      <p>With no reply, another message goes out an hour later. If there is still none, your family's LINE gets a note.</p>
+      
+    </div>
+  </article>
+</section>
+
+<section class="seasons-track" id="seasons-track">
+  <div class="seasons-stage">
+    <div class="seasons-row" id="seasons-row">
+      
+      <article class="season" data-season="spring">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-spring-800.webp" srcset="/web-apps/line-safety-check/img/season-spring-800.webp 800w, /web-apps/line-safety-check/img/season-spring-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="The mother sowing seeds in a spring field" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>Spring</h2>
+          <p>Mornings for shaping rows and sowing seeds.</p>
+        </div>
+      </article>
+      <article class="season" data-season="summer">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-summer-800.webp" srcset="/web-apps/line-safety-check/img/season-summer-800.webp 800w, /web-apps/line-safety-check/img/season-summer-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="The mother weeding in a summer field" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>Summer</h2>
+          <p>Mornings for weeding while it's cool.</p>
+        </div>
+      </article>
+      <article class="season" data-season="autumn">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-autumn-800.webp" srcset="/web-apps/line-safety-check/img/season-autumn-800.webp 800w, /web-apps/line-safety-check/img/season-autumn-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="The mother hanging persimmons under the eaves" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>Autumn</h2>
+          <p>Mornings for hanging persimmons and peeling chestnuts.</p>
+        </div>
+      </article>
+      <article class="season" data-season="winter">
+        <div class="season-photo"><img src="/web-apps/line-safety-check/img/season-winter-800.webp" srcset="/web-apps/line-safety-check/img/season-winter-800.webp 800w, /web-apps/line-safety-check/img/season-winter-1600.webp 1536w" sizes="(min-width: 960px) 62vw, 100vw" width="1536" height="1024" alt="The mother shoveling snow" decoding="async" loading="lazy"></div>
+        <div class="season-text">
+          <h2>Winter</h2>
+          <p>Mornings for shoveling snow, then sitting down to tea.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="family-track" id="family-track">
+  <div class="family-stage">
+    <div class="family-text">
+      <h2><span class="line"><span>Three of you</span></span><span class="line"><span>see the same morning.</span></span></h2>
+      <p>Up to three family members. This morning's reply and a full year's calendar are the same for everyone. Press &quot;Checked&quot; on a note and the others can see who acted. For a trip or a hospital stay, family can pause the service.</p>
+    </div>
+    <div class="family-photo"><img src="/web-apps/line-safety-check/img/family-kitchen-800.webp" srcset="/web-apps/line-safety-check/img/family-kitchen-800.webp 600w, /web-apps/line-safety-check/img/family-kitchen-1600.webp 1086w" sizes="(min-width: 960px) 30vw, 60vw" width="1086" height="1448" alt="The daughter looking at her phone in the kitchen" decoding="async" loading="lazy"></div>
+    <div class="family-phone" aria-hidden="true">
+      <p class="family-label">This morning's reply</p>
+      <p class="family-reply"><b id="family-time">8:03</b><span>I'm well</span><i class="family-dot"></i></p>
+      <p class="family-label">This year</p>
+      <div class="year" id="year"></div>
+    </div>
+  </div>
+</section>
+
+<section class="none" id="none">
+  <div class="none-text">
+    <h2><span class="line"><span>No cameras.</span></span><span class="line"><span>No sensors.</span></span><span class="line"><span>Nothing to install.</span></span></h2>
+    <p>No location tracking either. All that is recorded is whether a reply came, when, and which button was pressed. For your parent, it is just one more good morning.</p>
+  </div>
+  <div class="none-photo"><img src="/web-apps/line-safety-check/img/no-camera-800.webp" srcset="/web-apps/line-safety-check/img/no-camera-800.webp 800w, /web-apps/line-safety-check/img/no-camera-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="The mother having tea alone on the porch of a mountain house" decoding="async" loading="lazy"></div>
+</section>
+
+<section class="voices" id="voices">
+  <h2><span class="line"><span>What families say</span></span></h2>
+  <div class="voices-grid">
+    <div class="voices-col" data-column="0">
+      <figure class="voice"><h3>I know how she is without a reason to call</h3><blockquote>Calling every day weighed on both of us. Now I check the morning note and start work. We talk on weekends, even with nothing to report.</blockquote><figcaption>T.M. (48, Tokyo), mother in Nagano</figcaption></figure>
+      <figure class="voice"><h3>Some days he has just gone fishing</h3><blockquote>My father forgets to reply when he goes fishing. A note comes, I call, and we laugh about it a few times a month. That seems fine to me.</blockquote><figcaption>K.T. (53, Chiba), father in Kochi</figcaption></figure></div><div class="voices-col" data-column="1">
+      <figure class="voice"><h3>My mother didn't mind it</h3><blockquote>She flatly refused a camera, but she said this was fine. Pressing the button after breakfast is already a habit.</blockquote><figcaption>O.N. (54, Tokyo), mother in Niigata</figcaption></figure>
+      <figure class="voice"><h3>She pressed &quot;Not so well&quot;</h3><blockquote>On the phone she always says she's fine. With a button she seems more honest, and I could call early on a bad day.</blockquote><figcaption>M.K. (57, Fukuoka), mother in Kumamoto</figcaption></figure></div><div class="voices-col" data-column="2">
+      <figure class="voice"><h3>My brother and I see the same thing</h3><blockquote>I had my younger brother sign up too. When a note comes, &quot;Checked&quot; shows which of us acted, so we no longer call at the same time.</blockquote><figcaption>I.M. (50, Kanagawa), father in Gifu</figcaption></figure>
+      <figure class="voice"><h3>We pause it when she stays with us</h3><blockquote>When my mother comes to stay, I set a pause. I can do it from my own phone, so she doesn't have to do a thing.</blockquote><figcaption>H.Y. (55, Hyogo), mother in Hiroshima</figcaption></figure></div>
+  </div>
+</section>
+
+<section class="enter" id="enter">
+  <div class="enter-text">
+    <h2><span class="line"><span>Try that</span></span><span class="line"><span>morning yourself.</span></span></h2>
+    <p>Run both phones, the parent's and the family's. Press the button one morning and leave it the next.</p>
+    <a class="button" href="/web-apps/line-safety-check/en/demo/">Open the demo</a>
+  </div>
+  <div class="enter-photo"><img src="/web-apps/line-safety-check/img/demo-table-800.webp" srcset="/web-apps/line-safety-check/img/demo-table-800.webp 800w, /web-apps/line-safety-check/img/demo-table-1600.webp 1536w" sizes="(min-width: 960px) 55vw, 100vw" width="1536" height="1024" alt="A phone and a teacup on a table in morning light" decoding="async" loading="lazy"></div>
+</section>
+
+<section class="price" id="price">
+  <h2><span class="line"><span>¥880 a month.</span></span><span class="line"><span>The first month is free.</span></span></h2>
+  <p>There is one plan. No setup fee, up to three family members, and you can cancel at any time.</p>
+  <dl>
+    <div><dt>Monthly (tax incl.)</dt><dd>¥880</dd></div><div><dt>Setup fee</dt><dd>¥0</dd></div><div><dt>Free period</dt><dd>The first month</dd></div><div><dt>Family members</dt><dd>Up to 3</dd></div><div><dt>Payment</dt><dd>Credit card</dd></div><div><dt>Cancellation</dt><dd>Any time. No charge if you cancel during the free period</dd></div>
+  </dl>
+  <a class="button" href="/web-apps/line-safety-check/en/signup/">Sign up</a>
+</section>
+
+<section class="flow" id="flow">
+  <h2><span class="line"><span>How to start</span></span></h2>
+  <ol>
+    <li class="flow-rail" aria-hidden="true"></li>
+    <li><span class="flow-number" aria-hidden="true">1</span><h3>A son or daughter signs up</h3><p>Enter your parent's name and your own, then register a card. The first month is free.</p></li><li><span class="flow-number" aria-hidden="true">2</span><h3>Your parent adds us on LINE</h3><p>Scan the QR code from the guide on your parent's phone and send the registration code. Do it together on a visit, or talk it through on the phone.</p></li><li><span class="flow-number" aria-hidden="true">3</span><h3>Family adds us too</h3><p>Up to three people. Send a registration code the same way, and notes start reaching you.</p></li><li><span class="flow-number" aria-hidden="true">4</span><h3>It starts the next morning at 8:00</h3><p>A message reaches your parent's LINE. When the button is pressed, this morning's reply is recorded on the family page.</p></li>
+  </ol>
+</section>
+
+<section class="faq" id="faq">
+  <h2><span class="line"><span>Questions</span></span></h2>
+  <details><summary>Will it work if my parent isn't used to smartphones?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>If they can open LINE, yes. They only press a big button in the message, with no typing. A smartphone that runs LINE and a data connection are required.</p></details><details><summary>What if my parent forgets to reply?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>Another message goes out an hour later, and your family hears an hour after that. A note doesn't mean something is wrong. It is a prompt to check, by phone or otherwise.</p></details><details><summary>Will someone come out if something happens?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>No. Anshinia is not an emergency service. It does not send anyone and does not contact ambulance services or the police. Checking after a note is up to your family.</p></details><details><summary>What about trips or hospital stays?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>Set a pause from the family page. Morning messages and family notes both stop for that period. Your parent doesn't need to do anything.</p></details><details><summary>Are cameras or sensors used?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>No, and no location tracking either. All that is recorded is whether a reply came, when, and which button was pressed.</p></details><details><summary>How many family members can register?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>Up to three. Everyone gets the notes and can see who checked.</p></details><details><summary>Does family need LINE too?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>Yes. Notes arrive on LINE.</p></details><details><summary>Can we choose the time?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>Messages go out at 8:00 in the morning. For now, households can't choose their own time.</p></details><details><summary>Can we cancel at any time?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>Yes. If you cancel during the first month, there is no charge.</p></details><details><summary>Can I start without telling my parent?<svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 10h14M10 3v14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg></summary><p>No. Your parent has to add us on LINE and register. Please talk with them before signing up.</p></details>
+</section>
+
+<section class="closing" id="closing">
+  <div class="closing-photo"><img src="/web-apps/line-safety-check/img/closing-800.webp" srcset="/web-apps/line-safety-check/img/closing-800.webp 800w, /web-apps/line-safety-check/img/closing-1600.webp 1536w" sizes="100vw" width="1536" height="1024" alt="The mother from behind, watching the morning sun" decoding="async" loading="lazy"></div>
+  <div class="closing-text">
+    <h2><span class="line"><span>Tomorrow too</span></span><span class="line"><span>it arrives at 8:00.</span></span></h2>
+    <p>So tomorrow can be just like today.</p>
+    <div class="closing-actions">
+      <a class="button" href="/web-apps/line-safety-check/en/signup/">Sign up</a>
+      <a class="button button--ghost" href="/web-apps/line-safety-check/en/demo/">Open the demo</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <p>Anshinia, daily check-ins for parents living alone</p>
+  <nav aria-label="Company">
+    <a href="/web-apps/line-safety-check/en/demo/">Demo</a>
+    <a href="/web-apps/line-safety-check/en/company/">Company</a>
+    <a href="/web-apps/line-safety-check/en/privacy/">Privacy policy</a>
+    <a href="/web-apps/line-safety-check/en/terms/">Terms of use</a>
+    <a href="/web-apps/line-safety-check/en/tokusho/">Legal notice</a>
+  </nav>
+</footer>
+  </body>
+</html>

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Oshibito — Project details | proworks</title>
+  <meta name="description" content="A reward-based crowdfunding service designed as a scrapbook: a homepage of taped photographs, a wall of 48 creators that gathers as you scroll, gradient bands that shift color over time, numbered reward tiers and four switchable user roles.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Services <span>/</span> Reward-based crowdfunding</p>
+        <h1>Oshibito</h1>
+        <p class="case-lead">Pin the projects you love<br>into a scrapbook</p>
+      </div>
+      <div class="case-overview">
+        <p>A reward-based crowdfunding service where fans back the projects of the people they love by pre-ordering rewards. The design treats the site as a scrapbook of photographs held down with masking tape, and one homepage brings together 48 creators, 70 projects, supporter messages and the latest progress updates. Visitors can switch between four roles: supporter, project creator, reviewer and operator.</p>
+        <a class="work-link" href="/web-services/oshibit/en">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">This work is an original adaptation of a commissioned project. Payments, notifications and shipping are simulated; no real charges or fund transfers take place.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Faces before funding totals</h2>
+        <p>So visitors see whom they would be supporting first, the homepage cover is a collage of creator portraits and project photographs. Below it come the projects closing soon, a wall of 48 creators, categories, supporter messages and the latest progress updates.</p>
+        <p>To show what happens after backing a project, the homepage lists messages left by supporters and recent updates written by project creators. There are 43 open projects, and their deadlines are reset by daily maintenance, so any visit can follow a project all the way to checkout.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Taped prints on lilac paper</h2>
+        <p>The background is lilac paper printed with a dot grid, and every photograph is a white-bordered print held down with masking tape in the fan color. Japanese text is set in Noto Sans JP for readability, and amounts and counts use Inter&#x27;s tabular figures.</p>
+        <p>The bands on inner pages and the closing-soon chapter use eight vivid two-color gradients that move from one to the next every five seconds, and the tape, buttons and heading markers shift to the same colors along with them. White text is lifted off them by an outline shadow. Only the supporter messages sit on a dark ink board with sticky notes, giving the page a change of pace. The logo is an SVG ticket stub, and the favicon uses the same shape. The footer is a ticket book too, with a scalloped edge and a perforated line. About 130 generated images cover the creators, the projects and the how-it-works scenes.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Photos drop in and gather on the wall</h2>
+        <p>Photographs and sticky notes fall in at a slight tilt and are taped in place, while the cover photographs drift at different speeds as you scroll. On wide screens, the projects closing soon stay pinned while they slide sideways. Scattered photographs gather into the wall of creators as you scroll, and choosing a category rearranges them with motion. The animation uses GSAP ScrollTrigger and Flip.</p>
+        <p>Project details put the funding model, charge timing and planned shipping month before the description, with numbered reward tiers in the right column. The operator interface shows the stages from closing funding to transferring funds, and reviewers cannot perform payment actions, so approval and fund transfers are checked by different roles. On the demo page, a guide sheet lists the four roles with cutout objects, and each one can be switched to from there.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">Two columns of photos on mobile</h2>
+        <p>On mobile, the cover photographs sit below the headline and counts. Projects closing soon become a row of cards to swipe through, and the wall of creators shows 12 people in two columns until you tap Show more. Supporter messages are limited to four. A header dropdown keeps role choices in one place.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional service</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design, visual design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Next.js / GSAP<br>Prisma / Node.js / SQLite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/oshibit/images/desktop.webp?v=20261129" data-enlarge aria-label="Enlarge homepage">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Oshibito <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/oshibit/images/desktop.webp?v=20261129" width="1409" height="763" alt="Homepage on lilac paper with the headline Back the future of the people you love and the project counts on the left, and a collage of taped creator and project photographs on the right" fetchpriority="high">
+        </a>
+        <figcaption><span>A cover of taped photographs</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/oshibit/images/project.webp?v=20261129" data-enlarge aria-label="Enlarge project details">
+          <img src="/works/oshibit/images/project.webp?v=20261129" width="1409" height="763" alt="Project details on a fan-color gradient band, with a taped project photograph on the left and the title, amount raised, progress bar and a button to choose a reward on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Amount raised and progress beside the photo</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/oshibit/images/projects.webp?v=20261129" data-enlarge aria-label="Enlarge creator wall">
+          <img src="/works/oshibit/images/projects.webp?v=20261129" width="1409" height="763" alt="Homepage chapter with the Find your favorite creator heading and category chips above slightly tilted creator photographs gathering into a six-column wall" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Scattered photos gather on the wall</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/oshibit/images/mobile.webp?v=20261129" data-enlarge aria-label="Enlarge mobile view">
+            <img src="/works/oshibit/images/mobile.webp?v=20261129" width="375" height="812" alt="Mobile homepage with the headline and project counts above taped creator photographs" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Photos below the headline and counts</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-services/oshibit/en">Open Oshibito <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

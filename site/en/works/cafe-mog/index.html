@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cafe Mog — Project details | proworks</title>
+  <meta name="description" content="Cafe Mog project: a homepage that pulls back from one latte to a wall of photos from 48 cafes, a glass that shows the ranking weights as six layers, and a feed of 7-second vertical videos for choosing a cafe.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Services <span>/</span> cafes / video reviews</p>
+        <h1>Cafe Mog</h1>
+        <p class="case-lead">Check the seats and the mood<br>in seven seconds before you go.</p>
+      </div>
+      <div class="case-overview">
+        <p>A review and reservation service for comparing 48 cafes around Tokyo through 7-second vertical videos. Each video has three shots—the entrance, a seat and the drink that arrives—so visitors can check seat space, outlet locations and how bright the room is before they go. The homepage is a long page that pulls back from one latte to a wall of photos from all 48 cafes, and the feed for swiping through videos is a separate screen. Visitors can switch between the member, cafe and operator roles.</p>
+        <a class="work-link" href="/web-services/cafe-mog/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">This work is an original adaptation of a commissioned project. Reservation-related charges to cafes are simulated; no actual billing or money transfers take place.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Show in seven seconds<br>what photos cannot.</h2>
+        <p>Photos and text cannot convey seat space, the distance to the next table or how bright a cafe is. Reviews are 7-second vertical videos, and posters film three shots in a fixed order—from the entrance to a seat to the drink that arrives—so even a first-time visitor knows what to expect.</p>
+        <p>Instead of a score, all six ranking factors and their weights are public: match to preferences 40%, video completeness, saves and visit reports 15% each, video recency 10% and updates to cafe information 5%. The cafe page and the feed show why a cafe ranks where it does among the 48, and paid listing plans never raise a cafe's rank.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Colors taken<br>from a poured latte.</h2>
+        <p>The background is the cream of milk foam, the text is the brown of roasted beans, and deep green is kept for buttons and selected states. Headings use the Noto Serif JP serif and body text uses Noto Sans JP. Only the video feed uses a dark espresso background so the footage stands out.</p>
+        <p>The SVG logo turns the latte art in a cup into a play triangle, and the favicon uses the same shape. Four photos for each of the 48 cafes were made with image generation, showing people only as hands and backs, and the set includes both bright and calm cafes. Each 7-second video was made in Remotion by moving those photos with zooms, pans, steam and specks of light, then joining them as three shots.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Scroll, and one cup<br>becomes a wall of photos.</h2>
+        <p>The homepage opens with a video of milk being poured into a latte. As visitors scroll, the cup shrinks into one tile in a wall of photos from all 48 cafes. Later chapters show a phone mockup marking the three shots on a 7-second ruler, a glass filling with six layers for the ranking weights, a horizontal ride along a train-line map through four prefectures, and a top-down cafe floor where a reservation arrives, the seat lights up when the guest comes in and becomes free again when they leave. The motion follows scroll progress and is applied with CSS.</p>
+        <p>Search shows seat photos with each cafe's recommended rank and narrows results as soon as a filter is chosen. In the feed, Up/Down or J/K moves to the next cafe, Space pauses and a double-click saves, with the upcoming cafes listed on the left. Reservations show available seats on time chips after visitors pick seat type, party size, length of stay and date; charges to cafes are simulated.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">A floating dock<br>at the bottom of the screen.</h2>
+        <p>On mobile, Search, Feed, Post and Saved sit in a dock floating at the bottom of the screen, with a larger round Post button in the middle. The dock hides while scrolling down and returns when scrolling up. On desktop, the same four buttons sit in the top bar. The four seat cards are arranged in two columns, and on cafe pages the cafe name sits above the video.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional service</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, architecture, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Next.js / Remotion<br>Prisma / Node.js / SQLite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/cafe-mog/images/desktop.webp" data-enlarge aria-label="Enlarge the homepage">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Cafe Mog <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/cafe-mog/images/desktop.webp" width="1409" height="763" alt="Homepage on a cream background with a headline describing a video social network for cafes and a button to find a cafe on the left, and a large overhead video of milk being poured into a cup to draw latte art on the right" fetchpriority="high">
+        </a>
+        <figcaption><span>A homepage that starts with one latte.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/cafe-mog/images/design.webp" data-enlarge aria-label="Enlarge the ranking glass chapter">
+          <img src="/works/cafe-mog/images/design.webp" width="1409" height="763" alt="Chapter with a glass poured into six brown and green layers beside a list of ranking factors and weights, such as match to preferences at 40%" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The ranking shown as layers in a glass.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/cafe-mog/images/feature.webp" data-enlarge aria-label="Enlarge the feed">
+          <img src="/works/cafe-mog/images/feature.webp" width="1409" height="763" alt="Feed on a dark background with a cafe's vertical video in the center, filters and upcoming cafes on the left, and seat counts and the ranking breakdown on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Choose a cafe by swiping 7-second videos.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/cafe-mog/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile view">
+            <img src="/works/cafe-mog/images/mobile.webp" width="375" height="812" alt="Mobile homepage with a video of milk being poured into a cup above the headline and buttons, and a floating dock with four buttons at the bottom of the screen" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Four buttons in a floating dock.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-services/cafe-mog/en/">Open Cafe Mog <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

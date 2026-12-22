@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>＆スキンケア サロンのサイト（WordPress） — 作品紹介 | proworks</title>
+  <meta name="description" content="目黒区のマンションの一室で施術者ひとりが営むフェイシャルサロン「＆スキンケア」のサイトを、WordPress のマルチサイトの子サイトとして組んだ制作例。メニューと料金・キャンペーン・お客様の声・ブログ・空き状況の5つを、オーナーが管理画面の入力欄だけで直せる仕組みを、公開した画面と管理画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">WordPress <span>／</span> サロンのサイト</p>
+        <h1>＆スキンケア</h1>
+        <p class="case-lead"><span style="white-space:nowrap">料金も空き状況も</span><br><span style="white-space:nowrap">オーナーが入力欄で直す</span></p>
+      </div>
+      <div class="case-overview">
+        <p>東京都目黒区のマンションの一室で、施術者ひとりが1日4組までお迎えするフェイシャルサロン「＆スキンケア」という設定のサイトです。WordPress のマルチサイトの子サイトとして、トップ・メニューと料金・サロンについて・はじめての方へ・お客様の声・ブログ・ご予約・アクセス・特定商取引法に基づく表記・プライバシーポリシーの10ページを組みました。よく変わる5つ（メニューと料金・キャンペーン・お客様の声・ブログ・空き状況）は、オーナーが HTML を触らずに管理画面の入力欄だけで直せます。その仕組みを、公開した画面と管理画面を並べて解説します（予約のボタンは見本の窓を開くだけで、どこにも送りません）。</p>
+        <a class="work-link" href="/wp/esthetic-salon/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">ローズベージュの地に</span><wbr><span style="white-space:nowrap">90分を並べる</span></h2>
+        <p>同業の個人サロンのサイト5件の構成を比べたうえで、デザインは Codex で作った4案のカンプからローズベージュの案を選びました。地は温かい白、ボタンと差し色はくすんだローズ、見出しは明朝です。写真は Codex で作った86枚（お客様の声の、ご来店のときとお帰りのときの24枚を含む）で、施術者は特別に着飾らない町のサロンらしい姿にしています。</p>
+        <p>トップは、施術者がお客様のこめかみに両手を添える大きな写真から始まります。スマートフォンでは同じ場面を縦長に撮った写真に替え、題字と予約のボタンを写真の上に重ねて、初めの画面に収めました。</p>
+        <p>その下の見せ場は「90分を並べる」です。重なった7枚の写真が、スクロールにつれて1枚ずつ束を離れ、お迎えからお見送りまでの90分の目盛りの上に順に並びます。右上の大きな数は、目盛りの上の点と一緒に0分から90分へ進みます。スマートフォンでは写真を初めから横一列に並べ、指で1枚ずつ送ります。</p>
+        <p>効果を言い切る言葉は使わず、配備の前に検査の道具で止めます。条件に当たる回数券には特定商取引法の注記が、お客様の声には「個人の感想です」の注記が、オーナーが書かなくても自動で付きます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 更新のしかた</p>
+        <h2 id="design-title"><span style="white-space:nowrap">よく変わる情報は</span><wbr><span style="white-space:nowrap">入力欄で直す</span></h2>
+        <p>中身を2つの層に分けました。サロンについて・はじめての方へ・特定商取引法に基づく表記のような、あまり変わらない文は、作る人がページごとのウェブパーツ（HTML の部品）に書きます。メニューと料金・キャンペーン・お客様の声・ブログ・空き状況の5つは、オーナーが管理画面の入力欄で直します。前の作品のアカシア動物病院は全ページを部品の HTML で書いたので、この線引きがこの作品の違いです。</p>
+        <p>メニュー・キャンペーン・お客様の声は WordPress の投稿の種類にし、入力欄は ACF（Advanced Custom Fields）で作りました。入力欄の定義はテーマのコードに書き、ACF の設定画面はメニューに出しません。オーナーが入力欄の定義そのものを壊さないためです。ブログは WordPress の投稿、空き状況はテーマが足した専用の画面です。管理画面の左のメニューは、この5つを上からサイトと同じ順に並べました。</p>
+        <p>中身は作品のリポジトリから WP-CLI でいつでも作り直せる形にし、管理画面で直した5つは入力欄の値までリポジトリへ書き戻します。書き戻す前に配備しようとすると、配備の道具が止まります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 予約の導線</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">どのページからも</span><wbr><span style="white-space:nowrap">予約の窓へ</span></h2>
+        <p>予約するのボタンは、ヘッダー・メニューのカード・空き状況のカレンダーの空いている日に置きました。スマートフォンでは、画面の下に予約する・空き状況・アクセスの3つのボタンを固定しています。押すと小さな窓が開き、選んだメニューや日と電話番号を出します。</p>
+        <p>作品なので、窓には「このサイトからは予約できません」と書き、電話番号にも電話をかけるリンクを付けていません。窓はキーボードでも開け閉めでき、閉じると押したボタンへ戻ります。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 動きと表示</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">動きを止めても</span><wbr><span style="white-space:nowrap">中身はすべて読める</span></h2>
+        <p>スクロールの演出は GSAP と ScrollTrigger で組み、テーマの中に置いて外のサーバーに頼りません。トップの写真の上を光の粒が漂い、題字の「90」とご来店の回数が数え上がり、見出しは1字ずつ浮かびます。地の色は章ごとにクリームから桃・リネンへゆっくり移ります。ほかに、写真がゆっくり動く・料金の表の時間の棒が伸びる・はじめての方への当日の流れで分の時計が進む、などです。</p>
+        <p>マウスで見るときだけ、柔らかい光がマウスの後を追い、ボタンがマウスの方へ少し寄り、カードの写真が触れると寄ります。ページを移るときは、次のページが幕のように下から上がります（ブラウザのビュー トランジションの機能で、対応しないブラウザではそのまま移ります）。端末で動きを減らす設定にしている方には、どれも止めて最後の形で見せます。</p>
+        <p>ページの題は「ページ名 – ＆スキンケア」の型で、WordPress が作ります。サイトに無い検索・日付・投稿者・カテゴリーの一覧のページは404を返します。各ページの初めの画面の写真だけを先に読み、残りは画面に近づいてから読みます。作品なので、どのページも検索には載せない設定です。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.2.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>WordPress の子テーマ・入力欄・空き状況の画面の設計と構築</dd></div>
+          <div><dt>使用ツール</dt><dd>WordPress（マルチサイト）・SQLite・WP-CLI・ACF・ウェブパーツのプラグイン・GSAP</dd></div>
+          <div><dt>ページ</dt><dd>10ページ（ブログの一覧を含む）、メニュー15件・キャンペーン3件・お客様の声12件・ブログ6件</dd></div>
+          <div><dt>言語</dt><dd>日本語</dd></div>
+          <div><dt>画面幅</dt><dd>960px 以上・600〜959px・599px 以下</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> WordPress ／ ＆スキンケア <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="＆スキンケアのトップ。上にロゴと5つのメニュー、予約するのボタン。画面いっぱいの写真で、施術者がベッドで休むお客様のこめかみに両手を添えている。左の白いカーテンの上に小さなラベル「目黒区中根のフェイシャルサロン」、題字「わたしに戻る90分」、案内の文、予約するのボタンと空き状況を見るのボタン" fetchpriority="high">
+        </a>
+        <figcaption><span>施術の場面の大きな写真から始まるトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="メニューの入力欄の画面を拡大">
+          <img src="./images/design.webp" width="1280" height="1282" alt="管理画面でメニュー「ベーシックフェイシャル」を開いた画面。メニューの種類（フェイシャル）・時間（60分）・料金（税込、8800円）・はじめての方の料金（6600円）・売り方（1回）・説明・写真・トップのおすすめに出す（はい）の入力欄と、右に更新のボタンと順序" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>料金も時間も決まった入力欄で直す</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="予約の見本の窓を拡大">
+          <img src="./images/feature.webp" width="1280" height="800" alt="ご予約のページで空いている日を押して開いた窓。見出し「ご予約」、日付「11月21日（土）」、「このサイトからは予約できません。ご予約は下の番号へお電話ください。」、電話番号、受付の時刻と定休日、空き状況を見るのボタンと閉じるのボタン。後ろのカレンダーはぼかして暗くしてある" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>予約するのボタンは見本の窓を開く</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。ロゴとメニューのボタン。画面の高さいっぱいの縦長の写真で、施術者がお客様のこめかみに両手を添えている。写真の下のほうのタオルの上に題字「わたしに戻る90分」、案内の文、予約するのボタンと空き状況を見るのボタン。画面の下に予約する・空き状況・アクセスの3つのボタン" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span><span style="white-space:nowrap">スマートフォンでは縦長の</span><wbr><span style="white-space:nowrap">写真に題字とボタンを重ねる</span></span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — オーナーが直す5つ</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">管理画面を並べて</span></h2>
+      <p>オーナーが直す5つを、公開したサイトの画面と WordPress の管理画面の入力欄を並べて紹介します。どれも保存するとすぐ公開した画面に出ます。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>メニューと料金</h3>
+            <p>メニューは「メニューと料金」に1件ずつ足します。メニューの種類・時間・料金・はじめての方の料金・売り方・説明・写真・トップのおすすめに出すかを入れて更新すれば、メニューと料金のページの分類ごとのカードに出ます。時間は120分までの目盛りの棒になり、そのメニューのお客様の声はカードの下にたためて並びます。</p>
+            <p>売り方を回数券にすると、回数・使える期間・総額の欄が出ます。期間が1か月を超え総額が5万円を超える回数券には、特定商取引法の対象であることの注記と表記のページへのリンクが自動で付きます。ちょうど1か月の4回チケットには付かず、12か月で95,000円の10回チケットには付きます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/menu.webp" data-enlarge><img src="./images/tour/menu.webp" width="1280" height="800" alt="公開したサイトのメニューと料金のページの回数のチケット。デコルテまでのフェイシャル 4回チケット（51,200円、4回・有効期間1か月、1回あたり12,800円）と、うるおいフェイシャル 10回チケット（95,000円、10回・有効期間12か月、1回あたり9,500円）。10回チケットにだけ特定商取引法の注記と表記のページへのリンク。左に節の見出し「回数のチケット」" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/menu-admin.webp" data-enlarge><img src="./images/tour/menu-admin.webp" width="1280" height="1585" alt="管理画面でメニュー「うるおいフェイシャル 10回チケット」を開いた画面。売り方で回数券を選ぶと出る回数（10回）・使える期間（12か月）・総額（税込、95000円）の欄と、時間・料金・説明・写真の欄" loading="lazy" decoding="async"></a><figcaption>管理画面（メニューの入力欄）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>キャンペーン</h3>
+            <p>キャンペーンには、説明・対象のメニュー・期間・写真の欄があります。対象のメニューは一覧から選ぶだけで、メニューと料金のページの対象のカードに印が付きます。期間は「いつも」か「期間を決める」で、決めたものは始まりの日から終わりの日までだけトップの帯に出て、カードに「12月26日まで」のように終わりの日を書きます。</p>
+            <p>始まる前と終わった後のものは出さず、出すものが1件も無ければ帯ごと出しません。日付の欠けたものや、終わりが始まりより前のものも出さないので、入れ間違えても公開した画面が崩れません。写真の画面は、撮るために期間を決めたキャンペーンを1件足したところです。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/campaign.webp" data-enlarge><img src="./images/tour/campaign.webp" width="1280" height="800" alt="公開したサイトのトップのキャンペーンの帯。左に見出し「いまのキャンペーン」、右に写真つきのカード4枚。先頭のカードは「12月26日まで」「年末のうるおいケア」と説明と対象のメニュー、ほかの3枚は「いつでも」の、はじめての方の特別料金・ご紹介の特典・お誕生月の特典" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/campaign-admin.webp" data-enlarge><img src="./images/tour/campaign-admin.webp" width="1280" height="1268" alt="管理画面でキャンペーン「年末のうるおいケア」を開いた画面。説明の欄、対象のメニューを左の一覧から選んで右に並べる欄（うるおいフェイシャル・手のオイルケア）、期間（期間を決める）、始まりの日（2026年11月21日）と終わりの日（2026年12月26日）、写真" loading="lazy" decoding="async"></a><figcaption>管理画面（キャンペーンの入力欄）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>お客様の声</h3>
+            <p>声には、名前の表示（イニシャル）・年代・受けたメニュー・声・ご来店の回数と、ご来店のときとお帰りのときの写真2枚の欄があります。2枚とも入れると、お客様の声のページとトップで声の上に大きく並びます。写すのは表情と気分の違いだけで、効果を約束するように見える肌の比べ方はしません（入力欄の説明にも書いてあります）。受けたメニューを選ぶと、メニューと料金のページではそのメニューの下に声が並びます。トップには並び順の初めの3件が出ます。</p>
+            <p>どの声にも「個人の感想です。効果を約束するものではありません」がオーナーが書かなくても付きます。メニューを後でゴミ箱に入れても、声のページは崩れず、メニューの名前だけが消えます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/voice.webp" data-enlarge><img src="./images/tour/voice.webp" width="1280" height="800" alt="公開したサイトのお客様の声のページ。上に「どの声も個人の感想です。効果を約束するものではありません。」。いちばん上の声のカードに、M.K さまのご来店のときの写真（コートを着てバッグを肩にかけた姿）とお帰りのときの写真（ソファでお茶を手にくつろぐ姿）が大きく並び、その下に大きな明朝の声（仕事帰りの夜に通っています…）" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/voice-admin.webp" data-enlarge><img src="./images/tour/voice-admin.webp" width="1280" height="1424" alt="管理画面で声「M.K さま」を開いた画面。年代（30代）・受けたメニュー（ベーシックフェイシャル）・声の文・ご来店の回数（8回目）の欄と、ご来店のときの写真とお帰りのときの写真の欄。写真の欄の説明は「表情の写真です。肌を比べる写真（肌の寄り・施術の前後の肌）は載せられません。2枚とも入れたときだけ出ます。」" loading="lazy" decoding="async"></a><figcaption>管理画面（声の入力欄）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>ブログ</h3>
+            <p>ブログは WordPress の投稿で、見本を6件置きました。題・本文・アイキャッチ画像を入れて公開すると、ブログの一覧の先頭とトップの新着の欄（新しい3件）に並びます。季節のお手入れやお部屋のことなど、サロンの近況を書く場所です。</p>
+            <p>カテゴリーは使わないので、投稿の一覧は題と日付だけに絞って撮っています。管理画面で上げた写真も、リポジトリの画像のフォルダに同じものを置けば書き戻せます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/blog.webp" data-enlarge><img src="./images/tour/blog.webp" width="1280" height="800" alt="公開したサイトのブログの一覧。写真・日付・題のカードが3列に並ぶ（2026.10.03 秋の乾燥とお部屋の加湿のこと・2026.09.12 はじめての方の当日の流れ・2026.08.22 タオルを新しくしました ほか）" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/blog-admin.webp" data-enlarge><img src="./images/tour/blog-admin.webp" width="1280" height="520" alt="管理画面のブログの一覧。公開済み6件の題（秋の乾燥とお部屋の加湿のこと・はじめての方の当日の流れ・タオルを新しくしました・日差しを浴びた日のお手入れ・ヘッドスパのお湯の温度・季節の香りのパックが替わりました）と日付" loading="lazy" decoding="async"></a><figcaption>管理画面（ブログ）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>空き状況</h3>
+            <p>空き状況は、テーマが足した専用の画面で直します。今日から2か月分のカレンダーの日を押すたびに、〇（空きあり）・△（残りわずか）・×（満席）・休・自動の順に変わり、定休日は曜日の印で選びます。保存すると、ご予約のページの2か月とトップの2週間に出ます。</p>
+            <p>オーナーが決めていない「自動」の日は、定休日と曜日ごとの混み方からサイトが決めます。公開から何か月たってもカレンダーが空になりません。写真の画面では、年末年始の12月29日から1月3日をオーナーが休みにしています。定休日の曜日を変えると、ヘッダーやアクセスのページの定休日の文も一緒に変わります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/reserve.webp" data-enlarge><img src="./images/tour/reserve.webp" width="1280" height="800" alt="公開したサイトのご予約のページのカレンダー「2026年11月」。日ごとの枠に日付と〇・△・×・休の印、空いている日には予約するのボタン。火曜と水曜は「休 定休日」" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/reserve-admin.webp" data-enlarge><img src="./images/tour/reserve-admin.webp" width="980" height="1148" alt="管理画面の空き状況の画面。案内の文、定休日の曜日の印（火曜と水曜に印）、11月21日から1月21日までの日ごとの枠に〇・△・×・休と「自動」の文字。12月29日から1月3日はオーナーが決めた休。下に保存するのボタン" loading="lazy" decoding="async"></a><figcaption>管理画面（空き状況）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/wp/esthetic-salon/" target="_blank" rel="noopener">＆スキンケアのサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

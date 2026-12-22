@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Animaly">
+  <rect width="64" height="64" rx="16" fill="#1F5A43"/>
+  <path d="M9 30 32 9l23 21" fill="none" stroke="#EAF2EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M15 27v27h34V27" fill="none" stroke="#EAF2EC" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="45.5" rx="7.6" ry="6.2" fill="#EAF2EC"/>
+  <circle cx="22.6" cy="37" r="3" fill="#EAF2EC"/><circle cx="28.8" cy="33" r="3" fill="#EAF2EC"/><circle cx="35.2" cy="33" r="3" fill="#EAF2EC"/><circle cx="41.4" cy="37" r="3" fill="#EAF2EC"/>
+</svg>

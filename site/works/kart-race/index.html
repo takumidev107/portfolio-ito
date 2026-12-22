@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIXEL KART CIRCUIT — 作品紹介 | proworks</title>
+  <meta name="description" content="PIXEL KART CIRCUITの制作例。夕暮れの海沿いのコースを8台のカートで3周して競う、ブラウザで遊ぶ1人用の3Dカートレースです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 3Dカートレース</p>
+        <h1 aria-label="PIXEL KART CIRCUIT"><span style="white-space: nowrap">PIXEL KART</span><wbr><span style="white-space: nowrap">CIRCUIT</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">夕暮れの海岸を</span><wbr><span style="white-space:nowrap">8台で駆け抜ける</span></p>
+      </div>
+      <div class="case-overview">
+        <p>夕暮れの海沿いのコース「サンセット湾」を、8台のカートで3周して競う、ブラウザで遊ぶ1人用のカートレースです。4車種から1台を選び、CPUの7台と順位を争うクイックレースと、ひとりで走って記録を縮めるタイムアタックがあります。ドリフトを溜めて加速し、拾ったアイテムで抜きつ抜かれつの勝負をします。</p>
+        <a class="work-link" href="/games/kart-race/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">据え置きのゲーム機の</span><wbr><span style="white-space:nowrap">手ざわりをブラウザで</span></h2>
+        <p>最初の版では、カートを平面の絵で描いていました。今回は、家庭用のゲーム機で遊ぶカートレースに近い見た目を目標に、描画・画面の表示・音をすべて作り直しました。夕日を受けて光る路面、海の照り返し、ブーストの炎と火花、カウントダウンの間にコースを回り込むカメラ、ゴールの後に正面へ回り込むカメラまで、レースの場面ごとに演出を付けています。</p>
+        <p>走り・周回・CPUの判断・アイテムの規則は前の版のまま変えず、見た目と音だけを入れ替えました。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">カートはBlenderで</span><wbr><span style="white-space:nowrap">夕焼けは空の計算で</span></h2>
+        <p>4車種のカートとドライバー、スタートのゲート・観客席・ヤシの木・パラソルなどの小物を、この作品のためにBlenderで作りました。空は大気による光の散らばりを計算して描き、そこから映り込み用の光を一度だけ作って、カートの塗装や海に夕焼けを映しています。路面・砂・縁石・看板の質感はプログラムで描き、強い光だけをにじませる処理と、輪郭のギザギザを抑える処理を重ねました。</p>
+        <p>BGM・ジングル・エンジン音・効果音の22種は、作曲と効果音を生成する道具で作りました。レースの曲はロックの楽器で演奏し、最終周に入ると少し速くなります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">ドリフトを溜めて</span><wbr><span style="white-space:nowrap">アイテムで競り合う</span></h2>
+        <p>曲がりながらドリフトを続けると、火花の色が青・橙・紫の3段階に変わり、離した瞬間に段階に応じて加速します。コースのアイテム箱からは、ブーストセル・スリップジェル・追尾ドローン・パルスウェーブ・ガードシールドの5種が出ます。後ろの順位ほど逆転につながるアイテムが出やすく、CPUもアイテムを拾って使います。</p>
+        <p>結果の画面には、順位・合計タイム・ベストラップと周ごとのタイムが並びます。自己ベストはブラウザに保存されます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">PCでもスマホでも</span><wbr><span style="white-space:nowrap">同じレースを走れる</span></h2>
+        <p>パソコンでは、W・↑で加速、A・D・←・→でハンドル、Spaceでドリフト、Shiftでアイテム、Escで一時停止です。ゲームパッドでも同じ操作ができます。</p>
+        <p>スマホやタブレットでは、画面の左半分を左右になぞってハンドルを切ります。なぞった幅で切れ方が変わり、アクセルは自動で踏み続けます。右下のボタンでドリフト・アイテム・ブレーキ、右上のボタンで一時停止します。地図と速度計は、指やボタンと重ならない位置へ移します。横持ちがおすすめですが、縦持ちでも遊べます。</p>
+        <p>画質は自動・軽量・標準・高画質・レトロ（320×180）から選べます。自動では動きの重さを見て画質を下げ、GPUが使えない環境では軽い表示に切り替えて動かします。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.1.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・3Dモデル・音・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / three.js / Vite / Web Audio / Blender</dd></div>
+          <div><dt>対応画面</dt><dd>PC（キーボード・ゲームパッド）・スマホ・タブレット（タッチ）</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/race.webp?v=20261021" data-enlarge aria-label="レース画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> PIXEL KART CIRCUIT <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/race.webp?v=20261021" width="1408" height="792" alt="ヤシの木と砂浜に囲まれた夕暮れの海沿いのカーブを、黄色いカートが青いカートを追って走るレース画面。左上に順位「2nd / 8」とアイテム枠のスリップジェル、右上に周回とタイム、左下にコースの地図、右下に時速90kmの速度計が出ている" fetchpriority="high">
+        </a>
+        <figcaption><span>夕暮れの海沿いを8台で走る</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/select.webp?v=20261021" data-enlarge aria-label="車種選択の画面を拡大">
+          <img src="./images/select.webp?v=20261021" width="1408" height="792" alt="スタートの列に並ぶカートを間近から映した車種選択の画面。中央に黄色いカート「バランサー」とドライバー、左にスプリンター・コメット・バランサー・ガーディアンの4車種の一覧、右に性能の棒グラフと難易度、「レースを始める」のボタンが並ぶ" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Blenderで作ったカートを選ぶ</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/drift.webp?v=20261021" data-enlarge aria-label="ドリフトの画面を拡大">
+          <img src="./images/drift.webp?v=20261021" width="1408" height="792" alt="カーブでドリフトするカートの後輪から紫の火花が流れ、隣ではガードシールドの泡に包まれたカートがブーストの炎を噴いている。右下の速度計に「DRIFT Lv.3」と出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>紫の火花が出たら最大の加速</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/coast.webp?v=20261021" data-enlarge aria-label="海岸のコースの画面を拡大">
+          <img src="./images/coast.webp?v=20261021" width="1408" height="792" alt="夕日が海に照り返す直線で、カートがパルスウェーブを放ち、足もとに紫の輪が広がっている。奥には灯台とヨット、ヤシの並木と観客席が見える" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>夕日を背にパルスウェーブを放つ</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/kart-race/">PIXEL KART CIRCUITを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

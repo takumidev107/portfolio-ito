@@ -1,0 +1,53 @@
+/* A shared underwater base makes the two photographic edges continuous. */
+:root{--surface-water:#062B50}
+.hero-scene{background:var(--surface-water)}
+.hero-photo{mask-image:linear-gradient(#000 72%,transparent 100%)}
+.surface-enhanced .hero-photo{mask-image:none}
+.surface-enhanced .water-transition{background:var(--surface-water)}
+.water-transition>img{mask-image:linear-gradient(#000 72%,transparent 100%)}
+.declaration{background:linear-gradient(var(--surface-water) 0%,#062B50E6 12%,#062B5080 37%,transparent 70%)}
+
+/* Size is independent of the narrow PE-line container. Rotation stays centered. */
+.fishing-line{left:87px}
+.sinking-lure{width:52px;max-width:none;left:-8px;transform-origin:50% 50%}
+.week small{font-size:11px}
+.shop-float figcaption{font-size:12px}
+.header-cta-short{display:none}
+.site-header>.button>.header-cta-full,.site-header>.button>.header-cta-short{font:inherit;line-height:inherit}
+@media(pointer:coarse),(max-height:700px){
+  .site-header{background:#02080FE8;backdrop-filter:blur(12px)}
+}
+
+@media(min-width:768px) and (max-width:1199px){
+  .sinking-lure{width:40px;left:-2px}
+}
+@media(max-width:1023px){
+  .site-header{display:grid;grid-template-columns:minmax(0,1fr) 58px auto 36px;gap:12px;background:#02080FE8;backdrop-filter:blur(12px)}
+  .site-header .brand{min-width:0;max-width:146px}
+  .site-header>.depth-hud{position:static;inset:auto;display:flex;align-items:center;justify-content:center;min-height:0;width:58px;max-width:none;padding:0;margin:0;border:0;border-radius:0;background:none;backdrop-filter:none;gap:0;white-space:nowrap}
+  .site-header>.depth-hud .hud-label,.site-header>.depth-hud .depth-chapter{display:none}
+  .site-header>.depth-hud output,.site-header>.depth-hud small{font:12px/1.4 var(--mono)}
+  .site-header>.button{font-size:12px;min-height:42px;margin:0;white-space:nowrap}
+  .menu-toggle{width:36px;height:44px;padding:7px}
+  .fishing-line{left:20px}
+  .sinking-lure{left:-9px}
+}
+@media(max-width:767px){
+  .site-header{padding:12px 14px;gap:7px}
+  .site-header .brand img{width:120px}
+  .site-header>.button{padding:10px;gap:0}
+  .site-header>.button>.header-cta-full,.site-header>.button>span[aria-hidden]{display:none}
+  .site-header>.button>.header-cta-short{display:inline}
+  .fishing-line{left:6px}
+  .sinking-lure{width:30px;left:-6px}
+  .tackle-cell h3{word-break:keep-all;overflow-wrap:normal}
+}
+@media(max-width:359px){
+  .site-header{padding-left:10px;padding-right:10px;gap:7px}
+  .site-header .brand img{width:100px}
+  .tackle-cell,.tackle-cell:nth-child(3n){padding-left:8px;padding-right:8px}
+  .tackle-cell h3{font-size:13px;letter-spacing:-.035em}
+}
+@media(prefers-reduced-motion:reduce){
+  .hero-photo{mask-image:linear-gradient(#000 72%,transparent 100%)}
+}

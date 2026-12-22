@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "id": "stage05",
+  "name": {
+    "ja": "小惑星の奔流",
+    "en": "SHATTERSTREAM"
+  },
+  "place": {
+    "ja": "母艦への小惑星帯",
+    "en": "THE CARRIER APPROACH"
+  },
+  "nameKey": "stage.stage05.name",
+  "worldSpeed": 46,
+  "enemyAttackStartZ": -125,
+  "bossTriggerSec": 90,
+  "bossId": "trine-wardens",
+  "environment": {
+    "theme": "asteroid",
+    "ground": "none",
+    "fogHex": "#17232d",
+    "ambientHex": "#9b9eaf",
+    "hudHex": "#d5c69d"
+  },
+  "spawnBands": [
+    {
+      "startSec": 0,
+      "endSec": 15,
+      "everySec": 0.85,
+      "count": 7,
+      "choices": [
+        "shard-clinger",
+        "crag-swarm",
+        "screen-needle"
+      ],
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 15,
+      "endSec": 30,
+      "everySec": 0.85,
+      "count": 7,
+      "choices": [
+        "cinder-hopper",
+        "rubble-skater",
+        "virel-scout"
+      ],
+      "formation": "arc",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 30,
+      "endSec": 45,
+      "everySec": 0.85,
+      "count": 7,
+      "choices": [
+        "crag-swarm",
+        "shard-clinger",
+        "screen-needle"
+      ],
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 45,
+      "endSec": 60,
+      "everySec": 0.85,
+      "count": 7,
+      "choices": [
+        "shard-clinger",
+        "crag-swarm",
+        "screen-needle"
+      ],
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 60,
+      "endSec": 75,
+      "everySec": 0.85,
+      "count": 7,
+      "choices": [
+        "cinder-hopper",
+        "rubble-skater",
+        "virel-scout"
+      ],
+      "formation": "arc",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 75,
+      "endSec": 90,
+      "everySec": 0.85,
+      "count": 7,
+      "choices": [
+        "crag-swarm",
+        "shard-clinger",
+        "screen-needle"
+      ],
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 43,
+      "endSec": 43.1,
+      "everySec": 1,
+      "count": 1,
+      "choices": [
+        "ore-bulwark"
+      ],
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 0,
+      "spawnZ": -90,
+      "elite": true,
+      "warningSec": 2.5
+    }
+  ],
+  "obstacles": [
+    {
+      "type": "rock",
+      "shape": "asteroid",
+      "atSec": 10,
+      "x": 5.8,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": -0.5,
+        "vy": 0.15
+      }
+    },
+    {
+      "type": "rock",
+      "shape": "meteor",
+      "atSec": 18,
+      "x": -5.8,
+      "y": 2,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 80
+    },
+    {
+      "type": "rock",
+      "shape": "asteroid",
+      "atSec": 29,
+      "x": 5.8,
+      "y": 3,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": -0.5,
+        "vy": 0.15
+      }
+    },
+    {
+      "type": "rock",
+      "shape": "meteor",
+      "atSec": 38,
+      "x": -5.8,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 80
+    },
+    {
+      "type": "rock",
+      "shape": "asteroid",
+      "atSec": 51,
+      "x": 5.8,
+      "y": 2,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": -0.5,
+        "vy": 0.15
+      }
+    },
+    {
+      "type": "rock",
+      "shape": "meteor",
+      "atSec": 62,
+      "x": -5.8,
+      "y": 3,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 80
+    },
+    {
+      "type": "rock",
+      "shape": "asteroid",
+      "atSec": 73,
+      "x": 5.8,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": -0.5,
+        "vy": 0.15
+      }
+    },
+    {
+      "type": "rock",
+      "shape": "meteor",
+      "atSec": 82,
+      "x": -5.8,
+      "y": 2,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        1.2,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 80
+    },
+    {
+      "type": "rock",
+      "shape": "gate",
+      "atSec": 24,
+      "x": -6.8,
+      "y": 0.5,
+      "z": -115,
+      "halfExtents": [
+        1.2,
+        2.6,
+        1
+      ],
+      "warningSec": 2.8
+    },
+    {
+      "type": "rock",
+      "shape": "gate",
+      "atSec": 24,
+      "x": 6.8,
+      "y": 0.5,
+      "z": -115,
+      "halfExtents": [
+        1.2,
+        2.6,
+        1
+      ],
+      "warningSec": 2.8
+    },
+    {
+      "type": "rock",
+      "shape": "gate",
+      "atSec": 57,
+      "x": -6.8,
+      "y": 0.5,
+      "z": -115,
+      "halfExtents": [
+        1.2,
+        2.6,
+        1
+      ],
+      "warningSec": 2.8
+    },
+    {
+      "type": "rock",
+      "shape": "gate",
+      "atSec": 57,
+      "x": 6.8,
+      "y": 0.5,
+      "z": -115,
+      "halfExtents": [
+        1.2,
+        2.6,
+        1
+      ],
+      "warningSec": 2.8
+    },
+    {
+      "type": "rock",
+      "shape": "gate",
+      "atSec": 77,
+      "x": -6.8,
+      "y": 0.5,
+      "z": -115,
+      "halfExtents": [
+        1.2,
+        2.6,
+        1
+      ],
+      "warningSec": 2.8
+    },
+    {
+      "type": "rock",
+      "shape": "gate",
+      "atSec": 77,
+      "x": 6.8,
+      "y": 0.5,
+      "z": -115,
+      "halfExtents": [
+        1.2,
+        2.6,
+        1
+      ],
+      "warningSec": 2.8
+    }
+  ],
+  "rankThresholds": {
+    "S": 42000,
+    "A": 31000,
+    "B": 21000
+  },
+  "parSec": 132,
+  "transition": {
+    "id": "asteroid-approach",
+    "sec": 5
+  },
+  "assets": {
+    "models": "stage05",
+    "music": "stage05",
+    "bossMusic": "boss"
+  }
+}

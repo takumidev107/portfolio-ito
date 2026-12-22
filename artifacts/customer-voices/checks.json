@@ -1,0 +1,48 @@
+{
+  "layouts": [
+    {
+      "width": 320,
+      "documentWidth": 320
+    },
+    {
+      "width": 390,
+      "documentWidth": 390
+    },
+    {
+      "width": 600,
+      "documentWidth": 600
+    },
+    {
+      "width": 768,
+      "documentWidth": 768
+    },
+    {
+      "width": 980,
+      "documentWidth": 980
+    },
+    {
+      "width": 1240,
+      "documentWidth": 1240
+    },
+    {
+      "width": 1440,
+      "documentWidth": 1440
+    }
+  ],
+  "motion": {
+    "before": [
+      -22.2956
+    ],
+    "after": [
+      -30.7828
+    ]
+  },
+  "reviews": {
+    "individual": 7,
+    "business": 7,
+    "samples": 14,
+    "published": 0,
+    "portraitsLoaded": true
+  },
+  "errors": []
+}

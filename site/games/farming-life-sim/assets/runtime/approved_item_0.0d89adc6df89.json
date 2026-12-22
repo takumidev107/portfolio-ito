@@ -1,0 +1,4747 @@
+{
+  "frames": {
+    "icon_apple": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_axe": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_bag": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_bean_rice": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_bee_box": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_buckwheat": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_buckwheat_flour": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_buckwheat_noodles": {
+      "frame": {
+        "x": 284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cabbage": {
+      "frame": {
+        "x": 324,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_camp_stove": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_carrot": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_channel_bridge": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_channel_segment": {
+      "frame": {
+        "x": 484,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_charcoal_kiln": {
+      "frame": {
+        "x": 524,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cheese": {
+      "frame": {
+        "x": 564,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cheese_press": {
+      "frame": {
+        "x": 604,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cherry": {
+      "frame": {
+        "x": 644,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_chestnut": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_chestnut_rice": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_clay": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cloth": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_coal": {
+      "frame": {
+        "x": 844,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cold_noodles": {
+      "frame": {
+        "x": 884,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_copper_bar": {
+      "frame": {
+        "x": 924,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_copper_ore": {
+      "frame": {
+        "x": 964,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_corn": {
+      "frame": {
+        "x": 1004,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_corn_soup": {
+      "frame": {
+        "x": 1044,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_cucumber": {
+      "frame": {
+        "x": 1084,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_daikon": {
+      "frame": {
+        "x": 1124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_dried_produce": {
+      "frame": {
+        "x": 1164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_drying_rack": {
+      "frame": {
+        "x": 1204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_duck_egg": {
+      "frame": {
+        "x": 1244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_edamame": {
+      "frame": {
+        "x": 1284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_egg": {
+      "frame": {
+        "x": 1324,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_egg_processor": {
+      "frame": {
+        "x": 1364,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_egg_rice": {
+      "frame": {
+        "x": 1404,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_eggplant": {
+      "frame": {
+        "x": 1444,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_eggplant_miso": {
+      "frame": {
+        "x": 1484,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fence_gate": {
+      "frame": {
+        "x": 1524,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fiber": {
+      "frame": {
+        "x": 1564,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_field_sign": {
+      "frame": {
+        "x": 1604,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_abura": {
+      "frame": {
+        "x": 1644,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_akamasu": {
+      "frame": {
+        "x": 1684,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_aooi": {
+      "frame": {
+        "x": 1724,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_bait": {
+      "frame": {
+        "x": 1764,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_dojo": {
+      "frame": {
+        "x": 1804,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_hoshigoi": {
+      "frame": {
+        "x": 1844,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_iwana": {
+      "frame": {
+        "x": 1884,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_kajika": {
+      "frame": {
+        "x": 1924,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_kawaayu": {
+      "frame": {
+        "x": 1964,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_kobuna": {
+      "frame": {
+        "x": 2004,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_mizugoi": {
+      "frame": {
+        "x": 4,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_namazu": {
+      "frame": {
+        "x": 44,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_sakurayama": {
+      "frame": {
+        "x": 84,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_shirohaya": {
+      "frame": {
+        "x": 124,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_soup": {
+      "frame": {
+        "x": 164,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_tanago": {
+      "frame": {
+        "x": 204,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_ugui": {
+      "frame": {
+        "x": 244,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_unagi": {
+      "frame": {
+        "x": 284,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_wakasagi": {
+      "frame": {
+        "x": 324,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fish_yukimasu": {
+      "frame": {
+        "x": 364,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_fishing_rod": {
+      "frame": {
+        "x": 404,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_flower_planter": {
+      "frame": {
+        "x": 444,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_furnace": {
+      "frame": {
+        "x": 484,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_goat_cheese": {
+      "frame": {
+        "x": 524,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_goat_milk": {
+      "frame": {
+        "x": 564,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_grated_radish_noodles": {
+      "frame": {
+        "x": 604,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_grilled_fish": {
+      "frame": {
+        "x": 644,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_grilled_rice": {
+      "frame": {
+        "x": 684,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_hay": {
+      "frame": {
+        "x": 724,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_hoe": {
+      "frame": {
+        "x": 764,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_honey": {
+      "frame": {
+        "x": 804,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_iron_bar": {
+      "frame": {
+        "x": 844,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_iron_ore": {
+      "frame": {
+        "x": 884,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_irrigation_outlet": {
+      "frame": {
+        "x": 924,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_komatsuna": {
+      "frame": {
+        "x": 964,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_komatsuna_soup": {
+      "frame": {
+        "x": 1004,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_lantern": {
+      "frame": {
+        "x": 1044,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_loom": {
+      "frame": {
+        "x": 1084,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_mayonnaise": {
+      "frame": {
+        "x": 1124,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_melon": {
+      "frame": {
+        "x": 1164,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_milk": {
+      "frame": {
+        "x": 1204,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_miso": {
+      "frame": {
+        "x": 1244,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_miso_soup": {
+      "frame": {
+        "x": 1284,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_mountain_greens": {
+      "frame": {
+        "x": 1324,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_mountain_rice": {
+      "frame": {
+        "x": 1364,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_mountain_tempura": {
+      "frame": {
+        "x": 1404,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_mushroom": {
+      "frame": {
+        "x": 1444,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_mushroom_soup": {
+      "frame": {
+        "x": 1484,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_napa_cabbage": {
+      "frame": {
+        "x": 1524,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_nuka_pickles": {
+      "frame": {
+        "x": 1564,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_oil": {
+      "frame": {
+        "x": 1604,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_okra": {
+      "frame": {
+        "x": 1644,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_peach": {
+      "frame": {
+        "x": 1684,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_pear": {
+      "frame": {
+        "x": 1724,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_persimmon": {
+      "frame": {
+        "x": 1764,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_pickaxe": {
+      "frame": {
+        "x": 1804,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_pickle_barrel": {
+      "frame": {
+        "x": 1844,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_pickled_vegetable": {
+      "frame": {
+        "x": 1884,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_plain_rice": {
+      "frame": {
+        "x": 1924,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_plum": {
+      "frame": {
+        "x": 1964,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_potato": {
+      "frame": {
+        "x": 2004,
+        "y": 44,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_pumpkin": {
+      "frame": {
+        "x": 4,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_quality_compost": {
+      "frame": {
+        "x": 44,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_quick_pickles": {
+      "frame": {
+        "x": 84,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_radish": {
+      "frame": {
+        "x": 124,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rain_barrel": {
+      "frame": {
+        "x": 164,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rapeseed": {
+      "frame": {
+        "x": 204,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_red_bean": {
+      "frame": {
+        "x": 244,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_red_bean_rice": {
+      "frame": {
+        "x": 284,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_ball": {
+      "frame": {
+        "x": 324,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_bran": {
+      "frame": {
+        "x": 364,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_brown": {
+      "frame": {
+        "x": 404,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_seedling": {
+      "frame": {
+        "x": 444,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_sheaf": {
+      "frame": {
+        "x": 484,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_snow_aged": {
+      "frame": {
+        "x": 524,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rice_white": {
+      "frame": {
+        "x": 564,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rich_mayonnaise": {
+      "frame": {
+        "x": 604,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_roasted_sweet_potato": {
+      "frame": {
+        "x": 644,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rolled_egg": {
+      "frame": {
+        "x": 684,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_root_soup": {
+      "frame": {
+        "x": 724,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_rope": {
+      "frame": {
+        "x": 764,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_salt": {
+      "frame": {
+        "x": 804,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_box": {
+      "frame": {
+        "x": 844,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_buckwheat": {
+      "frame": {
+        "x": 884,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_cabbage": {
+      "frame": {
+        "x": 924,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_carrot": {
+      "frame": {
+        "x": 964,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_corn": {
+      "frame": {
+        "x": 1004,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_cucumber": {
+      "frame": {
+        "x": 1044,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_daikon": {
+      "frame": {
+        "x": 1084,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_edamame": {
+      "frame": {
+        "x": 1124,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_eggplant": {
+      "frame": {
+        "x": 1164,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_komatsuna": {
+      "frame": {
+        "x": 1204,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_melon": {
+      "frame": {
+        "x": 1244,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_napa_cabbage": {
+      "frame": {
+        "x": 1284,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_okra": {
+      "frame": {
+        "x": 1324,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_potato": {
+      "frame": {
+        "x": 1364,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_pumpkin": {
+      "frame": {
+        "x": 1404,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_radish": {
+      "frame": {
+        "x": 1444,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_rapeseed": {
+      "frame": {
+        "x": 1484,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_red_bean": {
+      "frame": {
+        "x": 1524,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_shiso": {
+      "frame": {
+        "x": 1564,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_sorter": {
+      "frame": {
+        "x": 1604,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_spring_onion": {
+      "frame": {
+        "x": 1644,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_strawberry": {
+      "frame": {
+        "x": 1684,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_sweet_potato": {
+      "frame": {
+        "x": 1724,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_taro": {
+      "frame": {
+        "x": 1764,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_tomato": {
+      "frame": {
+        "x": 1804,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_seed_turnip": {
+      "frame": {
+        "x": 1844,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_shiso": {
+      "frame": {
+        "x": 1884,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_shiso_rice_ball": {
+      "frame": {
+        "x": 1924,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_shiso_tempura": {
+      "frame": {
+        "x": 1964,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_shovel": {
+      "frame": {
+        "x": 2004,
+        "y": 84,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_sickle": {
+      "frame": {
+        "x": 4,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_simmered_daikon": {
+      "frame": {
+        "x": 44,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_simmered_pumpkin": {
+      "frame": {
+        "x": 84,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_simmered_taro": {
+      "frame": {
+        "x": 124,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_sluice_gate": {
+      "frame": {
+        "x": 164,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_snow_rice": {
+      "frame": {
+        "x": 204,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_snow_store": {
+      "frame": {
+        "x": 244,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_soy_sauce": {
+      "frame": {
+        "x": 284,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_spring_onion": {
+      "frame": {
+        "x": 324,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_spring_porridge": {
+      "frame": {
+        "x": 364,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_steel_bar": {
+      "frame": {
+        "x": 404,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_stone": {
+      "frame": {
+        "x": 444,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_stone_path": {
+      "frame": {
+        "x": 484,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_strawberry": {
+      "frame": {
+        "x": 524,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_strawberry_milk": {
+      "frame": {
+        "x": 564,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_sugar": {
+      "frame": {
+        "x": 604,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_sweet_bean_paste": {
+      "frame": {
+        "x": 644,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_sweet_potato": {
+      "frame": {
+        "x": 684,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_taro": {
+      "frame": {
+        "x": 724,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_taro_soup": {
+      "frame": {
+        "x": 764,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tomato": {
+      "frame": {
+        "x": 804,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tree_apple": {
+      "frame": {
+        "x": 844,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tree_cherry": {
+      "frame": {
+        "x": 884,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tree_peach": {
+      "frame": {
+        "x": 924,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tree_pear": {
+      "frame": {
+        "x": 964,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tree_persimmon": {
+      "frame": {
+        "x": 1004,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_tree_plum": {
+      "frame": {
+        "x": 1044,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_turnip": {
+      "frame": {
+        "x": 1084,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_vegetable_omelet": {
+      "frame": {
+        "x": 1124,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_vegetable_tempura": {
+      "frame": {
+        "x": 1164,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_watering_can": {
+      "frame": {
+        "x": 1204,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_wheat_flour": {
+      "frame": {
+        "x": 1244,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_wood": {
+      "frame": {
+        "x": 1284,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_wood_fence": {
+      "frame": {
+        "x": 1324,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_wooden_chest": {
+      "frame": {
+        "x": 1364,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_wool": {
+      "frame": {
+        "x": 1404,
+        "y": 124,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_item_0.0d89adc6df89.png",
+    "size": {
+      "w": 2040,
+      "h": 160
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "icon_apple",
+        "source": "item/icon_apple/icon.png",
+        "sha256": "815221c03383009fcb85c50f9d6e1cd5c1538c6b3927eeb7a4995cbd620ecf45"
+      },
+      {
+        "id": "icon_axe",
+        "source": "item/icon_axe/icon.png",
+        "sha256": "96835d67e36535050e874197f7fafa9555c7f1f1723cc9daeb295b451ec018fa"
+      },
+      {
+        "id": "icon_bag",
+        "source": "item/icon_bag/icon.png",
+        "sha256": "79218de0bc2f05c85baf37ef9505bb0d15767c34a190ae6a3ca680bb058c0081"
+      },
+      {
+        "id": "icon_bean_rice",
+        "source": "item/icon_bean_rice/icon.png",
+        "sha256": "2b9afc29a33db256249d68d783cb3886dfd02b07b99d67b018a8eb71040d8a49"
+      },
+      {
+        "id": "icon_bee_box",
+        "source": "item/icon_bee_box/icon.png",
+        "sha256": "9ba4ed30e8968547322163b1d24bbea9b06372130496e309c721899fb1685316"
+      },
+      {
+        "id": "icon_buckwheat",
+        "source": "item/icon_buckwheat/icon.png",
+        "sha256": "f45990070703df46b77bcf6c5d1a4201d50b7bd364bf5b1b7de2dc20a0b7b0a2"
+      },
+      {
+        "id": "icon_buckwheat_flour",
+        "source": "item/icon_buckwheat_flour/icon.png",
+        "sha256": "4762cd23a3671b40b72e7842b269913d7d075b1bf5d4822fd6f441e1f4bb043d"
+      },
+      {
+        "id": "icon_buckwheat_noodles",
+        "source": "item/icon_buckwheat_noodles/icon.png",
+        "sha256": "81988c33ef3d91c034c5821107c680be0a2f7135ba1eadd56453b32e6de4eeb3"
+      },
+      {
+        "id": "icon_cabbage",
+        "source": "item/icon_cabbage/icon.png",
+        "sha256": "48befa38cd5383e90fc32fb4417251e247809b8e62d8c8d749973505d3371ba1"
+      },
+      {
+        "id": "icon_camp_stove",
+        "source": "item/icon_camp_stove/icon.png",
+        "sha256": "ee9845034b2a10eb3ec993c000208ea1cf21b98b74caadf320c1a091152ebcd4"
+      },
+      {
+        "id": "icon_carrot",
+        "source": "item/icon_carrot/icon.png",
+        "sha256": "afb0479e83e3175e12253cc992b0da97f0b61b6b59c573e117fccfc2d85410e6"
+      },
+      {
+        "id": "icon_channel_bridge",
+        "source": "item/icon_channel_bridge/icon.png",
+        "sha256": "9f28cbf5f2b9733963c6ef216f410f732f4f7401b524c82f84a280d5e4bd8b57"
+      },
+      {
+        "id": "icon_channel_segment",
+        "source": "item/icon_channel_segment/icon.png",
+        "sha256": "39491ea1ccfd178e9f827d22b2e6d3744d0828f9f092c4b4bc34839d2a76a37e"
+      },
+      {
+        "id": "icon_charcoal_kiln",
+        "source": "item/icon_charcoal_kiln/icon.png",
+        "sha256": "f77897d19658bfb22b9064940240128b43d311e4927d380b9813d499efff0cd6"
+      },
+      {
+        "id": "icon_cheese",
+        "source": "item/icon_cheese/icon.png",
+        "sha256": "ab73f5b64fb1f21ecd37b14f46124d4b4685916a4ec155384643db0d2bc7eee9"
+      },
+      {
+        "id": "icon_cheese_press",
+        "source": "item/icon_cheese_press/icon.png",
+        "sha256": "9705d02bdbee25543a75d9589779e4ce9571be252ecd927b82dad81e07e8e15b"
+      },
+      {
+        "id": "icon_cherry",
+        "source": "item/icon_cherry/icon.png",
+        "sha256": "3b22ec7e99cd24ada4f9aee03ebac52c524adda8e551a3082cf2bf6c092e3d82"
+      },
+      {
+        "id": "icon_chestnut",
+        "source": "item/icon_chestnut/icon.png",
+        "sha256": "5cd4840390d37565d269327b3de142143ee82014ba88850a995042a4576ec694"
+      },
+      {
+        "id": "icon_chestnut_rice",
+        "source": "item/icon_chestnut_rice/icon.png",
+        "sha256": "f65991301a1346c359673bcc155d5d1b82c08b262e782030c13f3807a316f5ee"
+      },
+      {
+        "id": "icon_clay",
+        "source": "item/icon_clay/icon.png",
+        "sha256": "639d31e3cc3cc85db9a5bab6878039ec720fbbf9e222cb6d8ad07f6f62c36833"
+      },
+      {
+        "id": "icon_cloth",
+        "source": "item/icon_cloth/icon.png",
+        "sha256": "3be8ba28a08e835f115095d59fcd75ce51a58066d120933b1f5d9869b48454d4"
+      },
+      {
+        "id": "icon_coal",
+        "source": "item/icon_coal/icon.png",
+        "sha256": "243e315f5069c88b6f9839266f95268c2178ccca313112fae37ebb4a96da6261"
+      },
+      {
+        "id": "icon_cold_noodles",
+        "source": "item/icon_cold_noodles/icon.png",
+        "sha256": "aab60d6dcf78726d17a98ff16a7e7eff84f80bcdc744759c84e3e052ff678049"
+      },
+      {
+        "id": "icon_copper_bar",
+        "source": "item/icon_copper_bar/icon.png",
+        "sha256": "5d4acdae15fbb8d1d1c26cc266f8e85f04435f15a65c2a1166e64ee68d91b22b"
+      },
+      {
+        "id": "icon_copper_ore",
+        "source": "item/icon_copper_ore/icon.png",
+        "sha256": "3a67afe40440b1be7d2318b60127cc3319a517998dbaf82055e009947a2cc947"
+      },
+      {
+        "id": "icon_corn",
+        "source": "item/icon_corn/icon.png",
+        "sha256": "d59781ca90d9ca0b0e55cb31e6cdf009186e6813ff298890ec4cd71c746dbdac"
+      },
+      {
+        "id": "icon_corn_soup",
+        "source": "item/icon_corn_soup/icon.png",
+        "sha256": "3bf0f9466a9e5e5239136bdbdfa68afb9040d1ee4256afe39d9ea5f252823289"
+      },
+      {
+        "id": "icon_cucumber",
+        "source": "item/icon_cucumber/icon.png",
+        "sha256": "317001abadc15c8527edc4e033961eb167382a20d75c5c78d9b80a41f0298aa4"
+      },
+      {
+        "id": "icon_daikon",
+        "source": "item/icon_daikon/icon.png",
+        "sha256": "edcb621a3b588325c2d07b608bdaa5603dfc934db95f3fceb4d87124284b53ba"
+      },
+      {
+        "id": "icon_dried_produce",
+        "source": "item/icon_dried_produce/icon.png",
+        "sha256": "e8e013aa81614b3c8040f0fce75dcb4c1a9aabb2641728c1a2c4766bb2cafa56"
+      },
+      {
+        "id": "icon_drying_rack",
+        "source": "item/icon_drying_rack/icon.png",
+        "sha256": "06c1a660058d83bf8c632a79ef82247ddcd4ae62a7dcadf3d3f167a7fab0aa07"
+      },
+      {
+        "id": "icon_duck_egg",
+        "source": "item/icon_duck_egg/icon.png",
+        "sha256": "949d17da46be3ca4471a6c480102c5fac72ae2bdae2c0149e0eb2df7b0189c38"
+      },
+      {
+        "id": "icon_edamame",
+        "source": "item/icon_edamame/icon.png",
+        "sha256": "837e13e8111f99edded14e8d688b4d6a518d23296b55cff739a3e33d733522c8"
+      },
+      {
+        "id": "icon_egg",
+        "source": "item/icon_egg/icon.png",
+        "sha256": "2b27b9ddde4b2af062fc75c9ff30b2d984aae871969a54ecd3886dbf39248358"
+      },
+      {
+        "id": "icon_egg_processor",
+        "source": "item/icon_egg_processor/icon.png",
+        "sha256": "5877f3943405774049beb3e428734ccca7d04a82ce32d45b5bd4d18adee248d7"
+      },
+      {
+        "id": "icon_egg_rice",
+        "source": "item/icon_egg_rice/icon.png",
+        "sha256": "88153d559227118bc3095a51aaf266c48bdbbb4eb19894e70c3a55c4163dea89"
+      },
+      {
+        "id": "icon_eggplant",
+        "source": "item/icon_eggplant/icon.png",
+        "sha256": "85e493ea5545c5733a270efddd7392fe4c814d90cdef62ccfa96b0ca32b2e193"
+      },
+      {
+        "id": "icon_eggplant_miso",
+        "source": "item/icon_eggplant_miso/icon.png",
+        "sha256": "14b3b052ed812b1bce3e7267a881ba558f6c14d1fd62637f87f448af60a6bfcb"
+      },
+      {
+        "id": "icon_fence_gate",
+        "source": "item/icon_fence_gate/icon.png",
+        "sha256": "81d8737a616aad2e09d20aaf34faa5b0748c13497b61b29e82cdc5362a4c84eb"
+      },
+      {
+        "id": "icon_fiber",
+        "source": "item/icon_fiber/icon.png",
+        "sha256": "fd227a60a6a63e5fb5e3215b7cb2c215b61f0c2ae29b0bd23f7e9f67baed4ec9"
+      },
+      {
+        "id": "icon_field_sign",
+        "source": "item/icon_field_sign/icon.png",
+        "sha256": "8c654c97cc036e0701d0520e7d8664ab1df818d45aae4339351111e17d57bd51"
+      },
+      {
+        "id": "icon_fish_abura",
+        "source": "item/icon_fish_abura/icon.png",
+        "sha256": "440f0318e6121d37117af99a3e8c75b564aca2141c8d9cde6107328bb7fb2168"
+      },
+      {
+        "id": "icon_fish_akamasu",
+        "source": "item/icon_fish_akamasu/icon.png",
+        "sha256": "2cf33797bcf0dc7de8ca539745d0de715319528c7d9135580880809b15e389ae"
+      },
+      {
+        "id": "icon_fish_aooi",
+        "source": "item/icon_fish_aooi/icon.png",
+        "sha256": "41bc5a43ec36c05872b69bbfaac3787e1c272ae203c8244b33baec16bb6f15a2"
+      },
+      {
+        "id": "icon_fish_bait",
+        "source": "item/icon_fish_bait/icon.png",
+        "sha256": "1ff905db09d9ffb6a177d5b7f049b5e86f24f4459c16dbabb58c91835a46d8f7"
+      },
+      {
+        "id": "icon_fish_dojo",
+        "source": "item/icon_fish_dojo/icon.png",
+        "sha256": "abf32149d7f108e96f8f1919a9dd10ddb60f33b35518542be93608b1735d5af3"
+      },
+      {
+        "id": "icon_fish_hoshigoi",
+        "source": "item/icon_fish_hoshigoi/icon.png",
+        "sha256": "6615b9b58aa3b8728eff4fdbb6e97bc8eead9fc12aee41895aa797bf2cc82faf"
+      },
+      {
+        "id": "icon_fish_iwana",
+        "source": "item/icon_fish_iwana/icon.png",
+        "sha256": "f7ed438cbf29f8c635ddc559bab6fc9ee7ebd4c56140316c9b15443a5090700c"
+      },
+      {
+        "id": "icon_fish_kajika",
+        "source": "item/icon_fish_kajika/icon.png",
+        "sha256": "3674a8ac5fc69098d135e7738fbfe06406f027bab011924546d19656fe772436"
+      },
+      {
+        "id": "icon_fish_kawaayu",
+        "source": "item/icon_fish_kawaayu/icon.png",
+        "sha256": "c41d82bbd1eff8fd2209bf8c1a5e11eeb746c91fed3208925cc4c4f8b429e38e"
+      },
+      {
+        "id": "icon_fish_kobuna",
+        "source": "item/icon_fish_kobuna/icon.png",
+        "sha256": "ea8fed6f2c10970151c60644c1ecf79a3ace7645aac109d061015aa9f27efdb6"
+      },
+      {
+        "id": "icon_fish_mizugoi",
+        "source": "item/icon_fish_mizugoi/icon.png",
+        "sha256": "41f4f2b1550166b59d1aa792988425623dab32f892250e3bd1be2b6464a82f3d"
+      },
+      {
+        "id": "icon_fish_namazu",
+        "source": "item/icon_fish_namazu/icon.png",
+        "sha256": "b4652b1c9842c1385b35d4d12079c91961103530cfe044c40347740cd8d8670e"
+      },
+      {
+        "id": "icon_fish_sakurayama",
+        "source": "item/icon_fish_sakurayama/icon.png",
+        "sha256": "84dc5289aa45d7dbb71a15a7088ae061b5b678f1391e83dbcd1685b63fa54cdf"
+      },
+      {
+        "id": "icon_fish_shirohaya",
+        "source": "item/icon_fish_shirohaya/icon.png",
+        "sha256": "3ebd258971508b1a8ec5a50cc2f88f0c48ba61962a8b10c041877ad9e28bade5"
+      },
+      {
+        "id": "icon_fish_soup",
+        "source": "item/icon_fish_soup/icon.png",
+        "sha256": "fc8bc9b3300b7c40cb78dc9b86a0d5e361af4ada96a7fa96796862c7bc979bd6"
+      },
+      {
+        "id": "icon_fish_tanago",
+        "source": "item/icon_fish_tanago/icon.png",
+        "sha256": "25480c07b1f8d77f99b2075bbe231db08ad3b150f30e3011fe5e959f78619b62"
+      },
+      {
+        "id": "icon_fish_ugui",
+        "source": "item/icon_fish_ugui/icon.png",
+        "sha256": "f80abeff1a2b3af3f96c8bcec4dfbbc24b358718a6afef50a8d1628669177746"
+      },
+      {
+        "id": "icon_fish_unagi",
+        "source": "item/icon_fish_unagi/icon.png",
+        "sha256": "43c7a04537cb2a2d358101cb5b9ceb0f60d0f2933296fad103e3fee3ba5ef589"
+      },
+      {
+        "id": "icon_fish_wakasagi",
+        "source": "item/icon_fish_wakasagi/icon.png",
+        "sha256": "2828ca51e0d7c7ad5024385dedf27ccefbfd3625779a334b1d9ce083d74701d3"
+      },
+      {
+        "id": "icon_fish_yukimasu",
+        "source": "item/icon_fish_yukimasu/icon.png",
+        "sha256": "a86443278f409f54b77fd0fa9edd355456d87c5de9fcf48f12ba1f84ee174992"
+      },
+      {
+        "id": "icon_fishing_rod",
+        "source": "item/icon_fishing_rod/icon.png",
+        "sha256": "41f767ce92896c9ab4e2ee21118862032c81b7291d6613c8eeec089bec37cd3d"
+      },
+      {
+        "id": "icon_flower_planter",
+        "source": "item/icon_flower_planter/icon.png",
+        "sha256": "0c4f9acee86486589f6ba5ca82c425a3c7489453b05db41020cbf932c561d308"
+      },
+      {
+        "id": "icon_furnace",
+        "source": "item/icon_furnace/icon.png",
+        "sha256": "58b301243059635852c5a9462cbf3ac8915f1171cacd543b1caf5fd27f771b9e"
+      },
+      {
+        "id": "icon_goat_cheese",
+        "source": "item/icon_goat_cheese/icon.png",
+        "sha256": "d6fd1e1acc8b655495937c23de565be7bd1025606aa1bcaf994cb17744b882e4"
+      },
+      {
+        "id": "icon_goat_milk",
+        "source": "item/icon_goat_milk/icon.png",
+        "sha256": "7855d80c6ea6dc46ed46ada49e93a2478928c7f8690e90bf29561eff8dfc5355"
+      },
+      {
+        "id": "icon_grated_radish_noodles",
+        "source": "item/icon_grated_radish_noodles/icon.png",
+        "sha256": "a565a7331954fc89c8ee50a21e92788d87ab441b478f0c0723933e9c685aacf0"
+      },
+      {
+        "id": "icon_grilled_fish",
+        "source": "item/icon_grilled_fish/icon.png",
+        "sha256": "2ad29e658a699c15185165c2906f36922e5809fd2ecc417f261f07217bce78ad"
+      },
+      {
+        "id": "icon_grilled_rice",
+        "source": "item/icon_grilled_rice/icon.png",
+        "sha256": "fbe923a74312b32c2e706d5b3c231a965e6a632f941c103e0139109cd4c90a25"
+      },
+      {
+        "id": "icon_hay",
+        "source": "item/icon_hay/icon.png",
+        "sha256": "1a05624d22c59d48a07da95d3338fbf46cbf0cfa35ea695f8e0c370cec39a054"
+      },
+      {
+        "id": "icon_hoe",
+        "source": "item/icon_hoe/icon.png",
+        "sha256": "d60b5307ed7061f233b335dd40d0b1fe345d97457db696b2e2910c94dfb4a981"
+      },
+      {
+        "id": "icon_honey",
+        "source": "item/icon_honey/icon.png",
+        "sha256": "2e927ed7f3336acc7d8337d961197bd8fdece787abe1a32be890e1d504502948"
+      },
+      {
+        "id": "icon_iron_bar",
+        "source": "item/icon_iron_bar/icon.png",
+        "sha256": "927df6daf8bc4f2f1fa49d4604a4b721280f437160920933b9c6c04eae4a71aa"
+      },
+      {
+        "id": "icon_iron_ore",
+        "source": "item/icon_iron_ore/icon.png",
+        "sha256": "d11b9219cd0e591dd0fc1038d5e2240c253598e7c85e72386166e04d78085e27"
+      },
+      {
+        "id": "icon_irrigation_outlet",
+        "source": "item/icon_irrigation_outlet/icon.png",
+        "sha256": "f328094f77323272ebbdcce179c377bd6171ccfcd68889eb15e97dd43c15fbbd"
+      },
+      {
+        "id": "icon_komatsuna",
+        "source": "item/icon_komatsuna/icon.png",
+        "sha256": "d7e9fe923ef9428507e9f38d1dad409b57995306e0927f5bd69910565713c808"
+      },
+      {
+        "id": "icon_komatsuna_soup",
+        "source": "item/icon_komatsuna_soup/icon.png",
+        "sha256": "45cfb3867c0cf3a7413553e5ea721f8fd4e1aa1b490762683297e416a6779351"
+      },
+      {
+        "id": "icon_lantern",
+        "source": "item/icon_lantern/icon.png",
+        "sha256": "650ae21cf29e832ff079ee0589a534e66149217acd539f0af6e18f664dc54c1f"
+      },
+      {
+        "id": "icon_loom",
+        "source": "item/icon_loom/icon.png",
+        "sha256": "600652cb56afa4d303bfe669bf31eb549631ecfadf6ee319b06cc6e145157b71"
+      },
+      {
+        "id": "icon_mayonnaise",
+        "source": "item/icon_mayonnaise/icon.png",
+        "sha256": "4bf31dfb3ff2c0e142cd24eea542c411377d32eb588f12c08a68a318b070d993"
+      },
+      {
+        "id": "icon_melon",
+        "source": "item/icon_melon/icon.png",
+        "sha256": "1d9e9998b83a3e62f1578cfabea08e6019b210627d8cbfef8a4f64845bcaca6c"
+      },
+      {
+        "id": "icon_milk",
+        "source": "item/icon_milk/icon.png",
+        "sha256": "f649b2663a5bb5a0f952e4a9beb2a380249339909373bc7208b4052838b8fee0"
+      },
+      {
+        "id": "icon_miso",
+        "source": "item/icon_miso/icon.png",
+        "sha256": "d5d01a1f3776d036a49e03eaf239164d948dddba9ec5675dbb7ec1ebe454f517"
+      },
+      {
+        "id": "icon_miso_soup",
+        "source": "item/icon_miso_soup/icon.png",
+        "sha256": "4a956f3ad4cb64e63aa682582322e11a8292970ce78e757af4cd6d752e5f9058"
+      },
+      {
+        "id": "icon_mountain_greens",
+        "source": "item/icon_mountain_greens/icon.png",
+        "sha256": "9976b5765fad429cd37ec1307106450d7fc0d53880e4a2ed7d5306022d7702aa"
+      },
+      {
+        "id": "icon_mountain_rice",
+        "source": "item/icon_mountain_rice/icon.png",
+        "sha256": "01f1be9e907b6d06e0e2b00cf9fa852a5d9cf3a3d3ac2902b150531747be1ba4"
+      },
+      {
+        "id": "icon_mountain_tempura",
+        "source": "item/icon_mountain_tempura/icon.png",
+        "sha256": "a42ab663819b56707958106b0cc9b76dc33a97badd9dcec5e7bb71309d4ae28d"
+      },
+      {
+        "id": "icon_mushroom",
+        "source": "item/icon_mushroom/icon.png",
+        "sha256": "6a5a5c5927d5479f29f3ddaf910d791dffb6fb5b52333df2179b49fa1ee8c65d"
+      },
+      {
+        "id": "icon_mushroom_soup",
+        "source": "item/icon_mushroom_soup/icon.png",
+        "sha256": "cc1985a940675d48d0bbc1cdb56904956f415a76952ed02f33ec63ce2838d59d"
+      },
+      {
+        "id": "icon_napa_cabbage",
+        "source": "item/icon_napa_cabbage/icon.png",
+        "sha256": "c72a8431b721d04af8489673b73e0797739f2576081b6e9acdf33f6c54d96768"
+      },
+      {
+        "id": "icon_nuka_pickles",
+        "source": "item/icon_nuka_pickles/icon.png",
+        "sha256": "53287e645858ea197620ec525116d7556562ba1778d53d035098290235656ead"
+      },
+      {
+        "id": "icon_oil",
+        "source": "item/icon_oil/icon.png",
+        "sha256": "f9571d4720a7634a692dc9fff8c664272082936f014a86c0cee0d0340ef298d8"
+      },
+      {
+        "id": "icon_okra",
+        "source": "item/icon_okra/icon.png",
+        "sha256": "1aa6f39568348a67d381ba146591c524d78d3107c86a15b5d4c3dbc2fafd570e"
+      },
+      {
+        "id": "icon_peach",
+        "source": "item/icon_peach/icon.png",
+        "sha256": "0fb0673608ed1fb9f67fd1c3211ed646a29dba297bcb729d5d36118ee5102d4d"
+      },
+      {
+        "id": "icon_pear",
+        "source": "item/icon_pear/icon.png",
+        "sha256": "3b6cfb56afcc1352381cffa8ee12ea85627798697552346abaebffcaeb4f7cdc"
+      },
+      {
+        "id": "icon_persimmon",
+        "source": "item/icon_persimmon/icon.png",
+        "sha256": "4f667c10994b9de8561690cff739112a226cae97e3bb0c7f0203154573d27cef"
+      },
+      {
+        "id": "icon_pickaxe",
+        "source": "item/icon_pickaxe/icon.png",
+        "sha256": "f062a537d19d082744289f5e5cb33536acffd6226ce4c09933d544d23007e985"
+      },
+      {
+        "id": "icon_pickle_barrel",
+        "source": "item/icon_pickle_barrel/icon.png",
+        "sha256": "99d451a24753cb61d401c29dd346df1a9cd7d16762fe0a171e9e2d99dea8e30e"
+      },
+      {
+        "id": "icon_pickled_vegetable",
+        "source": "item/icon_pickled_vegetable/icon.png",
+        "sha256": "422052ecda4bb4cb391667b8290df8711e4b8af08f63dafc8690d5e3f2e06a77"
+      },
+      {
+        "id": "icon_plain_rice",
+        "source": "item/icon_plain_rice/icon.png",
+        "sha256": "5ab3449b27d3bdbcb513b9a6ae941eeefb69ca04d7f3e5403e7e825f05183564"
+      },
+      {
+        "id": "icon_plum",
+        "source": "item/icon_plum/icon.png",
+        "sha256": "c31d7e55b2ea1b6c7950b1499136bb93316b673c13b4bb83fd93703c2a265a56"
+      },
+      {
+        "id": "icon_potato",
+        "source": "item/icon_potato/icon.png",
+        "sha256": "1a5d0c683e8622205bc39d3f7a14a09e71b9d9e269709990708f36ae1e6577b0"
+      },
+      {
+        "id": "icon_pumpkin",
+        "source": "item/icon_pumpkin/icon.png",
+        "sha256": "abdbf4d9155cc2667a1a90a3a7dfd52daba584b49a0a1ba411cc3725a45998dc"
+      },
+      {
+        "id": "icon_quality_compost",
+        "source": "item/icon_quality_compost/icon.png",
+        "sha256": "95a6b78bc41883b0f5ad62b7fd2b23036025f26460336b57d947023eda0e68b9"
+      },
+      {
+        "id": "icon_quick_pickles",
+        "source": "item/icon_quick_pickles/icon.png",
+        "sha256": "de06c8e8946cdf744af35de24ee7235a58f0ca5c695b61c32db63f42ff97ed04"
+      },
+      {
+        "id": "icon_radish",
+        "source": "item/icon_radish/icon.png",
+        "sha256": "99498c75063aa812ab40f4215b48df79edf242889a826635fd59925f1186b8ad"
+      },
+      {
+        "id": "icon_rain_barrel",
+        "source": "item/icon_rain_barrel/icon.png",
+        "sha256": "55ad647b664c40f64a8a2c60c7711cfaaf4e5faf326575efff64c91b2e0081f3"
+      },
+      {
+        "id": "icon_rapeseed",
+        "source": "item/icon_rapeseed/icon.png",
+        "sha256": "eaed4132390afa465c1bf69f5a6dbc532b55efd4b8d9409c0c9a7a5e3727d526"
+      },
+      {
+        "id": "icon_red_bean",
+        "source": "item/icon_red_bean/icon.png",
+        "sha256": "d2272b1df0ad6ef344d804a86cc4b0efac1be43050665cd1395b650ef69eadf7"
+      },
+      {
+        "id": "icon_red_bean_rice",
+        "source": "item/icon_red_bean_rice/icon.png",
+        "sha256": "5c055bd54f719f2d04490f1ca3f262337ac5f3fdac6fcbcd2971e12ecfea4204"
+      },
+      {
+        "id": "icon_rice_ball",
+        "source": "item/icon_rice_ball/icon.png",
+        "sha256": "2dd127751db7c0a537658d6c563cdaafe61e299d5ff41a45019f9fe56a68a9d9"
+      },
+      {
+        "id": "icon_rice_bran",
+        "source": "item/icon_rice_bran/icon.png",
+        "sha256": "467d81582e9c04a70e3e71706903c41e0314afb1ee609b9477ee672b58245363"
+      },
+      {
+        "id": "icon_rice_brown",
+        "source": "item/icon_rice_brown/icon.png",
+        "sha256": "ef92d9c3ab1c827209bb5a55b742f12c9c1c8dd92a4d399ba42ea8bf4bd58181"
+      },
+      {
+        "id": "icon_rice_seedling",
+        "source": "item/icon_rice_seedling/icon.png",
+        "sha256": "a54682e5255aa468a89b4a9406a9ed6dd21ff03336a1f4750cdc6c8ba692c915"
+      },
+      {
+        "id": "icon_rice_sheaf",
+        "source": "item/icon_rice_sheaf/icon.png",
+        "sha256": "bd44a923b753c0fff4e4005022295fd6aed6cc2594c49c794ab71de56c9434f1"
+      },
+      {
+        "id": "icon_rice_snow_aged",
+        "source": "item/icon_rice_snow_aged/icon.png",
+        "sha256": "de29dde96d1b4b6008ebdd76a719fe91ce2d6720a2c3c3c3608ef5aa07f95532"
+      },
+      {
+        "id": "icon_rice_white",
+        "source": "item/icon_rice_white/icon.png",
+        "sha256": "e9735e8f839fcad7ca945a3bff12e782b4dfbb0dcfc27657cda1c14dd5df9d42"
+      },
+      {
+        "id": "icon_rich_mayonnaise",
+        "source": "item/icon_rich_mayonnaise/icon.png",
+        "sha256": "3177dc0ff88e483efc81178f56627a1d56b426b70178ffe152a560e161bf17a3"
+      },
+      {
+        "id": "icon_roasted_sweet_potato",
+        "source": "item/icon_roasted_sweet_potato/icon.png",
+        "sha256": "ef42c2d956d86b4e55bd92c8f1a16010114352fef60cb44924ee38fb7935b89d"
+      },
+      {
+        "id": "icon_rolled_egg",
+        "source": "item/icon_rolled_egg/icon.png",
+        "sha256": "4520a3bc73d44314f71b972bf7bc6386986274c1c520e01bf9a7541c39c2d556"
+      },
+      {
+        "id": "icon_root_soup",
+        "source": "item/icon_root_soup/icon.png",
+        "sha256": "1df07f27277a4a07a4dfaf43b889571ff6340bc74d062213e1622e137fec30ce"
+      },
+      {
+        "id": "icon_rope",
+        "source": "item/icon_rope/icon.png",
+        "sha256": "acc8e6e07843c0c8f89174517664c6b2aff9ce7f5c2fc567b60b98645f21874c"
+      },
+      {
+        "id": "icon_salt",
+        "source": "item/icon_salt/icon.png",
+        "sha256": "96c458bfe595a5fba79cb65967aecf25d1b33f4ae82a2e750bac9f1def0f3b86"
+      },
+      {
+        "id": "icon_seed_box",
+        "source": "item/icon_seed_box/icon.png",
+        "sha256": "370e1160a6d8b894f994104d820e1afeffda022504c8b5c676b032ffbc626a04"
+      },
+      {
+        "id": "icon_seed_buckwheat",
+        "source": "item/icon_seed_buckwheat/icon.png",
+        "sha256": "d7e80b93818dd1ba913ba307464827f4fcb86b68230147c16cd8c8bec7e22d14"
+      },
+      {
+        "id": "icon_seed_cabbage",
+        "source": "item/icon_seed_cabbage/icon.png",
+        "sha256": "d8325f8256463ec6ed84adc244489e95db42191feb9a3425a7a5c856ca41e72e"
+      },
+      {
+        "id": "icon_seed_carrot",
+        "source": "item/icon_seed_carrot/icon.png",
+        "sha256": "e56611ae96049c973521d9fd710f749e0bab397dddcbe6204d874a3dc9cc100e"
+      },
+      {
+        "id": "icon_seed_corn",
+        "source": "item/icon_seed_corn/icon.png",
+        "sha256": "05fd7d50fe6bed85324fed2efc9588f1139c687dc001ead4786c70401c716cad"
+      },
+      {
+        "id": "icon_seed_cucumber",
+        "source": "item/icon_seed_cucumber/icon.png",
+        "sha256": "a19f0f18d05ef8a3e8823c9d7ba8145b21aac53311fa3924806a274b55fcf1ee"
+      },
+      {
+        "id": "icon_seed_daikon",
+        "source": "item/icon_seed_daikon/icon.png",
+        "sha256": "009b4b281f58d5990d2dc8feaf1e2bafd598e3cd580b0386da154bd6f0a3ef58"
+      },
+      {
+        "id": "icon_seed_edamame",
+        "source": "item/icon_seed_edamame/icon.png",
+        "sha256": "cc2b82a03e8ca3d01d81f5a514ce3b76686cb175da9d0b5e64329e7c4af1f7bd"
+      },
+      {
+        "id": "icon_seed_eggplant",
+        "source": "item/icon_seed_eggplant/icon.png",
+        "sha256": "4f83efd1d56ac13e7e0a9d99c0b4f72e11c4516672dec5c2b5805d6904e7cc23"
+      },
+      {
+        "id": "icon_seed_komatsuna",
+        "source": "item/icon_seed_komatsuna/icon.png",
+        "sha256": "9d704c626f90204fd43a16f2ffd68b227984510b9424dcabdf30242aeea5a4bb"
+      },
+      {
+        "id": "icon_seed_melon",
+        "source": "item/icon_seed_melon/icon.png",
+        "sha256": "5b2234a43128133b32a6fbe45843c76323973d5defdf0d6b831b8ad75a804773"
+      },
+      {
+        "id": "icon_seed_napa_cabbage",
+        "source": "item/icon_seed_napa_cabbage/icon.png",
+        "sha256": "a432abfa66d902586ca335bdc4ced567de0c75d3a6ea63622aad84bfd18a3ba3"
+      },
+      {
+        "id": "icon_seed_okra",
+        "source": "item/icon_seed_okra/icon.png",
+        "sha256": "b9b58521059cdb5cbf01d68b75593239c6e00fc70b85bbc3123eb1f5e2062207"
+      },
+      {
+        "id": "icon_seed_potato",
+        "source": "item/icon_seed_potato/icon.png",
+        "sha256": "cb3247e8d2038904c11cd74c66199215c34ff3b8ff0f6b97838fa47566f944c4"
+      },
+      {
+        "id": "icon_seed_pumpkin",
+        "source": "item/icon_seed_pumpkin/icon.png",
+        "sha256": "2a2b6fca8598b446e90dcf007d3e0845360d58648092554c7719b909b0e2a03e"
+      },
+      {
+        "id": "icon_seed_radish",
+        "source": "item/icon_seed_radish/icon.png",
+        "sha256": "d67d0d571c81b253fc0f0b0ba15acd879342f9424c66e4e88c05b4968e2909bc"
+      },
+      {
+        "id": "icon_seed_rapeseed",
+        "source": "item/icon_seed_rapeseed/icon.png",
+        "sha256": "a4888c2aef207d61f5a6bf0f39b999d427bab32ef770e3893ac056efeebbdc3c"
+      },
+      {
+        "id": "icon_seed_red_bean",
+        "source": "item/icon_seed_red_bean/icon.png",
+        "sha256": "a773f3df817038e762cdba356c73760cb5ad07ec11c019588b6dbb203cc99e61"
+      },
+      {
+        "id": "icon_seed_shiso",
+        "source": "item/icon_seed_shiso/icon.png",
+        "sha256": "a1dc268bd2a1363ad3679c96784670c2ad0865c392909f883e4ab02ab3c9d660"
+      },
+      {
+        "id": "icon_seed_sorter",
+        "source": "item/icon_seed_sorter/icon.png",
+        "sha256": "a50ba0c4ad781e76a5fbebe5d6306007774cb31fff36315e561a700ef6a5bebf"
+      },
+      {
+        "id": "icon_seed_spring_onion",
+        "source": "item/icon_seed_spring_onion/icon.png",
+        "sha256": "0fe3e11364d98d7d28e6cfd76fce488471e11e829fefd0375a0a3dcd4083f62b"
+      },
+      {
+        "id": "icon_seed_strawberry",
+        "source": "item/icon_seed_strawberry/icon.png",
+        "sha256": "e3409c9b7968474eb8b31d1c62a0425ad2138d37e51e43523c3be874e993744c"
+      },
+      {
+        "id": "icon_seed_sweet_potato",
+        "source": "item/icon_seed_sweet_potato/icon.png",
+        "sha256": "7429a6f95a85a9037084a07f21bfe7fd677e4427034665dd234fb1bf2fbeee6f"
+      },
+      {
+        "id": "icon_seed_taro",
+        "source": "item/icon_seed_taro/icon.png",
+        "sha256": "756d7e47bbad23080b927f76f9a39e0b1e76314921edffc85a93f7f1ce4a46c1"
+      },
+      {
+        "id": "icon_seed_tomato",
+        "source": "item/icon_seed_tomato/icon.png",
+        "sha256": "ea86520ba0ee4858bdd757632cdabe1059a1e3524626ac9258ed3d191372a19d"
+      },
+      {
+        "id": "icon_seed_turnip",
+        "source": "item/icon_seed_turnip/icon.png",
+        "sha256": "82adf1eaab83ddd16c1414fc955ff2125488c473df9f4c8743f40a9a8df940e7"
+      },
+      {
+        "id": "icon_shiso",
+        "source": "item/icon_shiso/icon.png",
+        "sha256": "ebda71406d5e59b6934352bd99ea2c47f415dc84699dbaa5028db212471467af"
+      },
+      {
+        "id": "icon_shiso_rice_ball",
+        "source": "item/icon_shiso_rice_ball/icon.png",
+        "sha256": "9a1bc2beb6c0f0b1f0e9f1607e935af36350d0052b5ccf9f02106b3e0825bbb7"
+      },
+      {
+        "id": "icon_shiso_tempura",
+        "source": "item/icon_shiso_tempura/icon.png",
+        "sha256": "5c609c58b98b14da1cf4ec39641da2296f322966d35544319d3352508dbb87dc"
+      },
+      {
+        "id": "icon_shovel",
+        "source": "item/icon_shovel/icon.png",
+        "sha256": "29299a30c29b44e7ff1635b33e25fab941fd30db2a91bffb7677ce46e6dd529a"
+      },
+      {
+        "id": "icon_sickle",
+        "source": "item/icon_sickle/icon.png",
+        "sha256": "87fd09e56033455ea984e746ad3f7cefdf4bfaa3ef0d8ee93b78aac907d51bca"
+      },
+      {
+        "id": "icon_simmered_daikon",
+        "source": "item/icon_simmered_daikon/icon.png",
+        "sha256": "c5fe3f5a649d48c11e2af7754c5159d6de2f133ed46574b4ed2ed4448ddcf635"
+      },
+      {
+        "id": "icon_simmered_pumpkin",
+        "source": "item/icon_simmered_pumpkin/icon.png",
+        "sha256": "ae20f2b22cb78967fb1dd53152b8930d46ffa67290cc6d72c944f118248ea448"
+      },
+      {
+        "id": "icon_simmered_taro",
+        "source": "item/icon_simmered_taro/icon.png",
+        "sha256": "373e529d0ba656650d83ced0e3cf1eeca6a8f5f9ff931500a408809ea77bb0e4"
+      },
+      {
+        "id": "icon_sluice_gate",
+        "source": "item/icon_sluice_gate/icon.png",
+        "sha256": "f8883ae5b022e9504244930ea40d6fbde77967a18c359c8b3a6a99511e675345"
+      },
+      {
+        "id": "icon_snow_rice",
+        "source": "item/icon_snow_rice/icon.png",
+        "sha256": "e9b76bbeccc9f94a59b2a70711eba7a11cfed270fed7a68da3955ead217ddbfd"
+      },
+      {
+        "id": "icon_snow_store",
+        "source": "item/icon_snow_store/icon.png",
+        "sha256": "f42db14ad706dce656dcdc48b14324b49b7f104aebc2f66a2626726037be492a"
+      },
+      {
+        "id": "icon_soy_sauce",
+        "source": "item/icon_soy_sauce/icon.png",
+        "sha256": "b8897c6be23f195201e48dae3c1f6efe40598213a945be44c30a20afb50c6e2c"
+      },
+      {
+        "id": "icon_spring_onion",
+        "source": "item/icon_spring_onion/icon.png",
+        "sha256": "8a18d42a2fa356517537718d1b94539d70d22d033c3b8affcf5e0e9098c615b2"
+      },
+      {
+        "id": "icon_spring_porridge",
+        "source": "item/icon_spring_porridge/icon.png",
+        "sha256": "e1360851ac99144d8b0038c07f11d71a9bd8186a6eaf9e5e937223f129acf7c5"
+      },
+      {
+        "id": "icon_steel_bar",
+        "source": "item/icon_steel_bar/icon.png",
+        "sha256": "56f370508ccf3c3446eb3db11b9e7172ec1638458f574309857e4678eeccca42"
+      },
+      {
+        "id": "icon_stone",
+        "source": "item/icon_stone/icon.png",
+        "sha256": "e863adf065ca3d0b443fd245403299d0405d8c8bd64aed805ad64af8db94738a"
+      },
+      {
+        "id": "icon_stone_path",
+        "source": "item/icon_stone_path/icon.png",
+        "sha256": "bb1624fe50355720493d38ebb5acd4421aead6219b310d67d622cb3b3c36c331"
+      },
+      {
+        "id": "icon_strawberry",
+        "source": "item/icon_strawberry/icon.png",
+        "sha256": "ae1e6b897f9a3605b48d32fc9e2fc0cdcf4e3b37f72456cc44c8d95ac58b6b2e"
+      },
+      {
+        "id": "icon_strawberry_milk",
+        "source": "item/icon_strawberry_milk/icon.png",
+        "sha256": "3864081dcf05223840c978526cac01ca9a4384776f02204d8af3a050373e44e0"
+      },
+      {
+        "id": "icon_sugar",
+        "source": "item/icon_sugar/icon.png",
+        "sha256": "8910c6bb9b095c9911cd7ab4e9c3220471adcf7cbfa106b1db8746fe407e15c5"
+      },
+      {
+        "id": "icon_sweet_bean_paste",
+        "source": "item/icon_sweet_bean_paste/icon.png",
+        "sha256": "f0e2cf250a59d12125a7ff85057e282ec0bde4655abfbebc2fa6bda1de584671"
+      },
+      {
+        "id": "icon_sweet_potato",
+        "source": "item/icon_sweet_potato/icon.png",
+        "sha256": "7ed9e7d13dd5ceb22b7f7f7991d615403c3b1e7cd98387a688d2e85ad78192d4"
+      },
+      {
+        "id": "icon_taro",
+        "source": "item/icon_taro/icon.png",
+        "sha256": "e9f2d0b6ac3e65448d12b038f1dd707315bac500372b27c7bdfebc3ca05ef15c"
+      },
+      {
+        "id": "icon_taro_soup",
+        "source": "item/icon_taro_soup/icon.png",
+        "sha256": "0068114f305a66fb839de5e296416c373761a2a57cb87f1b77ed46c8c61cc237"
+      },
+      {
+        "id": "icon_tomato",
+        "source": "item/icon_tomato/icon.png",
+        "sha256": "f4c08c4a3cdcd89831b3ccdb11ef8d6e524d8c946288213abc8d794e12dfbe31"
+      },
+      {
+        "id": "icon_tree_apple",
+        "source": "item/icon_tree_apple/icon.png",
+        "sha256": "a8ef5f3ecd29023676c3b56827f98dddf52678455e7564bb49444f4a92f5c55b"
+      },
+      {
+        "id": "icon_tree_cherry",
+        "source": "item/icon_tree_cherry/icon.png",
+        "sha256": "1802326f99860c2a2f1405e66b5aeea94c993f85f215ee3fcf77ea35e117b7af"
+      },
+      {
+        "id": "icon_tree_peach",
+        "source": "item/icon_tree_peach/icon.png",
+        "sha256": "75abab453e39525e771b6bbb476ef35c09e7958d97b79cbcddea1687094c1380"
+      },
+      {
+        "id": "icon_tree_pear",
+        "source": "item/icon_tree_pear/icon.png",
+        "sha256": "01f96b258e77c31e6a39b2e70d92fd757cf4f356518d6f0a82981b97d479289b"
+      },
+      {
+        "id": "icon_tree_persimmon",
+        "source": "item/icon_tree_persimmon/icon.png",
+        "sha256": "1b545d55e8617ddc1a0b9b32300d07971ba6719b0fdaf1822dd2c7ab1a15d3c0"
+      },
+      {
+        "id": "icon_tree_plum",
+        "source": "item/icon_tree_plum/icon.png",
+        "sha256": "6266bf0e529481007468ee948237c2368dbb01f1330541bb16508a785c635234"
+      },
+      {
+        "id": "icon_turnip",
+        "source": "item/icon_turnip/icon.png",
+        "sha256": "3ee171639c93d1763346b48b22ffc40625ffa5ef00aa2cc5fa1cfb747fefaff3"
+      },
+      {
+        "id": "icon_vegetable_omelet",
+        "source": "item/icon_vegetable_omelet/icon.png",
+        "sha256": "b3f40580016244729ecb81fbfa443a14fd287baaac52594535b7c841bb40133d"
+      },
+      {
+        "id": "icon_vegetable_tempura",
+        "source": "item/icon_vegetable_tempura/icon.png",
+        "sha256": "1cc41ed7ef463172d6c3ee93a3166c19f7777ba632225760c76eb4adb3c5da4d"
+      },
+      {
+        "id": "icon_watering_can",
+        "source": "item/icon_watering_can/icon.png",
+        "sha256": "a1d5fdae9e696d975af4594a1c4c060fe8cf94a8c4b0c5e4f2513c9e6e84974d"
+      },
+      {
+        "id": "icon_wheat_flour",
+        "source": "item/icon_wheat_flour/icon.png",
+        "sha256": "25e5f0d05a99e2a8b281983a464bdd1bd3141689dc694cec0a6f9b5606c37e5d"
+      },
+      {
+        "id": "icon_wood",
+        "source": "item/icon_wood/icon.png",
+        "sha256": "35079c1746a6cc710a11403804e6f533fa623aa0ab51bece8ced7e2e417e7f79"
+      },
+      {
+        "id": "icon_wood_fence",
+        "source": "item/icon_wood_fence/icon.png",
+        "sha256": "0984ea2e97ae3c0ab042369589de8ef31a4bd7ddc19570392425e09aae733e18"
+      },
+      {
+        "id": "icon_wooden_chest",
+        "source": "item/icon_wooden_chest/icon.png",
+        "sha256": "c15aa6349263dbd129d8879c1ffeb791b86d8eea977a51fec5ad018b3c05e34d"
+      },
+      {
+        "id": "icon_wool",
+        "source": "item/icon_wool/icon.png",
+        "sha256": "cab665e64c210c3842ac0c668c35ff50827c8b704fb5cfcf2c6f8b27dee8658c"
+      }
+    ]
+  }
+}

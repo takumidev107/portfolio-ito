@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>寿司オーダーシステム — 作品紹介 | proworks</title>
+  <meta name="description" content="客用・厨房・管理の3画面が連動する寿司注文デモ。スマートフォンで商品選びから注文、提供状況の確認、会計まで体験できます。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">アプリ <span>／</span> 店内注文・厨房・会計</p>
+        <h1>寿司オーダー<br>システム</h1>
+        <p class="case-lead">選ぶ、つくる、届ける。<br>一つの注文を、3つの画面で。</p>
+      </div>
+      <div class="case-overview">
+        <p>写真付きのメニューから寿司を注文し、厨房で調理・提供、管理画面で会計まで進められるデモです。客用・厨房・管理を切り替えて、お店の一連の流れを体験できます。</p>
+        <a class="work-link" href="/apps/sushi-order-system/">デモを試す <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">ブラウザごとに独立した仮想店舗を使います。注文や編集はほかの訪問者に影響せず、入口から初期状態に戻せます。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">食べたい一皿を</span><wbr><span style="white-space:nowrap">迷わず選べる</span></h2>
+        <p>48商品の写真と税込価格を掲載し、カテゴリと種類で絞り込めるようにしました。商品詳細で数量を選び、カートで内容を確かめてから注文します。送信した商品は受付・調理中・提供済の状態で確認できます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 厨房の画面</p>
+        <h2 id="design-title"><span style="white-space:nowrap">次につくるものが</span><wbr><span style="white-space:nowrap">ひと目で分かる</span></h2>
+        <p>厨房では卓番号、商品、数量、経過時間をカードにまとめました。握り・揚げ・ドリンクなど提供場所で絞り込み、調理と提供の状態を更新します。品切れの変更も客用メニューへ反映されます。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 店舗の管理</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">注文のあとも</span><wbr><span style="white-space:nowrap">会計までつながる</span></h2>
+        <p>卓の状況と伝票を確認し、会計を完了すると客用画面も閉卓状態に切り替わります。商品編集、呼び出し対応、品切れ、売上レポートを試せます。公開デモのスタッフ・端末・店舗設定は閲覧用です。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマートフォンへの対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">小さな画面でも</span><wbr><span style="white-space:nowrap">写真も操作も見える</span></h2>
+        <p>スマートフォンではカテゴリを折り返し、商品を縦に並べます。追加後は画面下のカートボタンから注文内容へ。管理画面の一覧は項目名付きのカードに切り替え、編集や会計のボタンが横に隠れないようにしました。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>0.1.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作・店内注文デモ</dd></div>
+          <div><dt>制作範囲</dt><dd>画面設計・実装・スマホ対応・公開</dd></div>
+          <div><dt>使用技術</dt><dd>React / TypeScript / Vite<br>NestJS / Prisma / SQLite<br>WebSocket</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/guest-desktop.webp" data-enlarge aria-label="客用メニュー画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 寿司オーダーシステム <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/guest-desktop.webp" width="1440" height="900" alt="写真付きの寿司メニューと注文状況を横に並べた客用画面" fetchpriority="high">
+        </a>
+        <figcaption><span>写真と価格で一皿を選ぶ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/kds-desktop.webp" data-enlarge aria-label="厨房画面を拡大">
+          <img src="./images/kds-desktop.webp" width="1440" height="900" alt="卓番号、商品、数量、経過時間と調理・提供ボタンを示す厨房画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>注文が届いたら厨房で調理・提供</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/admin-desktop.webp" data-enlarge aria-label="店舗管理画面を拡大">
+          <img src="./images/admin-desktop.webp" width="1440" height="900" alt="卓の人数、注文合計、呼び出しと伝票を確認できる管理画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>卓の状況を確認し伝票と会計へ</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/guest-mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/guest-mobile.webp" width="390" height="844" alt="折り返したカテゴリと寿司の写真、価格、追加ボタンを縦に表示するスマートフォン画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>幅に収めて商品を縦に並べる</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/apps/sushi-order-system/">デモを試す <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

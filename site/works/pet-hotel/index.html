@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>わんだふるホーム 犬のホテルと老犬ホームのサイト（WordPress） — 作品紹介 | proworks</title>
+  <meta name="description" content="東京都青梅市の一軒家で犬のホテルと老犬ホームを営む「わんだふるホーム」のサイトを、WordPress のマルチサイトの子サイトとして組んだ制作例。空き状況は部屋の数と予約からサイトが数え、料金表・空き状況・予約の料金の目安は管理画面の1か所から読む「計算する管理画面」を、電話の予約と繁忙期を足す前後の画面で解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">WordPress <span>／</span> 犬のホテルと老犬ホーム</p>
+        <h1><span style="display:inline-block">わんだふる</span><span style="display:inline-block">ホーム</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">空きも料金も</span><wbr><span style="white-space:nowrap">管理画面が数える</span></p>
+      </div>
+      <div class="case-overview">
+        <p>東京都青梅市の庭のある一軒家で、犬のホテル（ペットホテル）と老犬ホームを営む「わんだふるホーム」という設定のサイトです。WordPress のマルチサイトの子サイトとして、トップ・はじめての方へ・ペットホテル・老犬ホーム・料金・空き状況と予約・お預かり日記・お知らせ・施設とスタッフ・見学・相談・プライバシーポリシーの11ページを組みました。見せどころは「計算する管理画面」です。空き状況は手で押さず、部屋の数と予約の件数からサイトが日ごとに数えます。料金表・空き状況のカレンダー・予約の料金の目安の3か所は、管理画面の「料金と営業日」の1か所から読みます。電話の予約を1件足すと空きの印が変わり、繁忙期を足すと予約の料金の目安が上がる様子を、前後の画面で解説します（予約と見学のフォームは完了の画面まで進めますが、どこにも送りません）。</p>
+        <a class="work-link" href="/wp/pet-hotel/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title">写真を柴犬の形に切る</h2>
+        <p>同業の施設のサイトの構成と料金の型を調べ、デザインは Codex で作った4案のカンプから「あたたかい北欧の家」を選びました。地は生成り、文字はこげ茶、差し色はテラコッタとセージで、見出しは丸ゴシックです。ペットホテルと老犬ホームは同じ重さで扱い、トップの入口も同じ大きさのカードを2つ並べました。</p>
+        <p>写真は Codex で作った61枚です。先に看板犬の柴犬とスタッフのリファレンスシートを作って確かめてから量産したので、同じ犬と同じ人がページをまたいで出てきます。</p>
+        <p>サイトの顔は「柴犬の枠」です。トップの写真・2つの入口・日記のカードの写真を、左を向いた柴犬の形に切り抜きました。枠は画面に入るとアーチから柴犬の形に変わり、ときどき耳がぴくっと動き、マウスを乗せると耳を倒します。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 計算する管理画面</p>
+        <h2 id="design-title"><span style="white-space:nowrap">1か所を直せば</span><wbr><span style="white-space:nowrap">3か所が変わる</span></h2>
+        <p>管理画面に「料金と営業日」のページを1つ足しました。ホテルの1泊の料金（体重3つ×部屋2つ×通常と繁忙期の12の欄）・部屋の数・オプション・老犬ホームの月額・繁忙期・受付休みの曜日・これから2か月の日ごとの設定を、ここだけで直します。保存の前に全部の欄を確かめ、1つでも誤りがあれば何も保存しません。</p>
+        <p>料金表・空き状況のカレンダー・予約の料金の目安は、この設定を同じ1つの関数から読むので、保存すると3か所がそろって変わります。空きは「部屋の数−その夜の予約の数」で、○・△・×の印はサイトが日ごとに数えます。電話で受けた予約は予約の一覧に1件ずつ足します。見本の予約はよけるので電話の予約はいつも入り、電話の予約だけで部屋が埋まった夜に重なるときだけ、公開せずに下書きへ戻して知らせます。受付休みの曜日を変えると、ヘッダーやフッターの電話の受付時間の「水曜を除く」のような文も一緒に変わります。</p>
+        <p>同じ WordPress のエステサロンは入力欄を ACF で作りました。こちらは ACF や予約のプラグインを使わず、管理画面の画面・入力欄・計算をすべて子テーマの PHP と JavaScript で書いています。12の欄の料金表や繁忙期の一覧のような形を思いどおりに組め、外のプラグインの更新で壊れません。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 予約の流れ</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">空きを見てから</span><wbr><span style="white-space:nowrap">そのまま予約へ</span></h2>
+        <p>空き状況と予約のページは、お部屋を選び、2か月のカレンダーで預ける日と迎えの日を押す形です。カレンダーには○・△・×の印と、繁忙期の下線、受付休みの「休」が並びます。体重・頭数・オプションを選ぶたびに、右の料金の目安が泊まる夜ごとに通常か繁忙期かを見て足し上げ直します。</p>
+        <p>受付休みの日や満室の夜をはさむと、目安の代わりに理由を出して先へ進めません。入力・確認・完了の3つの画面まで試せますが、入力はブラウザの中だけで、どこにも送らず保存もしません。老犬ホームの見学・相談のフォームも同じ形です。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 動きと表示</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">夜もそばにいることを</span><wbr><span style="white-space:nowrap">スクロールで見せる</span></h2>
+        <p>トップのいちばんの見せ場は「昼から夜へ」です。画面を止めたままスクロールすると、同じ部屋の朝・昼・夕方・夜の写真が入れ替わり、地の色が生成りから夜の色へ変わって、最後に「22:00 見回り」「2:00 寝息を確かめる」の札が浮かびます。続く「お泊まりの1日」は、広い画面では横に送る時間割の上で時計の針が回ります。「年を重ねる一枚」では看板犬の柴犬が子犬から老犬へ年を重ね、2つの入口から次の節へは足あとの線が描かれていきます。</p>
+        <p>動きは外のライブラリを使わず、requestAnimationFrame と IntersectionObserver で組みました。画面に入っている部分だけを動かし、端末で動きを減らす設定にしている方には、止めずに縦に並べて見せます。サイトに無い検索・日付・投稿者の一覧のページは404を返し、どのページも検索には載せない設定です。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>WordPress の子テーマ・料金と営業日の画面・空きと料金の計算・予約と日記の入力欄の設計と構築</dd></div>
+          <div><dt>使用ツール</dt><dd>WordPress（マルチサイト）・SQLite・WP-CLI・ウェブパーツのプラグイン</dd></div>
+          <div><dt>ページ</dt><dd>11ページ（日記とお知らせの一覧を含む）、お預かり日記8件・お知らせ4件</dd></div>
+          <div><dt>言語</dt><dd>日本語</dd></div>
+          <div><dt>画面幅</dt><dd>960px 以上・600〜959px・599px 以下</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> WordPress ／ わんだふるホーム <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="わんだふるホームのトップ。上にロゴと7つのメニュー、空きを見て予約のボタン。左に小さなラベル「DOG HOTEL / SENIOR HOME」、題字「夜もそばにいる犬の家」（「そばに」だけテラコッタ色）、案内の文、空きを見て予約とはじめての方へのボタン。右に、編み目の毛布の上で柴犬のそばに子犬が眠る写真を、左を向いた柴犬の形に切り抜いたもの。写真の端に「22:00 今夜も見回ります」の札" fetchpriority="high">
+        </a>
+        <figcaption><span>写真を柴犬の形に切り抜いたトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="料金と営業日の画面を拡大">
+          <img src="./images/design.webp" width="1280" height="1783" alt="管理画面の「料金と営業日」。ペットホテルの1泊の料金（小型・中型・大型×個室と広い個室×通常と繁忙期の12の欄）、部屋の数（個室6・広い個室3）、オプション4つの料金、老犬ホームの月額3つ、繁忙期の一覧（年末年始・ゴールデンウィーク・お盆・秋の連休と空の2行）、受付休みの曜日（水に印）、これから2か月の日ごとの枠（通常・繁忙・休）と保存するのボタン" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>料金も休みも1つの画面で直す</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="予約の画面を拡大">
+          <img src="./images/feature.webp" width="1280" height="800" alt="空き状況と予約のページの入力の画面。上に入力・確認・完了の進み具合。左でお部屋に個室を選び、11月と12月のカレンダーで12月3日と5日を押してある（日ごとに○・△・休の印）。右の料金の目安は「12/3（木）〜12/5（土）2泊」、通常の夜 5,500円×2泊で11,000円、送り迎え（往復）3,300円、合計の目安14,300円と確認へのボタン" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>日を押すと料金の目安を夜ごとに足し上げる</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。ロゴとメニューのボタン。小さなラベル「DOG HOTEL / SENIOR HOME」、題字「夜もそばにいる犬の家」、案内の文、空きを見て予約とはじめての方へのボタン、その下に柴犬の形に切り抜いた柴犬の写真。画面の下に「空きを見て予約 ペットホテル・2か月の空き」のボタン" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span><span style="white-space:nowrap">スマートフォンでは画面の</span><wbr><span style="white-space:nowrap">下に予約のボタンを固定する</span></span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 管理画面で直すと</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">管理画面を並べて</span></h2>
+      <p>クライアントが管理画面で直すものを、公開したサイトの画面と並べて紹介します。繁忙期と電話の予約は、撮るために本番のサイトで1つずつ足し、足す前と後を同じ場所で撮りました（撮った後は元に戻しています）。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>料金表</h3>
+            <p>料金のページの表は「料金と営業日」の12の欄をそのまま出しています。体重の区分ごとに通常と繁忙期の1泊の料金が並び、部屋の名前の横の「6部屋・1頭用」のような数も部屋の数の欄から出ます。</p>
+            <p>欄に数字以外を入れたり空にしたりして保存すると、どの欄が違うかを並べて何も保存しません。保存できた料金は、次に開いたときから料金表・空き状況・予約の料金の目安のすべてに出ます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/price.webp" data-enlarge><img src="./images/tour/price.webp" width="1280" height="800" alt="公開したサイトの料金のページ。見出し「ペットホテル（1泊・1頭）」と、個室（6部屋・1頭用）と広い個室（3部屋・同じご家族の犬なら2頭まで）の2つの表。個室は小型5,500円・繁忙期6,600円、中型6,600円・7,700円、大型8,800円・9,900円。広い個室は小型7,700円・8,800円、中型8,800円・9,900円、大型11,000円・12,100円" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/price-admin.webp" data-enlarge><img src="./images/tour/price-admin.webp" width="1280" height="417" alt="管理画面の「料金と営業日」の上の部分。ペットホテルの1泊（1頭・税込・円）の表に、小型・中型・大型×個室と広い個室×通常と繁忙期の12の欄（5500・6600・7700・8800 ほか）、その下に部屋の数（個室6・広い個室3）" loading="lazy" decoding="async"></a><figcaption>管理画面（料金と営業日）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>繁忙期を足す</h3>
+            <p>繁忙期は、名前と月-日のはじめとおわりを1行ずつ書きます。年末年始のように年をまたいでも書け、消すときは印を付けて保存します。日ごとの設定で、1日だけ繁忙や休にすることもできます。</p>
+            <p>写真では「冬の連休」として12月3日と4日の夜を足しました。同じ個室の2泊の料金の目安が、通常の夜 5,500円×2泊の11,000円から、繁忙期の夜 6,600円×2泊の13,200円に変わり、カレンダーのその2日に繁忙期の下線が付きます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/busy-before.webp" data-enlarge><img src="./images/tour/busy-before.webp" width="1280" height="800" alt="公開したサイトの予約の画面。個室で12月3日から5日の2泊を選び、料金の目安は通常の夜 5,500円×2泊、合計の目安11,000円" loading="lazy" decoding="async"></a><figcaption>公開したサイト（繁忙期を足す前）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/busy-admin.webp" data-enlarge><img src="./images/tour/busy-admin.webp" width="1280" height="413" alt="管理画面の「料金と営業日」の繁忙期の一覧。年末年始 12-27〜01-04、ゴールデンウィーク 04-29〜05-06、お盆 08-10〜08-18、秋の連休 09-19〜09-23 に、足した冬の連休 12-03〜12-04 の行と、空の2行。各行の右に消すの印" loading="lazy" decoding="async"></a><figcaption>管理画面（「冬の連休」を足した）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/busy-after.webp" data-enlarge><img src="./images/tour/busy-after.webp" width="1280" height="800" alt="公開したサイトの同じ予約の画面。料金の目安は繁忙期の夜 6,600円×2泊、合計の目安13,200円。カレンダーの12月3日と4日に繁忙期の下線" loading="lazy" decoding="async"></a><figcaption>公開したサイト（足した後）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>電話の予約を足す</h3>
+            <p>電話で受けた予約は、予約の一覧の「電話の予約を足す」から入れます。部屋・預ける日・迎えの日・体重・頭数・犬の名前を入れて公開すると、その夜の空きが1つ減ります。</p>
+            <p>写真では、トップの「これから2週間の空き」で個室が △（残り1部屋）だった11月22日に、1泊の予約を足しました。公開した後、同じ日の個室が ×（満室）に変わります。一覧には日付が古びないよう毎日作り直す見本の予約も並びますが、電話の予約はそれとは別に残ります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/phone-before.webp" data-enlarge><img src="./images/tour/phone-before.webp" width="1280" height="800" alt="公開したサイトのトップの「これから2週間の空き」。11月21日から12月4日の個室と広い個室の印。11月22日（日）の個室は △" loading="lazy" decoding="async"></a><figcaption>公開したサイト（予約を足す前）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/phone-admin.webp" data-enlarge><img src="./images/tour/phone-admin.webp" width="1280" height="702" alt="管理画面の予約を編集の画面。「投稿を公開しました。」の知らせ、題「電話 こむぎ」、泊まりの欄に部屋（個室）・預ける日（2026/11/22）・迎えの日（2026/11/23）・体重（小型）・頭数（1）・犬の名前（こむぎ）。右に公開済みと更新のボタン" loading="lazy" decoding="async"></a><figcaption>管理画面（電話の予約を足した）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/phone-after.webp" data-enlarge><img src="./images/tour/phone-after.webp" width="1280" height="800" alt="公開したサイトのトップの「これから2週間の空き」。11月22日（日）の個室が × に変わり、ほかの日の印は足す前と同じ" loading="lazy" decoding="async"></a><figcaption>公開したサイト（足した後）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>お預かり日記</h3>
+            <p>お預かり日記は、スタッフが WordPress のいつもの編集画面で書く投稿です。題・本文・アイキャッチ画像に加えて、犬の名前・犬種（年齢）・ホテルか老犬ホームか・一覧の柴犬の枠で見せたい位置の欄を足しました。</p>
+            <p>見せたい位置を左・真ん中・右から選ぶと、一覧のカードで犬の顔が柴犬の枠から切れないよう写真が寄ります。公開すると、日記の一覧の先頭とトップの新着の欄に並びます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/diary.webp" data-enlarge><img src="./images/tour/diary.webp" width="1280" height="800" alt="公開したサイトのお預かり日記の一覧。柴犬の形に切り抜いた写真のカードが3列に並ぶ。2026.11.20 ペットホテル「はじめてのお泊まりで朝までぐっすり」むぎ トイプードル、2026.11.18 老犬ホーム「ひなたの窓辺で長いお昼寝」ゴン 柴犬（15歳）、2026.11.15 老犬ホーム「落ち葉の庭をゆっくり一周」ハル ミニチュアダックスフンド（13歳）ほか" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/diary-admin.webp" data-enlarge><img src="./images/tour/diary-admin.webp" width="1440" height="1068" alt="管理画面で日記「はじめてのお泊まりで朝までぐっすり」を開いた編集画面。題と本文の下に「犬と写真」の欄：犬の名前（むぎ）・犬種（年齢）（トイプードル）・ホテルか老犬ホームか（ペットホテル）・一覧の柴犬の枠で見せたい位置（真ん中）・2枚目からの写真。右にアイキャッチ画像と公開済み" loading="lazy" decoding="async"></a><figcaption>管理画面（日記の欄）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/wp/pet-hotel/" target="_blank" rel="noopener">わんだふるホームのサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

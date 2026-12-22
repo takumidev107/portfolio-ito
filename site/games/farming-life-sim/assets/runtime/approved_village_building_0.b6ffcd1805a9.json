@@ -1,0 +1,147 @@
+{
+  "frames": {
+    "building_cafe": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_carpenter": {
+      "frame": {
+        "x": 396,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_house_d": {
+      "frame": {
+        "x": 788,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    },
+    "building_inn": {
+      "frame": {
+        "x": 1180,
+        "y": 4,
+        "w": 448,
+        "h": 352
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 448,
+        "h": 352
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 448,
+        "h": 352
+      }
+    },
+    "building_museum": {
+      "frame": {
+        "x": 1636,
+        "y": 4,
+        "w": 384,
+        "h": 320
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 384,
+        "h": 320
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 384,
+        "h": 320
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_village_building_0.b6ffcd1805a9.png",
+    "size": {
+      "w": 2024,
+      "h": 360
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "building_cafe",
+        "source": "building/building_cafe/main.png",
+        "sha256": "be1f47bad947d857ced8e344b6ae2135b761633287d3f5994737484a0fd0e2b4"
+      },
+      {
+        "id": "building_carpenter",
+        "source": "building/building_carpenter/main.png",
+        "sha256": "7c6a6a411f00925126db256bc4a8048862e55b343899e30b9ee6424f23ce72d4"
+      },
+      {
+        "id": "building_house_d",
+        "source": "building/building_house_d/main.png",
+        "sha256": "559f8948b29fbd3e6e1b9e7211e66184f9b6f1be5183affbc5f87548f8c05313"
+      },
+      {
+        "id": "building_inn",
+        "source": "building/building_inn/main.png",
+        "sha256": "5893f2c4c38e7b9b7d33728cad87373c280722d1dae812adb6f5ceedd03b1ed4"
+      },
+      {
+        "id": "building_museum",
+        "source": "building/building_museum/main.png",
+        "sha256": "643299b1150bc3f4632c3f5be5a6aedd01c6352a6ddb9cc760aab51a6dfd2f7b"
+      }
+    ]
+  }
+}

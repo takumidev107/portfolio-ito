@@ -1,0 +1,4522 @@
+{
+  "frames": {
+    "chicken__s_idle_00": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_idle_01": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_react_00": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_react_01": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_react_02": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_react_03": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_walk_00": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_walk_01": {
+      "frame": {
+        "x": 284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_walk_02": {
+      "frame": {
+        "x": 324,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__s_walk_03": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_eat_00": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_eat_01": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_eat_02": {
+      "frame": {
+        "x": 484,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_eat_03": {
+      "frame": {
+        "x": 524,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_idle_00": {
+      "frame": {
+        "x": 564,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_idle_01": {
+      "frame": {
+        "x": 604,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_walk_00": {
+      "frame": {
+        "x": 644,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_walk_01": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_walk_02": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__w_walk_03": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_eat_00": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_eat_01": {
+      "frame": {
+        "x": 844,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_eat_02": {
+      "frame": {
+        "x": 884,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_eat_03": {
+      "frame": {
+        "x": 924,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_idle_00": {
+      "frame": {
+        "x": 964,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_idle_01": {
+      "frame": {
+        "x": 1004,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_walk_00": {
+      "frame": {
+        "x": 1044,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_walk_01": {
+      "frame": {
+        "x": 1084,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_walk_02": {
+      "frame": {
+        "x": 1124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__e_walk_03": {
+      "frame": {
+        "x": 1164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__n_idle_00": {
+      "frame": {
+        "x": 1204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__n_idle_01": {
+      "frame": {
+        "x": 1244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__n_walk_00": {
+      "frame": {
+        "x": 1284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__n_walk_01": {
+      "frame": {
+        "x": 1324,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__n_walk_02": {
+      "frame": {
+        "x": 1364,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "chicken__n_walk_03": {
+      "frame": {
+        "x": 1404,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "cow__s_idle_00": {
+      "frame": {
+        "x": 1444,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_idle_01": {
+      "frame": {
+        "x": 1516,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_react_00": {
+      "frame": {
+        "x": 1588,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_react_01": {
+      "frame": {
+        "x": 1660,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_react_02": {
+      "frame": {
+        "x": 1732,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_react_03": {
+      "frame": {
+        "x": 1804,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_walk_00": {
+      "frame": {
+        "x": 1876,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_walk_01": {
+      "frame": {
+        "x": 1948,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_walk_02": {
+      "frame": {
+        "x": 4,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__s_walk_03": {
+      "frame": {
+        "x": 76,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_eat_00": {
+      "frame": {
+        "x": 148,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_eat_01": {
+      "frame": {
+        "x": 220,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_eat_02": {
+      "frame": {
+        "x": 292,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_eat_03": {
+      "frame": {
+        "x": 364,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_idle_00": {
+      "frame": {
+        "x": 436,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_idle_01": {
+      "frame": {
+        "x": 508,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_walk_00": {
+      "frame": {
+        "x": 580,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_walk_01": {
+      "frame": {
+        "x": 652,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_walk_02": {
+      "frame": {
+        "x": 724,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__w_walk_03": {
+      "frame": {
+        "x": 796,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_eat_00": {
+      "frame": {
+        "x": 868,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_eat_01": {
+      "frame": {
+        "x": 940,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_eat_02": {
+      "frame": {
+        "x": 1012,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_eat_03": {
+      "frame": {
+        "x": 1084,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_idle_00": {
+      "frame": {
+        "x": 1156,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_idle_01": {
+      "frame": {
+        "x": 1228,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_walk_00": {
+      "frame": {
+        "x": 1300,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_walk_01": {
+      "frame": {
+        "x": 1372,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_walk_02": {
+      "frame": {
+        "x": 1444,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__e_walk_03": {
+      "frame": {
+        "x": 1516,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__n_idle_00": {
+      "frame": {
+        "x": 1588,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__n_idle_01": {
+      "frame": {
+        "x": 1660,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__n_walk_00": {
+      "frame": {
+        "x": 1732,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__n_walk_01": {
+      "frame": {
+        "x": 1804,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__n_walk_02": {
+      "frame": {
+        "x": 1876,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "cow__n_walk_03": {
+      "frame": {
+        "x": 1948,
+        "y": 60,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "duck__s_idle_00": {
+      "frame": {
+        "x": 4,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_idle_01": {
+      "frame": {
+        "x": 44,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_react_00": {
+      "frame": {
+        "x": 84,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_react_01": {
+      "frame": {
+        "x": 124,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_react_02": {
+      "frame": {
+        "x": 164,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_react_03": {
+      "frame": {
+        "x": 204,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_walk_00": {
+      "frame": {
+        "x": 244,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_walk_01": {
+      "frame": {
+        "x": 284,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_walk_02": {
+      "frame": {
+        "x": 324,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__s_walk_03": {
+      "frame": {
+        "x": 364,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_eat_00": {
+      "frame": {
+        "x": 404,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_eat_01": {
+      "frame": {
+        "x": 444,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_eat_02": {
+      "frame": {
+        "x": 484,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_eat_03": {
+      "frame": {
+        "x": 524,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_idle_00": {
+      "frame": {
+        "x": 564,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_idle_01": {
+      "frame": {
+        "x": 604,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_walk_00": {
+      "frame": {
+        "x": 644,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_walk_01": {
+      "frame": {
+        "x": 684,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_walk_02": {
+      "frame": {
+        "x": 724,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__w_walk_03": {
+      "frame": {
+        "x": 764,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_eat_00": {
+      "frame": {
+        "x": 804,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_eat_01": {
+      "frame": {
+        "x": 844,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_eat_02": {
+      "frame": {
+        "x": 884,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_eat_03": {
+      "frame": {
+        "x": 924,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_idle_00": {
+      "frame": {
+        "x": 964,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_idle_01": {
+      "frame": {
+        "x": 1004,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_walk_00": {
+      "frame": {
+        "x": 1044,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_walk_01": {
+      "frame": {
+        "x": 1084,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_walk_02": {
+      "frame": {
+        "x": 1124,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__e_walk_03": {
+      "frame": {
+        "x": 1164,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__n_idle_00": {
+      "frame": {
+        "x": 1204,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__n_idle_01": {
+      "frame": {
+        "x": 1244,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__n_walk_00": {
+      "frame": {
+        "x": 1284,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__n_walk_01": {
+      "frame": {
+        "x": 1324,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__n_walk_02": {
+      "frame": {
+        "x": 1364,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "duck__n_walk_03": {
+      "frame": {
+        "x": 1404,
+        "y": 116,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "goat__s_idle_00": {
+      "frame": {
+        "x": 1444,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_idle_01": {
+      "frame": {
+        "x": 1500,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_react_00": {
+      "frame": {
+        "x": 1556,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_react_01": {
+      "frame": {
+        "x": 1612,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_react_02": {
+      "frame": {
+        "x": 1668,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_react_03": {
+      "frame": {
+        "x": 1724,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_walk_00": {
+      "frame": {
+        "x": 1780,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_walk_01": {
+      "frame": {
+        "x": 1836,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_walk_02": {
+      "frame": {
+        "x": 1892,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__s_walk_03": {
+      "frame": {
+        "x": 1948,
+        "y": 116,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_eat_00": {
+      "frame": {
+        "x": 4,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_eat_01": {
+      "frame": {
+        "x": 60,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_eat_02": {
+      "frame": {
+        "x": 116,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_eat_03": {
+      "frame": {
+        "x": 172,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_idle_00": {
+      "frame": {
+        "x": 228,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_idle_01": {
+      "frame": {
+        "x": 284,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_walk_00": {
+      "frame": {
+        "x": 340,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_walk_01": {
+      "frame": {
+        "x": 396,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_walk_02": {
+      "frame": {
+        "x": 452,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__w_walk_03": {
+      "frame": {
+        "x": 508,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_eat_00": {
+      "frame": {
+        "x": 564,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_eat_01": {
+      "frame": {
+        "x": 620,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_eat_02": {
+      "frame": {
+        "x": 676,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_eat_03": {
+      "frame": {
+        "x": 732,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_idle_00": {
+      "frame": {
+        "x": 788,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_idle_01": {
+      "frame": {
+        "x": 844,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_walk_00": {
+      "frame": {
+        "x": 900,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_walk_01": {
+      "frame": {
+        "x": 956,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_walk_02": {
+      "frame": {
+        "x": 1012,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__e_walk_03": {
+      "frame": {
+        "x": 1068,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__n_idle_00": {
+      "frame": {
+        "x": 1124,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__n_idle_01": {
+      "frame": {
+        "x": 1180,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__n_walk_00": {
+      "frame": {
+        "x": 1236,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__n_walk_01": {
+      "frame": {
+        "x": 1292,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__n_walk_02": {
+      "frame": {
+        "x": 1348,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "goat__n_walk_03": {
+      "frame": {
+        "x": 1404,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_idle_00": {
+      "frame": {
+        "x": 1460,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_idle_01": {
+      "frame": {
+        "x": 1516,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_react_00": {
+      "frame": {
+        "x": 1572,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_react_01": {
+      "frame": {
+        "x": 1628,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_react_02": {
+      "frame": {
+        "x": 1684,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_react_03": {
+      "frame": {
+        "x": 1740,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_walk_00": {
+      "frame": {
+        "x": 1796,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_walk_01": {
+      "frame": {
+        "x": 1852,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_walk_02": {
+      "frame": {
+        "x": 1908,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__s_walk_03": {
+      "frame": {
+        "x": 1964,
+        "y": 172,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_eat_00": {
+      "frame": {
+        "x": 4,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_eat_01": {
+      "frame": {
+        "x": 60,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_eat_02": {
+      "frame": {
+        "x": 116,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_eat_03": {
+      "frame": {
+        "x": 172,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_idle_00": {
+      "frame": {
+        "x": 228,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_idle_01": {
+      "frame": {
+        "x": 284,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_walk_00": {
+      "frame": {
+        "x": 340,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_walk_01": {
+      "frame": {
+        "x": 396,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_walk_02": {
+      "frame": {
+        "x": 452,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__w_walk_03": {
+      "frame": {
+        "x": 508,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_eat_00": {
+      "frame": {
+        "x": 564,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_eat_01": {
+      "frame": {
+        "x": 620,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_eat_02": {
+      "frame": {
+        "x": 676,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_eat_03": {
+      "frame": {
+        "x": 732,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_idle_00": {
+      "frame": {
+        "x": 788,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_idle_01": {
+      "frame": {
+        "x": 844,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_walk_00": {
+      "frame": {
+        "x": 900,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_walk_01": {
+      "frame": {
+        "x": 956,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_walk_02": {
+      "frame": {
+        "x": 1012,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__e_walk_03": {
+      "frame": {
+        "x": 1068,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__n_idle_00": {
+      "frame": {
+        "x": 1124,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__n_idle_01": {
+      "frame": {
+        "x": 1180,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__n_walk_00": {
+      "frame": {
+        "x": 1236,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__n_walk_01": {
+      "frame": {
+        "x": 1292,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__n_walk_02": {
+      "frame": {
+        "x": 1348,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    },
+    "sheep__n_walk_03": {
+      "frame": {
+        "x": 1404,
+        "y": 228,
+        "w": 48,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 48,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 48,
+        "h": 48
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_animal_0.70538a18f9d8.png",
+    "size": {
+      "w": 2016,
+      "h": 280
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "chicken__s_idle_00",
+        "source": "animal/chicken/s_idle_00.png",
+        "sha256": "64cffa00187e1f2330a8c97713bbd422b1e740816003186f4fdf90b7298849e8"
+      },
+      {
+        "id": "chicken__s_idle_01",
+        "source": "animal/chicken/s_idle_01.png",
+        "sha256": "c6ecf5708e5a3f8f667cc506d590d3c289f3a15cd7213934df89878262e10abe"
+      },
+      {
+        "id": "chicken__s_react_00",
+        "source": "animal/chicken/s_react_00.png",
+        "sha256": "64cffa00187e1f2330a8c97713bbd422b1e740816003186f4fdf90b7298849e8"
+      },
+      {
+        "id": "chicken__s_react_01",
+        "source": "animal/chicken/s_react_01.png",
+        "sha256": "ba0fc7759b04c475ac733902faea6fc0aa80cd15b94f59d6417f103946c65f67"
+      },
+      {
+        "id": "chicken__s_react_02",
+        "source": "animal/chicken/s_react_02.png",
+        "sha256": "d7bdea8ded8e6244d248efd53310b34f4249525c8d5796124eb2f565661335a9"
+      },
+      {
+        "id": "chicken__s_react_03",
+        "source": "animal/chicken/s_react_03.png",
+        "sha256": "ba0fc7759b04c475ac733902faea6fc0aa80cd15b94f59d6417f103946c65f67"
+      },
+      {
+        "id": "chicken__s_walk_00",
+        "source": "animal/chicken/s_walk_00.png",
+        "sha256": "65ae3423afc54460b9573d188914cf8c54fa405459c146db2be78030ffd59663"
+      },
+      {
+        "id": "chicken__s_walk_01",
+        "source": "animal/chicken/s_walk_01.png",
+        "sha256": "65103e7b8d32637c6deffab6f25a82380a1bdfd7b108228a3d22f78cc513a968"
+      },
+      {
+        "id": "chicken__s_walk_02",
+        "source": "animal/chicken/s_walk_02.png",
+        "sha256": "197b7918c89b9c9f26bd263809e8da9b303e801aa72a5ea2283c80cb8cabc92b"
+      },
+      {
+        "id": "chicken__s_walk_03",
+        "source": "animal/chicken/s_walk_03.png",
+        "sha256": "aa1e6d90c2d2dfcab1db948b0d9e4d46eb5748cb3d87e3b76f9a72cb8de0d2ff"
+      },
+      {
+        "id": "chicken__w_eat_00",
+        "source": "animal/chicken/w_eat_00.png",
+        "sha256": "5807e82d48004b0bb19deff53cea2d9b4d98c8654d2d81b5ed289b417ca8ea1d"
+      },
+      {
+        "id": "chicken__w_eat_01",
+        "source": "animal/chicken/w_eat_01.png",
+        "sha256": "2815b519aa4c8beadcd70909715d8056c5892f6e9d323caa52ad849a80f63665"
+      },
+      {
+        "id": "chicken__w_eat_02",
+        "source": "animal/chicken/w_eat_02.png",
+        "sha256": "daf5cba708ec2701824dfd3cc4e8ad9786edae9ffafd54b79109488d6347e5d8"
+      },
+      {
+        "id": "chicken__w_eat_03",
+        "source": "animal/chicken/w_eat_03.png",
+        "sha256": "335b88534ccf1d28de162e7ac39f3ba64c27243ad97eaa57ee32d9f6752c0675"
+      },
+      {
+        "id": "chicken__w_idle_00",
+        "source": "animal/chicken/w_idle_00.png",
+        "sha256": "8bc1ce7aa54c5144cdcde1037683680cc7e44a81674b860efa1861aa0db59714"
+      },
+      {
+        "id": "chicken__w_idle_01",
+        "source": "animal/chicken/w_idle_01.png",
+        "sha256": "70e26cde1a8687d0ba6607e2ad7b22fa98183f0bc8e2d969c1ff3de73e723751"
+      },
+      {
+        "id": "chicken__w_walk_00",
+        "source": "animal/chicken/w_walk_00.png",
+        "sha256": "5c2ed80ee21af6c062102a36969261c2de2ca326a685c24080f3dad199d04b56"
+      },
+      {
+        "id": "chicken__w_walk_01",
+        "source": "animal/chicken/w_walk_01.png",
+        "sha256": "a00944c0514b341b75a9375c34c60719b11e7c3c12d2d499839f963b689a8f29"
+      },
+      {
+        "id": "chicken__w_walk_02",
+        "source": "animal/chicken/w_walk_02.png",
+        "sha256": "467ec9e51aea1f5d4bd7f10caf3a779f41d89a0c4aea2d7cc442018b1e99971b"
+      },
+      {
+        "id": "chicken__w_walk_03",
+        "source": "animal/chicken/w_walk_03.png",
+        "sha256": "886ecfee09dfbdb6727582f116688431d39ad407cad2e812a35c563208378a12"
+      },
+      {
+        "id": "chicken__e_eat_00",
+        "source": "animal/chicken/e_eat_00.png",
+        "sha256": "73ef3fb201f27703a37ea534a97f2410888808b7bb8ac337cea7a7df44ca755a"
+      },
+      {
+        "id": "chicken__e_eat_01",
+        "source": "animal/chicken/e_eat_01.png",
+        "sha256": "23df6fa10c73e52dbb4ce25d6464b1bb4fcd137b0da1154a08ab825ade30c86d"
+      },
+      {
+        "id": "chicken__e_eat_02",
+        "source": "animal/chicken/e_eat_02.png",
+        "sha256": "700f5d23ead1a1b8848261788da301570db56b8f2675a67afdb63cc165db2024"
+      },
+      {
+        "id": "chicken__e_eat_03",
+        "source": "animal/chicken/e_eat_03.png",
+        "sha256": "3f9b384df06695a2bad200b244105f9c8f362c3e0ad69044c892837ce066769e"
+      },
+      {
+        "id": "chicken__e_idle_00",
+        "source": "animal/chicken/e_idle_00.png",
+        "sha256": "a57190de6b0a47c56fbf930ea11408a62779cd5dd5b4d0877d791181a8893199"
+      },
+      {
+        "id": "chicken__e_idle_01",
+        "source": "animal/chicken/e_idle_01.png",
+        "sha256": "c0b7fd7b8eb8df9aa6be2292f01699982321eec73aa4cfa97ff988485abf25b8"
+      },
+      {
+        "id": "chicken__e_walk_00",
+        "source": "animal/chicken/e_walk_00.png",
+        "sha256": "5df75101de8949421a0e837baaea2867e0b9799426a17e59af0185eac3dde55a"
+      },
+      {
+        "id": "chicken__e_walk_01",
+        "source": "animal/chicken/e_walk_01.png",
+        "sha256": "2c7c9fe57b5a61cb31b734794c47f6bfa26087860cf7847d943616a9dd048077"
+      },
+      {
+        "id": "chicken__e_walk_02",
+        "source": "animal/chicken/e_walk_02.png",
+        "sha256": "6e8c0fcf0c6fb04564a2d2c6958c0abe11e9744b4150fd468dc4eac71a05412d"
+      },
+      {
+        "id": "chicken__e_walk_03",
+        "source": "animal/chicken/e_walk_03.png",
+        "sha256": "4ec1cd03f5e832aafcceacdee3e4afdd824620a96b921cc62434c4f265a08b24"
+      },
+      {
+        "id": "chicken__n_idle_00",
+        "source": "animal/chicken/n_idle_00.png",
+        "sha256": "e912b1ba8d212f33a590a911201ff452eb1768aace39b70c03f6061cfed7b78d"
+      },
+      {
+        "id": "chicken__n_idle_01",
+        "source": "animal/chicken/n_idle_01.png",
+        "sha256": "7125d6c1682368ce9249015d71434e5f82cda517ccad264a5d6213991925b6c3"
+      },
+      {
+        "id": "chicken__n_walk_00",
+        "source": "animal/chicken/n_walk_00.png",
+        "sha256": "bb37f8fc946016a531bcaddf5803ae71193170f117bd5b2ec4d993f7d71bb011"
+      },
+      {
+        "id": "chicken__n_walk_01",
+        "source": "animal/chicken/n_walk_01.png",
+        "sha256": "409d5579215b12bc4d6cc0c1e5c1e4ab4e133a2f2bfe747f41726af45f731cd0"
+      },
+      {
+        "id": "chicken__n_walk_02",
+        "source": "animal/chicken/n_walk_02.png",
+        "sha256": "12d958d834b7fbe36542c3851f989f01186471bc8f6b6b5b1b7937f1aa3d3fae"
+      },
+      {
+        "id": "chicken__n_walk_03",
+        "source": "animal/chicken/n_walk_03.png",
+        "sha256": "97adf528433911fb823541939376ddbb7c0cc9c1660136e999948722e4a5fb0f"
+      },
+      {
+        "id": "cow__s_idle_00",
+        "source": "animal/cow/s_idle_00.png",
+        "sha256": "2cc20b0f42d0c08221a45636cf10ccc54ea8d778bcefc0132af6b6ea71ce8339"
+      },
+      {
+        "id": "cow__s_idle_01",
+        "source": "animal/cow/s_idle_01.png",
+        "sha256": "ae13e80b253232aab80e87ee372cc847e8963d2bd51cb13b899fc33c4b8c8d04"
+      },
+      {
+        "id": "cow__s_react_00",
+        "source": "animal/cow/s_react_00.png",
+        "sha256": "2cc20b0f42d0c08221a45636cf10ccc54ea8d778bcefc0132af6b6ea71ce8339"
+      },
+      {
+        "id": "cow__s_react_01",
+        "source": "animal/cow/s_react_01.png",
+        "sha256": "f76118e4b6c984b7084a4706ca308b7bf52c0933bdfeb12867736eaca92ea995"
+      },
+      {
+        "id": "cow__s_react_02",
+        "source": "animal/cow/s_react_02.png",
+        "sha256": "10b0ccf0b1b668387e4540e40b1656a43d7073471b519d3bf68b9701587c98df"
+      },
+      {
+        "id": "cow__s_react_03",
+        "source": "animal/cow/s_react_03.png",
+        "sha256": "f76118e4b6c984b7084a4706ca308b7bf52c0933bdfeb12867736eaca92ea995"
+      },
+      {
+        "id": "cow__s_walk_00",
+        "source": "animal/cow/s_walk_00.png",
+        "sha256": "13d460a4254703e9a371697c0ce631b1ab6da9c73eced6b8a27048a54cbe1dfc"
+      },
+      {
+        "id": "cow__s_walk_01",
+        "source": "animal/cow/s_walk_01.png",
+        "sha256": "ab83146597d2d64e5f555fc7cf34799dd74ea6112d521980f37e2de84d23804a"
+      },
+      {
+        "id": "cow__s_walk_02",
+        "source": "animal/cow/s_walk_02.png",
+        "sha256": "c2b8710be24d24a36b8eeeaf000b20cc7bbe28ede78561e8f8186f5b10c21b9f"
+      },
+      {
+        "id": "cow__s_walk_03",
+        "source": "animal/cow/s_walk_03.png",
+        "sha256": "3b0f380eccba02c1319ba8a35bd1aa096eb43cd7eb15b92982f667510834882d"
+      },
+      {
+        "id": "cow__w_eat_00",
+        "source": "animal/cow/w_eat_00.png",
+        "sha256": "7c521e4ba2f2f23175e2a2b1dea724cd7c8bf200f41fbddc40462031d01d0d47"
+      },
+      {
+        "id": "cow__w_eat_01",
+        "source": "animal/cow/w_eat_01.png",
+        "sha256": "d0cb19a30c488085e209558d8abfcf2ec1b64f51a7cebe9f5e481b1963d0091a"
+      },
+      {
+        "id": "cow__w_eat_02",
+        "source": "animal/cow/w_eat_02.png",
+        "sha256": "0db0eec416327fb456f6a3444d0fc8f043ca01e517600824ef1e3a1339b66857"
+      },
+      {
+        "id": "cow__w_eat_03",
+        "source": "animal/cow/w_eat_03.png",
+        "sha256": "7c29891b762a484c0732e2304d4da513bc987a68d389c0289cf4f0bafd6ce18c"
+      },
+      {
+        "id": "cow__w_idle_00",
+        "source": "animal/cow/w_idle_00.png",
+        "sha256": "4f17668f65c715de61fb8cc129dc50282e2cbd795fd0de441a32353baf05f0bc"
+      },
+      {
+        "id": "cow__w_idle_01",
+        "source": "animal/cow/w_idle_01.png",
+        "sha256": "d6e34cd749b1b10fe05f590f35e2e909187ba7bff91e0253742f072c2bb277a3"
+      },
+      {
+        "id": "cow__w_walk_00",
+        "source": "animal/cow/w_walk_00.png",
+        "sha256": "6fd27e2634f16f8715aae6ad80a8f0233d82e17d94294db43d48ad224a5f2e0d"
+      },
+      {
+        "id": "cow__w_walk_01",
+        "source": "animal/cow/w_walk_01.png",
+        "sha256": "66477c322c0288a0881ba3da616d9f6b8047a4d5b11b1df389d3a08b3c9d7127"
+      },
+      {
+        "id": "cow__w_walk_02",
+        "source": "animal/cow/w_walk_02.png",
+        "sha256": "d5f01c0c0a70749e50502d9fecba01dc960d382fcf3893738a31f8f307589c33"
+      },
+      {
+        "id": "cow__w_walk_03",
+        "source": "animal/cow/w_walk_03.png",
+        "sha256": "4452fd0a3c8023918f8e5a8d9c7b26ca40c01978318a9cf3713d1958c8a29065"
+      },
+      {
+        "id": "cow__e_eat_00",
+        "source": "animal/cow/e_eat_00.png",
+        "sha256": "13361abfd9f71ce975e09b95713a045896eff72ed48089c678c28aec5a70f0f2"
+      },
+      {
+        "id": "cow__e_eat_01",
+        "source": "animal/cow/e_eat_01.png",
+        "sha256": "9adc6c006e735a13b9c3fbbab310e2e3c6fa3fccc52ef032b575a86c26157c03"
+      },
+      {
+        "id": "cow__e_eat_02",
+        "source": "animal/cow/e_eat_02.png",
+        "sha256": "9799ca22d0b03769e80c044d6bcef5d9df8deb9ace67fde1153fb3ca02df4207"
+      },
+      {
+        "id": "cow__e_eat_03",
+        "source": "animal/cow/e_eat_03.png",
+        "sha256": "5703da2d6b431a2ec6052b36d12b28cfa06ea979938a5bc04f7b9f9b24b64c0d"
+      },
+      {
+        "id": "cow__e_idle_00",
+        "source": "animal/cow/e_idle_00.png",
+        "sha256": "b36fdbe6b22c2267ba4af24ce72151963e286bd1dc0a81704c646f3a7fa8157a"
+      },
+      {
+        "id": "cow__e_idle_01",
+        "source": "animal/cow/e_idle_01.png",
+        "sha256": "d2608354bd3977c650d15d6fd8fab3cb121ae9e1b61870290aed0cab70187e42"
+      },
+      {
+        "id": "cow__e_walk_00",
+        "source": "animal/cow/e_walk_00.png",
+        "sha256": "22122cd63c6e96852e421fc937d0b627d32f29bc86f74c93b77665bff7bc9e69"
+      },
+      {
+        "id": "cow__e_walk_01",
+        "source": "animal/cow/e_walk_01.png",
+        "sha256": "3e524893037ff780211853de5e5074b87a7bd403354f7120b32699d9639cb03b"
+      },
+      {
+        "id": "cow__e_walk_02",
+        "source": "animal/cow/e_walk_02.png",
+        "sha256": "ca6ed48d2d5df60a607bea99bac1f33deb0896a0f8eb27a9d6f9ec9280dcdf4c"
+      },
+      {
+        "id": "cow__e_walk_03",
+        "source": "animal/cow/e_walk_03.png",
+        "sha256": "357a9d3a7fb5cf34411a5698b9f9d81595c0faf66edcd443f91ba00726ae89f8"
+      },
+      {
+        "id": "cow__n_idle_00",
+        "source": "animal/cow/n_idle_00.png",
+        "sha256": "e07b0dc8e7b3fbc5789e54b35f0c7360dd1fd52b3a9858a987ac3e620caf144b"
+      },
+      {
+        "id": "cow__n_idle_01",
+        "source": "animal/cow/n_idle_01.png",
+        "sha256": "b4552f74c99a17b7f05ed51ee2170ccd1f6efa3b816d5a072325969bc2da0e0d"
+      },
+      {
+        "id": "cow__n_walk_00",
+        "source": "animal/cow/n_walk_00.png",
+        "sha256": "7e3aabfe8a59d0bf7d28be11493807d3bab703eefdbda6fec3085352e806a2c2"
+      },
+      {
+        "id": "cow__n_walk_01",
+        "source": "animal/cow/n_walk_01.png",
+        "sha256": "0b9f352aaa05ed357b84debca1ac1237b3a52e19ac38e536db586efd3b90e2b3"
+      },
+      {
+        "id": "cow__n_walk_02",
+        "source": "animal/cow/n_walk_02.png",
+        "sha256": "9a156148a00178ae73658d8f77d86947aac9a4af10675dd9b86dcb94840767d5"
+      },
+      {
+        "id": "cow__n_walk_03",
+        "source": "animal/cow/n_walk_03.png",
+        "sha256": "5a7123d26ea85c0fae65b685b38e0901f0037468b9a5b0b8816d5c206fb4e2c9"
+      },
+      {
+        "id": "duck__s_idle_00",
+        "source": "animal/duck/s_idle_00.png",
+        "sha256": "4a8721d7b94b3eb6f72aa5b7c250e07345ea7ced86bdb3af4ea82fd2b570c89d"
+      },
+      {
+        "id": "duck__s_idle_01",
+        "source": "animal/duck/s_idle_01.png",
+        "sha256": "0c18ba651c35e7274075a1ecd1416edf090b75315eaeab6bfe80e62e768a85e0"
+      },
+      {
+        "id": "duck__s_react_00",
+        "source": "animal/duck/s_react_00.png",
+        "sha256": "4a8721d7b94b3eb6f72aa5b7c250e07345ea7ced86bdb3af4ea82fd2b570c89d"
+      },
+      {
+        "id": "duck__s_react_01",
+        "source": "animal/duck/s_react_01.png",
+        "sha256": "91bb557feb829b373e09d0a2fed1c84429693d3ffd583b3c78c89db018e7b344"
+      },
+      {
+        "id": "duck__s_react_02",
+        "source": "animal/duck/s_react_02.png",
+        "sha256": "8fd15f744652b19cde61bb87570f3918dae9be0e5ff2a2d122e1b1e24b19ff01"
+      },
+      {
+        "id": "duck__s_react_03",
+        "source": "animal/duck/s_react_03.png",
+        "sha256": "91bb557feb829b373e09d0a2fed1c84429693d3ffd583b3c78c89db018e7b344"
+      },
+      {
+        "id": "duck__s_walk_00",
+        "source": "animal/duck/s_walk_00.png",
+        "sha256": "b23be2d2d7fdb20f276cf4594f3d9759470fe7c4a0f3974ab52d527256b3310b"
+      },
+      {
+        "id": "duck__s_walk_01",
+        "source": "animal/duck/s_walk_01.png",
+        "sha256": "4a8721d7b94b3eb6f72aa5b7c250e07345ea7ced86bdb3af4ea82fd2b570c89d"
+      },
+      {
+        "id": "duck__s_walk_02",
+        "source": "animal/duck/s_walk_02.png",
+        "sha256": "d9400fd513c30f47e4b9880c15dd998e7f963256871e4281ce1592711f429ed5"
+      },
+      {
+        "id": "duck__s_walk_03",
+        "source": "animal/duck/s_walk_03.png",
+        "sha256": "169dd826d6c5dbbe965d7f428388e3cfd9701ebf7dcb7d51b1cf6c7d2dc28ca6"
+      },
+      {
+        "id": "duck__w_eat_00",
+        "source": "animal/duck/w_eat_00.png",
+        "sha256": "935ab49908d56cdc87c992f768d42db784278f34ebf01e978aac7a708a8892ef"
+      },
+      {
+        "id": "duck__w_eat_01",
+        "source": "animal/duck/w_eat_01.png",
+        "sha256": "f881b52f1e47546bf35cd3a34b469eab0e17df9b27c29c78b5c0065fee6b7a30"
+      },
+      {
+        "id": "duck__w_eat_02",
+        "source": "animal/duck/w_eat_02.png",
+        "sha256": "4807c86fedc474c8d80c06ea01f04279b9ee880a9afb710d9db1d0ce3c6c7c21"
+      },
+      {
+        "id": "duck__w_eat_03",
+        "source": "animal/duck/w_eat_03.png",
+        "sha256": "27bf50dae7d69a9931fedc3049ac4bc5d236bdb11321fd4357332b45dbe7eb46"
+      },
+      {
+        "id": "duck__w_idle_00",
+        "source": "animal/duck/w_idle_00.png",
+        "sha256": "c902d10c51a03e23ee754301327ce249ce0c0b5b37a2857ffa69fd6d32bef5b9"
+      },
+      {
+        "id": "duck__w_idle_01",
+        "source": "animal/duck/w_idle_01.png",
+        "sha256": "ec07174af527983465e9751c265152f3171fd1e4496000f6e826db66511d1e70"
+      },
+      {
+        "id": "duck__w_walk_00",
+        "source": "animal/duck/w_walk_00.png",
+        "sha256": "79fcb7da1e5c67f7b61b2c3f824bf9279f9517fee85e17959e4cd02ea4be21a3"
+      },
+      {
+        "id": "duck__w_walk_01",
+        "source": "animal/duck/w_walk_01.png",
+        "sha256": "c902d10c51a03e23ee754301327ce249ce0c0b5b37a2857ffa69fd6d32bef5b9"
+      },
+      {
+        "id": "duck__w_walk_02",
+        "source": "animal/duck/w_walk_02.png",
+        "sha256": "18c98810a124658cce4895f9428de7fc908d938ea7b429a602e9cc58fbca46b3"
+      },
+      {
+        "id": "duck__w_walk_03",
+        "source": "animal/duck/w_walk_03.png",
+        "sha256": "22dc1379488a06ed94481b7aba3d6ad3f75acf6a68617493329304c2b52e77ca"
+      },
+      {
+        "id": "duck__e_eat_00",
+        "source": "animal/duck/e_eat_00.png",
+        "sha256": "55a1bd1608b6fdef9aee3d54c3b1ef09336366d2be37d54863e500bc84445586"
+      },
+      {
+        "id": "duck__e_eat_01",
+        "source": "animal/duck/e_eat_01.png",
+        "sha256": "054e5d861d5962453cbe97a1c3144097db799415f9cc9ab0748ec99cb421ef0c"
+      },
+      {
+        "id": "duck__e_eat_02",
+        "source": "animal/duck/e_eat_02.png",
+        "sha256": "5a5423b998c5c0c665201d2593bedd9e6c08f1cae1a4e61fa2ab065c75ed8d2a"
+      },
+      {
+        "id": "duck__e_eat_03",
+        "source": "animal/duck/e_eat_03.png",
+        "sha256": "fe894d37a65271b630412fcc63158ae5e4153e395d03e89b24b1d26ccfe518fe"
+      },
+      {
+        "id": "duck__e_idle_00",
+        "source": "animal/duck/e_idle_00.png",
+        "sha256": "a8fc37221c979d1b340bb2839d1c3ab74e5131008f15f787af7eecaf0c9a1bd1"
+      },
+      {
+        "id": "duck__e_idle_01",
+        "source": "animal/duck/e_idle_01.png",
+        "sha256": "b0c7e6e88b9737b9d5b18405b07323f51211cd50eb113f2ac23753d097f6f497"
+      },
+      {
+        "id": "duck__e_walk_00",
+        "source": "animal/duck/e_walk_00.png",
+        "sha256": "a5b9b918ef894989c63884564cc8d8a37b3a5890de4e02649adc184bed82c7f1"
+      },
+      {
+        "id": "duck__e_walk_01",
+        "source": "animal/duck/e_walk_01.png",
+        "sha256": "a8fc37221c979d1b340bb2839d1c3ab74e5131008f15f787af7eecaf0c9a1bd1"
+      },
+      {
+        "id": "duck__e_walk_02",
+        "source": "animal/duck/e_walk_02.png",
+        "sha256": "daf0c928caa84a1adc7875f97dcb53d0de703e748ee915c85ae26dfb54525766"
+      },
+      {
+        "id": "duck__e_walk_03",
+        "source": "animal/duck/e_walk_03.png",
+        "sha256": "53ce4b66048adbad4512748d15e8cba3b4807af448092a7519395c4bc811e889"
+      },
+      {
+        "id": "duck__n_idle_00",
+        "source": "animal/duck/n_idle_00.png",
+        "sha256": "2e5b975c0adde1587892beb91d0cabfcd47181cbf137bf366955df6f8afce09d"
+      },
+      {
+        "id": "duck__n_idle_01",
+        "source": "animal/duck/n_idle_01.png",
+        "sha256": "755597e8d5f929322894fa8ebf6a07defa2e168ccb851e2c4d2238e4baf25f06"
+      },
+      {
+        "id": "duck__n_walk_00",
+        "source": "animal/duck/n_walk_00.png",
+        "sha256": "44643a07cea8d613545b3e464451d8c246ad5ffd1a6329d21ce58006d08e572a"
+      },
+      {
+        "id": "duck__n_walk_01",
+        "source": "animal/duck/n_walk_01.png",
+        "sha256": "d4e90d4b65c7877ca25dd5d0770fbf50c676c4dfd6bdff8d72ed9ef54aca2dee"
+      },
+      {
+        "id": "duck__n_walk_02",
+        "source": "animal/duck/n_walk_02.png",
+        "sha256": "3b885e56c1a45f7ec86bf627323a7b5bf14b6efaf1533782dfc1b7adc4850815"
+      },
+      {
+        "id": "duck__n_walk_03",
+        "source": "animal/duck/n_walk_03.png",
+        "sha256": "2e5b975c0adde1587892beb91d0cabfcd47181cbf137bf366955df6f8afce09d"
+      },
+      {
+        "id": "goat__s_idle_00",
+        "source": "animal/goat/s_idle_00.png",
+        "sha256": "2e2fdab3fbb2b0b1cedad1c8f7e78a919c4ac5f9614964580de2ad413d57c524"
+      },
+      {
+        "id": "goat__s_idle_01",
+        "source": "animal/goat/s_idle_01.png",
+        "sha256": "1f2ae8ac3c9948c4c252b482774c7ccd558f1e1dc42e436de6c8fcefe2e54ccf"
+      },
+      {
+        "id": "goat__s_react_00",
+        "source": "animal/goat/s_react_00.png",
+        "sha256": "2e2fdab3fbb2b0b1cedad1c8f7e78a919c4ac5f9614964580de2ad413d57c524"
+      },
+      {
+        "id": "goat__s_react_01",
+        "source": "animal/goat/s_react_01.png",
+        "sha256": "44919b466553e1ba4d313108a6b7aef5c1d1076eafd1d195c92337542275fcb4"
+      },
+      {
+        "id": "goat__s_react_02",
+        "source": "animal/goat/s_react_02.png",
+        "sha256": "22247708a3f4c21d6325032047f300bfa022bb1f9a6cfe9d38208ecc68c79242"
+      },
+      {
+        "id": "goat__s_react_03",
+        "source": "animal/goat/s_react_03.png",
+        "sha256": "44919b466553e1ba4d313108a6b7aef5c1d1076eafd1d195c92337542275fcb4"
+      },
+      {
+        "id": "goat__s_walk_00",
+        "source": "animal/goat/s_walk_00.png",
+        "sha256": "3f7f2861863d6b930be374414839bc4a6ce0c678331f0f519bde816eff637bf7"
+      },
+      {
+        "id": "goat__s_walk_01",
+        "source": "animal/goat/s_walk_01.png",
+        "sha256": "2e2fdab3fbb2b0b1cedad1c8f7e78a919c4ac5f9614964580de2ad413d57c524"
+      },
+      {
+        "id": "goat__s_walk_02",
+        "source": "animal/goat/s_walk_02.png",
+        "sha256": "bbc5fe2c89bc2def800a073f0986aeff7b4eedc65a9b403249c6575e980203f3"
+      },
+      {
+        "id": "goat__s_walk_03",
+        "source": "animal/goat/s_walk_03.png",
+        "sha256": "ad389d71a1ecd915b588b399df462512c2cb02f9a621ac4ad34c4fabc94a032d"
+      },
+      {
+        "id": "goat__w_eat_00",
+        "source": "animal/goat/w_eat_00.png",
+        "sha256": "edfda5f3ef1a6f1c3314c337ecd93e7f24b11f58d1b82dc5b802f006234eb534"
+      },
+      {
+        "id": "goat__w_eat_01",
+        "source": "animal/goat/w_eat_01.png",
+        "sha256": "52ef37420a85b506a7edf3e43a88f0e83d22c0c840f1638c38d661a4aa7fae73"
+      },
+      {
+        "id": "goat__w_eat_02",
+        "source": "animal/goat/w_eat_02.png",
+        "sha256": "f9f2f74ebe17ad231f4b6a4ecc23c41b020468f3a16545ca68d885c95c8d9f95"
+      },
+      {
+        "id": "goat__w_eat_03",
+        "source": "animal/goat/w_eat_03.png",
+        "sha256": "358167859e1e6d9d1d211e7dbe69b8470862aacf4d155fe42ac82af46997fa5b"
+      },
+      {
+        "id": "goat__w_idle_00",
+        "source": "animal/goat/w_idle_00.png",
+        "sha256": "fd44e1da8cf79a0502ccc75e02aab92bd9a21d840801b0b03f15a552ee927966"
+      },
+      {
+        "id": "goat__w_idle_01",
+        "source": "animal/goat/w_idle_01.png",
+        "sha256": "c33297fab4feb6154c34b3d780344b2d899d1b4c76ff7215c12cffe7221183d2"
+      },
+      {
+        "id": "goat__w_walk_00",
+        "source": "animal/goat/w_walk_00.png",
+        "sha256": "0207ef74f457f03af39d6746ca6c83db4da8e27e74095fdcef55e1a4d7c90373"
+      },
+      {
+        "id": "goat__w_walk_01",
+        "source": "animal/goat/w_walk_01.png",
+        "sha256": "de7b74176fe92c132913c6a2d5fb2dcc2c08a6d5e38495efedeb427f7a99d0d1"
+      },
+      {
+        "id": "goat__w_walk_02",
+        "source": "animal/goat/w_walk_02.png",
+        "sha256": "3e181392c2d80485ba03fc368d4d747c8ddd80ede7000e10aa5dbddacc5f3edb"
+      },
+      {
+        "id": "goat__w_walk_03",
+        "source": "animal/goat/w_walk_03.png",
+        "sha256": "fd44e1da8cf79a0502ccc75e02aab92bd9a21d840801b0b03f15a552ee927966"
+      },
+      {
+        "id": "goat__e_eat_00",
+        "source": "animal/goat/e_eat_00.png",
+        "sha256": "99ee4e06c00196496281370a3833d897f83fc938907e5a95886184281e1a3ad4"
+      },
+      {
+        "id": "goat__e_eat_01",
+        "source": "animal/goat/e_eat_01.png",
+        "sha256": "811f18455403274317da8fae7ba28d43fb15fcfbca0c945f322164c3418cdb35"
+      },
+      {
+        "id": "goat__e_eat_02",
+        "source": "animal/goat/e_eat_02.png",
+        "sha256": "075844046c9dd19827d3f04ddcb33d2e1fd612748fb02d7da7338905ff003865"
+      },
+      {
+        "id": "goat__e_eat_03",
+        "source": "animal/goat/e_eat_03.png",
+        "sha256": "24b242f4577ba438b53bbc94d8636bc5e3cfef6717b6938bc47ab8d9189c73af"
+      },
+      {
+        "id": "goat__e_idle_00",
+        "source": "animal/goat/e_idle_00.png",
+        "sha256": "6b7913e3ae06b8e011438ddd7909500bea0ea6a181d778b88c977b97dc413ecf"
+      },
+      {
+        "id": "goat__e_idle_01",
+        "source": "animal/goat/e_idle_01.png",
+        "sha256": "4f023a25bec7c6bfba9ffed588f736b2d88d859491a1f421f70a9b7c48570c21"
+      },
+      {
+        "id": "goat__e_walk_00",
+        "source": "animal/goat/e_walk_00.png",
+        "sha256": "170a5d8d83b0fab6d4fcc42f1c0237a1bbf64404f97d46901e84de6a59dbd4d3"
+      },
+      {
+        "id": "goat__e_walk_01",
+        "source": "animal/goat/e_walk_01.png",
+        "sha256": "f8f42ec8cc57c640b3d500bbafa8020f81654c1c56e41f3afa09da0671ccf94f"
+      },
+      {
+        "id": "goat__e_walk_02",
+        "source": "animal/goat/e_walk_02.png",
+        "sha256": "e2df2bbeacfa4e26ca8c1bfa467e47149eaf211a3093eec8cd5c1e1f2e8e1f35"
+      },
+      {
+        "id": "goat__e_walk_03",
+        "source": "animal/goat/e_walk_03.png",
+        "sha256": "6b7913e3ae06b8e011438ddd7909500bea0ea6a181d778b88c977b97dc413ecf"
+      },
+      {
+        "id": "goat__n_idle_00",
+        "source": "animal/goat/n_idle_00.png",
+        "sha256": "cacaaef341beb429debf1147147f5684155dcb2023fcb4843fe0ccefae94d257"
+      },
+      {
+        "id": "goat__n_idle_01",
+        "source": "animal/goat/n_idle_01.png",
+        "sha256": "6be5bc1014a2e584e02d9c087b87e76c64b9b7004e69b0797d14d28a00af5d06"
+      },
+      {
+        "id": "goat__n_walk_00",
+        "source": "animal/goat/n_walk_00.png",
+        "sha256": "fc215f88006717647cb8aeef2c0f2c36119636c5962eae2b03de0e5edc1b4422"
+      },
+      {
+        "id": "goat__n_walk_01",
+        "source": "animal/goat/n_walk_01.png",
+        "sha256": "cacaaef341beb429debf1147147f5684155dcb2023fcb4843fe0ccefae94d257"
+      },
+      {
+        "id": "goat__n_walk_02",
+        "source": "animal/goat/n_walk_02.png",
+        "sha256": "365438af9f2fcfd12681cea0363cd2f1adccd78c7558fa4065213a9e87ca4978"
+      },
+      {
+        "id": "goat__n_walk_03",
+        "source": "animal/goat/n_walk_03.png",
+        "sha256": "38832f6c78a67ac0183ccd090b4d2aa92d8c10c73e2ba6b0cedecb6569e97d62"
+      },
+      {
+        "id": "sheep__s_idle_00",
+        "source": "animal/sheep/s_idle_00.png",
+        "sha256": "4650da48eae7dd02bd874f45c9a8afd9f66f777de2bae729cb97f792abc0b339"
+      },
+      {
+        "id": "sheep__s_idle_01",
+        "source": "animal/sheep/s_idle_01.png",
+        "sha256": "b819cd9d20077e438a7748aa8ababcfadfd23cfe7b21e6a2d7eff1678187cddb"
+      },
+      {
+        "id": "sheep__s_react_00",
+        "source": "animal/sheep/s_react_00.png",
+        "sha256": "4650da48eae7dd02bd874f45c9a8afd9f66f777de2bae729cb97f792abc0b339"
+      },
+      {
+        "id": "sheep__s_react_01",
+        "source": "animal/sheep/s_react_01.png",
+        "sha256": "ea4190287a2d26f393713d954114ccb7b87a7effb11f78abba577f1c7412e246"
+      },
+      {
+        "id": "sheep__s_react_02",
+        "source": "animal/sheep/s_react_02.png",
+        "sha256": "c4e72d90be1f8fd19a72aa030a750e80c8fa1c229dbb392b2667fdf82ccca51b"
+      },
+      {
+        "id": "sheep__s_react_03",
+        "source": "animal/sheep/s_react_03.png",
+        "sha256": "ea4190287a2d26f393713d954114ccb7b87a7effb11f78abba577f1c7412e246"
+      },
+      {
+        "id": "sheep__s_walk_00",
+        "source": "animal/sheep/s_walk_00.png",
+        "sha256": "d28228313268b460a3ae7da0051c83ddd36609dba6e5c93bfb4df3aea12e9c9b"
+      },
+      {
+        "id": "sheep__s_walk_01",
+        "source": "animal/sheep/s_walk_01.png",
+        "sha256": "4650da48eae7dd02bd874f45c9a8afd9f66f777de2bae729cb97f792abc0b339"
+      },
+      {
+        "id": "sheep__s_walk_02",
+        "source": "animal/sheep/s_walk_02.png",
+        "sha256": "8693e3678e95a6df734842dc4dba6ed7bf2cb6dd80cab449ba8e695098e6ba78"
+      },
+      {
+        "id": "sheep__s_walk_03",
+        "source": "animal/sheep/s_walk_03.png",
+        "sha256": "d1b0178507d89fd611c0582c53d7a22ed0c973169a6371997ef45425906d4fa9"
+      },
+      {
+        "id": "sheep__w_eat_00",
+        "source": "animal/sheep/w_eat_00.png",
+        "sha256": "ec2a54ec3421ee5be5c5452dceb6bcf8ef19e10f7941493c3ffe3f00599d061b"
+      },
+      {
+        "id": "sheep__w_eat_01",
+        "source": "animal/sheep/w_eat_01.png",
+        "sha256": "af584edd6ee65f599ae8e6edae88363aec9ff1a8eb59f9fbe800af925926a518"
+      },
+      {
+        "id": "sheep__w_eat_02",
+        "source": "animal/sheep/w_eat_02.png",
+        "sha256": "08b027317bcfc2f4b5661f67ce6b15c974b50bfba8bee4e0842c2c45873347fb"
+      },
+      {
+        "id": "sheep__w_eat_03",
+        "source": "animal/sheep/w_eat_03.png",
+        "sha256": "84625d0858c6fbddcb7625e0bcb9aa47b4629b4a112fb27c1283d74655997c2b"
+      },
+      {
+        "id": "sheep__w_idle_00",
+        "source": "animal/sheep/w_idle_00.png",
+        "sha256": "b2431368360514d4b0cae109477c1e94ad597f15f0bfe689efaa931b13bf3dc5"
+      },
+      {
+        "id": "sheep__w_idle_01",
+        "source": "animal/sheep/w_idle_01.png",
+        "sha256": "19db2468c59baf7240be1c6ad2e77c595eff9cf9cdb764da6091193fca4e8617"
+      },
+      {
+        "id": "sheep__w_walk_00",
+        "source": "animal/sheep/w_walk_00.png",
+        "sha256": "89aceb16b7788a99dc169e0dd945df0e8572e8328ba71dd0d5f04b961fbbc1c8"
+      },
+      {
+        "id": "sheep__w_walk_01",
+        "source": "animal/sheep/w_walk_01.png",
+        "sha256": "9f5c22ecba9ad739dadbd9d8d210f06a939890afef8aeb4deaef94794b7dd775"
+      },
+      {
+        "id": "sheep__w_walk_02",
+        "source": "animal/sheep/w_walk_02.png",
+        "sha256": "04589b7562f7c441ff4e7bf6b5b28854aeb0211d1f75f00cfd9eed5d5db47d0a"
+      },
+      {
+        "id": "sheep__w_walk_03",
+        "source": "animal/sheep/w_walk_03.png",
+        "sha256": "b2431368360514d4b0cae109477c1e94ad597f15f0bfe689efaa931b13bf3dc5"
+      },
+      {
+        "id": "sheep__e_eat_00",
+        "source": "animal/sheep/e_eat_00.png",
+        "sha256": "db3a8a0f6f1c50df91030a89e027e19df40a893b951cdaa668eea533e5680b69"
+      },
+      {
+        "id": "sheep__e_eat_01",
+        "source": "animal/sheep/e_eat_01.png",
+        "sha256": "35669ce151257a7b792b9a7ae299daaf15fcbca2d78eeb14f19af508dbc0d6a4"
+      },
+      {
+        "id": "sheep__e_eat_02",
+        "source": "animal/sheep/e_eat_02.png",
+        "sha256": "d956d1143accb65e478f9b56b54a1bd4061f970b9a98b34f74b4cd3c8d26900a"
+      },
+      {
+        "id": "sheep__e_eat_03",
+        "source": "animal/sheep/e_eat_03.png",
+        "sha256": "85ad3ea23275c9bdbb3f9d36e82c16ce70daefb28ab1e90afaf3c982c16715ac"
+      },
+      {
+        "id": "sheep__e_idle_00",
+        "source": "animal/sheep/e_idle_00.png",
+        "sha256": "03a9e0f9ad2e84e9368250b693493bd11a6a2182346e8f9612605895a2d6808a"
+      },
+      {
+        "id": "sheep__e_idle_01",
+        "source": "animal/sheep/e_idle_01.png",
+        "sha256": "7ddc6378c32b1dc6c540fcb0e8edbd42c8bef4fb66c6655a1ac9e32b2b20dfd7"
+      },
+      {
+        "id": "sheep__e_walk_00",
+        "source": "animal/sheep/e_walk_00.png",
+        "sha256": "64b8c8064a830e2fd8bb9e0cd34394923c289d82a0ca47323a28a8eeff912cea"
+      },
+      {
+        "id": "sheep__e_walk_01",
+        "source": "animal/sheep/e_walk_01.png",
+        "sha256": "385b2c9e0e98483a5e11644debb9e5b8b0b0a4b82b4cc9bc15616c52591fbf29"
+      },
+      {
+        "id": "sheep__e_walk_02",
+        "source": "animal/sheep/e_walk_02.png",
+        "sha256": "3d427486760458b917688c0cf69ac92203c7b50e7aea2a2b86d131310ee4c09d"
+      },
+      {
+        "id": "sheep__e_walk_03",
+        "source": "animal/sheep/e_walk_03.png",
+        "sha256": "03a9e0f9ad2e84e9368250b693493bd11a6a2182346e8f9612605895a2d6808a"
+      },
+      {
+        "id": "sheep__n_idle_00",
+        "source": "animal/sheep/n_idle_00.png",
+        "sha256": "cbd8bf95d880ae61e960aa994d262e4f36d317d5f473ea8f7da6fdf88df6bb76"
+      },
+      {
+        "id": "sheep__n_idle_01",
+        "source": "animal/sheep/n_idle_01.png",
+        "sha256": "4fdcb019aa9caec84af8618d04ebef2500daa5b168b738fb1a4c6119dd69eb13"
+      },
+      {
+        "id": "sheep__n_walk_00",
+        "source": "animal/sheep/n_walk_00.png",
+        "sha256": "f8f6080671646826facde5be86296d737551b2aa1296552d8d8b9ae7c980f0f0"
+      },
+      {
+        "id": "sheep__n_walk_01",
+        "source": "animal/sheep/n_walk_01.png",
+        "sha256": "cbd8bf95d880ae61e960aa994d262e4f36d317d5f473ea8f7da6fdf88df6bb76"
+      },
+      {
+        "id": "sheep__n_walk_02",
+        "source": "animal/sheep/n_walk_02.png",
+        "sha256": "23287b40200d187b7e0ce3516689608f917b8acef5b65716781d83c9bf668535"
+      },
+      {
+        "id": "sheep__n_walk_03",
+        "source": "animal/sheep/n_walk_03.png",
+        "sha256": "24ea50b509b150723330d05173ba2f447929156d593cb0d56bb2b93d3cdee148"
+      }
+    ]
+  }
+}

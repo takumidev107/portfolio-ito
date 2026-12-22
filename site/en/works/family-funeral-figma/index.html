@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Minna no Osoushiki (Figma) — Project details | proworks</title>
+  <meta name="description" content="The company website of Minna no Osoushiki, a family funeral home in Utsunomiya, Tochigi, laid out in Figma as frames 1440 pixels wide. Notes on how the page and window frames were split for a Studio import, and on bringing the hero, logo mark and heading rule changed after launch back into the file.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+  <style>
+    .case-overview > p:first-child a { text-decoration: underline; }
+    .proto-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; min-width: 222px; min-height: 56px; margin-top: 12px; padding: 18px 28px; border: 1px solid var(--accent); border-radius: 4px; color: #fff; font-weight: 700; text-decoration: none; }
+    .proto-link:hover { background: var(--accent); }
+    .case-overview .proto-link { display: flex; width: fit-content; }
+    .case-actions { display: inline-grid; max-width: 100%; }
+    .case-actions .proto-link { width: auto; }
+    .case-actions .work-link { border: 1px solid transparent; }
+    .proto-tour { grid-column: 1 / -1; }
+    .proto-tour > p:not(.section-number) { max-width: 760px; }
+    .proto-screens { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+    .proto-screens figure { margin: 0; }
+    .proto-screens img { display: block; width: 100%; height: auto; border: 1px solid #42453c; }
+    .proto-screens figcaption { margin-top: 12px; color: #c4c6bd; font-size: 14px; line-height: 1.7; }
+    .proto-screens figcaption span { margin-right: 10px; color: var(--accent); font-size: 12px; letter-spacing: .1em; }
+    .board-tour { grid-column: 1 / -1; }
+    .board-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 80px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); column-gap: 64px; align-items: start; padding-top: 48px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { grid-column: 2; grid-row: 1; position: sticky; top: 32px; max-width: 600px; }
+    .tour-shot { grid-column: 1; grid-row: 1; margin: 0; border: 1px solid #42453c; background: #fff; }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .footer-visit { overflow-wrap: anywhere; }
+    .proto-compare { grid-column: 1 / -1; }
+    .proto-compare > p { max-width: 760px; }
+    .compare-panes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+    .compare-pane { margin: 0; min-width: 0; }
+    .compare-pane figcaption { margin-bottom: 12px; color: #c4c6bd; font-size: 14px; letter-spacing: .04em; }
+    .compare-pane iframe { display: block; width: 100%; height: min(78vh, 760px); border: 1px solid #42453c; background: #fff; }
+    @media (max-width: 900px) {
+      .proto-compare { grid-row: 4; }
+      .compare-panes { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 28px; }
+      .compare-pane iframe { height: 560px; }
+      .case-intent { grid-row: 5; }
+      .case-design { grid-row: 6; }
+      .visual-design { grid-row: 7; }
+      .case-feature { grid-row: 8; }
+      .visual-feature { grid-row: 9; }
+      .case-responsive { grid-row: 10; }
+      .visual-responsive { grid-row: 11; }
+      .case-info { grid-row: 12; }
+      .proto-tour { grid-row: 13; }
+      .proto-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+      .board-tour { grid-row: 14; }
+      .tour-list { margin-top: 36px; gap: 48px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 20px; padding-top: 32px; }
+      .tour-text, .tour-shot { grid-column: auto; grid-row: auto; }
+      .tour-text { position: static; }
+      .tour-shot { max-width: 400px; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Figma <span>/</span> Company website</p>
+        <h1>Minna no Osoushiki</h1>
+        <p class="case-lead">A funeral home&#x27;s website<br>laid out in 10 frames.</p>
+      </div>
+      <div class="case-overview">
+        <p>The Figma design file behind the company website of a family funeral home (<a href="/en/works/family-funeral/">Minna no Osoushiki, built in Studio</a>). Five pages (home, plans and costs, halls, contact and privacy) are frames 1440 pixels wide, set on one canvas with five more frames: a hall detail, the menu, the phone notice, the sent confirmation and the phone bar at the bottom of the phone layout. The ground is chrysanthemum white, the text deep indigo ink, the bands pale wisteria and the accent pale rose. Headings use BIZ UDPMincho, and body text and prices use BIZ UDPGothic. The file was imported with Figma to Studio, and responsiveness, the CMS and motion were added on the Studio side. The hero photo, logo mark and heading rule changed in Studio after launch have been brought back into this file in the same form.</p>
+        <div class="case-actions">
+          <a class="work-link" href="https://www.figma.com/design/2TcZQGxWRG2jnYQWA9JoyN?node-id=2-2" target="_blank" rel="noopener">Open in Figma <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <p class="case-note">This work is an original adaptation of a commissioned project. The Figma file is shared view-only and can be opened without signing in.</p>
+      </div>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/family-funeral-figma/images/board.webp" data-enlarge aria-label="Enlarge the board laid out in two rows">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Figma / Minna no Osoushiki Studio <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/family-funeral-figma/images/board.webp" width="1409" height="763" alt="A dark Figma canvas with 10 frames in two rows. The top row is home, plans and costs, halls, contact, privacy and a hall detail; the bottom row is the menu, phone-notice and sent-confirmation windows and the phone bar for the phone layout" fetchpriority="high">
+        </a>
+        <figcaption><span>Six 1440-wide frames and four smaller ones, each cut about 2,400px from the top.</span><span class="figure-index">01 / 03</span></figcaption>
+      </figure>
+    </div>
+    <div class="case-copy">
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Aim</p>
+        <h2 id="intent-title">Built as source data<br>for a Studio import.</h2>
+        <p>This file is not a picture made to be looked at; it is the source data for a Studio import. The first Studio work, Noctiluca Lighting Design, had shown that Figma to Studio carries over nested layers, the direction, spacing and padding of Auto Layout, links, images and text values, while colour styles, text styles and components arrive empty. So the file has no styles or components; colours and type are entered as plain values.</p>
+        <p>The header and footer sit on the home frame only, the consultation band closes the plans, halls and hall-detail frames, and the phone bar for the phone layout is a frame of its own. In Studio these four became components placed on all six pages.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — How it is built</p>
+        <h2 id="design-title">Only frames starting with &quot;/&quot;<br>become pages.</h2>
+        <p>The five page frames are named as paths — "/", "/plans", "/halls". In the import's Multi-page Mode, each frame whose name starts with "/" becomes one Studio page. They are 1440 wide and 1,274 to 7,719px tall. The 21 links between pages are set as Figma prototype links and become Studio page links on import.</p>
+        <p>The hall detail (a CMS dynamic page) and the three windows are frames whose names do not start with "/", because Studio cannot turn a static page into a dynamic page or a modal later. The dynamic page and the modals were created with "+" in Studio, and the frames' contents were pasted in with Figma to Studio's Copy to Clipboard. The menu and the phone bar are 390 wide; the phone notice and the sent confirmation are 480 wide.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Type and photos</p>
+        <h2 id="feature-title">Both BIZ UD typefaces<br>arrive as they are.</h2>
+        <p>In the Figma desktop app, BIZ UDPMincho for headings comes only in Regular, Medium and Black, with no Bold, so headings are set in Medium (500). In the two earlier works some type fell back to Noto Sans JP on import; here BIZ UDPMincho and BIZ UDPGothic both arrived as they were.</p>
+        <p>Photos are shrunk inside the plugin to JPEGs 640px wide and placed in frame fills, only to fix their positions; the real photos were uploaded again to Studio's assets. The text was poured in from the fictional client's data (dummy-client.json) by a custom development plugin, which then counts horizontal rows that would overflow a wide screen and headings that would not fit at phone size. The current version has none of either (63 headings checked).</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — After launch</p>
+        <h2 id="responsive-title">Three changes made in Studio<br>brought back to Figma.</h2>
+        <p>After launch, the hero photo became staff welcoming a family in front of the hall at dawn, the logo mark became two people in wisteria and navy holding a smaller person in rose between them, and the short line above each heading became a vertical rule on the left. After these were fixed in Studio, this file was rebuilt with the plugin so that the three match the published site.</p>
+        <p>In Studio the heading rule is drawn with borderLeft and paddingLeft on the heading's text box, because placing a separate line box beside it broke the title one character per line. Figma follows the same form: no line box, only a 2px stroke on the left of the text frame with 18px before the text. The dawn veil over the hero is a horizontal gradient here as well, as in Studio.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional website</dd></div>
+          <div><dt>Scope of work</dt><dd>Design in Figma (laid out for a Studio import)</dd></div>
+          <div><dt>Tools</dt><dd>Figma, a custom development plugin and Figma to Studio</dd></div>
+          <div><dt>Board size</dt><dd>Six frames 1440 × 1,274–7,719px, plus three windows and a phone bar</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/family-funeral-figma/images/design.webp" data-enlarge aria-label="Enlarge the cuts of the home frame">
+          <img src="/works/family-funeral-figma/images/design.webp" width="1409" height="763" alt="Three scenes from the home frame: the hero with the two entrances and the steps from the call to cremation on the left, the plans and halls in the middle, and the staff, FAQ and company details on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">View all <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Three scenes on the home frame: the hero and entrances, plans and halls, staff and FAQ.</span><span class="figure-index">02 / 03</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/family-funeral-figma/images/feature.webp" data-enlarge aria-label="Enlarge the cuts of the subpages">
+          <img src="/works/family-funeral-figma/images/feature.webp" width="1409" height="763" alt="Three subpage frames: plans and costs on the left, a hall detail (Takaragi Hall) in the middle and contact on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">View all <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The subpage pattern: plans and costs, a hall detail and contact.</span><span class="figure-index">03 / 03</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="https://www.figma.com/design/2TcZQGxWRG2jnYQWA9JoyN?node-id=2-2" target="_blank" rel="noopener">Open the Minna no Osoushiki Figma file <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

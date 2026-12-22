@@ -1,0 +1,503 @@
+{
+  "schemaVersion": 2,
+  "enemies": [
+    {
+      "id": "virel-scout",
+      "name": {
+        "ja": "ヴィレル斥候機",
+        "en": "VIREL SCOUT"
+      },
+      "kind": "machine",
+      "model": "enemy_virel_scout",
+      "hp": 24,
+      "hitRadius": 0.9,
+      "baseScore": 150,
+      "pulseReward": 10,
+      "move": {
+        "type": "sine",
+        "amplitudeX": 1.5,
+        "frequencyHz": 0.32
+      },
+      "attack": {
+        "pattern": "aimed",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 28,
+        "projectileDamage": 15,
+        "telegraphSec": 0.9,
+        "cooldownSec": 3.1
+      }
+    },
+    {
+      "id": "rill-cross",
+      "name": {
+        "ja": "リル横断機",
+        "en": "RILL CROSS"
+      },
+      "kind": "machine",
+      "model": "enemy_rill_cross",
+      "hp": 28,
+      "hitRadius": 0.9,
+      "baseScore": 170,
+      "pulseReward": 10,
+      "move": {
+        "type": "cross"
+      },
+      "attack": {
+        "pattern": "fan",
+        "count": 3,
+        "spreadDeg": 10,
+        "projectileSpeed": 27,
+        "projectileDamage": 14,
+        "telegraphSec": 0.9,
+        "cooldownSec": 3.4
+      }
+    },
+    {
+      "id": "hush-overtaker",
+      "name": {
+        "ja": "ハッシュ追越機",
+        "en": "HUSH OVERTAKER"
+      },
+      "kind": "machine",
+      "model": "enemy_hush_overtaker",
+      "hp": 34,
+      "hitRadius": 1,
+      "baseScore": 210,
+      "pulseReward": 10,
+      "move": {
+        "type": "overtake"
+      },
+      "attack": {
+        "pattern": "missile",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 22,
+        "projectileDamage": 20,
+        "telegraphSec": 1.1,
+        "cooldownSec": 4.5
+      }
+    },
+    {
+      "id": "spore-spire",
+      "name": {
+        "ja": "胞子塔",
+        "en": "SPORE SPIRE"
+      },
+      "kind": "creature",
+      "model": "enemy_spore_spire",
+      "hp": 160,
+      "hitRadius": 1,
+      "baseScore": 210,
+      "pulseReward": 10,
+      "move": {
+        "type": "emerge",
+        "emergeSec": 0.8
+      },
+      "attack": {
+        "pattern": "mine",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 0,
+        "projectileDamage": 20,
+        "telegraphSec": 1,
+        "cooldownSec": 2,
+        "recoverySec": 0.25
+      }
+    },
+    {
+      "id": "lash-vine",
+      "name": {
+        "ja": "鞭蔓",
+        "en": "LASH VINE"
+      },
+      "kind": "creature",
+      "model": "enemy_lash_vine",
+      "hp": 160,
+      "hitRadius": 1.1,
+      "baseScore": 240,
+      "pulseReward": 10,
+      "move": {
+        "type": "emerge",
+        "emergeSec": 0.8
+      },
+      "attack": {
+        "pattern": "fan",
+        "count": 4,
+        "spreadDeg": 8,
+        "projectileSpeed": 26,
+        "projectileDamage": 16,
+        "telegraphSec": 1,
+        "cooldownSec": 3.5
+      }
+    },
+    {
+      "id": "leap-pod",
+      "name": {
+        "ja": "跳躍獣",
+        "en": "LEAP POD"
+      },
+      "kind": "creature",
+      "model": "enemy_leap_pod",
+      "hp": 30,
+      "hitRadius": 0.9,
+      "baseScore": 200,
+      "pulseReward": 10,
+      "move": {
+        "type": "dive"
+      },
+      "attack": {
+        "pattern": "aimed",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 25,
+        "projectileDamage": 15,
+        "telegraphSec": 0.9,
+        "cooldownSec": 3
+      }
+    },
+    {
+      "id": "mire-moth",
+      "name": {
+        "ja": "湿原蛾",
+        "en": "MIRE MOTH"
+      },
+      "kind": "creature",
+      "model": "enemy_mire_moth",
+      "hp": 120,
+      "hitRadius": 0.85,
+      "baseScore": 190,
+      "pulseReward": 10,
+      "move": {
+        "type": "hover"
+      },
+      "attack": {
+        "pattern": "debris",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 30,
+        "projectileDamage": 20,
+        "telegraphSec": 1,
+        "cooldownSec": 2.3,
+        "recoverySec": 0.35
+      }
+    },
+    {
+      "id": "roof-turret",
+      "name": {
+        "ja": "屋上砲座",
+        "en": "ROOF TURRET"
+      },
+      "kind": "machine",
+      "model": "enemy_roof_turret",
+      "hp": 160,
+      "hitRadius": 1.1,
+      "baseScore": 260,
+      "pulseReward": 10,
+      "move": {
+        "type": "emerge",
+        "emergeSec": 0.8
+      },
+      "attack": {
+        "pattern": "beam",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 0,
+        "projectileDamage": 22,
+        "telegraphSec": 1.1,
+        "cooldownSec": 2.3,
+        "recoverySec": 0.35
+      }
+    },
+    {
+      "id": "crane-walker",
+      "name": {
+        "ja": "腕旋機",
+        "en": "CRANE WALKER"
+      },
+      "kind": "machine",
+      "model": "enemy_crane_walker",
+      "hp": 50,
+      "hitRadius": 1.2,
+      "baseScore": 280,
+      "pulseReward": 10,
+      "move": {
+        "type": "cross"
+      },
+      "attack": {
+        "pattern": "debris",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 28,
+        "projectileDamage": 20,
+        "telegraphSec": 1,
+        "cooldownSec": 3.8
+      }
+    },
+    {
+      "id": "storm-bomber",
+      "name": {
+        "ja": "ストーム爆撃機",
+        "en": "STORM BOMBER"
+      },
+      "kind": "machine",
+      "model": "enemy_storm_bomber",
+      "hp": 46,
+      "hitRadius": 1.1,
+      "baseScore": 270,
+      "pulseReward": 10,
+      "move": {
+        "type": "straight"
+      },
+      "attack": {
+        "pattern": "missile",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 22,
+        "projectileDamage": 23,
+        "telegraphSec": 1.1,
+        "cooldownSec": 4
+      }
+    },
+    {
+      "id": "arc-sentry",
+      "name": {
+        "ja": "アーク衛兵",
+        "en": "ARC SENTRY"
+      },
+      "kind": "machine",
+      "model": "enemy_arc_sentry",
+      "hp": 120,
+      "hitRadius": 1,
+      "baseScore": 250,
+      "pulseReward": 10,
+      "move": {
+        "type": "hover"
+      },
+      "attack": {
+        "pattern": "fan",
+        "count": 4,
+        "spreadDeg": 10,
+        "projectileSpeed": 27,
+        "projectileDamage": 16,
+        "telegraphSec": 1,
+        "cooldownSec": 2.3,
+        "recoverySec": 0.35
+      }
+    },
+    {
+      "id": "bloom-titan",
+      "name": {
+        "ja": "花冠巨体",
+        "en": "BLOOM TITAN"
+      },
+      "kind": "large",
+      "model": "enemy_bloom_titan",
+      "hp": 520,
+      "hitRadius": 2.3,
+      "baseScore": 1200,
+      "pulseReward": 25,
+      "move": {
+        "type": "hover",
+        "coreWindowTicks": 85,
+        "coreCycleTicks": 210
+      },
+      "attack": {
+        "pattern": "ring",
+        "count": 8,
+        "spreadDeg": 0,
+        "projectileSpeed": 25,
+        "projectileDamage": 18,
+        "telegraphSec": 1.2,
+        "cooldownSec": 2.8,
+        "recoverySec": 0.4
+      }
+    },
+    {
+      "id": "rail-warden",
+      "name": {
+        "ja": "軌道守護機",
+        "en": "RAIL WARDEN"
+      },
+      "kind": "large",
+      "model": "enemy_rail_warden",
+      "hp": 560,
+      "hitRadius": 2.4,
+      "baseScore": 1300,
+      "pulseReward": 25,
+      "move": {
+        "type": "hover",
+        "coreWindowTicks": 75,
+        "coreCycleTicks": 200
+      },
+      "attack": {
+        "pattern": "beam",
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 0,
+        "projectileDamage": 24,
+        "telegraphSec": 1.2,
+        "cooldownSec": 2.8,
+        "recoverySec": 0.4
+      }
+    },
+    {
+      "id": "vault-faller",
+      "name": {
+        "ja": "天蓋落獣",
+        "en": "VAULT FALLER"
+      },
+      "kind": "creature",
+      "model": "enemy_vault_faller",
+      "hp": 55,
+      "hitRadius": 1.1,
+      "baseScore": 250,
+      "pulseReward": 10,
+      "move": {
+        "type": "drop",
+        "warningSec": 1.2,
+        "fallSec": 0.8
+      },
+      "attack": {
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 28,
+        "projectileDamage": 18,
+        "telegraphSec": 1,
+        "cooldownSec": 3.2,
+        "pattern": "debris"
+      }
+    },
+    {
+      "id": "slate-crawler",
+      "name": {
+        "ja": "板岩這虫",
+        "en": "SLATE CRAWLER"
+      },
+      "kind": "creature",
+      "model": "enemy_slate_crawler",
+      "hp": 60,
+      "hitRadius": 1.1,
+      "baseScore": 250,
+      "pulseReward": 10,
+      "move": {
+        "type": "crawl",
+        "warningSec": 1.2,
+        "side": "left",
+        "speed": 2.4
+      },
+      "attack": {
+        "count": 3,
+        "spreadDeg": 9,
+        "projectileSpeed": 26,
+        "projectileDamage": 16,
+        "telegraphSec": 1,
+        "cooldownSec": 2.8,
+        "pattern": "fan"
+      }
+    },
+    {
+      "id": "mica-cloud",
+      "name": {
+        "ja": "雲母群蛾",
+        "en": "MICA CLOUD"
+      },
+      "kind": "creature",
+      "model": "enemy_mica_cloud",
+      "hp": 32,
+      "hitRadius": 0.8,
+      "baseScore": 250,
+      "pulseReward": 10,
+      "move": {
+        "type": "circle",
+        "amplitudeX": 1.3,
+        "frequencyHz": 0.35
+      },
+      "attack": {
+        "count": 1,
+        "spreadDeg": 0,
+        "projectileSpeed": 26,
+        "projectileDamage": 16,
+        "telegraphSec": 1,
+        "cooldownSec": 2.5,
+        "pattern": "aimed"
+      }
+    },
+    {
+      "id": "gorge-skimmer",
+      "name": {
+        "ja": "峡谷滑空獣",
+        "en": "GORGE SKIMMER"
+      },
+      "kind": "creature",
+      "model": "enemy_gorge_skimmer",
+      "hp": 40,
+      "hitRadius": 0.9,
+      "baseScore": 250,
+      "pulseReward": 10,
+      "move": {
+        "type": "sine",
+        "amplitudeX": 2.2,
+        "frequencyHz": 0.4
+      },
+      "attack": {
+        "count": 3,
+        "spreadDeg": 8,
+        "projectileSpeed": 26,
+        "projectileDamage": 16,
+        "telegraphSec": 1,
+        "cooldownSec": 3,
+        "pattern": "fan"
+      }
+    },
+    {
+      "id": "rift-burrower",
+      "name": {
+        "ja": "裂層潜獣",
+        "en": "RIFT BURROWER"
+      },
+      "kind": "large",
+      "model": "enemy_rift_burrower",
+      "hp": 620,
+      "hitRadius": 1.5,
+      "baseScore": 1400,
+      "pulseReward": 25,
+      "move": {
+        "type": "breach",
+        "warningSec": 1.5,
+        "arcSec": 1.1,
+        "from": "ground",
+        "coreWindowTicks": 70,
+        "coreCycleTicks": 170
+      },
+      "attack": {
+        "count": 0,
+        "spreadDeg": 0,
+        "projectileSpeed": 0,
+        "projectileDamage": 0,
+        "telegraphSec": 1,
+        "cooldownSec": 3,
+        "pattern": "none"
+      }
+    },
+    { "id": "comet-ram", "name": {"ja":"彗尾突撃機","en":"COMET RAM"}, "kind":"machine", "model":"enemy_comet_ram", "hp":46, "hitRadius":1, "baseScore":270, "pulseReward":10, "move":{"type":"ram"}, "attack":{"pattern":"none","count":0,"spreadDeg":0,"projectileSpeed":0,"projectileDamage":0,"telegraphSec":1.15,"cooldownSec":3.2} },
+    { "id": "flak-barge", "name": {"ja":"散弾砲艦","en":"FLAK BARGE"}, "kind":"machine", "model":"enemy_flak_barge", "hp":75, "hitRadius":1.3, "baseScore":310, "pulseReward":10, "move":{"type":"straight"}, "attack":{"pattern":"fan","count":5,"spreadDeg":8,"projectileSpeed":25,"projectileDamage":15,"telegraphSec":1,"cooldownSec":2.8} },
+    { "id": "vector-leader", "name": {"ja":"方位隊長機","en":"VECTOR LEADER"}, "kind":"machine", "model":"enemy_vector_leader", "hp":85, "hitRadius":1.2, "baseScore":340, "pulseReward":10, "move":{"type":"sine","amplitudeX":2.5,"frequencyHz":0.32}, "attack":{"pattern":"aimed","count":1,"spreadDeg":0,"projectileSpeed":27,"projectileDamage":20,"telegraphSec":1.1,"cooldownSec":3.8} },
+    { "id": "drift-jelly", "name": {"ja":"星海漂蛸","en":"DRIFT JELLY"}, "kind":"creature", "model":"enemy_drift_jelly", "hp":48, "hitRadius":1.1, "baseScore":280, "pulseReward":10, "move":{"type":"circle","amplitudeX":1.6,"frequencyHz":0.38}, "attack":{"pattern":"aimed","count":1,"spreadDeg":0,"projectileSpeed":27,"projectileDamage":17,"telegraphSec":1,"cooldownSec":2.6} },
+    { "id": "void-carrier-bay", "name": {"ja":"虚空母艦発進口","en":"VOID CARRIER BAY"}, "kind":"large", "model":"enemy_void_carrier_bay", "hp":750, "hitRadius":2.4, "baseScore":1700, "pulseReward":25, "move":{"type":"hover","holdZ":-60}, "attack":{"pattern":"launch","count":0,"spreadDeg":0,"projectileSpeed":0,"projectileDamage":0,"telegraphSec":1,"cooldownSec":2.6,"recoverySec":0.5,"launch":{"enemyIds":["bay-weaver","bay-orbiter"],"count":2}} },
+    { "id": "bay-weaver", "name": {"ja":"発進波縫機","en":"BAY WEAVER"}, "kind":"machine", "model":"enemy_bay_weaver", "hp":25, "hitRadius":0.75, "baseScore":150, "pulseReward":5, "move":{"type":"sine","amplitudeX":2.2,"frequencyHz":0.6,"speedScale":0.35}, "attack":{"pattern":"aimed","count":1,"spreadDeg":0,"projectileSpeed":25,"projectileDamage":14,"telegraphSec":0.9,"cooldownSec":3.4} },
+    { "id": "bay-orbiter", "name": {"ja":"発進環回機","en":"BAY ORBITER"}, "kind":"machine", "model":"enemy_bay_orbiter", "hp":25, "hitRadius":0.75, "baseScore":150, "pulseReward":5, "move":{"type":"circle","amplitudeX":2,"frequencyHz":0.45,"speedScale":0.35}, "attack":{"pattern":"aimed","count":1,"spreadDeg":0,"projectileSpeed":25,"projectileDamage":14,"telegraphSec":0.9,"cooldownSec":3.4} },
+    {"id": "shard-clinger", "name": {"ja": "岩殻吸着獣", "en": "SHARD CLINGER"}, "kind": "creature", "model": "enemy_shard_clinger", "hp": 68, "hitRadius": 1.1, "baseScore": 300, "pulseReward": 10, "move": {"type": "hover", "holdZ": -55}, "attack": {"pattern": "aimed", "count": 1, "spreadDeg": 9, "projectileSpeed": 27, "projectileDamage": 17, "telegraphSec": 1, "cooldownSec": 1.8, "recoverySec": 0.3}},
+    {"id": "cinder-hopper", "name": {"ja": "燠跳び獣", "en": "CINDER HOPPER"}, "kind": "creature", "model": "enemy_cinder_hopper", "hp": 62, "hitRadius": 1.1, "baseScore": 300, "pulseReward": 10, "move": {"type": "circle", "amplitudeX": 1.8, "frequencyHz": 0.45, "speedScale": 0.45}, "attack": {"pattern": "fan", "count": 3, "spreadDeg": 9, "projectileSpeed": 27, "projectileDamage": 17, "telegraphSec": 1, "cooldownSec": 1.8, "recoverySec": 0.3}},
+    {"id": "screen-needle", "name": {"ja": "岩陰針機", "en": "SCREEN NEEDLE"}, "kind": "machine", "model": "enemy_screen_needle", "hp": 58, "hitRadius": 0.9, "baseScore": 300, "pulseReward": 10, "move": {"type": "sine", "amplitudeX": 2.4, "frequencyHz": 0.4, "speedScale": 0.5}, "attack": {"pattern": "missile", "count": 1, "spreadDeg": 9, "projectileSpeed": 27, "projectileDamage": 17, "telegraphSec": 1, "cooldownSec": 1.8, "recoverySec": 0.3}},
+    {"id": "rubble-skater", "name": {"ja": "礫走機", "en": "RUBBLE SKATER"}, "kind": "machine", "model": "enemy_rubble_skater", "hp": 70, "hitRadius": 1.1, "baseScore": 300, "pulseReward": 10, "move": {"type": "cross", "speedScale": 0.45}, "attack": {"pattern": "fan", "count": 3, "spreadDeg": 9, "projectileSpeed": 27, "projectileDamage": 17, "telegraphSec": 1, "cooldownSec": 1.8, "recoverySec": 0.3}},
+    {"id": "crag-swarm", "name": {"ja": "岩群羽虫", "en": "CRAG SWARM"}, "kind": "creature", "model": "enemy_crag_swarm", "hp": 44, "hitRadius": 0.8, "baseScore": 300, "pulseReward": 10, "move": {"type": "circle", "amplitudeX": 1.2, "frequencyHz": 0.6, "speedScale": 0.45}, "attack": {"pattern": "aimed", "count": 1, "spreadDeg": 9, "projectileSpeed": 27, "projectileDamage": 17, "telegraphSec": 1, "cooldownSec": 1.8, "recoverySec": 0.3}},
+    {"id": "ore-bulwark", "name": {"ja": "鉱殻の守り手", "en": "ORE BULWARK"}, "kind": "large", "model": "enemy_ore_bulwark", "hp": 620, "hitRadius": 2.2, "baseScore": 1400, "pulseReward": 25, "move": {"type": "hover", "holdZ": -58, "coreWindowTicks": 90, "coreCycleTicks": 180}, "attack": {"pattern": "beam", "count": 1, "spreadDeg": 9, "projectileSpeed": 27, "projectileDamage": 17, "telegraphSec": 1.2, "cooldownSec": 2.3, "recoverySec": 0.3}},
+    {"id":"seam-turret","name":{"ja":"狭間砲座","en":"SEAM TURRET"},"hp":66,"hitRadius":1,"baseScore":320,"pulseReward":10,"model":"enemy_seam_turret","move":{"type":"straight","speedScale":0.4},"attack":{"count":1,"spreadDeg":10,"telegraphSec":1,"cooldownSec":1.8,"recoverySec":0.3,"pattern":"aimed","projectileSpeed":27,"projectileDamage":18},"kind":"machine"},
+    {"id":"vault-emitter","name":{"ja":"天井放射器","en":"VAULT EMITTER"},"hp":66,"hitRadius":1,"baseScore":320,"pulseReward":10,"model":"enemy_vault_emitter","move":{"type":"straight","speedScale":0.4},"attack":{"count":1,"spreadDeg":10,"telegraphSec":1,"cooldownSec":1.8,"recoverySec":0.3,"pattern":"beam","projectileSpeed":27,"projectileDamage":18},"kind":"machine"},
+    {"id":"rail-sentinel","name":{"ja":"軌条の番兵","en":"RAIL SENTINEL"},"hp":66,"hitRadius":1,"baseScore":320,"pulseReward":10,"model":"enemy_rail_sentinel","move":{"type":"sine","amplitudeX":1.6,"frequencyHz":0.55,"speedScale":0.45},"attack":{"count":3,"spreadDeg":10,"telegraphSec":1,"cooldownSec":1.8,"recoverySec":0.3,"pattern":"fan","projectileSpeed":27,"projectileDamage":18},"kind":"machine"},
+    {"id":"cable-leech","name":{"ja":"配線蛭","en":"CABLE LEECH"},"hp":66,"hitRadius":1,"baseScore":320,"pulseReward":10,"model":"enemy_cable_leech","move":{"type":"circle","amplitudeX":1.2,"frequencyHz":0.45,"speedScale":0.45},"attack":{"count":1,"spreadDeg":10,"telegraphSec":1,"cooldownSec":1.8,"recoverySec":0.3,"pattern":"aimed","projectileSpeed":27,"projectileDamage":18},"kind":"creature"},
+    {"id":"lens-wisp","name":{"ja":"レンズ浮遊機","en":"LENS WISP"},"hp":66,"hitRadius":1,"baseScore":320,"pulseReward":10,"model":"enemy_lens_wisp","move":{"type":"hover","holdZ":-55},"attack":{"count":1,"spreadDeg":10,"telegraphSec":1,"cooldownSec":1.8,"recoverySec":0.3,"pattern":"missile","projectileSpeed":27,"projectileDamage":18},"kind":"machine"},
+    {"id":"bulkhead-warden","name":{"ja":"隔壁守衛","en":"BULKHEAD WARDEN"},"hp":650,"hitRadius":2.2,"baseScore":1500,"pulseReward":25,"model":"enemy_bulkhead_warden","move":{"type":"hover","holdZ":-60,"coreWindowTicks":100,"coreCycleTicks":180},"attack":{"count":1,"spreadDeg":10,"telegraphSec":1.2,"cooldownSec":2.3,"recoverySec":0.3,"pattern":"beam","projectileSpeed":27,"projectileDamage":18},"kind":"large"}
+  ]
+}

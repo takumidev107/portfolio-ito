@@ -1,0 +1,47 @@
+{
+  "frames": {
+    "building_watermill_broken": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 320,
+        "h": 256
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 320,
+        "h": 256
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 256
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_outdoor_watermill_0.2dfb447541d8.png",
+    "size": {
+      "w": 328,
+      "h": 264
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "building_watermill_broken",
+        "source": "building/building_watermill_broken/main.png",
+        "sha256": "542d0bf8344e0000dfb84f284edb0cbeb6f14673c3ecfa7ec7044c7ed8a812f6"
+      }
+    ]
+  }
+}

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Garden of Gravity — Project details | proworks</title>
+  <meta name="description" content="A WebGL artwork where points of attraction and repulsion redirect particles into trails of light. A look at its visual effects, controls and saved compositions.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Art <span>/</span> Particles &amp; force fields in WebGL</p>
+        <h1>Garden of Gravity</h1>
+        <p class="case-lead">Place a point.<br>Let the flow draw.</p>
+      </div>
+      <div class="case-overview">
+        <p>A WebGL artwork where points of attraction and repulsion redirect particles, growing trails that resemble luminous flowers and vines. Instead of drawing lines directly, visitors shape a force field that generates patterns. Each garden can be saved as a composition and exported as JSON.</p>
+        <a class="work-link" href="/arts/garden/">View the live project (Japanese) <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Shape the environment.<br>Let patterns emerge.</h2>
+        <p>Visitors place points but cannot draw the lines themselves. Attraction and vortices bend the flow, while overlapping trails form patterns like flowers and vines.</p>
+        <p>Two attraction points are present from the start, sustaining vortices that turn in opposite directions. The garden is already moving when it opens, inviting visitors to watch before doing anything.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Trails of light<br>against the dark.</h2>
+        <p>A nearly solid blue-black background has a subtle radial gradient brightening its center. Particles use additive blending, with fine lines that keep the center from washing out to white.</p>
+        <p>Japanese Mincho serif type is used for the title and settings headings, with sans-serif text for control buttons. Attraction points are circles marked with a plus, while repulsion points are rings marked with a minus, so they can be distinguished without relying on color.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Place, move<br>and save a garden.</h2>
+        <p>A short press places an attraction point; a long press places a repulsion point. Drag points to move them, or switch to view mode to rotate the camera. Up to eight points can be placed and edited even while paused.</p>
+        <p>Settings cover trail duration, speed, color and quality, alongside three preset compositions. Saves retain the composition and generation parameters, not an exact instant of particle motion. Data stays in the browser or a JSON file and is not sent to a server.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">A smaller screen.<br>More room for the garden.</h2>
+        <p>On narrow screens, the bottom controls are limited to attraction, repulsion, view mode and settings. Settings move into a bottom sheet, and the title shrinks to leave more room for the garden.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / three.js / Vite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/garden/images/desktop.webp" data-enlarge aria-label="Enlarge the opening screen">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Garden of Gravity <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/garden/images/desktop.webp" width="1409" height="763" alt="Garden of Gravity opens on a dark background with teal particles forming two vortices around two attraction points marked with plus signs." fetchpriority="high">
+        </a>
+        <figcaption><span>Two attraction points set the first garden in motion.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/garden/images/trails.webp" data-enlarge aria-label="Enlarge the growing trails">
+          <img src="/works/garden/images/trails.webp" width="1409" height="763" alt="Six attraction points create large, overlapping spirals of teal light." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>More points weave the trails together.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/garden/images/settings.webp" data-enlarge aria-label="Enlarge the settings panel">
+          <img src="/works/garden/images/settings.webp" width="1409" height="763" alt="A settings panel with sliders for trail duration and speed, color and quality options, and preset compositions." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Adjust trails and speed as the garden grows.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/garden/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile screen">
+            <img src="/works/garden/images/mobile.webp" width="375" height="812" alt="A mobile screen with the garden below the title and attraction, repulsion, view and settings controls along the bottom." loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Controls at the bottom. A garden filling the screen.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/arts/garden/">Open Garden of Gravity (Japanese) <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

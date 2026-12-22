@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>霧灯観測所 — 作品紹介 | proworks</title>
+  <meta name="description" content="霧灯観測所の制作例。嵐の夜の灯台の観測所に閉じ込められ、残された記録と古い装置から灯台を取り戻す、ブラウザで遊ぶ1人用の3D脱出ゲームです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 3D脱出ゲーム</p>
+        <h1>霧灯観測所</h1>
+        <p class="case-lead"><span style="white-space:nowrap">嵐の夜の観測所で</span><br><span style="white-space:nowrap">止まった灯台を取り戻す</span></p>
+      </div>
+      <div class="case-overview">
+        <p>嵐の夜、保守点検に訪れた観測所に閉じ込められた主人公が、残された観測記録と古い装置を手掛かりに、鍵・電力・光の順に灯台を復旧して外へ出る、ブラウザで遊ぶ1人用の3D脱出ゲームです。玄関ロビー・作業室・記録保管室・灯台制御室の4つの部屋を、向きを変えながら調べていきます。</p>
+        <a class="work-link" href="/games/escape-game/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">記録を読み解き</span><wbr><span style="white-space:nowrap">止まった仕組みを</span><wbr><span style="white-space:nowrap">つなぎ直す</span></h2>
+        <p>怖さよりも、静けさと古い道具への好奇心、そして直していく手応えを大切にした脱出ゲームです。潮位図には記号の値が、ロッカーには読む順番が書かれていて、別々の場所にある手掛かりを照らし合わせると番号が分かります。同じように、日誌とダイヤル、制御室の番号票と光学盤がつながっています。</p>
+        <p>最初の版は、昼のように明るい平らな部屋でした。今回は据え置きのゲーム機の固定視点の謎解きに近い手ざわりを目標に、見た目・音・演出を作り直しました。謎の答え・判定・保存の仕組みは前の版のまま変えていません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">ランプの暖色と</span><wbr><span style="white-space:nowrap">嵐の青灰の2色で照らす</span></h2>
+        <p>4つの部屋はBlenderで作り込みました。本棚の本は1冊ずつ高さと傾きを変え、作業室には工具を掛けた板や配管、制御室には計器の並ぶ操作卓を置いています。窓の外には海と灯台が見え、雨粒がガラスを流れ、ときどき稲光が空を照らします。</p>
+        <p>光は物語の進み方に合わせて変わります。はじめは非常灯の赤みだけの暗い部屋で、電気が戻ると作業灯と機器のランプが点き、灯台が灯ると窓の外を光の束がゆっくり回ります。出口を開けると雨が弱まり、空が夜明けの色に変わります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title">7つの関門と3段階のヒント</h2>
+        <p>ロッカーの番号、記録保管室の鍵、3連ダイヤル、ヒューズの交換、制御室の番号、鏡の光路、非常出口の確認番号の7つの関門を順に越えていきます。行き詰まったときは、謎ごとに3段階のヒントを少しずつ開けられます。拾った資料は日誌に残り、いつでも読み返せます。</p>
+        <p>進行はブラウザに自動で保存され、JSONに書き出して別の端末へ移すこともできます。BGM2曲・雨音・効果音10種は作曲と効果音を生成する道具で作りました。雷鳴は稲光に、扉や引き出しの音は動きに合わせて鳴ります。続きから開いたときは、過去の音や動きを繰り返しません。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">マウス・</span><wbr><span style="white-space:nowrap">キーボード・タッチ</span><br><span style="white-space:nowrap">文字200%でも</span><wbr><span style="white-space:nowrap">最後まで遊べる</span></h2>
+        <p>パソコンではクリックと矢印キー、スマートフォンではタップで遊べます。TabとEnterとEscapeだけでもすべての操作ができ、文字を200%に大きくした狭い画面でも最後まで進めることを確かめています。</p>
+        <p>画質は自動・高・軽量から選べ、軽量では影と光のにじみを切って動きを軽くします。演出を軽減する設定を入れると、カメラの揺れ・稲光・扉の動きが止まります。</p>
+        <p>お知らせと部屋の説明は必要なときだけ出し、次の操作で閉じます。上の帯の目のボタンを押すと、文字とボタンを隠して部屋の絵だけを見られます。スマートフォンの縦持ちでは操作を画面の下に寄せ、中央に絵を残します。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>2.1.1</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・3Dモデル・音・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / three.js / Canvas 2D / Vite / Web Audio / Blender</dd></div>
+          <div><dt>対応画面</dt><dd>PC（マウス・キーボード）・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/archive.webp?v=20261022" data-enlarge aria-label="記録保管室の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 霧灯観測所 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/archive.webp?v=20261022" width="1408" height="792" alt="花模様の壁紙の記録保管室を、机の上のランプが暖かく照らしている画面。机には「星→潮→灯」の札と3連ダイヤル、壁には額に入った海図と3枚の紙、右の棚には巻いた図面が並び、上には雨の流れる小窓、右上に「3連ダイヤル」のボタン、下に部屋の説明と所持品の帯が出ている" fetchpriority="high">
+        </a>
+        <figcaption><span>机のランプが記録保管室を照らす</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/lobby.webp?v=20261022" data-enlarge aria-label="玄関ロビーの画面を拡大">
+          <img src="./images/lobby.webp?v=20261022" width="1408" height="792" alt="嵐の夜の玄関ロビー。両脇の壁灯が灯る縦長の窓の向こうに、雨の中の消えた灯台が見え、左に潮位図の記号凡例の額とベンチ、右に「記録保管室」の札の扉がある。右上に「潮位図」「記録保管室の扉」のボタン、下に「風雨の音が壁を打ちます。」で始まる説明が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>雨の窓の向こうに止まった灯台</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/beacon.webp?v=20261022" data-enlarge aria-label="灯台制御室の画面を拡大">
+          <img src="./images/beacon.webp?v=20261022" width="1408" height="792" alt="灯台制御室の横長の窓いっぱいに灯台の塔と灯室が見え、手前の光学盤の上では光源から出た光の線が2枚の鏡で折れて受光器へ届いている。左右に計器の並ぶ盤、上に「受光器が反応した。点灯確認票を日誌に記録した。」の知らせ、右上に「プリズム台」「光学盤」のボタンが出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>光路がつながり灯台が灯る</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/dawn.webp?v=20261022" data-enlarge aria-label="夜明けのエンディングの画面を拡大">
+          <img src="./images/dawn.webp?v=20261022" width="1408" height="792" alt="玄関ロビーの窓の外が夜明けの橙と桃色の空に変わり、灯台が立っている画面。下に「霧の向こうへ」の見出しと「霧灯は再び、海の道しるべになった。」の文、「結果を見る」のボタンが出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>出口を開けると夜明けが来る</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/escape-game/">霧灯観測所を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

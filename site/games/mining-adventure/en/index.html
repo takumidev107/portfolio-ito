@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" class="title-art-ready">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39;; media-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;none&#39;">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101e29">
+  <title>DEEP VEIN</title>
+  <base href="../"><link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <meta name="description" content="A 2D mining adventure. Pilot a small mining rig toward 1,200 m, collect ore, and upgrade your equipment.">
+  <script type="module" crossorigin src="./assets/index-DpuuP61X.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Br6mvTgQ.css">
+<meta name="offline-build-id" content="4605bd406a4ca68768181a7b"></head>
+<body>
+  <main>
+    <header><div><span class="eyebrow">DEEP VEIN</span><h1>Mining adventure</h1></div><span class="edition">Mine and upgrade</span></header>
+    <section id="title" class="intro" aria-labelledby="title-heading">
+      <p class="eyebrow">Find your own way underground.</p>
+      <h2 id="title-heading">Dig deeper.<br>Keep enough fuel to return.</h2>
+      <p>Dig through the earth in a small rig and scan for copper.<br>Hover up the shaft and return to the surface.</p>
+      <button id="start" type="button">Start</button>
+      <p class="hint">View and change controls in Settings</p>
+    </section>
+    <section id="game" hidden aria-label="Mining site">
+      <div class="viewport">
+        <canvas id="world-canvas" width="1280" height="720" tabindex="0" aria-label="Mining site"></canvas>
+        <div class="hud resources">
+          <div class="resource" data-state="normal"><label for="hp">HP</label><meter id="hp" min="0" max="100" value="100"></meter><output id="hp-value">100 / 100</output><svg class="gauge" viewBox="0 0 80 44" aria-hidden="true"><path class="gauge-scale" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-lit" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-needle" d="M 40 36 L 40 8"/><circle cx="40" cy="36" r="3"/></svg><span class="warning-lamp" aria-hidden="true"></span></div>
+          <div class="resource" data-state="normal"><label for="fuel">Fuel</label><meter id="fuel" min="0" max="100" value="100"></meter><output id="fuel-value">100 / 100</output><svg class="gauge" viewBox="0 0 80 44" aria-hidden="true"><path class="gauge-scale" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-lit" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-needle" d="M 40 36 L 40 8"/><circle cx="40" cy="36" r="3"/></svg><span class="warning-lamp" aria-hidden="true"></span></div>
+          <div class="resource" data-state="normal"><label for="heat">Heat</label><meter id="heat" min="0" max="100" value="0"></meter><output id="heat-value">0 / 100</output><svg class="gauge" viewBox="0 0 80 44" aria-hidden="true"><path class="gauge-scale" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-lit" d="M 8 36 A 32 32 0 0 1 72 36"/><path class="gauge-needle" d="M 40 36 L 40 8"/><circle cx="40" cy="36" r="3"/></svg><span class="warning-lamp" aria-hidden="true"></span></div>
+        </div>
+        <div class="hud depth">Depth <strong id="depth">0.0 m</strong><span class="odometer" aria-hidden="true"></span><br>Cargo <strong id="cargo-value">0 / 100 kg</strong><br><span id="credits">0 Cr</span></div>
+        <div class="notifications" aria-live="polite"><p id="transaction-message" role="status"></p><p id="warning" role="status"></p><p id="stream-message" role="status"></p></div>
+        <p id="scan" class="hud scan">Terrain scan</p><p id="target" class="hud target">Aim: Down</p><p id="objective" class="hud objective"></p>
+        <button id="pause-button" class="secondary" type="button" aria-label="Pause">Ⅱ</button>
+        <button id="retry-save" type="button" hidden>Retry saving exploration data</button>
+        <div id="touch-controls" hidden aria-label="Touch controls"></div><p id="touch-warning" class="hud" hidden></p><p id="interaction-hint" class="hud" hidden></p><p id="return-hint" class="hud" hidden></p>
+        <section id="menus" class="menu-panel" role="dialog" aria-modal="true" aria-label="Base and cargo" hidden></section>
+        <div id="pause-panel" class="pause-panel" role="dialog" aria-modal="true" aria-labelledby="pause-heading" hidden>
+          <h2 id="pause-heading">Pause</h2><p id="pause-reason"></p>
+          <p id="controls-guide"></p>
+          <p id="save-status" role="status"></p>
+          <button id="generation-retry" hidden>Retry loading terrain</button>
+          <button id="resume" type="button">Resume</button><button id="rescue" class="secondary" type="button">Request rescue</button><button id="pause-settings" type="button">Settings</button><button id="pause-cargo" type="button">Cargo and rig</button><button id="pause-map" type="button">Map</button><button id="pause-history" type="button">Notification history</button><button id="pause-logbook" type="button">Logbook</button><button id="pause-missions" type="button">Missions</button><button id="save-title" class="secondary" type="button">Save and return to title</button>
+        </div>
+      </div>
+    </section>
+    <section id="settings-panel" class="pause-panel" role="dialog" aria-modal="true" aria-label="Settings" hidden></section>
+    <section id="backup-panel" class="pause-panel" role="dialog" aria-modal="true" aria-label="Save export and storage management" hidden></section>
+    <section id="history-panel" class="pause-panel" role="dialog" aria-modal="true" aria-label="Notification history" hidden></section>
+    <section id="save-problem" class="pause-panel" role="dialog" aria-modal="true" aria-label="Save problem" hidden>
+      <h2>Could not save</h2><p id="save-loss"></p>
+      <p>Export your unsaved progress, or free up storage and retry.</p>
+      <button id="save-export">Export unsaved progress</button><button id="save-capacity">Storage management</button><button id="save-retry">Free up storage and retry</button><button id="save-back">Return to last save</button>
+      <div id="save-discard" hidden><p>The unsaved progress above will be discarded.</p><button id="save-cancel">Back</button><button id="save-discard-confirm">Discard unsaved progress and return to last save</button></div>
+    </section>
+    <button id="audio-enable" class="secondary" hidden>Enable audio</button>
+  </main>
+</body>
+</html>

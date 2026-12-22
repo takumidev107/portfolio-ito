@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>杜の葉デンタルクリニック — 作品紹介 | proworks</title>
+  <meta name="description" content="歯科医院のサイトと予約・診療管理をつなぐウェブアプリ。木漏れ日の影が揺れる中で医院の一日をたどり、空き時間からの予約、日時変更、スタッフの診療ボードまで操作できます。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/?category=webapps#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ウェブアプリ <span>／</span> 歯科予約・診療管理</p>
+        <h1>杜の葉<span style="display:block;font-size:.62em;white-space:nowrap">デンタルクリニック</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">木漏れ日みたいな</span><wbr><span style="white-space:nowrap">歯医者さん</span></p>
+      </div>
+      <div class="case-overview">
+        <p>医院を知るところから、診療の予約、来院後の進行管理までをつなぐウェブアプリです。トップは、スクロールに合わせて9:00の開院から18:00の閉院まで医院の一日をたどる構成にしました。白い壁に落ちる葉の影が時刻とともに向きと色を変え、その中で診療の予約、日時の変更、スタッフの診療ボードまで実際に操作できます。</p>
+        <a class="work-link" href="/web-apps/clinic-reserve/">アプリを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number">01 — 制作のねらい</p>
+        <h2 id="intent-title">まぶしすぎない歯科医療を</h2>
+        <p>歯科の強い照明や、いきなり始まる治療への不安を、葉が日差しをやわらげる「木漏れ日」に重ねました。話す・見せる・一緒に決めるという医院の方針を、光がやわらぐ演出と、初診の60分の内訳、診療ごとの所要時間と担当者で具体的に伝えています。</p>
+        <p>院内・スタッフ・影の素材の画像16点は、画像生成で新たに制作しました。ロゴは、細い円の光の中に一枚の葉を置き、葉の中に歯の形の光が抜ける形をSVGで作っています。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number">02 — デザインの工夫</p>
+        <h2 id="design-title">葉の影が時刻とともに動く</h2>
+        <p>白い壁には、3種の枝のシルエットから描いた木漏れ日がcanvasで揺れています。スクロールが進むと太陽の角度が変わり、朝は青白く長い影、13時は真上からの短い影、18時は琥珀色の長い影になります。開幕では08:59の薄暗い壁に光が差して09:00になり、右端の日時計が今いる章の時刻と名前を示します。</p>
+        <p>見出しの時刻はFraunces、本文はNoto Sans JPです。影は写真や入力欄の背面にだけ落とし、文字と写真が濁らないようにしました。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number">03 — 予約とスタッフの業務</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">空いている時間を</span><wbr><span style="white-space:nowrap">その時刻の光で選ぶ</span></h2>
+        <p>診療内容と担当者を選ぶと、午前・お昼休み・午後に分けた一日の帯に空き時間が並びます。時間を選ぶと、ご予約内容の小窓にその時刻の光と影が映ります。トップの「初診のいちばん早い空き」からは、その日時が選ばれた状態で予約画面へ進めます。</p>
+        <p>予約確認では日時変更とキャンセル、受付や変更の通知を確認できます。スタッフ画面には、ドラッグで状態を更新する診療ボード、週カレンダー、患者検索と情報編集、院長だけが使える休診とお知らせの管理があり、50件の初期予約で試せます。アプリ下部の「スタッフページ」から担当アカウントを選んで開けます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number">04 — スマートフォンへの対応</p>
+        <h2 id="responsive-title">縦の画面では時刻を手元に</h2>
+        <p>スマートフォンでは、日時計をヘッダーの時刻チップにまとめ、タップで章の目次を開けます。初診の60分は縦のタイムラインに組み替え、画面下に予約ボタンを常に置いています。予約の時間は午前・午後の2段に並べました。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>ウェブアプリ／予約・診療管理</dd></div>
+          <div><dt>制作範囲</dt><dd>情報設計・UIデザイン・ロゴ・画像制作・フロントエンド・API・データベース・公開</dd></div>
+          <div><dt>使用技術</dt><dd>HTML / CSS / JavaScript<br>GSAP / ScrollTrigger / Lenis / Canvas<br>Node.js / SQLite</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/home.webp" data-enlarge aria-label="9時の木漏れ日と待合室写真を配した医院のトップ画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 杜の葉デンタルクリニック <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/home.webp" width="1440" height="900" alt="9時の木漏れ日と待合室写真を配した医院のトップ画面" fetchpriority="high">
+        </a>
+        <figcaption><span>9:00の白い壁に木漏れ日が差しこむ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/light.webp" data-enlarge aria-label="18時の琥珀色の壁と夕方の待合室写真が並ぶ画面を拡大">
+          <img src="./images/light.webp" width="1440" height="900" alt="18時を示す日時計と琥珀色の壁、夕方の待合室写真、最後の予約ボタンが並ぶ画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>18:00の影は琥珀色に長く伸びる</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/reservation.webp" data-enlarge aria-label="15時30分を選んだ時間の帯とご予約内容の小窓を拡大">
+          <img src="./images/reservation.webp" width="1440" height="900" alt="佐藤美緒の定期検診・クリーニングで15時30分を選び、時間の帯とご予約内容の小窓を表示した予約画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>時間を選ぶとその時刻の光が小窓に映る</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="ヘッダーの時刻チップと下部の予約ボタンがあるスマートフォンのトップ画面を拡大">
+            <img src="./images/mobile.webp" width="390" height="844" alt="ヘッダーの9時の時刻チップ、木漏れ日みたいな歯医者さんの見出し、待合室写真、下部の予約ボタンを表示したスマートフォンのトップ画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>ヘッダーの時刻チップから章の目次へ</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/?category=webapps#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/web-apps/clinic-reserve/">アプリを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

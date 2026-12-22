@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Block Breaker Coaster — Project details | proworks</title>
+  <meta name="description" content="Block Breaker Coaster project: a puzzle shooter racing through transparent tubes into a first-person view, with five courses, 3D boss battles and an ending.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> puzzle shooter</p>
+        <h1>Block Breaker Coaster</h1>
+        <p class="case-lead">Fill the gaps.<br>Clear your way forward.</p>
+      </div>
+      <div class="case-overview">
+        <p>A single-player browser game that races through curved, rising and falling transparent tubes, filling gaps with seven types of block shot. The elevated camera gradually moves into a first-person view with the vehicle's nose visible. Acceleration grows stronger toward the end, reaching four times the starting speed at the finish. Complete horizontal rows to clear a path through all five courses. Beyond each finish line, a competitive puzzle battle pits you against a boss in the same 3D world. Completing every course unlocks an ending that tours all five worlds. Play from start to finish with a mouse, keyboard, touch controls or an Xbox-style gamepad.</p>
+        <a class="work-link" href="/games/block-shooter/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Send blocks upward<br>to fill the gaps.</h2>
+        <p>Move the mouse left or right to steer and use the wheel to choose from seven shot types. Ammunition is unlimited. Left-click to fire or hold for continuous fire. Right-click rotates left; a right double-click rotates right. Cleared rows do not collapse, leaving open space you can pass through.</p>
+        <p>A full horizontal row vanishes immediately in bands of light, fragments and ripples. The latest shot can still rotate in flight, and an unsettled shot has one second to adjust after contact. Firing the next shot can also lock the previous one, supporting both precise placement and rapid fire.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">A new landscape<br>beyond the tube.</h2>
+        <p>An original title illustration shows the yellow player vehicle racing along a glowing course. The game name and start button are rendered as text above it, keeping the action readable and the controls clear. During play, a translucent marker matching the selected shot shape previews its landing position.</p>
+        <p>The seven shot types pair their shapes with letters such as I and O, with a yellow frame around the selection. Shots that reach the top edge wait there, then move with incoming blocks on contact, making it possible to fire ahead.</p>
+        <p>Five landscapes surround the transparent tubes: a neon city, desert ruins, an ice-crystal canyon, floating islands in thunderclouds and an aerial city under the midnight sun. After the first-person transition, vertical loops invert the track at their peak, shift sideways and return to the original route: one loop in B01 and two from B02 onward. Blocks and the vehicle rotate with the track. The camera follows on the rail behind the vehicle, tilting through curves and loops while looking downward enough to show block depth. The vehicle stays near the bottom of the screen, with upcoming blocks receding into the distance. Moving the mouse forward raises the camera toward a top-down view to check gaps; moving it back restores the original view. Later in the course, a longer lens makes approaching blocks look almost as large as nearby ones. A top-down inset at the lower left shows block shapes and the landing position even when the main view narrows.</p>
+        <p>Each course starts with a six-second camera preview, skippable by button or Space. A three-second countdown ends with a gold GO. Clearing successive rows within three seconds builds through four intensity levels: more sparks, warmer colors, glowing screen edges and stronger bloom. An approaching-loop warning appears before vertical loops, while speed lines intensify around the screen as the vehicle accelerates.</p>
+        <p>After the finish line, the boss appears within the world you have just crossed. Five bosses shaped as an anchor, scythe, crown, wings and fortress use distinct 3D geometry. Two glowing boards stand in front for a competitive puzzle battle. As the boss's board rises, its body cracks and parts fall away. Victory collapses the boss and triggers a fanfare. Course and boss scores, hits taken and boss-battle time count toward a rank, with a personal best saved for each course. Winning the final course skips the results screen, fading into a flyover of all five worlds and the closing credits.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Use a mouse, keys<br>or on-screen buttons.</h2>
+        <p>On the keyboard, Left/Right moves, Up/Down selects shots, Z/X rotates and Space fires. Ctrl activates slow motion and Shift uses the laser. During a course, slow motion halves speed for five seconds; the laser clears one column from the nearest block group aligned with the vehicle. On-screen buttons offer the same controls, with movement and firing supporting a long press. Boss battles switch the control prompts to dropping and HOLD. A center line and player/boss labels mark the two sides, and block colors distinguish shot types.</p>
+        <p>The top display shows the course name, score, shield and speed. The vehicle occupies one column by two rows near the front of the course. Its nose remains visible at the bottom in first-person view. Block collisions reduce the shield, followed by two seconds of invulnerability with a visible timer, preventing repeated damage. Progress is saved in the browser.</p>
+        <p>Sound communicates each action: a short electronic shot, rising tones for cleared rows, a low impact on collision and a light click for rotation. Each course selects background music while avoiding the immediately preceding track. Boss battles and the ending have dedicated music; the victory fanfare is synthesized with Web Audio.</p>
+        <p>An Xbox-style gamepad alone can take you from title to ending. Navigate menus with the D-pad or left stick, confirm with A, go back with B and pause with Start. The right stick raises the camera to an overhead view. Vibration accompanies firing, row clears, damage and victory. Prompts switch to gamepad notation when it is the most recently used input device.</p>
+        <p>A dedicated panel groups volume and effects settings. Volume sliders show percentages, effects use on/off switches, and changes save automatically in the browser. Disabling camera shake stops vertical bobbing and tilt, along with camera movement in previews and the ending. Bloom and controller vibration can also be toggled here.</p>
+        <p>A six-stage tutorial launches from the title screen. A stable overhead view teaches movement, shot selection, rotation, aimed firing, post-impact rotation and continuous fire. Practice does not reduce the shield and can be repeated as often as needed.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">Keep fingers clear<br>of the board.</h2>
+        <p>On narrow screens, the title illustration sits above the game name, start button and settings button. Settings become a single column. During play, shield and speed sit above the course, while the seven shot types and controls sit below, keeping fingers off the board.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>0.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / three.js / Web Audio / Vite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+          <div><dt>Controls</dt><dd>Mouse, keyboard, touch &amp; gamepad</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/block-shooter/images/desktop.webp?v=20260928-finale" data-enlarge aria-label="Enlarge the title screen">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Block Breaker Coaster <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/block-shooter/images/desktop.webp?v=20260928-finale" width="1410" height="771" alt="Title screen with an illustration of a yellow player vehicle racing along a glowing block course, overlaid with the game name and course selection button" fetchpriority="high">
+        </a>
+        <figcaption><span>Seven shot types clear the way forward.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/block-shooter/images/boss.webp?v=20260928-finale" data-enlarge aria-label="Enlarge the boss battle">
+          <img src="/works/block-shooter/images/boss.webp?v=20260928-finale" width="1410" height="771" alt="Boss battle in an ice-crystal world, with a floating crown-shaped boss behind two glowing puzzle boards for the player and boss" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Face the boss in the world you have just crossed.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/block-shooter/images/play.webp?v=20260928-finale" data-enlarge aria-label="Enlarge the gameplay">
+          <img src="/works/block-shooter/images/play.webp?v=20260928-finale" width="1410" height="771" alt="Late-course first-person view of the yellow vehicle approaching a glowing finish gate, with speed lines around the screen and seven shot types displayed" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Accelerate through the finish gate.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/block-shooter/images/mobile.webp?v=20260928-finale" data-enlarge aria-label="Enlarge the mobile view">
+            <img src="/works/block-shooter/images/mobile.webp?v=20260928-finale" width="390" height="844" alt="Mobile gameplay with a 3D course in portrait orientation and shot selection, movement, rotation and firing controls below" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Clear visuals and controls in portrait orientation.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/block-shooter/en/">Open Block Breaker Coaster <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

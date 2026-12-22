@@ -1,0 +1,3797 @@
+{
+  "frames": {
+    "crop_buckwheat__s00": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_buckwheat__s01": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_buckwheat__s02": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_buckwheat__s03": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_buckwheat__s04": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_buckwheat__withered": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cabbage__s00": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cabbage__s01": {
+      "frame": {
+        "x": 284,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cabbage__s02": {
+      "frame": {
+        "x": 324,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cabbage__s03": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cabbage__s04": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cabbage__withered": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_carrot__s00": {
+      "frame": {
+        "x": 484,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_carrot__s01": {
+      "frame": {
+        "x": 524,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_carrot__s02": {
+      "frame": {
+        "x": 564,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_carrot__s03": {
+      "frame": {
+        "x": 604,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_carrot__s04": {
+      "frame": {
+        "x": 644,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_carrot__withered": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_corn__s00": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_corn__s01": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_corn__s02": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_corn__s03": {
+      "frame": {
+        "x": 844,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_corn__s04": {
+      "frame": {
+        "x": 884,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_corn__withered": {
+      "frame": {
+        "x": 924,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cucumber__s00": {
+      "frame": {
+        "x": 964,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cucumber__s01": {
+      "frame": {
+        "x": 1004,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cucumber__s02": {
+      "frame": {
+        "x": 1044,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cucumber__s03": {
+      "frame": {
+        "x": 1084,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cucumber__s04": {
+      "frame": {
+        "x": 1124,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_cucumber__withered": {
+      "frame": {
+        "x": 1164,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_daikon__s00": {
+      "frame": {
+        "x": 1204,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_daikon__s01": {
+      "frame": {
+        "x": 1244,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_daikon__s02": {
+      "frame": {
+        "x": 1284,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_daikon__s03": {
+      "frame": {
+        "x": 1324,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_daikon__s04": {
+      "frame": {
+        "x": 1364,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_daikon__withered": {
+      "frame": {
+        "x": 1404,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_edamame__s00": {
+      "frame": {
+        "x": 1444,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_edamame__s01": {
+      "frame": {
+        "x": 1484,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_edamame__s02": {
+      "frame": {
+        "x": 1524,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_edamame__s03": {
+      "frame": {
+        "x": 1564,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_edamame__s04": {
+      "frame": {
+        "x": 1604,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_edamame__withered": {
+      "frame": {
+        "x": 1644,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_eggplant__s00": {
+      "frame": {
+        "x": 1684,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_eggplant__s01": {
+      "frame": {
+        "x": 1724,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_eggplant__s02": {
+      "frame": {
+        "x": 1764,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_eggplant__s03": {
+      "frame": {
+        "x": 1804,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_eggplant__s04": {
+      "frame": {
+        "x": 1844,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_eggplant__withered": {
+      "frame": {
+        "x": 1884,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_komatsuna__s00": {
+      "frame": {
+        "x": 1924,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_komatsuna__s01": {
+      "frame": {
+        "x": 1964,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_komatsuna__s02": {
+      "frame": {
+        "x": 2004,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_komatsuna__s03": {
+      "frame": {
+        "x": 4,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_komatsuna__s04": {
+      "frame": {
+        "x": 44,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_komatsuna__withered": {
+      "frame": {
+        "x": 84,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_melon__s00": {
+      "frame": {
+        "x": 124,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_melon__s01": {
+      "frame": {
+        "x": 164,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_melon__s02": {
+      "frame": {
+        "x": 204,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_melon__s03": {
+      "frame": {
+        "x": 244,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_melon__s04": {
+      "frame": {
+        "x": 284,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_melon__withered": {
+      "frame": {
+        "x": 324,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_napa_cabbage__s00": {
+      "frame": {
+        "x": 364,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_napa_cabbage__s01": {
+      "frame": {
+        "x": 404,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_napa_cabbage__s02": {
+      "frame": {
+        "x": 444,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_napa_cabbage__s03": {
+      "frame": {
+        "x": 484,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_napa_cabbage__s04": {
+      "frame": {
+        "x": 524,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_napa_cabbage__withered": {
+      "frame": {
+        "x": 564,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_okra__s00": {
+      "frame": {
+        "x": 604,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_okra__s01": {
+      "frame": {
+        "x": 644,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_okra__s02": {
+      "frame": {
+        "x": 684,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_okra__s03": {
+      "frame": {
+        "x": 724,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_okra__s04": {
+      "frame": {
+        "x": 764,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_okra__withered": {
+      "frame": {
+        "x": 804,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_potato__s00": {
+      "frame": {
+        "x": 844,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_potato__s01": {
+      "frame": {
+        "x": 884,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_potato__s02": {
+      "frame": {
+        "x": 924,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_potato__s03": {
+      "frame": {
+        "x": 964,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_potato__s04": {
+      "frame": {
+        "x": 1004,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_potato__withered": {
+      "frame": {
+        "x": 1044,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_pumpkin__s00": {
+      "frame": {
+        "x": 1084,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_pumpkin__s01": {
+      "frame": {
+        "x": 1124,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_pumpkin__s02": {
+      "frame": {
+        "x": 1164,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_pumpkin__s03": {
+      "frame": {
+        "x": 1204,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_pumpkin__s04": {
+      "frame": {
+        "x": 1244,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_pumpkin__withered": {
+      "frame": {
+        "x": 1284,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_radish__s00": {
+      "frame": {
+        "x": 1324,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_radish__s01": {
+      "frame": {
+        "x": 1364,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_radish__s02": {
+      "frame": {
+        "x": 1404,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_radish__s03": {
+      "frame": {
+        "x": 1444,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_radish__s04": {
+      "frame": {
+        "x": 1484,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_radish__withered": {
+      "frame": {
+        "x": 1524,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_rapeseed__s00": {
+      "frame": {
+        "x": 1564,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_rapeseed__s01": {
+      "frame": {
+        "x": 1604,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_rapeseed__s02": {
+      "frame": {
+        "x": 1644,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_rapeseed__s03": {
+      "frame": {
+        "x": 1684,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_rapeseed__s04": {
+      "frame": {
+        "x": 1724,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_rapeseed__withered": {
+      "frame": {
+        "x": 1764,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_red_bean__s00": {
+      "frame": {
+        "x": 1804,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_red_bean__s01": {
+      "frame": {
+        "x": 1844,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_red_bean__s02": {
+      "frame": {
+        "x": 1884,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_red_bean__s03": {
+      "frame": {
+        "x": 1924,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_red_bean__s04": {
+      "frame": {
+        "x": 1964,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_red_bean__withered": {
+      "frame": {
+        "x": 2004,
+        "y": 76,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_shiso__s00": {
+      "frame": {
+        "x": 4,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_shiso__s01": {
+      "frame": {
+        "x": 44,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_shiso__s02": {
+      "frame": {
+        "x": 84,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_shiso__s03": {
+      "frame": {
+        "x": 124,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_shiso__s04": {
+      "frame": {
+        "x": 164,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_shiso__withered": {
+      "frame": {
+        "x": 204,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_spring_onion__s00": {
+      "frame": {
+        "x": 244,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_spring_onion__s01": {
+      "frame": {
+        "x": 284,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_spring_onion__s02": {
+      "frame": {
+        "x": 324,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_spring_onion__s03": {
+      "frame": {
+        "x": 364,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_spring_onion__s04": {
+      "frame": {
+        "x": 404,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_spring_onion__withered": {
+      "frame": {
+        "x": 444,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_strawberry__s00": {
+      "frame": {
+        "x": 484,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_strawberry__s01": {
+      "frame": {
+        "x": 524,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_strawberry__s02": {
+      "frame": {
+        "x": 564,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_strawberry__s03": {
+      "frame": {
+        "x": 604,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_strawberry__s04": {
+      "frame": {
+        "x": 644,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_strawberry__withered": {
+      "frame": {
+        "x": 684,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_sweet_potato__s00": {
+      "frame": {
+        "x": 724,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_sweet_potato__s01": {
+      "frame": {
+        "x": 764,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_sweet_potato__s02": {
+      "frame": {
+        "x": 804,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_sweet_potato__s03": {
+      "frame": {
+        "x": 844,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_sweet_potato__s04": {
+      "frame": {
+        "x": 884,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_sweet_potato__withered": {
+      "frame": {
+        "x": 924,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_taro__s00": {
+      "frame": {
+        "x": 964,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_taro__s01": {
+      "frame": {
+        "x": 1004,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_taro__s02": {
+      "frame": {
+        "x": 1044,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_taro__s03": {
+      "frame": {
+        "x": 1084,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_taro__s04": {
+      "frame": {
+        "x": 1124,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_taro__withered": {
+      "frame": {
+        "x": 1164,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_tomato__s00": {
+      "frame": {
+        "x": 1204,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_tomato__s01": {
+      "frame": {
+        "x": 1244,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_tomato__s02": {
+      "frame": {
+        "x": 1284,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_tomato__s03": {
+      "frame": {
+        "x": 1324,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_tomato__s04": {
+      "frame": {
+        "x": 1364,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_tomato__withered": {
+      "frame": {
+        "x": 1404,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_turnip__s00": {
+      "frame": {
+        "x": 1444,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_turnip__s01": {
+      "frame": {
+        "x": 1484,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_turnip__s02": {
+      "frame": {
+        "x": 1524,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_turnip__s03": {
+      "frame": {
+        "x": 1564,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_turnip__s04": {
+      "frame": {
+        "x": 1604,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "crop_turnip__withered": {
+      "frame": {
+        "x": 1644,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__harvested": {
+      "frame": {
+        "x": 1684,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__s00": {
+      "frame": {
+        "x": 1724,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__s01": {
+      "frame": {
+        "x": 1764,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__s02": {
+      "frame": {
+        "x": 1804,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__s03": {
+      "frame": {
+        "x": 1844,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__s04": {
+      "frame": {
+        "x": 1884,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "paddy_rice__withered": {
+      "frame": {
+        "x": 1924,
+        "y": 148,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_crop_0.3b2c19c9cf8f.png",
+    "size": {
+      "w": 2040,
+      "h": 216
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "crop_buckwheat__s00",
+        "source": "crop/crop_buckwheat/s00.png",
+        "sha256": "942bd73833a34f9c7064a3b5d19b1317378f395ff68974208111b8539158910c"
+      },
+      {
+        "id": "crop_buckwheat__s01",
+        "source": "crop/crop_buckwheat/s01.png",
+        "sha256": "860037a3be490fe151353f1682e25840d5263516199c7d95767f6602511670f7"
+      },
+      {
+        "id": "crop_buckwheat__s02",
+        "source": "crop/crop_buckwheat/s02.png",
+        "sha256": "c3c9d6429c5f82bf44f53ed804f5edfb5525e5f85e49a63abb63823ae699bfbd"
+      },
+      {
+        "id": "crop_buckwheat__s03",
+        "source": "crop/crop_buckwheat/s03.png",
+        "sha256": "43115bcb620492ce689659575575487b84ec6ae6806c3729eeaf48d6603e074a"
+      },
+      {
+        "id": "crop_buckwheat__s04",
+        "source": "crop/crop_buckwheat/s04.png",
+        "sha256": "3801b874d97f847baba8639b3e9797038bccbe39799f0e38b5d5d7386b0f8114"
+      },
+      {
+        "id": "crop_buckwheat__withered",
+        "source": "crop/crop_buckwheat/withered.png",
+        "sha256": "08989f97d8048446cfdc610b692270bfdbdc6ae88813339ffd6b8b771642c0fe"
+      },
+      {
+        "id": "crop_cabbage__s00",
+        "source": "crop/crop_cabbage/s00.png",
+        "sha256": "8d7696f620465ef388e9a038cf3587768fb8a094ddd61d786c55a5f8ff8c742f"
+      },
+      {
+        "id": "crop_cabbage__s01",
+        "source": "crop/crop_cabbage/s01.png",
+        "sha256": "20dd166f458444cee0534d64d91916b8edfb4a2543c5fcb4904731cfb598bf6f"
+      },
+      {
+        "id": "crop_cabbage__s02",
+        "source": "crop/crop_cabbage/s02.png",
+        "sha256": "1e1e19a1dff4b2cd9b53b5f77a7a28dd83d9394ace6a0045215f5720098c1f27"
+      },
+      {
+        "id": "crop_cabbage__s03",
+        "source": "crop/crop_cabbage/s03.png",
+        "sha256": "3fbb1067324c5f1ef9fc8a156a775c60fecf9a077c231fb2a860a8cb1a657dfd"
+      },
+      {
+        "id": "crop_cabbage__s04",
+        "source": "crop/crop_cabbage/s04.png",
+        "sha256": "f46cfb775d10f24963d963ebb8419c08490526c20b888eaa6a38a29e111c5276"
+      },
+      {
+        "id": "crop_cabbage__withered",
+        "source": "crop/crop_cabbage/withered.png",
+        "sha256": "84649b830e7159df7de446c83585c7a20de2bb329df595eb68001ee6c54bf44f"
+      },
+      {
+        "id": "crop_carrot__s00",
+        "source": "crop/crop_carrot/s00.png",
+        "sha256": "511beb5efe4b7f1c91879dc3299690304c423dd47bcd8dd8bd30bb93dfd4f7a4"
+      },
+      {
+        "id": "crop_carrot__s01",
+        "source": "crop/crop_carrot/s01.png",
+        "sha256": "c13c5ce6a57b871677b27270a11597197dd1a798af4f7df0f7314a7ccfa79a04"
+      },
+      {
+        "id": "crop_carrot__s02",
+        "source": "crop/crop_carrot/s02.png",
+        "sha256": "cf6842ec16128e9ef9a96de4d6659d12667fc94ede14c4ca27aae533fab10449"
+      },
+      {
+        "id": "crop_carrot__s03",
+        "source": "crop/crop_carrot/s03.png",
+        "sha256": "b6ee131354b62fd768032c265dd0874cfb352cabb59ded9d5fe9745666323120"
+      },
+      {
+        "id": "crop_carrot__s04",
+        "source": "crop/crop_carrot/s04.png",
+        "sha256": "b9143f19c330ee65caf443764c8e7ebe65f8320a466b699fd623c645e5fcf83f"
+      },
+      {
+        "id": "crop_carrot__withered",
+        "source": "crop/crop_carrot/withered.png",
+        "sha256": "476809c5264659201dab8b922e44f5b3c2f5b02754634a1991f37f11802181aa"
+      },
+      {
+        "id": "crop_corn__s00",
+        "source": "crop/crop_corn/s00.png",
+        "sha256": "a5eab2449ae5293f7230c0816b2d7bea08dbabe1a2f81e640f412cf5cd579229"
+      },
+      {
+        "id": "crop_corn__s01",
+        "source": "crop/crop_corn/s01.png",
+        "sha256": "59bdf071e81cb93d6865e49cbb177999158d77f1008fcc9992973a05f3166ef2"
+      },
+      {
+        "id": "crop_corn__s02",
+        "source": "crop/crop_corn/s02.png",
+        "sha256": "16b1188ad6d27ca669812f4bbd070de2bc92b3f2bb58c1d155745f7a0d087073"
+      },
+      {
+        "id": "crop_corn__s03",
+        "source": "crop/crop_corn/s03.png",
+        "sha256": "dd8645d344c00664b5a43a13294eeee046389ce06057fab2cb795213f026e332"
+      },
+      {
+        "id": "crop_corn__s04",
+        "source": "crop/crop_corn/s04.png",
+        "sha256": "4cfffd907d397fcefe557a68c5a265e98a893a347f4c1fe9f2e6a157bced210d"
+      },
+      {
+        "id": "crop_corn__withered",
+        "source": "crop/crop_corn/withered.png",
+        "sha256": "0f22cef2c915a4027c4a05a3c4e3a5ee95473fe33e26151713841a90f32e8eb3"
+      },
+      {
+        "id": "crop_cucumber__s00",
+        "source": "crop/crop_cucumber/s00.png",
+        "sha256": "3dd5ec7a0633bf8c8a47b852cac19b3bedc019b49a74a4a7a8ec6729b80ed36a"
+      },
+      {
+        "id": "crop_cucumber__s01",
+        "source": "crop/crop_cucumber/s01.png",
+        "sha256": "d1e7a245c91bfc95e7f7a74dbbeb405cb7399e3a5930a271aa4a378f8bf8fad4"
+      },
+      {
+        "id": "crop_cucumber__s02",
+        "source": "crop/crop_cucumber/s02.png",
+        "sha256": "713be647f82654a623d0f334d067676ad7276623c6119b43f38a841889652333"
+      },
+      {
+        "id": "crop_cucumber__s03",
+        "source": "crop/crop_cucumber/s03.png",
+        "sha256": "72b0bb8346a060304c3dce016d1ae23460fbe7a7a393b8f39f4a9b290770ad4a"
+      },
+      {
+        "id": "crop_cucumber__s04",
+        "source": "crop/crop_cucumber/s04.png",
+        "sha256": "959a285082ad81038353cfa8e3dff9a56523090aa666f4ae45958bb151db9557"
+      },
+      {
+        "id": "crop_cucumber__withered",
+        "source": "crop/crop_cucumber/withered.png",
+        "sha256": "d46d3470706b676ff67b1f7f9527504522e1efa683a2247d2f4aa774eb46604d"
+      },
+      {
+        "id": "crop_daikon__s00",
+        "source": "crop/crop_daikon/s00.png",
+        "sha256": "031c4f69bd503ad91455ee658da879136dbc1c18ab04a83574b2762d28ad0325"
+      },
+      {
+        "id": "crop_daikon__s01",
+        "source": "crop/crop_daikon/s01.png",
+        "sha256": "78aac9dffb9a025475cbd0c27a10da9c0eca4ccf81367ea8ad1ffa1cb2794d52"
+      },
+      {
+        "id": "crop_daikon__s02",
+        "source": "crop/crop_daikon/s02.png",
+        "sha256": "e86a43caa4552add1dbd45a1d738e227a8041aa05efcd8031be14108293322f5"
+      },
+      {
+        "id": "crop_daikon__s03",
+        "source": "crop/crop_daikon/s03.png",
+        "sha256": "62ee067b596c805e420f89b37916650fbb7e0069da3dee69068110a3de8c4982"
+      },
+      {
+        "id": "crop_daikon__s04",
+        "source": "crop/crop_daikon/s04.png",
+        "sha256": "9d15c30ce50f65dd6845143df9ca135655cff3f521ee234a106781b607b5d725"
+      },
+      {
+        "id": "crop_daikon__withered",
+        "source": "crop/crop_daikon/withered.png",
+        "sha256": "75486ef2bf0ab3e83381c5868c72205e32231351a3912701c76eb9d25e43a16f"
+      },
+      {
+        "id": "crop_edamame__s00",
+        "source": "crop/crop_edamame/s00.png",
+        "sha256": "147ed8363d8acf80276e97fc86e97672964b4b5253e89115baf4642b67db2f30"
+      },
+      {
+        "id": "crop_edamame__s01",
+        "source": "crop/crop_edamame/s01.png",
+        "sha256": "7caf3296290e9ab9f0843bbad94cebe1b920294b66bebaa29e4c35f03a82ca66"
+      },
+      {
+        "id": "crop_edamame__s02",
+        "source": "crop/crop_edamame/s02.png",
+        "sha256": "02a31be9da3ba19abc91c9787a82fc04c2fed236c57e44ab8fd6ad0fde4a29fc"
+      },
+      {
+        "id": "crop_edamame__s03",
+        "source": "crop/crop_edamame/s03.png",
+        "sha256": "250ba60f655a558c0e571806833b8eb5ec27a91c6de6c3ec3a13906bc09b57d3"
+      },
+      {
+        "id": "crop_edamame__s04",
+        "source": "crop/crop_edamame/s04.png",
+        "sha256": "1a833003430d903152b3739cb9d3845b4e1393cefbe2f8c2ba078c4d39c420ef"
+      },
+      {
+        "id": "crop_edamame__withered",
+        "source": "crop/crop_edamame/withered.png",
+        "sha256": "e23dbbb28ddac194aaf6921896e2e4d7487e63246cdd2a61e45483b0a2382279"
+      },
+      {
+        "id": "crop_eggplant__s00",
+        "source": "crop/crop_eggplant/s00.png",
+        "sha256": "6be461d050f298e6a46f3d57ac8640722940ccc66b4082563531b71dbef8ee69"
+      },
+      {
+        "id": "crop_eggplant__s01",
+        "source": "crop/crop_eggplant/s01.png",
+        "sha256": "c342fa1122eeda9ef0f2ad24d50512840ddc3a7d8cefe2e0d9d1d299422b2f6d"
+      },
+      {
+        "id": "crop_eggplant__s02",
+        "source": "crop/crop_eggplant/s02.png",
+        "sha256": "81a638957aadc3530db6aa56c4cfc590b0313aa8853fdc468352e846c4f415c1"
+      },
+      {
+        "id": "crop_eggplant__s03",
+        "source": "crop/crop_eggplant/s03.png",
+        "sha256": "73e4c9ff9b47df1f1ea2c387158644716fe72d2f5bf6556690a55360245940ee"
+      },
+      {
+        "id": "crop_eggplant__s04",
+        "source": "crop/crop_eggplant/s04.png",
+        "sha256": "d014b72d5297add5e695b70471cae686d55dce09b22a6a46d14a190445e41b67"
+      },
+      {
+        "id": "crop_eggplant__withered",
+        "source": "crop/crop_eggplant/withered.png",
+        "sha256": "58831a3ae08fa70f0371698b62d1d3f98f8a0841ef77f95e9312c542956ddca9"
+      },
+      {
+        "id": "crop_komatsuna__s00",
+        "source": "crop/crop_komatsuna/s00.png",
+        "sha256": "7906759d3e3da23b72ceb3768d5c4a4e99af798ba1d175e428b4771314654779"
+      },
+      {
+        "id": "crop_komatsuna__s01",
+        "source": "crop/crop_komatsuna/s01.png",
+        "sha256": "c022c53b017b3941dbdc49f06334153efe6061b2d6ec016fbf9e65b61a9bb500"
+      },
+      {
+        "id": "crop_komatsuna__s02",
+        "source": "crop/crop_komatsuna/s02.png",
+        "sha256": "ae3ba0a0d8ab05d7a0da2536d18f590574b586f80f3ed45f83c8485c5da2da40"
+      },
+      {
+        "id": "crop_komatsuna__s03",
+        "source": "crop/crop_komatsuna/s03.png",
+        "sha256": "84dd0818bbd2a208e147cb5e50d4545bca0e94ec9bc3e24488864262597ffa2a"
+      },
+      {
+        "id": "crop_komatsuna__s04",
+        "source": "crop/crop_komatsuna/s04.png",
+        "sha256": "cdeb73a75c478d672000386e3d0a3d4934c82b8bb0d1cefec1960d2c6d89ae5c"
+      },
+      {
+        "id": "crop_komatsuna__withered",
+        "source": "crop/crop_komatsuna/withered.png",
+        "sha256": "933513fde18adc986c46444565f19a1daa439a7c61e58dd7d4759ad59fe91d45"
+      },
+      {
+        "id": "crop_melon__s00",
+        "source": "crop/crop_melon/s00.png",
+        "sha256": "e0e5f3ca5d65a30af4392f87338ea3178bb3e85d6fc28402f1a34289e8de447f"
+      },
+      {
+        "id": "crop_melon__s01",
+        "source": "crop/crop_melon/s01.png",
+        "sha256": "e3d46cd52d2bc3d84d377c687ca6dd198a4c761aa8ab193e4186ffd201478285"
+      },
+      {
+        "id": "crop_melon__s02",
+        "source": "crop/crop_melon/s02.png",
+        "sha256": "e16f58768577d44468bb39360ccb037627d098340b96c0adc6d9ceeb44219070"
+      },
+      {
+        "id": "crop_melon__s03",
+        "source": "crop/crop_melon/s03.png",
+        "sha256": "7514fbd92d90e8b5bd1fee08b6ec48dea02da2f9708c1d196eb06629e9d734f4"
+      },
+      {
+        "id": "crop_melon__s04",
+        "source": "crop/crop_melon/s04.png",
+        "sha256": "6485d8bfc7ebccc250c6b6008554425b144bb7fc4ace49c745e821c013f722b5"
+      },
+      {
+        "id": "crop_melon__withered",
+        "source": "crop/crop_melon/withered.png",
+        "sha256": "f1e8077f728bebd514ee934b7a433d4c22bf6a1b67bbe256b33bb2913adb3856"
+      },
+      {
+        "id": "crop_napa_cabbage__s00",
+        "source": "crop/crop_napa_cabbage/s00.png",
+        "sha256": "f6f2784e3d2fd6943b0c0c52173809d0973b843ee3385ecb507c56a8f3c9ae57"
+      },
+      {
+        "id": "crop_napa_cabbage__s01",
+        "source": "crop/crop_napa_cabbage/s01.png",
+        "sha256": "c6a88f4ffb4285ec7bce70d5d725629329e81ec9c698a38b4a7ca6da7ddd9a47"
+      },
+      {
+        "id": "crop_napa_cabbage__s02",
+        "source": "crop/crop_napa_cabbage/s02.png",
+        "sha256": "c8b965098635b69c0dcf6b223a174139cb0127d177704e193369f054b4ec54f9"
+      },
+      {
+        "id": "crop_napa_cabbage__s03",
+        "source": "crop/crop_napa_cabbage/s03.png",
+        "sha256": "93f85343c2e7d150a253d01c15dec8abef915ff821ec2e19714c2b99b33a8a81"
+      },
+      {
+        "id": "crop_napa_cabbage__s04",
+        "source": "crop/crop_napa_cabbage/s04.png",
+        "sha256": "0798edf01e4703a0ee8d2b984c7984370f6f810aec707fd9e5c118e4bf651352"
+      },
+      {
+        "id": "crop_napa_cabbage__withered",
+        "source": "crop/crop_napa_cabbage/withered.png",
+        "sha256": "c98005c1f8ba19e79ed5fd62cfb4b902da518593c2ca52985a33e2ae4f3b9cfd"
+      },
+      {
+        "id": "crop_okra__s00",
+        "source": "crop/crop_okra/s00.png",
+        "sha256": "f10e3d79a9a8bb9f02c7d38e9f8ec263b9c09a5e5b3123e1cd7de69dcf60cbf2"
+      },
+      {
+        "id": "crop_okra__s01",
+        "source": "crop/crop_okra/s01.png",
+        "sha256": "0363d2c1ad16c8e5cc4dd064053ad328afe610f1f2f9f44171e31e54973a05dc"
+      },
+      {
+        "id": "crop_okra__s02",
+        "source": "crop/crop_okra/s02.png",
+        "sha256": "4b72754dc323e08d31cd9e554b8fa760a1c4e0f68f2728bbd56336b4074a6e45"
+      },
+      {
+        "id": "crop_okra__s03",
+        "source": "crop/crop_okra/s03.png",
+        "sha256": "85d3469cde552eaf74a97405b9670dd0e94ec57fc0c9f4db90bd79a0e1b59d05"
+      },
+      {
+        "id": "crop_okra__s04",
+        "source": "crop/crop_okra/s04.png",
+        "sha256": "4765266a9bd5d58ccdce5055ded92e75f586f155e9eeaeaec99953f2400ba87e"
+      },
+      {
+        "id": "crop_okra__withered",
+        "source": "crop/crop_okra/withered.png",
+        "sha256": "8fa4be821ae1e4560d75dbe591e9fdbeee3750282e4db524f2867461243262e2"
+      },
+      {
+        "id": "crop_potato__s00",
+        "source": "crop/crop_potato/s00.png",
+        "sha256": "758bd50396a9c73f76e83738555bc4b1e90e954f1d527b00f455ca1c58a52cba"
+      },
+      {
+        "id": "crop_potato__s01",
+        "source": "crop/crop_potato/s01.png",
+        "sha256": "128b3d5f6d184fcf5206874690a1625f587f968085517831fb783fde02739a62"
+      },
+      {
+        "id": "crop_potato__s02",
+        "source": "crop/crop_potato/s02.png",
+        "sha256": "f960c5357bdb1c7072604f3347d7f3d65b678938774460d85123f67b330fa21f"
+      },
+      {
+        "id": "crop_potato__s03",
+        "source": "crop/crop_potato/s03.png",
+        "sha256": "472e18315f1a90a33150530375d8a3352bfdbfc2e1619cfcdae54a84b6e89882"
+      },
+      {
+        "id": "crop_potato__s04",
+        "source": "crop/crop_potato/s04.png",
+        "sha256": "481a7287c31c20c5670b805f54f959841d00f34fef166bbac65610cc1f7949de"
+      },
+      {
+        "id": "crop_potato__withered",
+        "source": "crop/crop_potato/withered.png",
+        "sha256": "757e9d86dc96764bd4925f7cf88726fe3fb0cf534a7217c592c6b4439348672d"
+      },
+      {
+        "id": "crop_pumpkin__s00",
+        "source": "crop/crop_pumpkin/s00.png",
+        "sha256": "2020af0c8587fbe9330e2b00428188fc8f58664c972ba83542e163e0935e39ee"
+      },
+      {
+        "id": "crop_pumpkin__s01",
+        "source": "crop/crop_pumpkin/s01.png",
+        "sha256": "45a3fcba2f5e4b720411d70da727acee3d732c6069ca4cfc7ec9fcf542d76150"
+      },
+      {
+        "id": "crop_pumpkin__s02",
+        "source": "crop/crop_pumpkin/s02.png",
+        "sha256": "d44d0f2ae737eafcf0435930dd0c041849c8e0f989ff28a50518d39e747a29d1"
+      },
+      {
+        "id": "crop_pumpkin__s03",
+        "source": "crop/crop_pumpkin/s03.png",
+        "sha256": "d350b23318d5bbf6cd0b1460ec5de300515e1f4a4ded15937cb0fb651622782e"
+      },
+      {
+        "id": "crop_pumpkin__s04",
+        "source": "crop/crop_pumpkin/s04.png",
+        "sha256": "a143ce8b967ece5f930c11248695d7d80c0c96987413d38faa7578e53c76864d"
+      },
+      {
+        "id": "crop_pumpkin__withered",
+        "source": "crop/crop_pumpkin/withered.png",
+        "sha256": "fb881f0dfb6029f3e682774023344a133fadf862e92f864bfc2aea93472dce05"
+      },
+      {
+        "id": "crop_radish__s00",
+        "source": "crop/crop_radish/s00.png",
+        "sha256": "8aad0814a4e566add309d10845dbda95a263931eaf79748b35eed3109d0ec83a"
+      },
+      {
+        "id": "crop_radish__s01",
+        "source": "crop/crop_radish/s01.png",
+        "sha256": "c13b35f71be5bd20c4eb28953ddc03879abfad61a3f9b62b1995ad44f52a71b0"
+      },
+      {
+        "id": "crop_radish__s02",
+        "source": "crop/crop_radish/s02.png",
+        "sha256": "21c1e53cb80083a847126710a1f750445bd7523ad24b657ab92b5ed7514954ce"
+      },
+      {
+        "id": "crop_radish__s03",
+        "source": "crop/crop_radish/s03.png",
+        "sha256": "3d6e7e37d10166c715fd7f2b0bf300e373a7df49e61f8b547ddebc5fcd2fe20d"
+      },
+      {
+        "id": "crop_radish__s04",
+        "source": "crop/crop_radish/s04.png",
+        "sha256": "7ae2a533f7421701ad07aed8fcf1bb521b361a630c134ea121eb46afea87a261"
+      },
+      {
+        "id": "crop_radish__withered",
+        "source": "crop/crop_radish/withered.png",
+        "sha256": "e88b088e40f622edf62b6153440e61635abf0ca5f5d5a661bd345ce1d2c933b3"
+      },
+      {
+        "id": "crop_rapeseed__s00",
+        "source": "crop/crop_rapeseed/s00.png",
+        "sha256": "14d4a54e23262197406300b459ce8d2b097e8cc69ad928b51ffc6d0b6fd8b780"
+      },
+      {
+        "id": "crop_rapeseed__s01",
+        "source": "crop/crop_rapeseed/s01.png",
+        "sha256": "d96324eecc8ca8703155063663b74032a5d9d34c408f3d5c7ed2eaa30bc70c0d"
+      },
+      {
+        "id": "crop_rapeseed__s02",
+        "source": "crop/crop_rapeseed/s02.png",
+        "sha256": "630199d6ce9657dbe40ddb5c670a920599a576312c40c11dd59cd1c534a03aa4"
+      },
+      {
+        "id": "crop_rapeseed__s03",
+        "source": "crop/crop_rapeseed/s03.png",
+        "sha256": "497258439c83a756f6c1c679190350acc011deda5209e91a2d6a48f8b2d9e76f"
+      },
+      {
+        "id": "crop_rapeseed__s04",
+        "source": "crop/crop_rapeseed/s04.png",
+        "sha256": "e585afdc19042ef93bf603bd80e903e459c8a3a0d4d5d3e2563bbb5b53f0de3b"
+      },
+      {
+        "id": "crop_rapeseed__withered",
+        "source": "crop/crop_rapeseed/withered.png",
+        "sha256": "84f96f37b3a3043d33a64ae31e40c8f514f51d0ed733cf599d8350b2d07ab16e"
+      },
+      {
+        "id": "crop_red_bean__s00",
+        "source": "crop/crop_red_bean/s00.png",
+        "sha256": "e57bedfab30285199b4251663c9f5e43e124b9a04280c3c744cbdfb349a3c34d"
+      },
+      {
+        "id": "crop_red_bean__s01",
+        "source": "crop/crop_red_bean/s01.png",
+        "sha256": "776c026d0f692f6fabcf9e02a48c615e9f9490555141d61124f7804de531a4b1"
+      },
+      {
+        "id": "crop_red_bean__s02",
+        "source": "crop/crop_red_bean/s02.png",
+        "sha256": "f9e46aa33fc296342574e11dbcb0095be6f08144baa769cfe17c7162d6aee901"
+      },
+      {
+        "id": "crop_red_bean__s03",
+        "source": "crop/crop_red_bean/s03.png",
+        "sha256": "f7ec70effab2d46768321f201eb15f501c4f541963892b249e7dc142ae6444ae"
+      },
+      {
+        "id": "crop_red_bean__s04",
+        "source": "crop/crop_red_bean/s04.png",
+        "sha256": "a9dda377d2393d33e14699be0e625c508e7087915a16199ca1f8567eb3965027"
+      },
+      {
+        "id": "crop_red_bean__withered",
+        "source": "crop/crop_red_bean/withered.png",
+        "sha256": "d9c58dd1292245fd44d0fe5e86fd93202ce78cbe82da89f43ca97358d637a3b1"
+      },
+      {
+        "id": "crop_shiso__s00",
+        "source": "crop/crop_shiso/s00.png",
+        "sha256": "185980760ff627e84c1a61f235797d196af831d00aabd575ce6adf1fcb91cc11"
+      },
+      {
+        "id": "crop_shiso__s01",
+        "source": "crop/crop_shiso/s01.png",
+        "sha256": "59b95c1c1d9df2a25a5004222e4e9757c041f0324578177683764ee27e9a4e66"
+      },
+      {
+        "id": "crop_shiso__s02",
+        "source": "crop/crop_shiso/s02.png",
+        "sha256": "ad999d0351dcfc60b5b0ce7dde4f8f8584dfeb59527e36041623d440d062f250"
+      },
+      {
+        "id": "crop_shiso__s03",
+        "source": "crop/crop_shiso/s03.png",
+        "sha256": "8c101b06f8bb9e177b549418bc276206285a26120b6f6d503d232d89eda5cc27"
+      },
+      {
+        "id": "crop_shiso__s04",
+        "source": "crop/crop_shiso/s04.png",
+        "sha256": "820e1b6929be99801f2556e6b3b98bb5c27a2041a75e6d8bfc0c7a4fc8adac86"
+      },
+      {
+        "id": "crop_shiso__withered",
+        "source": "crop/crop_shiso/withered.png",
+        "sha256": "01b15d1ed2d1dface1a552a15fc911fcc9751253f017948ec35d1c601d395d38"
+      },
+      {
+        "id": "crop_spring_onion__s00",
+        "source": "crop/crop_spring_onion/s00.png",
+        "sha256": "aa29499761087aed5b50daa8e5f97790d99302a30e15ac52602173bd76c9b80d"
+      },
+      {
+        "id": "crop_spring_onion__s01",
+        "source": "crop/crop_spring_onion/s01.png",
+        "sha256": "5b333dafbd8eefd721f4451bff8c967a4db5ded1e1d035497aaf42d46bc0a48b"
+      },
+      {
+        "id": "crop_spring_onion__s02",
+        "source": "crop/crop_spring_onion/s02.png",
+        "sha256": "8957542d5af70cc1c02c0ff15aa9224c01f031209258726b22c46c5e6e39e572"
+      },
+      {
+        "id": "crop_spring_onion__s03",
+        "source": "crop/crop_spring_onion/s03.png",
+        "sha256": "feafcabe2eef5d45928226ae6d4606ef2b995ac1fb4da6cbc78e1d522318d5f0"
+      },
+      {
+        "id": "crop_spring_onion__s04",
+        "source": "crop/crop_spring_onion/s04.png",
+        "sha256": "9c4b9ead2cc91d18ec41542d88e45b293155023b7b60a09ffb1fc7c0d6c48a8f"
+      },
+      {
+        "id": "crop_spring_onion__withered",
+        "source": "crop/crop_spring_onion/withered.png",
+        "sha256": "40736e3945b50b25494a915f12bcb7cf6bc5c480c24e91fbcaf3ff6581bf75b1"
+      },
+      {
+        "id": "crop_strawberry__s00",
+        "source": "crop/crop_strawberry/s00.png",
+        "sha256": "4ba300b723bab88a6ec0232ca13f3c72fb151729f3a2a541316c008d18306457"
+      },
+      {
+        "id": "crop_strawberry__s01",
+        "source": "crop/crop_strawberry/s01.png",
+        "sha256": "1f12345cbb12af05ef737dd7e8b290d53426af79d83116c29e0148f1cef1bd9f"
+      },
+      {
+        "id": "crop_strawberry__s02",
+        "source": "crop/crop_strawberry/s02.png",
+        "sha256": "06554241d56682e8ba67311ff34cd7e0bae9fd8c296d949701626a4096276527"
+      },
+      {
+        "id": "crop_strawberry__s03",
+        "source": "crop/crop_strawberry/s03.png",
+        "sha256": "0db2747e700c0afb9bc119b5095382a2b878881d5af35d8c36c133b2c9c893b5"
+      },
+      {
+        "id": "crop_strawberry__s04",
+        "source": "crop/crop_strawberry/s04.png",
+        "sha256": "0d110168d34742d5f2d653063c3effe60242deeb025ef9000697738e51de364d"
+      },
+      {
+        "id": "crop_strawberry__withered",
+        "source": "crop/crop_strawberry/withered.png",
+        "sha256": "8a42ecbe746cec11df44f8c939f6187e525410dd67f74c3147479a41dc093a66"
+      },
+      {
+        "id": "crop_sweet_potato__s00",
+        "source": "crop/crop_sweet_potato/s00.png",
+        "sha256": "17598c17dffc716204cf38fe49814d1143e4b186defae6d658a3e635f01f2e09"
+      },
+      {
+        "id": "crop_sweet_potato__s01",
+        "source": "crop/crop_sweet_potato/s01.png",
+        "sha256": "648e6175c678c0db19cc833e0f1d7ea2a58a2c9b55b44f394676d868c8ce6073"
+      },
+      {
+        "id": "crop_sweet_potato__s02",
+        "source": "crop/crop_sweet_potato/s02.png",
+        "sha256": "3bdf6e7c4d07a1039b74bf05feab66d2d551cba42275212b9a96d210eafa5130"
+      },
+      {
+        "id": "crop_sweet_potato__s03",
+        "source": "crop/crop_sweet_potato/s03.png",
+        "sha256": "b47ab3f7fdaa27bd85bab8651c4194385bcb60c37366a9a74bdf96070d1715c1"
+      },
+      {
+        "id": "crop_sweet_potato__s04",
+        "source": "crop/crop_sweet_potato/s04.png",
+        "sha256": "82cf898299a3aab2184b73087e880ffe150cfe9254f85916701f937da583cc8d"
+      },
+      {
+        "id": "crop_sweet_potato__withered",
+        "source": "crop/crop_sweet_potato/withered.png",
+        "sha256": "3e45df880157b9b85c88fc8b741b81cf60d360d9a7c984f7b7e6a68b2541b6f4"
+      },
+      {
+        "id": "crop_taro__s00",
+        "source": "crop/crop_taro/s00.png",
+        "sha256": "29b81f7a32e72e8899cfda491d00835f3698f0ef21a445db1d007cceadcfd3a7"
+      },
+      {
+        "id": "crop_taro__s01",
+        "source": "crop/crop_taro/s01.png",
+        "sha256": "360e2734e829f5bac5e991e7ac3a25f71fede877d7b21152507e3a034c26d4af"
+      },
+      {
+        "id": "crop_taro__s02",
+        "source": "crop/crop_taro/s02.png",
+        "sha256": "6ee8f266a92c5605b7d1991cca9764d7b43690679e26abb04ab2f0288d2f6217"
+      },
+      {
+        "id": "crop_taro__s03",
+        "source": "crop/crop_taro/s03.png",
+        "sha256": "2fcef57a1cb5ecf1152a7d8cfe7ace1900bf33b4046199f62b868378b5ce93a3"
+      },
+      {
+        "id": "crop_taro__s04",
+        "source": "crop/crop_taro/s04.png",
+        "sha256": "d7ee92000d74e2e0e685758a512bfb893cc2bbdc0f2994fc931e1938b44a15e8"
+      },
+      {
+        "id": "crop_taro__withered",
+        "source": "crop/crop_taro/withered.png",
+        "sha256": "d201905df5bf8d3b2683d1d7738b38a2a41840e2d2e3e98b035bdb7a9c6780f8"
+      },
+      {
+        "id": "crop_tomato__s00",
+        "source": "crop/crop_tomato/s00.png",
+        "sha256": "55f0ecf3f3534422520b40d548b2000805e990bb1e2066c0a06b8a9d4362b57c"
+      },
+      {
+        "id": "crop_tomato__s01",
+        "source": "crop/crop_tomato/s01.png",
+        "sha256": "0353f33b91b2873ccfeb736112ffeb632fd6cdb2ebee5911d275ffb17dccb42d"
+      },
+      {
+        "id": "crop_tomato__s02",
+        "source": "crop/crop_tomato/s02.png",
+        "sha256": "d88681d52377a8c3742563f939da6357817a641e033808d2791d5aa2638bca0f"
+      },
+      {
+        "id": "crop_tomato__s03",
+        "source": "crop/crop_tomato/s03.png",
+        "sha256": "fe3380c6bb1a5770745ea68a13a79e3ab2e150b3daeb684c6b229320cbd9cdd3"
+      },
+      {
+        "id": "crop_tomato__s04",
+        "source": "crop/crop_tomato/s04.png",
+        "sha256": "cd21321d01ff6cdf760192e574880c326f93b681f6554e5fa4376fe51b7c1976"
+      },
+      {
+        "id": "crop_tomato__withered",
+        "source": "crop/crop_tomato/withered.png",
+        "sha256": "c8fdf3a101735d98a20facbe91cefabc0c4c2299c874103647ab0e3f538ee1b9"
+      },
+      {
+        "id": "crop_turnip__s00",
+        "source": "crop/crop_turnip/s00.png",
+        "sha256": "9dfc02b224879604ca53ab50c67994992584ba65fd2bb03ca0b34ac07415c1af"
+      },
+      {
+        "id": "crop_turnip__s01",
+        "source": "crop/crop_turnip/s01.png",
+        "sha256": "be31684737dfdaeab0e35c35bbbe552cda4524d3c5143d1cd438d0ca40b7dcbe"
+      },
+      {
+        "id": "crop_turnip__s02",
+        "source": "crop/crop_turnip/s02.png",
+        "sha256": "cb1851fe91b3166a09a43f777aed5dbc2b5ee615542b5d885592d5e91601fcd3"
+      },
+      {
+        "id": "crop_turnip__s03",
+        "source": "crop/crop_turnip/s03.png",
+        "sha256": "268d029fd467f294f379fe26aa9dbd74818f05403f521afb24c1741ee548a982"
+      },
+      {
+        "id": "crop_turnip__s04",
+        "source": "crop/crop_turnip/s04.png",
+        "sha256": "08af6539cfffcd433ef9571776dff899e924ae7af48091dca20e6ce6dd22cb95"
+      },
+      {
+        "id": "crop_turnip__withered",
+        "source": "crop/crop_turnip/withered.png",
+        "sha256": "fed703d4ff1d0e6a455cf111ade5b52ccf48335755dec34ac44669be8aa4b8a3"
+      },
+      {
+        "id": "paddy_rice__harvested",
+        "source": "crop/paddy_rice/harvested.png",
+        "sha256": "4b57f5d6c7c400c4e1f3c803818a12b3adfb44469c048a3f23a3fa7b57718cd3"
+      },
+      {
+        "id": "paddy_rice__s00",
+        "source": "crop/paddy_rice/s00.png",
+        "sha256": "7a8ef4583e76f9afdfb73624b1231c5d71cb8a33a379fde499c5153271b001ae"
+      },
+      {
+        "id": "paddy_rice__s01",
+        "source": "crop/paddy_rice/s01.png",
+        "sha256": "a80dbe5aaa0bb56db67f2ba6522fc20eaeb0e2ab2c93c202efb565d9e0454e4e"
+      },
+      {
+        "id": "paddy_rice__s02",
+        "source": "crop/paddy_rice/s02.png",
+        "sha256": "86d993d155b69842b21dbba70fbeaf4def8b461c3ce7d4ac2e22378ad005c368"
+      },
+      {
+        "id": "paddy_rice__s03",
+        "source": "crop/paddy_rice/s03.png",
+        "sha256": "0bfcdb7e3acd0b959850a1e09df8b8b09981ad8b7fee0c69e8cd23778256709a"
+      },
+      {
+        "id": "paddy_rice__s04",
+        "source": "crop/paddy_rice/s04.png",
+        "sha256": "4217a45e357cb6f794fbd02f2bde939eb5e067002dca6d103afc03d442c80736"
+      },
+      {
+        "id": "paddy_rice__withered",
+        "source": "crop/paddy_rice/withered.png",
+        "sha256": "24f0258af8c4f33834a6c6485381d639ef61319b5d20d924ece542fef19b165d"
+      }
+    ]
+  }
+}

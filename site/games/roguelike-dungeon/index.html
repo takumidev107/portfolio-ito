@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39;; media-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;none&#39;">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b20">
+  <meta name="description" content="一手ずつ、灯りの届く先へ。自動生成される迷宮を探索し、道具と食料を頼りに地上への帰還を目指すターン制ローグライク。">
+  <link rel="icon" type="image/svg+xml" href="./lantern.svg">
+  <title>深層の灯 — Endless Lantern</title>
+  <script type="module" crossorigin src="./assets/index-C5Vky6rW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUq8Nzuq.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="深層の灯 タイトル"><span class="brand-mark" aria-hidden="true">◈</span><span>深層の灯<small>ENDLESS LANTERN</small></span></a>
+    <div class="topbar-right"><span id="save-indicator" role="status">灯りを準備しています</span><button class="icon-button" id="global-settings" aria-label="設定">⚙</button><button class="icon-button" id="global-help" aria-label="遊び方">?</button></div>
+  </header>
+  <main>
+    <section id="title-scene" class="scene title-scene" aria-labelledby="title-heading">
+      <div class="title-copy">
+        <p class="eyebrow"><span></span> 灯脈迷宮・探索記録</p>
+        <h1 id="title-heading">深層の<span>灯</span></h1>
+        <p class="english-title">ENDLESS LANTERN</p>
+        <p class="title-lead">一手ずつ、<br>灯りの届く先へ。</p>
+        <p class="title-description">まだ誰も、底を知らない。<br>道具を拾い、空腹をしのぎ、迷宮の奥へ。<br>潜り続けるか、今日の収穫を持ち帰るか。</p>
+        <div class="title-actions"><button id="continue" class="primary" hidden>探索をつづける <span>→</span></button><button id="new-game" class="primary">灯市から出発する <span>→</span></button><button id="records" class="text-button">探索の記録を見る <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div>
+        <p class="local-note">行動ごとに、このブラウザへ自動保存。</p>
+      </div>
+      <div class="cave-art" role="img" aria-label="苔むした地下の石造りのアーチ。小さな探索士のランタンが、奥へ続く階段を照らす。">
+        <div class="cave-haze"></div><div class="cave-arch arch-back"></div><div class="cave-arch arch-front"></div><div class="cave-path"></div>
+        <div class="cave-steps"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cave-columns"><i></i><i></i><i></i><i></i></div>
+        <div class="hero-art"><span class="hero-hat"></span><span class="hero-face"></span><span class="hero-coat"></span><span class="hero-boots"></span><span class="hero-lantern"></span></div>
+        <div class="cave-caption"><span class="tiny-label">FIELD NOTE — 001</span><p>帰るための灯りを、<br>ひとつ残しておくこと。</p><span class="caption-line"></span></div>
+        <span class="cave-coordinate">B1 / 苔洞</span>
+      </div>
+      <div class="title-foot"><p><b>01</b> 入るたび、違う迷宮。</p><p><b>02</b> あなたが動けば、敵も動く。</p><p><b>03</b> 帰還して、次の探索へ。</p></div>
+    </section>
+
+    <section id="hub-scene" class="scene hub-scene" hidden aria-labelledby="hub-heading">
+      <div class="scene-heading"><div><p class="eyebrow">AKARIICHI / EXPLORER'S REST</p><h1 id="hub-heading">灯市<span>探索のしたく</span></h1></div><button id="hub-title" class="text-button">← タイトル</button></div>
+      <div class="hub-layout">
+        <aside class="departure-panel"><span class="tiny-label">EXPLORER</span><h2>次の灯りを、ともす。</h2>
+          <label>探索士の名前<input id="hero-name" maxlength="16" value="灯守" autocomplete="off"></label>
+          <label>外套の色<select id="hero-appearance"><option value="amber">灯火色</option><option value="sage">苔色</option><option value="blue">薄藍色</option></select></label>
+          <label>探索の種 <small>任意</small><input id="seed" maxlength="64" placeholder="空欄で新しい迷宮" autocomplete="off"></label>
+          <div class="starter-kit"><h3>調査団からの支給品</h3><p>灯鉄の短剣 / 乾燥パン × 2 / 帰還符 × 1</p><small>毎回、無料で受け取れます。<br>持込品を含め、死亡時は失われます。</small></div>
+          <p id="loadout-count">持込：支給品を含め 3 / 10 枠</p><button id="depart" class="primary">迷宮へ出発 <span>↓</span></button>
+          <div id="depart-help" class="depart-help" hidden><p id="depart-reason" role="status"></p><button id="store-all" class="secondary wide">まとめて倉庫へ預ける</button></div>
+        </aside>
+        <div class="hub-facilities"><div class="hub-currency"><span>手持ちの灯貨</span><b id="lumen">0</b><small>LM</small></div>
+          <nav class="facility-tabs" aria-label="灯市の施設"><button data-facility="cargo" class="active">帰還荷物<span id="cargo-count" class="tab-count"></span></button><button data-facility="warehouse">倉庫</button><button data-facility="shop">道具屋</button><button data-facility="codex">記録碑</button></nav>
+          <div id="facility-content"></div>
+          <p class="hub-tip">持ち帰った荷物を整理すると、次の探索へ出発できます。</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dungeon-scene" class="scene dungeon-scene" hidden aria-label="迷宮の探索">
+      <div class="board-frame"><canvas id="board" tabindex="0" aria-label="迷宮の盤面。矢印またはWASDで移動、敵へ向かうと攻撃。詳細は盤面下に表示します。"></canvas></div>
+      <div id="edge-marks" class="edge-marks"></div>
+      <div class="hud-top">
+        <div class="dungeon-heading"><div class="floor-label"><span id="biome-label">苔洞</span><h1><span id="depth">1</span><small>階</small></h1></div><div class="dungeon-record"><span class="best">最深 <span id="best-depth">1</span>階</span> <span class="divider">/</span> <span id="world-turn">0</span> 手</div><button id="pause" class="text-button">メニュー <kbd>Esc</kbd></button></div>
+        <div class="hud"><div class="vital"><div><span>HP</span><b id="hp">32 / 32</b></div><meter id="hp-meter" min="0" max="32" value="32">32</meter></div><div class="vital hunger"><div><span>満腹度</span><b id="hunger">100 / 100</b></div><meter id="hunger-meter" min="0" max="100" value="100">100</meter></div><div class="combat-stat">Lv <b id="level">1</b><small id="xp">0 / 24 EXP</small></div><div class="combat-stat">攻 <b id="attack">9</b> <span>守</span> <b id="defense">3</b></div><div id="status-list" class="status-list">異常なし</div></div>
+        <div class="board-label"><span class="light-dot"></span> 灯りの届く範囲</div>
+      </div>
+      <aside class="exploration-panel"><div class="panel-heading"><span class="tiny-label">FIELD MAP</span><button id="map-button" class="text-button">拡大 <kbd>M</kbd></button></div><canvas id="minimap" width="280" height="180" aria-label="探索済みマップ"></canvas><div class="map-legend"><span>◆ 探索士</span><span>▤ 階段</span><span>● 敵</span></div><div class="panel-heading bag-heading"><span class="tiny-label">EQUIPMENT</span><span id="bag-count">3 / 20</span></div><div id="equipment-summary"></div><button id="inventory-button" class="secondary wide">持ち物を開く <kbd>I</kbd></button><div class="field-note"><span>調査団の心得</span><p>引き返すのも、探索のうち。<br>帰還符は持ち物から使えます。</p></div></aside>
+      <div class="dungeon-bottom">
+        <div class="log-panel"><div class="tiny-label"><span class="log-title">EXPLORATION LOG</span> <span id="turn-notice" aria-live="polite"></span></div><ol id="game-log"></ol><p id="tile-info" class="tile-info" aria-live="polite">周囲を調べて、階段を探しましょう。</p></div>
+        <div class="action-row"><button data-action="WAIT">待機 <kbd>Space</kbd></button><button data-action="PICKUP">拾う <kbd>G</kbd></button><button data-action="DESCEND">階段 <kbd>Enter</kbd></button><button data-action="INTERACT">調べる <kbd>E</kbd></button><button data-action="INVENTORY" class="compact-bag">持ち物 <kbd>I</kbd></button><button data-action="MAP" class="compact-bag">地図 <kbd>M</kbd></button></div>
+        <div class="direction-pad" aria-label="移動"><button data-action="N" aria-label="北へ移動">↑</button><button data-action="W" aria-label="西へ移動">←</button><span aria-hidden="true">◈</span><button data-action="E" aria-label="東へ移動">→</button><button data-action="S" aria-label="南へ移動">↓</button></div>
+      </div>
+      <p class="keyboard-hint">移動・攻撃 <kbd>↑ ↓ ← →</kbd> / <kbd>W A S D</kbd> <span>あなたの一手で、迷宮の時間が進みます。</span></p>
+    </section>
+
+    <section id="result-scene" class="scene result-scene" hidden aria-labelledby="result-heading"><div class="result-seal" aria-hidden="true">◈</div><p id="result-eyebrow" class="eyebrow">EXPLORATION REPORT</p><h1 id="result-heading">灯りは、地上へ。</h1><p id="result-description"></p><div id="result-stats" class="result-stats"></div><p id="result-cause"></p><button id="result-hub" class="primary">灯市へ戻る <span>→</span></button></section>
+    <details id="floor-reports" class="floor-reports" hidden></details>
+  </main>
+  <footer class="site-footer"><span>ENDLESS LANTERN</span><span>灯脈調査団 — 探索記録</span><span>v2.0</span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><h2 id="dialog-title"></h2><button id="dialog-close" class="icon-button" aria-label="閉じる">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>このゲームを遊ぶにはJavaScriptを有効にしてください。</noscript>
+</body>
+</html>

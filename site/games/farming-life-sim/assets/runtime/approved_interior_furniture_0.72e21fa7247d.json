@@ -1,0 +1,297 @@
+{
+  "frames": {
+    "furn_bookshelf": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_cafe_table": {
+      "frame": {
+        "x": 76,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_display_case": {
+      "frame": {
+        "x": 148,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_exhibit_board": {
+      "frame": {
+        "x": 220,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_hanging_scroll": {
+      "frame": {
+        "x": 292,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "furn_instrument_stand": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_lumber_stack": {
+      "frame": {
+        "x": 436,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_tea_counter": {
+      "frame": {
+        "x": 508,
+        "y": 4,
+        "w": 96,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 48
+      }
+    },
+    "furn_waterwheel_model": {
+      "frame": {
+        "x": 612,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "furn_workbench": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 96,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 48
+      }
+    },
+    "furn_writing_desk": {
+      "frame": {
+        "x": 788,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_interior_furniture_0.72e21fa7247d.png",
+    "size": {
+      "w": 856,
+      "h": 72
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "furn_bookshelf",
+        "source": "furniture/furn_bookshelf/main.png",
+        "sha256": "6bba04eaa2d5b03a3c900333d6a9eaf75cd67fcbcfd6401a1c0d3fc5eea74951"
+      },
+      {
+        "id": "furn_cafe_table",
+        "source": "furniture/furn_cafe_table/main.png",
+        "sha256": "fae23e064097f1b53a88e4eabc253690a411a84cb90019a85370afe71a079810"
+      },
+      {
+        "id": "furn_display_case",
+        "source": "furniture/furn_display_case/main.png",
+        "sha256": "bc73126757b5b10a3fedab4388a1ae2f013cad9b85237757ae952414e618ce5e"
+      },
+      {
+        "id": "furn_exhibit_board",
+        "source": "furniture/furn_exhibit_board/main.png",
+        "sha256": "f8c2e6619e4fb76c25ffac6b36553df94ec6b24871695cccda6dde9372f6a7e9"
+      },
+      {
+        "id": "furn_hanging_scroll",
+        "source": "furniture/furn_hanging_scroll/main.png",
+        "sha256": "b3c7491250afa2d99a3aa4a3833248c47fe28641ec639c0218b9be7bae214829"
+      },
+      {
+        "id": "furn_instrument_stand",
+        "source": "furniture/furn_instrument_stand/main.png",
+        "sha256": "7591ef79f62fcc76d659f568704ec36faeb5b8f2b562311370561c119b062276"
+      },
+      {
+        "id": "furn_lumber_stack",
+        "source": "furniture/furn_lumber_stack/main.png",
+        "sha256": "cbe33ae762e646a8f2ef8c6c82d3291e994753f0b3acd2a0bff73b9b112f6af1"
+      },
+      {
+        "id": "furn_tea_counter",
+        "source": "furniture/furn_tea_counter/main.png",
+        "sha256": "6d47dd04b4c83a43f311fd6ac4f43d695fa7cdf292e1ba101c7506ea303df613"
+      },
+      {
+        "id": "furn_waterwheel_model",
+        "source": "furniture/furn_waterwheel_model/main.png",
+        "sha256": "b3cb02af5a82e0cf6a30cded6c88b5b6c9d3babd982f8f0e8b28ab6bae332d82"
+      },
+      {
+        "id": "furn_workbench",
+        "source": "furniture/furn_workbench/main.png",
+        "sha256": "5f8bcefb0e6035a47a1f627b0f256701f5ffd7743cdfece219140b1c1c9d90e9"
+      },
+      {
+        "id": "furn_writing_desk",
+        "source": "furniture/furn_writing_desk/main.png",
+        "sha256": "29544f4cc0473a3b8f58f37b1d776a16230afba0625d6597523abc19253a6509"
+      }
+    ]
+  }
+}

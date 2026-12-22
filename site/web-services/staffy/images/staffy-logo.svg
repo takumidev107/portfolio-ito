@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" role="img" aria-label="Staffy">
+  <g>
+    <ellipse cx="26" cy="46" rx="24" ry="9" fill="#12251C" stroke="#1F5A43" stroke-width="3"/>
+    <ellipse cx="26" cy="44" rx="19" ry="5.4" fill="none" stroke="#EDEAE0" stroke-width="1.6" opacity=".55"/>
+    <path d="M8 8c0-4.4 3.6-8 8-8h20c4.4 0 8 3.6 8 8v10c0 4.4-3.6 8-8 8H21l-7 7v-7h-6c-4.4 0-8-3.6-8-8V8z" fill="#FFD60A"/>
+    <circle cx="17" cy="14" r="2.6" fill="#12251C"/>
+    <circle cx="26" cy="14" r="2.6" fill="#12251C"/>
+    <circle cx="35" cy="14" r="2.6" fill="#12251C"/>
+  </g>
+  <g fill="#EDEAE0" font-family="'RocknRoll One','M PLUS Rounded 1c',sans-serif" font-size="42" font-weight="700">
+    <text x="62" y="46">Staffy</text>
+  </g>
+</svg>

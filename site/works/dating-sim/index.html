@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>放課後、きみと未来図 — 作品紹介 | proworks</title>
+  <meta name="description" content="放課後、きみと未来図の制作例。海の見える街の高校で3年間の放課後を過ごし、6人との恋愛と友情を卒業まで描く、ブラウザで遊ぶ学園シミュレーションです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 学園恋愛シミュレーション</p>
+        <h1 aria-label="放課後、きみと未来図"><span style="white-space: nowrap">放課後、</span><wbr><span style="white-space: nowrap">きみと未来図</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">放課後の選び方が</span><wbr><span style="white-space:nowrap">3年後の約束になる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>海の見える街の星見高校で、3年間・156週の放課後を過ごすブラウザの学園シミュレーションです。週ごとに活動と一緒に過ごす相手を決め、6つの力を育てながら、写真同好会のひなた、文芸部の澪、陸上部の風花、軽音部の琴音、天文工作部の紗良、生徒会の結衣の6人と関係を深めます。展望室で見つけた空白のある地図に、3年間で書き込んでいく「未来図」を軸に、恋愛と友情の両方の結末を描きます。</p>
+        <a class="work-link" href="/games/dating-sim/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">わかったつもりでは</span><wbr><span style="white-space:nowrap">結末にたどり着けない</span></h2>
+        <p>6人にはそれぞれ、すぐには口にしない悩みがあります。相手を理解した印は、会話で本人から聞いたことと、合意して一緒にとった行動の両方がそろったときにだけ記録され、人物ごとの結末の条件になります。正しい選択肢を当てるだけでは届かないようにしました。</p>
+        <p>誘われたときは受ける・断るのほかに、予定を変えたり短くしたりもできます。約束を取り消したときは、その原因に合わせた会話で関係を修復します。出来事は210、結末は共通2・人物ごと12・進路4の18通りです。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">絵の人物を</span><wbr><span style="white-space:nowrap">立体の教室に立たせる</span></h2>
+        <p>文章はHTMLの文字、人物の立ち絵はCanvas、背景はthree.jsの立体で描き分けました。教室・展望室・海辺など12の場所を、机や棚、窓の外の海まで形から組み、時間帯・季節・雨や、展望室の展示の進み具合を背景に映します。WebGLを使えない環境では、同じ場面から書き出した昼・夕・夜の静止画に切り替えます。</p>
+        <p>人物は6人それぞれに制服と私服、8つの表情を用意した96枚の差分と、人物ごとに2枚ずつの一枚絵です。生成りの紙の色に深い青緑を合わせ、題字と見出しは明朝体にしています。音楽は短い旋律16種と場所ごとの環境音で、外部の音源は使わずWeb Audioで鳴らします。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">1週間の放課後を</span><wbr><span style="white-space:nowrap">まとめて組む</span></h2>
+        <p>週間計画では、平日の放課後と土日の枠ごとに、活動と一緒に過ごす相手を選びます。選ぶと伸びる力と疲労の増減がその場で出て、学力・体力・表現・共感・感性・自立の6つの力を育てます。予定を組むだけでは時間は進まず、会話が始まるとそこで一度止まります。疲れた日は、休むことも予定のひとつです。</p>
+        <p>共同制作の場面では、写真撮影・リズム・星図の3種類の小さな遊びを最大3回まで試し、残す結果を1つ選べます。得点で育成や関係が有利になることはなく、苦手なときは標準の結果で先へ進めます。</p>
+        <p>記録は自動3・手動6・クイック1の枠をブラウザの中に持ち、JSONで書き出して別の端末へ移せます。アルバムには写真・一枚絵・出来事が残り、既読と一枚絵、最新24枚の写真は次の周回へ引き継ぎます。一度開けば、同じブラウザでは通信がなくても起動できます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">スマートフォンでは</span><wbr><span style="white-space:nowrap">行き先を下のタブに</span></h2>
+        <p>スマートフォン幅では、週間計画・場所を選ぶ・未来図ノート・自分のことの4つを画面下のタブにまとめ、立ち絵の上に今日の過ごし方を選ぶカードを重ねます。会話は文字を大きくして画面の下半分に置き、履歴・既読送り・自動送りもそのまま使えます。音は最初は鳴らさず、設定から鳴らせます。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / three.js / Canvas 2D / Vite / Web Audio / IndexedDB / Service Worker</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/dialogue.webp?v=20261017" data-enlarge aria-label="会話画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 放課後、きみと未来図 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/dialogue.webp?v=20261017" width="1440" height="900" alt="展望室の立体の背景の前に写真同好会のひなたが立ち、下の会話欄に「これ、地図なんだって。」で始まる台詞と、履歴・既読送り・自動送り・記録のボタンが並ぶ会話画面" fetchpriority="high">
+        </a>
+        <figcaption><span>立体の展望室に絵の人物を重ねる</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/title.webp?v=20261017" data-enlarge aria-label="タイトル画面を拡大">
+          <img src="./images/title.webp?v=20261017" width="1440" height="900" alt="海の見える教室で、本を抱えた眼鏡の生徒とカメラを提げた生徒が並ぶ一枚絵に、明朝体の「放課後、きみと未来図」の題字と、はじめから・つづきからのボタンを重ねたタイトル画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>生成りの紙の色と深い青緑の題字</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/planner.webp?v=20261017" data-enlarge aria-label="週間計画の画面を拡大">
+          <img src="./images/planner.webp?v=20261017" width="1440" height="900" alt="週間計画の画面。火曜から土曜までの枠ごとに「写真を撮る」「自習する」「天文工作に取り組む」などの活動と、ひとりで・ひなたとの相手を選び、各行の下に伸びる力と疲労の増減が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>1週間の放課後をまとめて組む</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp?v=20261017" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp?v=20261017" width="375" height="812" alt="スマートフォン幅のホーム画面。ひなたの立ち絵を背景に、春・1年目の今日の過ごし方を選ぶカードを重ね、画面下に週間計画・場所を選ぶ・未来図ノート・自分のことのタブが並ぶ" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span><span style="white-space:nowrap">スマートフォンでは</span><wbr><span style="white-space:nowrap">行き先を下のタブにまとめる</span></span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/dating-sim/">放課後、きみと未来図を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

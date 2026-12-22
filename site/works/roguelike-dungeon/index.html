@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>深層の灯 — 作品紹介 | proworks</title>
+  <meta name="description" content="深層の灯（Endless Lantern）2.0.0の制作例。一手ごとに敵も動くターン制で、潜るたびに形の変わる迷宮を進み、帰還符で収穫を持ち帰る1人用のブラウザローグライクです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> ターン制ローグライク</p>
+        <h1>深層の灯</h1>
+        <p class="case-lead">一手ずつ灯りの届く先へ</p>
+      </div>
+      <div class="case-overview">
+        <p>プレイヤーが一手動くごとに敵も一手動く、ブラウザで遊ぶ1人用のローグライクです。探索士の名前と外套の色を選び、拠点の灯市から装備・食料・帰還符を持って出発します。迷宮は潜るたびに形が変わり、底はありません。道具を拾い、空腹をしのぎながら深い階を目指し、帰還符で収穫を持ち帰るか、倒れて携行品を失うかで1回の探索が終わります。</p>
+        <a class="work-link" href="/games/roguelike-dungeon/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">潜り続けるか</span><wbr><span style="white-space:nowrap">今日は持ち帰るか</span></h2>
+        <p>判断の重さを、1回の探索の終わり方に集めました。帰還符を使えば拾った道具を拠点へ持ち帰れますが、倒れると持ち込んだ品も含めて失います。満腹度は10手ごとに1ずつ減り、0になるとHPが削られていきます。どこで引き返すかを、一手ごとの状況から決めます。</p>
+        <p>灯市では、持ち帰った荷物を倉庫へ預ける・売る・鑑定するほか、道具屋で次の探索の持ち込み品をそろえます。出発時は支給品3点を含めて10枠まで持ち込めます。道具は22種類で、未鑑定の品は使うまで効き目がわかりません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">灯りの届く範囲だけを</span><wbr><span style="white-space:nowrap">静かに描く</span></h2>
+        <p>苔むした洞の深い緑に、灯りの琥珀色を一点だけ重ねました。題字と見出しは明朝体、数値と操作はゴシック体で分けています。タイトルの、灯を提げた探索士が石のアーチの奥の階段へ向かう挿絵は、画像を使わずCSSの図形だけで描きました。</p>
+        <p>3D表示は斜めに見下ろすカメラで探索士を追い、地形にはPoly HavenのCC0の質感を貼って、灯りの届く範囲を照らします。探索士・敵・道具の模型はコードで組み立てた低ポリゴンで、2D表示はCanvasの図形です。音楽と効果音はWeb Audioで合成しています。迷宮は12階ごとに苔洞・玄武洞・霜穴・水脈洞・灰燼層・星骸廊の6つの地形を巡り、踏むと滑る霜床や、焼ける熱床など、地形ごとの危険が変わります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">敵の攻撃は</span><wbr><span style="white-space:nowrap">一手前に知らせる</span></h2>
+        <p>敵は8種類。攻撃の直前には「!」と橙色の範囲を出し、射撃も含めて1ターン前に予告します。範囲から外れるか、柱や壁に隠れればかわせます。見えていない敵の様子は、地図にも効果音にも出しません。同じ階に長く留まると、警告のあとに強い追跡者が現れます。祠の試練や宝物庫、12階ごとの記録碑など、寄り道のきっかけも用意しました。</p>
+        <p>表示は3D（three.js）が標準で、設定から2D（Canvas）に切り替えられます。3Dの画質とカメラの距離も選べ、切り替えても盤面・乱数・保存の内容は変わりません。3Dを使えない環境では自動で2Dに戻り、そのまま探索を続けられます。キーの割り当て、音量、表示倍率、コントラスト、演出の軽減、長押しの間隔も変えられます。出発時に「探索の種」を入れると、同じ形の迷宮をもう一度遊べます。</p>
+        <p>行動のたびにブラウザの中へ自動で保存し、読み込み直してもタイトルから続きを再開できます。倒れた後に保存を戻して生き返ることはできません。同じブラウザで2つのタブを開いた場合は、片方だけが操作できます。会員登録や通信の機能は持たず、保存は別の端末やブラウザとは共有されません。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">画面の幅に合わせて</span><wbr><span style="white-space:nowrap">操作の置き場所を変える</span></h2>
+        <p>盤面を画面いっぱいに広げ、体力と満腹度を上の帯に、待機・拾う・階段・調べる・持ち物・地図の6つのボタンと方向キーを下に重ねます。重ねた表示は探索士のマスを覆わず、画面に収まらない敵は端の向きの印で知らせます。キーボードでは矢印キーかWASDで移動と攻撃、Spaceで待機、Gで拾う、Enterで階段を下ります。360px幅から1280px幅まで、横にはみ出さないことを確かめています。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>2.0.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / Canvas 2D / three.js / Vite / IndexedDB</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/desktop.webp?v=20261017" data-enlarge aria-label="3D表示の探索画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 深層の灯 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/desktop.webp?v=20261017" width="1440" height="900" alt="苔の洞の4階で、灯を提げた探索士の先に4体の敵が見えている3D表示の探索画面。上に体力と満腹度、右に縮小地図と装備の欄が並ぶ" fetchpriority="high">
+        </a>
+        <figcaption><span>一手ごとに敵も一手動く</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/title.webp?v=20261017" data-enlarge aria-label="タイトル画面を拡大">
+          <img src="./images/title.webp?v=20261017" width="1409" height="763" alt="大きな明朝体の「深層の灯」の題字と、石のアーチの奥の階段へ灯を提げた探索士が向かう挿絵を並べたタイトル画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>タイトルの挿絵も画像を使わず描く</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/view2d.webp?v=20261017" data-enlarge aria-label="2D表示の探索画面を拡大">
+          <img src="./images/view2d.webp?v=20261017" width="1440" height="900" alt="1枚目と同じ場面を2D表示に切り替えた探索画面。敵と探索士が平面の図形で描かれ、体力・満腹度・手数は同じ値のまま" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>同じ場面を2Dで。切り替えても状態は変わらない。</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp?v=20261017" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp?v=20261017" width="375" height="812" alt="スマートフォン幅の探索画面。盤面の下に待機・拾う・階段・調べる・持ち物・地図の6つのボタンと、上下左右の方向キーが並ぶ" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>スマートフォンではボタンと方向キーで遊ぶ</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/roguelike-dungeon/">深層の灯を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

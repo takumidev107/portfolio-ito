@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "id": "stage02",
+  "name": {
+    "ja": "ルーメン・メトロポリス",
+    "en": "LUMEN METROPOLIS"
+  },
+  "place": {
+    "ja": "異星の都市",
+    "en": "ALIEN CITY"
+  },
+  "nameKey": "stage.stage02.name",
+  "worldSpeed": 34,
+  "bossTriggerSec": 90,
+  "bossId": "triad-helix",
+  "environment": {
+    "theme": "metropolis",
+    "fogHex": "#5a6e72",
+    "ambientHex": "#9dc5c2",
+    "hudHex": "#ffd18a"
+  },
+  "spawnBands": [
+    {
+      "startSec": 0,
+      "endSec": 14,
+      "everySec": 1.3,
+      "choices": [
+        "virel-scout",
+        "rill-cross",
+        "arc-sentry"
+      ],
+      "count": 6,
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 3,
+      "gapX": 3,
+      "spawnZ": -118
+    },
+    {
+      "startSec": 14,
+      "endSec": 29,
+      "everySec": 1.3,
+      "choices": [
+        "roof-turret",
+        "storm-bomber",
+        "virel-scout"
+      ],
+      "count": 5,
+      "formation": "arc",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 3,
+      "spawnZ": -118
+    },
+    {
+      "startSec": 29,
+      "endSec": 44,
+      "everySec": 1.3,
+      "choices": [
+        "crane-walker",
+        "rill-cross",
+        "arc-sentry"
+      ],
+      "count": 5,
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 3,
+      "spawnZ": -118
+    },
+    {
+      "startSec": 44,
+      "endSec": 59,
+      "everySec": 1.3,
+      "choices": [
+        "hush-overtaker",
+        "roof-turret",
+        "storm-bomber"
+      ],
+      "count": 5,
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 2.8,
+      "gapX": 3,
+      "spawnZ": -118
+    },
+    {
+      "startSec": 59,
+      "endSec": 75,
+      "everySec": 1.3,
+      "choices": [
+        "virel-scout",
+        "crane-walker",
+        "arc-sentry"
+      ],
+      "count": 5,
+      "formation": "arc",
+      "xCenter": 0,
+      "yCenter": 2.4,
+      "gapX": 3.2,
+      "spawnZ": -118
+    },
+    {
+      "startSec": 75,
+      "endSec": 90,
+      "everySec": 1.3,
+      "choices": [
+        "rill-cross",
+        "hush-overtaker",
+        "arc-sentry"
+      ],
+      "count": 6,
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 2.8,
+      "gapX": 3,
+      "spawnZ": -118
+    },
+    {
+      "startSec": 47,
+      "endSec": 48,
+      "everySec": 1,
+      "choices": [
+        "rail-warden"
+      ],
+      "count": 1,
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.4,
+      "gapX": 0,
+      "spawnZ": -120,
+      "elite": true,
+      "warningSec": 2.5
+    }
+  ],
+  "obstacles": [
+    {
+      "type": "building",
+      "shape": "building",
+      "atSec": 13,
+      "x": -6.5,
+      "y": 0.5,
+      "z": -90,
+      "halfExtents": [
+        1.2,
+        3.4,
+        1.4
+      ],
+      "warningSec": 2.2
+    },
+    {
+      "type": "bridge",
+      "shape": "bridge",
+      "atSec": 27,
+      "x": 0,
+      "y": 5.5,
+      "z": -90,
+      "halfExtents": [
+        6.5,
+        1.1,
+        1.1
+      ],
+      "warningSec": 2.2
+    },
+    {
+      "type": "crane-arm",
+      "shape": "crane-arm",
+      "atSec": 40,
+      "x": -5.5,
+      "y": 4.3,
+      "z": -90,
+      "halfExtents": [
+        2.6,
+        0.6,
+        0.7
+      ],
+      "motion": {
+        "vx": 1.2,
+        "vy": -0.25
+      },
+      "warningSec": 2.4
+    },
+    {
+      "type": "building",
+      "shape": "building",
+      "atSec": 55,
+      "x": 6.4,
+      "y": 0.6,
+      "z": -90,
+      "halfExtents": [
+        1.3,
+        3.4,
+        1.5
+      ],
+      "warningSec": 2.2,
+      "hp": 80
+    },
+    {
+      "type": "door",
+      "shape": "gate",
+      "atSec": 69,
+      "x": 0,
+      "y": 1.5,
+      "z": -90,
+      "halfExtents": [
+        8,
+        4,
+        1
+      ],
+      "door": {
+        "closeStartSec": 1.6,
+        "closeSec": 2,
+        "gap": {
+          "x": 0,
+          "y": 1.5,
+          "halfW": 4.2,
+          "halfH": 3.2
+        }
+      },
+      "warningSec": 2.5
+    },
+    {
+      "type": "bridge",
+      "shape": "bridge",
+      "atSec": 82,
+      "x": 0,
+      "y": 5.5,
+      "z": -90,
+      "halfExtents": [
+        6.5,
+        1.1,
+        1
+      ],
+      "warningSec": 2.2
+    }
+  ],
+  "rankThresholds": {
+    "S": 32000,
+    "A": 24000,
+    "B": 15000
+  },
+  "parSec": 130,
+  "transition": {
+    "id": "city-arrival",
+    "sec": 5
+  },
+  "assets": {
+    "models": "stage02",
+    "music": "stage02",
+    "bossMusic": "boss"
+  }
+}

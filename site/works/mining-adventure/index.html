@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>深層採掘譚 DEEP VEIN — 作品紹介 | proworks</title>
+  <meta name="description" content="深層採掘譚 DEEP VEIN の制作例。小さな採掘機で地下を掘り進み、鉱石を持ち帰って装備を育て、地下1200mを目指す、ブラウザで遊ぶ1人用の採掘アドベンチャーです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 採掘アドベンチャー</p>
+        <h1>深層採掘譚 DEEP VEIN</h1>
+        <p class="case-lead"><span style="white-space:nowrap">小さな採掘機で</span><br><span style="white-space:nowrap">地下1200mへ掘り進む</span></p>
+      </div>
+      <div class="case-overview">
+        <p>小さな採掘機で地下を掘り進み、鉱石を持ち帰って売り、装備を育てながら地下1200mを目指す、ブラウザで遊ぶ1人用の採掘アドベンチャーです。土・結晶・菌糸・遺構・玄武岩・星の6つの層にはそれぞれボスが待ち、1200mの結末の先には終わりのない深層が続きます。地形は種（seed）から作られ、遊ぶたびに違う地下を掘れます。</p>
+        <a class="work-link" href="/games/mining-adventure/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">掘って持ち帰り</span><wbr><span style="white-space:nowrap">次はもう少し深く</span></h2>
+        <p>掘るほど燃料が減り、熱がたまり、貨物が重くなります。どこで引き返すかを決め、鉱石を売って装備を買い替え、次の潜行ではもう少し深くまで届く。この繰り返しの手応えを中心に作りました。中継站を復旧すると、そこから潜り直せるようになります。</p>
+        <p>研究・依頼・記録帳・施設の復旧を少しずつ進めながら、各層の終端の部屋でボスと戦います。ボスは攻撃の前に予兆を見せ、弱点が開いたときだけ削れます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">2.5Dの地下と</span><wbr><span style="white-space:nowrap">機体の計器の画面</span></h2>
+        <p>最初の版はコードで描く平らな2Dでした。今回、据え置きのゲーム機の手ざわりを目標に、見た目と画面と音を作り直しました。奥には three.js で立体の地下を描き、手前に2Dの表示を重ねる2.5Dです。機体・敵7種・ボス6体はBlenderで模型にし、層ごとに岩の質感と空気の色を変えています。結晶の層では青緑の結晶が光り、玄武岩の層では赤い熱の筋が走ります。</p>
+        <p>HP・燃料・熱は機体の計器のような針のメーターで見せ、タイトルから設定・結末まで全部の画面を同じ計器盤の作りにそろえました。BGM10曲・効果音43種・環境音6種は作曲と効果音を生成する道具で作り、層ごとに曲と環境音が変わります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">自動の保存と</span><wbr><span style="white-space:nowrap">接続なしでも遊べる</span></h2>
+        <p>進行はブラウザに自動で保存され、記録はファイルに書き出して別の端末へ移せます。一度開いて準備が終われば、回線が切れていても起動して遊べます。新しい版が出たときは、すべてのタブがタイトルに戻ってから切り替えるので、遊んでいる途中の記録が崩れません。</p>
+        <p>ルール・地形の作り方・保存の形式は前の版のまま変えていないので、前の版の記録もそのまま続けられます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">キーボード・</span><wbr><span style="white-space:nowrap">タッチ・パッド</span><br><span style="white-space:nowrap">重いときは自動で2Dへ</span></h2>
+        <p>パソコンではキーボード、スマートフォンでは画面のボタン、ゲームパッドでも遊べます。3Dの表示は設定で切ることができ、端末が重いときは自動で2Dの表示に戻ります。スマートフォンでは粒子や光を減らした軽めの3Dにしています。</p>
+        <p>画質・音量・文字の大きさ・高コントラスト・動きを減らす設定を用意し、文字を大きくした狭い画面でも、表示がボタンに重ならないことを確かめています。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>0.1.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・3Dモデル・音・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / three.js / Canvas 2D / Vite / IndexedDB / Service Worker / Web Audio / Blender</dd></div>
+          <div><dt>対応画面</dt><dd>PC（キーボード・ゲームパッド）・スマートフォン（タッチ）</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/surface.webp?v=20261022" data-enlarge aria-label="地上の町の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 深層採掘譚 DEEP VEIN <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/surface.webp?v=20261022" width="1408" height="792" alt="夕方の地上の町を横から見た2.5Dの画面。左から倉庫・無料補給・赤い鉄塔の昇降機が並び、補給所の前に小さな採掘機がいる。地面の下には土の層が見え、左上にHP・燃料・熱の針のメーター、右上に深度と貨物の表示が出ている" fetchpriority="high">
+        </a>
+        <figcaption><span>地上の町から潜り始める</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/crystal.webp?v=20261022" data-enlarge aria-label="結晶の層の画面を拡大">
+          <img src="./images/crystal.webp?v=20261022" width="1408" height="792" alt="地下230mの結晶の層。暗い坑道の両側に青緑の結晶の岩が光り、中央を採掘機が照らしながら下へ掘り進んでいる。鉱石の位置に黄色い枠が付き、左上のメーターと右上の深度230.2mの表示、左に「帰路 200m中継站」が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>層ごとに岩と空気が変わる</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/boss.webp?v=20261022" data-enlarge aria-label="ボス戦の画面を拡大">
+          <img src="./images/boss.webp?v=20261022" width="1408" height="792" alt="地下795mの遺構の層の終端の部屋で、ボス「排水番機シンク」と戦う画面。上にボスの残りの体力のバー、部屋の床にボスの機体と採掘機がいて、攻撃が来る範囲が点線の枠で示され、「装甲防御中」の表示が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>予兆を見て避け弱点を削る</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/star.webp?v=20261022" data-enlarge aria-label="星の層の画面を拡大">
+          <img src="./images/star.webp?v=20261022" width="1408" height="792" alt="地下1034mの星の層。青い六角形の模様の岩に囲まれた坑道を、採掘機が強い光で照らしながら掘り進んでいる。周りには小さな光の粒が漂い、右上に深度1034.5mの表示が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>1000mを越えると星の層</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/mining-adventure/">深層採掘譚を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

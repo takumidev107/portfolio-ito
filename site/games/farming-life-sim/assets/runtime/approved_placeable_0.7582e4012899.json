@@ -1,0 +1,947 @@
+{
+  "frames": {
+    "bee_box": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "charcoal_kiln": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "cheese_press": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "drying_rack": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "egg_processor": {
+      "frame": {
+        "x": 196,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "fence_gate": {
+      "frame": {
+        "x": 268,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "fence_gate__m05": {
+      "frame": {
+        "x": 308,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "field_sign": {
+      "frame": {
+        "x": 348,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "flower_planter": {
+      "frame": {
+        "x": 388,
+        "y": 4,
+        "w": 64,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 32
+      }
+    },
+    "furnace": {
+      "frame": {
+        "x": 460,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "lantern": {
+      "frame": {
+        "x": 500,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "loom": {
+      "frame": {
+        "x": 540,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "object_fence": {
+      "frame": {
+        "x": 612,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m00": {
+      "frame": {
+        "x": 652,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m01": {
+      "frame": {
+        "x": 692,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m02": {
+      "frame": {
+        "x": 732,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m03": {
+      "frame": {
+        "x": 772,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m04": {
+      "frame": {
+        "x": 812,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m05": {
+      "frame": {
+        "x": 852,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m06": {
+      "frame": {
+        "x": 892,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m07": {
+      "frame": {
+        "x": 932,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m08": {
+      "frame": {
+        "x": 972,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m09": {
+      "frame": {
+        "x": 1012,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m11": {
+      "frame": {
+        "x": 1052,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m12": {
+      "frame": {
+        "x": 1092,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m13": {
+      "frame": {
+        "x": 1132,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m14": {
+      "frame": {
+        "x": 1172,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_fence__m15": {
+      "frame": {
+        "x": 1212,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "pickle_barrel": {
+      "frame": {
+        "x": 1252,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "rain_barrel": {
+      "frame": {
+        "x": 1292,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "seed_box": {
+      "frame": {
+        "x": 1332,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "seed_sorter": {
+      "frame": {
+        "x": 1372,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "snow_store": {
+      "frame": {
+        "x": 1444,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "stone_path__v00": {
+      "frame": {
+        "x": 1516,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "stone_path__v01": {
+      "frame": {
+        "x": 1556,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "stone_path__v02": {
+      "frame": {
+        "x": 1596,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "stone_path__v03": {
+      "frame": {
+        "x": 1636,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_placeable_0.7582e4012899.png",
+    "size": {
+      "w": 1672,
+      "h": 72
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "bee_box",
+        "source": "placeable/bee_box/main.png",
+        "sha256": "b371d686933a0df9eb47d6cc385bd06ce70cf8d0b9d957588aff5b65e88199b3"
+      },
+      {
+        "id": "charcoal_kiln",
+        "source": "placeable/charcoal_kiln/main.png",
+        "sha256": "82f697b2f8e59edc0f158a136a9280d814f065d9c362924aabe828812cce9009"
+      },
+      {
+        "id": "cheese_press",
+        "source": "placeable/cheese_press/main.png",
+        "sha256": "25954db4dcce24d658006fa2ae62eba626116bb600dfbe279bc78dc72e4a98db"
+      },
+      {
+        "id": "drying_rack",
+        "source": "placeable/drying_rack/main.png",
+        "sha256": "a2507053e909896a8b8df847a48c757953a141d5a98d3880d7ab6cc139f6d0ee"
+      },
+      {
+        "id": "egg_processor",
+        "source": "placeable/egg_processor/main.png",
+        "sha256": "c49837d40fca4ff8389b9b235a4d631b01a34e58ad4a2349032365db65ad247f"
+      },
+      {
+        "id": "fence_gate",
+        "source": "placeable/fence_gate/main.png",
+        "sha256": "8a8f3f9980ab7c9154e0ea28e5352bb4e88acd3275f756b1f7202022f7ceb813"
+      },
+      {
+        "id": "fence_gate__m05",
+        "source": "placeable/fence_gate/m05.png",
+        "sha256": "2e62e18a14bc85485600be5b67b32ae6e8fdf7154bfdc21e5c760f06f8896e64"
+      },
+      {
+        "id": "field_sign",
+        "source": "placeable/field_sign/main.png",
+        "sha256": "b50e0f288dba1ede04459927dd06d018200ed5c9743aee00f3c2cbd0063069d7"
+      },
+      {
+        "id": "flower_planter",
+        "source": "placeable/flower_planter/main.png",
+        "sha256": "77859e0f7ca522258cda75c66fc7774dcd09041d1c80fe86093589bc90317456"
+      },
+      {
+        "id": "furnace",
+        "source": "placeable/furnace/main.png",
+        "sha256": "94c712e61260ca1d673bf7b98c24d7e909e0b8fcb07f964cc2b5ac4e3e8cd439"
+      },
+      {
+        "id": "lantern",
+        "source": "placeable/lantern/main.png",
+        "sha256": "dc87b8534fdff9f45e82d93c08d41db4eb6c8cece0b91a6e79b540f2539be733"
+      },
+      {
+        "id": "loom",
+        "source": "placeable/loom/main.png",
+        "sha256": "6e6f84547a2b67a729425e949f4c17a6b76e6937973bc08769a1a95fbce35d94"
+      },
+      {
+        "id": "object_fence",
+        "source": "placeable/object_fence/main.png",
+        "sha256": "445648c59a974719c17219ff14274b5370726102e2baf5841e9a5a39b1abd9ea"
+      },
+      {
+        "id": "object_fence__m00",
+        "source": "placeable/object_fence/m00.png",
+        "sha256": "951a92e2154eb2db08fbea0e82095d38b118d20ff8b880b6d4886a8d074155c9"
+      },
+      {
+        "id": "object_fence__m01",
+        "source": "placeable/object_fence/m01.png",
+        "sha256": "0a2b8aaae73b9c1f24e876c2a08f5ae5ec0a39f00a04737190fc31774049deaf"
+      },
+      {
+        "id": "object_fence__m02",
+        "source": "placeable/object_fence/m02.png",
+        "sha256": "61603467409628ac0474fd93d129438fca176918bfc7e27d2ddb5a2681d77675"
+      },
+      {
+        "id": "object_fence__m03",
+        "source": "placeable/object_fence/m03.png",
+        "sha256": "d7c54edad6207d86608dffba0a9848ec90f11b93593fd97eecf17d7f0a87f01b"
+      },
+      {
+        "id": "object_fence__m04",
+        "source": "placeable/object_fence/m04.png",
+        "sha256": "226664b1a9a5633d5c5bfff68be7d4f1d4bb0e368bcff679dbde9edb6cf2aa8d"
+      },
+      {
+        "id": "object_fence__m05",
+        "source": "placeable/object_fence/m05.png",
+        "sha256": "e8b20827262fb0d3c180fae412e8bbf411495c057e2342a0df9ee14bc7bde5b0"
+      },
+      {
+        "id": "object_fence__m06",
+        "source": "placeable/object_fence/m06.png",
+        "sha256": "a6df73ce0fde1ca85d305c33be40377e15c13df793dd5685c48ce594819428df"
+      },
+      {
+        "id": "object_fence__m07",
+        "source": "placeable/object_fence/m07.png",
+        "sha256": "6694bf8073b4042b46a1f326e0d5c13467f19594ed174c6131d243449fa05e05"
+      },
+      {
+        "id": "object_fence__m08",
+        "source": "placeable/object_fence/m08.png",
+        "sha256": "7578ecc25f075fe2e06cb1e3ceef35b24b1952a9876cd6fd0957350c2b3d6767"
+      },
+      {
+        "id": "object_fence__m09",
+        "source": "placeable/object_fence/m09.png",
+        "sha256": "ee5f98a5b124873e82448e3c1ef9a9702e8c1d9faaf389a1637ba4dd4814d3a9"
+      },
+      {
+        "id": "object_fence__m11",
+        "source": "placeable/object_fence/m11.png",
+        "sha256": "4ca89f93af2df116b7cf4ff5dd5f66777c4e0f1258016671eedbc2eadd9fde1f"
+      },
+      {
+        "id": "object_fence__m12",
+        "source": "placeable/object_fence/m12.png",
+        "sha256": "ec6e3b8c02c56ef82453ae0747fd79c0aaca9f56f724cbeec90c25ce22af65d7"
+      },
+      {
+        "id": "object_fence__m13",
+        "source": "placeable/object_fence/m13.png",
+        "sha256": "58e752e2442752866c6f5ceac6bac9799964a671be79518682e972a092948015"
+      },
+      {
+        "id": "object_fence__m14",
+        "source": "placeable/object_fence/m14.png",
+        "sha256": "76604a42d74c84d35b68dae89ea1d7ced4982d934807f6ccfd208a462757ffb7"
+      },
+      {
+        "id": "object_fence__m15",
+        "source": "placeable/object_fence/m15.png",
+        "sha256": "c01a04ccd59c7a22f4c084082a5cee8941f2613e9879e0ed3cb81743412b149a"
+      },
+      {
+        "id": "pickle_barrel",
+        "source": "placeable/pickle_barrel/main.png",
+        "sha256": "0c77a6afc54631be05bfb2fd6fe5ab5c94406620851af0a58af7281a5111b3e6"
+      },
+      {
+        "id": "rain_barrel",
+        "source": "placeable/rain_barrel/main.png",
+        "sha256": "7609d9f0e7e8bc3b3b683923851bb0ca6c0eecbf20819c8303778339224b6fb8"
+      },
+      {
+        "id": "seed_box",
+        "source": "placeable/seed_box/main.png",
+        "sha256": "ea70ebf3452d584a8fd6a8865c910b8f829d572df8d416eb881991d03e45ed6a"
+      },
+      {
+        "id": "seed_sorter",
+        "source": "placeable/seed_sorter/main.png",
+        "sha256": "ffdbb9141f25a9c6873892f345211b9674b5e9106c4a0962276f84b36ded9a6a"
+      },
+      {
+        "id": "snow_store",
+        "source": "placeable/snow_store/main.png",
+        "sha256": "f6658e588a883cf77e5126a87ab73d7b87e40ba3e36eec8d10c62c757f11c4ed"
+      },
+      {
+        "id": "stone_path__v00",
+        "source": "placeable/stone_path/v00.png",
+        "sha256": "31c6534b9226ac41a21c26ab1335a4bb5d8d4a0e8a3139b8c9c51136526dd345"
+      },
+      {
+        "id": "stone_path__v01",
+        "source": "placeable/stone_path/v01.png",
+        "sha256": "9e7ab0d5a27fba260a3953b85935adf63d943636ec6f418b7331bcd92ca60231"
+      },
+      {
+        "id": "stone_path__v02",
+        "source": "placeable/stone_path/v02.png",
+        "sha256": "5d489d868ffa7b57408445dd335e3f6ed7d779911cee32919ac4712e5575bb74"
+      },
+      {
+        "id": "stone_path__v03",
+        "source": "placeable/stone_path/v03.png",
+        "sha256": "41913cb555fa21cb1a4fdde2e16e6a7a5d4cec305b49a3f1ec420ff38247ee3e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+/* Keep the new wordmark readable without changing the depth-log layout. */
+.brand picture{display:block}
+.store-name{display:inline-block}
+.site-header .brand img{width:240px;height:auto}
+.site-footer .brand img{width:250px;max-width:100%}
+.site-footer a[href^="mailto:"]{overflow-wrap:anywhere}
+@media(min-width:1024px) and (max-width:1199px){
+  .site-header .brand img{width:210px}
+  .site-header{gap:16px}
+  .desktop-nav{gap:12px}
+}
+@media(min-width:768px) and (max-width:1023px){
+  .site-header .brand{max-width:240px}
+  .site-header .brand img{width:240px;max-width:100%}
+}
+@media(max-width:767px){
+  .site-header .brand{max-width:154px}
+  .site-header .brand img{width:154px;max-width:100%;aspect-ratio:220/80;object-fit:contain}
+  body:not(.privacy-page) .site-header{grid-template-columns:minmax(0,1fr) 51px auto 32px;gap:5px;padding-left:10px;padding-right:10px}
+  .site-header>.depth-hud{width:51px}
+  .site-header>.button{padding-left:8px;padding-right:8px}
+  .site-header .menu-toggle{width:32px}
+  .privacy-page .site-header .brand img{width:140px}
+}

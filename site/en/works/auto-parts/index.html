@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DriveUp Bilingual Auto Parts Store (Shopify) — Project details | proworks</title>
+  <meta name="description" content="A Japanese and English online store for DriveUp, selling used Japanese car parts, used cars and new replacement parts in Japanese yen, built by extending Shopify's official Horizon theme. The store opens in Japanese and the English store is at /en. Quote-only products that cannot be added to the cart, the data model for vehicles and parts, filters, how the two languages are kept, and how the shop staff update stock status and products in the admin after launch are explained with the storefront and the admin side by side.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+  <style>
+    .store-access { margin: 22px 0 0; padding: 14px 18px; border: 1px solid var(--accent); font-size: 15px; line-height: 1.8; }
+    .store-access strong { margin: 0; color: var(--accent); font-size: 19px; letter-spacing: .08em; }
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shots.with-phone { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+    .tour-stack { display: grid; gap: 28px; min-width: 0; }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+      .tour-shots.with-phone { grid-template-columns: minmax(0, 1fr); }
+      .tour-shots.with-phone .tour-shot:first-child { max-width: 220px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Shopify <span>/</span> Bilingual store</p>
+        <h1>DriveUp</h1>
+        <p class="case-lead">Used items by quote.<br>New parts by cart.</p>
+      </div>
+      <div class="case-overview">
+        <p>An online store for DriveUp, a fictional company that sells used Japanese car parts, used cars and new replacement parts under its own brand to individuals and repair shops in Japan and overseas, in Japanese and English. The store opens in Japanese, and the language selector in the header or /en switches to the English store. Prices are in Japanese yen in both languages. The screenshots on this page are of the Japanese store, except for the English store in feature 07. It is built on Horizon, Shopify's official free theme, with added sections and templates. The 36 new parts really work up to the cart, the 72 used parts can only be quoted and the 24 used cars can only be inquired about. The quote requests, inquiries and checkout are samples that send nothing anywhere. The focus is on letting the shop staff update stock status and products themselves in the admin after launch, explained with the storefront and the admin side by side.</p>
+        <a class="work-link" href="https://asura-works-portfolio.myshopify.com/en/" target="_blank" rel="noopener">Open the store <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="store-access">The store requires access authentication.</p>
+        <p class="case-note">This work is an original adaptation of a commissioned project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Extend the theme<br>without breaking it.</h2>
+        <p>The base is Horizon (4.5.0), Shopify's official free theme. Only eight of Horizon's Liquid files were changed, for the price display, the badges on product cards, how filter names and values are shown, the layout every page loads and the tax note in the cart. Everything else is 16 added files of sections, blocks, snippets, CSS and JavaScript whose names start with du. The changed places and the reasons are kept in a list, so they can be reapplied when Horizon is replaced with a newer version.</p>
+        <p>The theme was pushed to an unpublished draft theme, checked in the admin preview, and then published. Products, vehicles, collections, menus and pages are loaded through the Admin API from local JSON that holds both the Japanese and the English text, so running it again gives the same result and the store can be rebuilt.</p>
+        <p>The look is based on research into real export stores in the same field. Stock photos lead, on a paper-white background with ink-dark text and an orange accent. Headings are set in Roboto Condensed Bold and body text in Inter. The 324 photos were made with Codex, without car emblems, logos or number plate lettering.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Data model</p>
+        <h2 id="design-title">Vehicles in one place<br>referenced by parts and cars.</h2>
+        <p>Thirty vehicles (make, model, chassis code and year range) live in one place as a Vehicle metaobject. A used part's fitment (Fits) is a list of vehicles, and a used car references one vehicle. Edit a vehicle and both the fitment table on the part pages and the used car pages change.</p>
+        <p>Products carry metafields for category, condition grade (Grade A, B, C and Junk), stock status (Available, Checking stock and Sold) and specs, and used cars also carry year, mileage, transmission, fuel, drive, engine size, steering side, colour and the last digits of the chassis number. Fields with fixed choices are limited by their definitions, so only those values can be chosen in the admin. The values are stored as English codes such as Grade B, Sold and Petrol, and the Japanese store shows them as Japanese words through the theme's locale files. Vendor is always the car's make, which feeds the Make filter.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Quote-only products</p>
+        <h2 id="feature-title">Kept out of the cart<br>by design.</h2>
+        <p>Used parts and used cars track inventory, have zero stock and are set not to sell when out of stock. Beyond removing the cart button from the template, Shopify itself refuses them when they are sent straight to the storefront cart API. Shopify would show them as sold out, so product cards and product pages show a stock status badge instead, and prices are shown as a reference price for used parts and an FOB price for used cars. Products priced at zero show Price on request.</p>
+        <p>Request a Quote (<span lang="ja">見積もりを依頼する</span> in the Japanese store) on a used part page opens a drawer with a quote form. The product name, stock number, reference price and page URL are filled in automatically. Enter a name, email and destination country and submit, and it ends with a summary of what was entered and a note that, as a sample, nothing was sent. The used car inquiry, WhatsApp and the Contact page work the same way, and none of the forms sends what was entered over the network. New parts really work up to the cart, and Check out shows a sample notice and stops.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile layout</p>
+        <h2 id="responsive-title">The quote drawer<br>rises from the bottom on phones.</h2>
+        <p>The quote drawer slides in from the right at 520px wide on desktops and rises from the bottom of the screen as a sheet on phones. While it is open, focus stays inside, and Esc or the close button closes it. The form has two columns on desktops and one on phones and inside the drawer.</p>
+        <p>Product cards in the lists show the chassis code tag and grade for used parts, and the year, mileage and transmission for used cars, so they stay readable in two columns on phones.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>2.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional website</dd></div>
+          <div><dt>Scope of work</dt><dd>Shopify theme development, product data design and build, and the Japanese and English setup</dd></div>
+          <div><dt>Tools</dt><dd>Shopify (Horizon 4.5.0 / Search &amp; Discovery) / Shopify CLI<br>Admin GraphQL API / Liquid / JavaScript</dd></div>
+          <div><dt>Pages</dt><dd>Home, product lists (new parts, used parts, used cars), 3 kinds of product page, cart, How to Buy, About, FAQ, Contact and 4 policies</dd></div>
+          <div><dt>Products</dt><dd>36 new parts, 72 used parts and 24 used cars, 30 vehicles</dd></div>
+          <div><dt>Languages</dt><dd>Japanese (default) and English (/en), prices in Japanese yen</dd></div>
+          <div><dt>Breakpoints</dt><dd>749px and below / 750px and up</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/auto-parts/images/main.webp" data-enlarge aria-label="Enlarge the first screen of the homepage">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Shopify / DriveUp <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/auto-parts/images/main.webp" width="1409" height="763" alt="The DriveUp homepage in Japanese: a bar at the top saying it is a sample store, the logo and menu links for new parts, used parts, used cars, how to buy, about and contact, the language selector set to Japanese, and the search and cart icons. A photo of a parts yard at dusk with used cars and engines on pallets, the headline Checked in Japan. Built for your garage. in Japanese, and three buttons for new parts, used parts and used cars." fetchpriority="high">
+        </a>
+        <figcaption><span>The homepage, led by a parts yard at dusk.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/auto-parts/images/design.webp" data-enlarge aria-label="Enlarge the used parts list">
+          <img src="/works/auto-parts/images/design.webp" width="1409" height="763" alt="The used parts list in Japanese: the title Used Parts in Japanese and a short introduction, filters for make, category, fits, condition, availability status and price, 72 items, and product cards in four columns, each with an in-stock or sold badge on the photo, a chassis code tag and grade below the name, and a reference price in yen such as ¥31,500." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Cards show the chassis code, grade and stock status.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/auto-parts/images/feature.webp" data-enlarge aria-label="Enlarge the used part page">
+          <img src="/works/auto-parts/images/feature.webp" width="1409" height="763" alt="A used part page in Japanese: a large photo of a headlight on the left; on the right the title Nissan Skyline V36 HID Headlight Left in Japanese, in-stock and Grade B badges, a table with stock number DU-7010, category lighting and a reference price of ¥31,500, a note that the reference price does not include shipping, and a Request a Quote button in Japanese." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>A quote request in place of the cart button.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/auto-parts/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile screen">
+            <img src="/works/auto-parts/images/mobile.webp" width="375" height="812" alt="The quote request open on a phone, in Japanese: a sheet risen from the bottom with the title Request a Quote in Japanese, the product name, stock number and reference price (DU-7010, ¥31,500), and fields for name, email, destination country, postcode, chassis code or VIN, and questions." loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>On phones the quote drawer rises from the bottom.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — Key features</p>
+      <h2 id="tour-title">The storefront<br>and the admin side by side.</h2>
+      <p>Seven key features, each shown on the storefront and in the Shopify admin.</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>Theme and sections</h3>
+            <p>The homepage combines Horizon's hero and featured collections with two added sections, DriveUp entry tiles and DriveUp how to buy. Each of the three entry tiles for new parts, used parts and used cars has its own photo, title, text, link text and link, and they can be rewritten in the theme editor along with the heading above them.</p>
+            <p>Sections can also be reordered, added and removed in the editor. The theme was built in an unpublished draft theme and checked in the admin preview before it was published. The editor holds the Japanese text, and the English text is kept as its translation (07).</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/home.webp" data-enlarge><img src="/works/auto-parts/images/tour/home.webp" width="1280" height="727" alt="The three entry tiles on the homepage, in Japanese: under the headings Three ways to shop and New parts, used parts and used cars in Japanese, tiles for new parts (new parts laid out), used parts (used parts on shelves) and used cars (used cars in a yard), each with a link to see them." loading="lazy" decoding="async"></a><figcaption>Storefront (homepage)</figcaption></figure>
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-editor.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-editor.webp" width="1280" height="781" alt="The theme editor in Japanese with the homepage of the draft theme DriveUp staging open and the DriveUp entry tiles section selected on the left: Eyebrow set to Three ways to shop and Heading to New parts, used parts and used cars, both in Japanese. The preview on the right shows an outline around the selected section and its three tiles." loading="lazy" decoding="async"></a><figcaption>Admin (theme editor)</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>Vehicles and fitment</h3>
+            <p>The 30 vehicles are entries of a Vehicle model metaobject, one each, with the make, chassis code and the first and last year. A used part's Fits field is a list of these vehicles and appears on the part page as a table of vehicle, chassis code and years. Vehicle names are kept in English, and the Japanese store shows them translated, such as <span lang="ja">日産 スカイライン</span> for Nissan Skyline.</p>
+            <p>In the admin list of vehicles, the references column is the number of products that refer to each vehicle. Correct a vehicle's years and every part and car page that refers to it changes.</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/fits.webp" data-enlarge><img src="/works/auto-parts/images/tour/fits.webp" width="1280" height="727" alt="Lower down a used part page, in Japanese: the fitment table with Nissan Skyline in Japanese, V36 and 2006–2014, a note that fitment is confirmed against the chassis code or VIN, a specifications table of side, includes, lens, donor vehicle, donor mileage and shipping, and a link explaining the grades." loading="lazy" decoding="async"></a><figcaption>Storefront (used part page)</figcaption></figure>
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-vehicles.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-vehicles.webp" width="1280" height="781" alt="The list of Vehicle model metaobject entries in the admin, in Japanese: columns for display name, Make, Chassis code, Year from, Year to and references (Daihatsu Hijet Truck S500P 2014 to 2024 with 4, Suzuki Jimny JB64W 2018 to 2025 with 8, Nissan Skyline V36 2006 to 2014 with 4 and more)." loading="lazy" decoding="async"></a><figcaption>Admin (metaobjects)</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>Changing the stock status</h3>
+            <p>When a part sells, the staff set Stock status to Sold in the product's metafields in the admin and save. The badge on the storefront changes to <span lang="ja">売約済み</span> in Japanese (Sold in English), Request a Quote can no longer be pressed, and a link to find a similar part appears.</p>
+            <p>Stock status (Available, Checking stock and Sold) and Condition (Grade A, B, C and Junk) are choice fields limited by their definitions. Only those values can be chosen in the admin, so spelling differences never split a filter.</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/sold.webp" data-enlarge><img src="/works/auto-parts/images/tour/sold.webp" width="1280" height="727" alt="A sold part's page in Japanese: below the title Mitsubishi Delica D:5 CV5W HID Headlight Right in Japanese, sold and Grade B badges, a table with stock number DU-7007, category lighting and reference price ¥34,500, a greyed-out Request a Quote button that cannot be pressed, and a line saying the part has been sold, with a link to find a similar part." loading="lazy" decoding="async"></a><figcaption>Storefront (sold part)</figcaption></figure>
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-status.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-status.webp" width="1280" height="781" alt="A product's metafields in the admin: Specs in Japanese with the side, includes and donor vehicle, Stock status set to Sold, Condition to Grade B, Fits to Mitsubishi Delica D:5 CV5W and Part category to Lighting." loading="lazy" decoding="async"></a><figcaption>Admin (product metafields)</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>Filters</h3>
+            <p>The filters come from Search &amp; Discovery, Shopify's free app: eight of them, built from the vendor (the car's make), product metafields and price. The used parts list shows Make, Category, Fits, Condition, Availability status and Price, and Fits is chosen by vehicle name.</p>
+            <p>The filters are one list for the whole store, and a filter with no values in a collection is not shown. The used cars list shows Model and Year. The order can be changed by dragging in the app. The labels and values stay in English in the app and the theme shows them in Japanese or English, so a label changed in the app also needs its translation added to the theme's locale files.</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/filter.webp" data-enlarge><img src="/works/auto-parts/images/tour/filter.webp" width="1280" height="727" alt="The used parts list in Japanese with the fits filter open: checkboxes for vehicles named in Japanese: Daihatsu Hijet Truck S500P, Honda Civic FD1, Honda Fit GE6 and GK3, Honda Stepwgn RK1, Honda Vezel RU1, Mazda Axela BM5FP and Mazda CX-5 KE2FW." loading="lazy" decoding="async"></a><figcaption>Storefront (used parts list)</figcaption></figure>
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-filters.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-filters.webp" width="1280" height="707" alt="The filter list in Search &amp; Discovery, in Japanese: columns for label, source and type, with Make (vendor, standard), Model (Vehicle), Category (Part category), Fits, Condition, Availability status (Stock status) and Year (all product metafields), and Price, labelled in Japanese (price, standard)." loading="lazy" decoding="async"></a><figcaption>Admin (Search &amp; Discovery)</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>Adding a used part</h3>
+            <p>A used part gets the product type Used Part, the car's make as vendor, its chassis code as a tag, and the used-part theme template. Products of type Used Part join the used parts collection (<span lang="ja">中古パーツ</span>) automatically. The chassis code tag becomes the tag on the list card, and the vendor becomes the Make filter.</p>
+            <p>Inventory is tracked with a quantity of zero, and Continue selling when out of stock is off. Shopify then refuses the part even when it is sent straight to the storefront cart API. With photos, a description, a reference price in yen and the metafields saved, it appears in the list and the filters. The title and description are entered in Japanese, and the English is added as their translation.</p>
+          </div>
+          <div class="tour-shots with-phone">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/list-m.webp" data-enlarge><img src="/works/auto-parts/images/tour/list-m.webp" width="375" height="812" alt="The used parts list on a phone, in Japanese: a filter button and product cards in two columns (the Nissan Skyline V36 HID headlight, left, V36, Grade B, ¥31,500; the Toyota Alphard AGH30 tail lamp set of four, AGH30, Grade A, ¥63,000; the sold Mitsubishi Delica D:5 CV5W HID headlight, right, and more)." loading="lazy" decoding="async"></a><figcaption>Storefront (phone)</figcaption></figure>
+            <div class="tour-stack">
+              <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-part.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-part.webp" width="1280" height="781" alt="The product Nissan Skyline V36 HID Headlight Left in the admin, in Japanese: title, a Japanese description and two photos, and on the right the product type Used Part, vendor Nissan, collection Used Parts (named in Japanese), tag V36 and theme template used-part." loading="lazy" decoding="async"></a><figcaption>Admin (product)</figcaption></figure>
+              <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-inv.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-inv.webp" width="1280" height="781" alt="The price and inventory of the same product in the admin, in Japanese: price ¥31,500, inventory tracking switched on, 0 available at Shop location, SKU DU-7010 and Continue selling when out of stock switched off." loading="lazy" decoding="async"></a><figcaption>Admin (price and inventory)</figcaption></figure>
+            </div>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>Listing a used car</h3>
+            <p>Each used car is one product, with the year, mileage, last digits of the chassis number, transmission, fuel, drive, engine size, steering side and colour in product metafields. The car refers to one Vehicle model, and its chassis code comes from there. The price is FOB, the price at the port in Japan, in yen.</p>
+            <p>The car page sets these out in a table, shows the mileage in both kilometres and miles, and shows only the last digits of the chassis number. Fuel, steering side and the other choices are also stored as English codes, and the Japanese store shows them in Japanese, such as <span lang="ja">ガソリン</span> for Petrol and <span lang="ja">右ハンドル</span> for RHD. Each car has four photos.</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/car.webp" data-enlarge><img src="/works/auto-parts/images/tour/car.webp" width="1280" height="727" alt="A used car page in Japanese: four photos of a white van on the left (front, side, rear and dashboard); on the right 2016 Toyota Hiace DX in Japanese, an in-stock badge, ¥2,220,000 FOB (at the port in Japan), a note on FOB, and a table of year 2016, mileage 121,500 km (75,500 mi), chassis code TRH200, chassis number ending 5410, AT transmission, petrol, 2WD, 1,998 cc and right-hand drive." loading="lazy" decoding="async"></a><figcaption>Storefront (used car page)</figcaption></figure>
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-car.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-car.webp" width="1280" height="781" alt="A used car's metafields in the admin: Chassis number (last digits) 5410, Color White, Steering RHD, Engine (cc) 1998, Drive 2WD, Fuel Petrol, Transmission AT, Mileage (km) 121500, Year 2016, Vehicle Toyota Hiace TRH200, Specs in Japanese starting with the grade DX, and Stock status Available." loading="lazy" decoding="async"></a><figcaption>Admin (product metafields)</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>07</span>Japanese and English</h3>
+            <p>The store's default language is Japanese, and English is published as a second language and assigned to the store's domain. The English store is at /en, and the language selector in the header switches between them. Opened from /en, the password page is in English too. There is one currency, the Japanese yen, and the English store also shows prices in yen.</p>
+            <p>Products, collections, pages, menus and policies are written in Japanese, with the English registered as Shopify translations. A sync tool writes the Japanese and English text from local JSON through the Admin API, so running it again gives the same result. The text in the theme templates also has its English registered as translations, and the text of the added blocks lives in Horizon's locale files (ja and en). Editing the English in the admin needs Translate &amp; Adapt, Shopify's free app, which is not installed in this store.</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/lang.webp" data-enlarge><img src="/works/auto-parts/images/tour/lang.webp" width="1280" height="727" alt="A used part page in the English store (/en): a bar at the top saying it is a sample store, menu links for New Parts, Used Parts, Used Cars, How to Buy, About and Contact, and the language selector set to English. The title Nissan Skyline V36 HID Headlight Left, Available and Grade B badges, a table of Stock no. DU-7010, Category Lighting and Reference price ¥31,500, and a Request a Quote button." loading="lazy" decoding="async"></a><figcaption>Storefront (English store)</figcaption></figure>
+            <figure class="tour-shot"><a href="/works/auto-parts/images/tour/admin-lang.webp" data-enlarge><img src="/works/auto-parts/images/tour/admin-lang.webp" width="1280" height="781" alt="The language settings in the admin, in Japanese: Japanese (default, published) and English (published), each assigned to one domain, and below them an offer to install Shopify Translate &amp; Adapt. The account name and email at the bottom left are blurred." loading="lazy" decoding="async"></a><figcaption>Admin (language settings)</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="https://asura-works-portfolio.myshopify.com/en/" target="_blank" rel="noopener">Open the DriveUp store <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

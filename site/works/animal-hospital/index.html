@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>アカシア動物病院 会社HP（WordPress） — 作品紹介 | proworks</title>
+  <meta name="description" content="千葉県流山市の町の動物病院「アカシア動物病院」の会社HPを、WordPress のマルチサイトの子サイトとして組んだ制作例。8ページの文と写真をページごとのウェブパーツに、お知らせを投稿に置き、公開したあとも病院の方が管理画面で自分で直せる仕組みを、公開した画面と管理画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shots.with-phone { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+      .tour-shots.with-phone { grid-template-columns: minmax(0, 1fr); }
+      .tour-shots.with-phone .tour-shot:first-child { max-width: 220px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">WordPress <span>／</span> 会社HP</p>
+        <h1 aria-label="アカシア動物病院"><span style="white-space: nowrap">アカシア</span><wbr><span style="white-space: nowrap">動物病院</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">ページの文も写真も</span><br><span style="white-space:nowrap">病院が自分で直せる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>千葉県流山市で犬と猫を診る町の動物病院「アカシア動物病院」という設定の会社HPです。WordPress のマルチサイトの子サイトとして、トップ・当院について・診療案内・初めての方へ・アクセスと診療時間・お知らせ・お問い合わせ・プライバシーポリシーの8ページを組みました。ページの文と写真はページごとのウェブパーツ（HTML の部品）に、お知らせは投稿に置いています。公開したあとに病院の方が管理画面で自分で直せることを軸に、公開した画面と管理画面を並べて解説します（お問い合わせのフォームは送信されません）。</p>
+        <a class="work-link" href="/wp/animal-hospital/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">緑とクリームの地に</span><wbr><span style="white-space:nowrap">黄色は印だけ</span></h2>
+        <p>流山市の住宅地にある、獣医師4人の一次診療の病院という設定です。同業の実在の動物病院のサイト5件の構成を比べたうえで、地を温かい白とクリーム、文字と主なボタンをアカシアの葉の深い緑にしました。ミモザの黄は丸い印と下線だけに使い、文字には使いません。見出しは丸ゴシックです。</p>
+        <p>写真は院内・獣医師とスタッフ・犬と猫の35枚で、獣医師4人とスタッフ2人は顔を出しています。動きは見出しと写真が一度だけ浮かび上がるものに絞り、動画は使っていません。</p>
+        <p>トップの待合の写真は画面の幅いっぱいに置き、壁だけが写る左半分に題字と案内を重ねました。章の境目は、下の章の地の色が丘のように盛り上がる形にしています。丘の上には犬か猫の影絵が1匹立ち、章ごとに入れ替わります。いちばん下のフッターでは2匹が寄り添います。</p>
+        <p>診療案内の各診療には、内容・主なリスクと副作用・費用・問い合わせ先の4つを並べました。獣医療広告のガイドラインに合わせ、割引や体験談、ほかの病院との比較は載せていません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 更新のしかた</p>
+        <h2 id="design-title"><span style="white-space:nowrap">ページは部品で</span><wbr><span style="white-space:nowrap">お知らせは投稿で直す</span></h2>
+        <p>8ページの文と写真は、ページごとに1つのウェブパーツにしました。ヘッダー・フッター・診療時間の表・電話の帯も部品で、パーツは全部で15です。診療時間の表はトップとアクセスのページが同じ部品を読むので、休診日を変えるときは1か所を直せば両方が変わります。</p>
+        <p>お知らせは WordPress の投稿で、見本を6件置きました。投稿の画面で書いて公開すれば、お知らせの一覧とトップの新着の欄（新しい3件）に並びます。写真はメディアライブラリーに上げ、部品の HTML から読みます。</p>
+        <p>中身は作品のリポジトリから WP-CLI でいつでも作り直せる形にし、管理画面で直したパーツとお知らせはリポジトリへ書き戻します。書き戻す前に配備しようとすると、配備の道具が止まります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — スマホの組み</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">電話のボタンを</span><wbr><span style="white-space:nowrap">いつも画面の下に</span></h2>
+        <p>幅1200px 以上ではヘッダーに6つのリンクと電話番号を並べ、960〜1199px では電話番号とメニューのボタンだけにしました。959px 以下ではメニューのボタンを残し、画面の下に電話・アクセス・診療時間の3つのボタンを固定しています。具合の悪い動物を連れた方が、どのページからでもすぐに電話をかけられるようにするためです。</p>
+        <p>お問い合わせのフォームは、お名前・ふりがな・電話番号・メールアドレスのような短い欄を幅600px 以上で2列に、お問い合わせの内容だけを全幅にし、それより狭い幅では1列に積みました。日本語の文は Chrome と Edge で文節ごとに折り返し、「11:45」や「日曜」が途中で切れないようにしています。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — SEO と表示の速さ</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">題はページ名から</span><wbr><span style="white-space:nowrap">写真は近づいてから読む</span></h2>
+        <p>ページの題は「ページ名 – アカシア動物病院」の型で、WordPress が作ります。サイトに無い検索・日付・投稿者・カテゴリーの一覧のページは、開くと404のページを返します。</p>
+        <p>写真35枚は、横1536×1024・正方形1024×1024・縦1024×1536の3つの大きさの webp にそろえました。各ページの最初の写真だけを先に読み、残りの39か所は画面に近づいてから読みます。作品なので、どのページも検索には載せない設定です。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.1.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>WordPress の子テーマとページの設計・構築</dd></div>
+          <div><dt>使用ツール</dt><dd>WordPress（マルチサイト）・SQLite・WP-CLI・ウェブパーツのプラグイン</dd></div>
+          <div><dt>ページ</dt><dd>8ページ（お知らせの一覧を含む）、お知らせの投稿6件</dd></div>
+          <div><dt>言語</dt><dd>日本語</dd></div>
+          <div><dt>画面幅</dt><dd>1200px 以上・960〜1199px・959px 以下</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> WordPress ／ アカシア動物病院 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="アカシア動物病院のトップ。上にロゴと6つのメニュー、電話番号。画面の幅いっぱいに、ミモザの見える待合で柴犬が飼い主の足もとに座る写真。壁の写る左半分に題字「その子の一生のとなりで。」と案内の文、黄色の印の3行（初石駅 西口から徒歩9分・犬と猫を診ます・犬と猫で待合と診察室を分けています）、電話で予約するのボタンと初めての方へのボタン。写真の下の縁は白い丘で、丘の上を猫の影絵が歩く" fetchpriority="high">
+        </a>
+        <figcaption><span>ミモザの見える待合の写真から始まるトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="トップのウェブパーツを開いた管理画面を拡大">
+          <img src="./images/design.webp" width="1238" height="1032" alt="管理画面のウェブパーツ登録で、トップの部品 front-page を開いた画面。パーツ名とメモ（トップ）の下のパーツ内容に、ヘッダーの部品の呼び出し、題字・案内の文・黄色の印の3行・ボタン・待合の写真の HTML、下に登録するのボタン" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">トップの文も写真も1つの</span><wbr><span style="white-space:nowrap">部品の HTML で直す</span></span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="お知らせの投稿の編集画面を拡大">
+          <img src="./images/feature.webp" width="1249" height="883" alt="WordPress の投稿の編集画面でお知らせ「11月の獣医師の出勤日」を開いた画面。本文に院長 汐田・副院長 桐谷・獣医師 永井・早瀬の出勤の曜日の箇条書き、右に公開済み・公開日・スラッグの設定" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>お知らせは投稿の画面で書いて公開する</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。上にロゴとメニューのボタン、幅いっぱいの待合の柴犬の写真（下の縁の白い丘を猫の影絵が歩く）、題字「その子の一生のとなりで。」と案内の文、黄色の印の行。画面の下に電話・アクセス・診療時間の3つのボタン" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>スマートフォンでは下に電話のボタンが残る</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 仕組みごとのポイント</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">管理画面を並べて</span></h2>
+      <p>主な仕組みを5つ、公開したサイトの画面と WordPress の管理画面を並べて紹介します。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>ページの文と写真</h3>
+            <p>8ページは、それぞれ1つのウェブパーツです。部品の一覧から page-about や page-services を開き、パーツ内容の HTML の文を書き換えて登録すれば、そのページが変わります。ヘッダーとフッターも部品なので、メニューや住所の変更も1か所で済みます。</p>
+            <p>部品は HTML なので、見出しや段落の形はテーマの CSS が決めます。文を差し替えても、色や余白はほかのページとそろったままです。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/top.webp" data-enlarge><img src="./images/tour/top.webp" width="1280" height="800" alt="公開したサイトのトップの「当院の5つの約束」。黄色の丸の番号1〜5の文（犬と猫の待合と診察室を分けている、検査と治療は選び方を並べて説明する、など）と、猫のキャリーをのぞく獣医師と、飼い主にX線の画像を見せる院長の写真" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/parts.webp" data-enlarge><img src="./images/tour/parts.webp" width="1238" height="1155" alt="管理画面の登録されたパーツ一覧。header・footer・hours・call・front-page・page-about・page-services・page-first-visit・page-access・page-contact・page-privacy・news-list・single・404・HOME の15件と、カテゴリとステータス（有効）" loading="lazy" decoding="async"></a><figcaption>管理画面（パーツの一覧）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>診療時間の表</h3>
+            <p>診療時間の表は hours という1つの部品で、トップとアクセスのページが同じものを読みます。午前・午後の行の●と―を書き換えれば、2つのページの表がそろって変わります。受付の時刻と休診日の注記も同じ部品です。</p>
+            <p>表の今日の曜日の列は、日本の時刻で色を変えて黄色の点を付けます。曜日は部品の HTML の data-day で決まるので、表を直しても印は外れません。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/hours.webp" data-enlarge><img src="./images/tour/hours.webp" width="1280" height="800" alt="公開したサイトのアクセスと診療時間のページの診療時間の表。月〜土と日・祝の列、9:00〜12:00と16:00〜19:00の行に●と―、木曜の列に今日の印。下に受付の時刻と休診日の注記、時間外と夜間の囲み" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/hours-part.webp" data-enlarge><img src="./images/tour/hours-part.webp" width="1238" height="1032" alt="管理画面のウェブパーツ登録で部品 hours を開いた画面。メモ「診療時間の表（トップとアクセス）」、パーツ内容に曜日ごとの data-day を持つ表の HTML と受付・休診日の注記" loading="lazy" decoding="async"></a><figcaption>管理画面（hours の部品）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>お知らせ</h3>
+            <p>お知らせは WordPress の投稿です。投稿の画面で題と本文を書いて公開すると、お知らせの一覧の先頭とトップの新着の欄に並びます。年末年始の診療・健康診断の案内・獣医師の出勤日など、見本を6件置きました。</p>
+            <p>投稿の一覧は表示オプションで、題・投稿者・カテゴリー・日付だけに絞りました。新しい日付から順に並ぶので、公開の日を変えれば並びも変わります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/news.webp" data-enlarge><img src="./images/tour/news.webp" width="1280" height="800" alt="公開したサイトのお知らせの一覧。見出し「お知らせ」と待合の掲示板の写真、下に日付と題の行（2026.11.05 年末年始の診療について・2026.10.20 秋の健康診断のご案内・2026.10.01 11月の獣医師の出勤日）" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/news-admin.webp" data-enlarge><img src="./images/tour/news-admin.webp" width="1238" height="774" alt="管理画面の投稿の一覧。公開済み6件（年末年始の診療について・秋の健康診断のご案内・11月の獣医師の出勤日・9月25日（金）午後は休診します・お会計でコード決済が使えるようになりました・愛玩動物看護師を募集しています）の題・投稿者・カテゴリー・日付" loading="lazy" decoding="async"></a><figcaption>管理画面（投稿）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>写真</h3>
+            <p>写真はメディアライブラリーに上げ、部品の HTML の画像は vet-shioda のようなファイルの名前で読みます。院長の写真を撮り直したときは、新しい写真を上げて、当院についての部品の画像の名前を書き換えます。</p>
+            <p>写真ごとに、写っているものを説明する代わりの文を部品の HTML に書いています。画面を読み上げる方にも、どの獣医師の写真かが伝わります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/staff.webp" data-enlarge><img src="./images/tour/staff.webp" width="1280" height="800" alt="公開したサイトの当院についての獣医師の欄。院長 汐田 健吾と副院長 桐谷 真央の丸い顔写真と、担当・略歴・所属の表、ひとことの吹き出し" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/media.webp" data-enlarge><img src="./images/tour/media.webp" width="1238" height="774" alt="管理画面のメディアライブラリー。獣医師4人の顔写真（vet-shioda など）、診療の写真（svc-vaccine など）、院内の写真（room-ward など）、待合の柴犬（hero-waiting）などの写真が名前つきで格子に並ぶ" loading="lazy" decoding="async"></a><figcaption>管理画面（メディアライブラリー）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>お問い合わせとスマホの組み</h3>
+            <p>お問い合わせのページは、上に大きな電話番号、下に診療以外のお問い合わせのフォームです。短い欄はパソコンで2列に並べ、スマートフォンでは1列に積みます。画面の下の電話・アクセス・診療時間のボタンは、どのページでも同じ位置に残ります。</p>
+            <p>送ると必須の欄とメールアドレスの形を確かめ、足りなければ欄の下に誤りの文を、そろえば完了の表示を出します。作品ではどこにも送りません。本番ではフォームのプラグインにつなぎ、病院のメールに届く形にします。</p>
+          </div>
+          <div class="tour-shots with-phone">
+            <figure class="tour-shot"><a href="./images/tour/sp.webp" data-enlarge><img src="./images/tour/sp.webp" width="375" height="812" alt="スマートフォンで開いたお問い合わせのフォーム。見出し「フォームでのお問い合わせ」と案内の文の下に、お名前・ふりがな・電話番号・メールアドレスの欄が1列に並び、画面の下に電話・アクセス・診療時間のボタン" loading="lazy" decoding="async"></a><figcaption>公開したサイト（スマートフォン）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/form.webp" data-enlarge><img src="./images/tour/form.webp" width="1280" height="800" alt="パソコンで開いたお問い合わせのフォーム。お名前とふりがな、電話番号とメールアドレスが2列に並び、その下にお問い合わせの種類の選ぶ欄と、全幅のお問い合わせの内容の欄" loading="lazy" decoding="async"></a><figcaption>公開したサイト（パソコン）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/wp/animal-hospital/" target="_blank" rel="noopener">アカシア動物病院のサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

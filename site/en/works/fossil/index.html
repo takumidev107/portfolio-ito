@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fossils of Words — Project details | proworks</title>
+  <meta name="description" content="A 3D letter-stacking artwork where words emerge vertically, horizontally and diagonally. A look at falling blocks, chain reactions, an on-device dictionary and saved boards.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Art <span>/</span> Letters &amp; discovery in WebGL</p>
+        <h1>Fossils of Words</h1>
+        <p class="case-lead">Stack letters.<br>Discover meaning.</p>
+      </div>
+      <div class="case-overview">
+        <p>A WebGL artwork in which typed characters become stone blocks, falling one by one onto a board with 9 columns and 12 rows. Words formed vertically, horizontally or diagonally glow and disappear, letting letters above fall into new combinations. The board is saved automatically in the browser and can be exported as JSON.</p>
+        <a class="work-link" href="/arts/fossil/">View the live project (Japanese) <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Unexpected words<br>from neighboring letters.</h2>
+        <p>Typed words break into individual characters, inviting new combinations with letters already on the board. When a word disappears, the letters above fall into its gaps and can trigger a chain of further discoveries.</p>
+        <p>The artwork opens on an empty board. Drop columns are chosen automatically, and a sample button drops sakura, the Japanese word for cherry blossom. Discovered words are recorded beside the board.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Lettered stones<br>in a dark space.</h2>
+        <p>Mineral-like teal, sand and gray blocks carry Japanese Mincho serif lettering. Depth, falling motion, and bursts of light and particles mark the moment letters form a word.</p>
+        <p>Drag the board to change the viewing angle. When 3D rendering is unavailable, it switches to a flat view with the same 108 cells, so typing and word discovery can continue.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Search eight directions.<br>Let the gaps create chains.</h2>
+        <p>Enter up to 32 characters at a time; each drops into the lowest column. The artwork searches eight directions for straight-line words of at least two characters, removing longer matches first. Checks run after each landing, so a short word may disappear before the full input has fallen.</p>
+        <p>Matching uses an on-device dictionary of about 40,000 words and sends no input externally. The artwork supports pausing, automatic board saves and JSON export and import. An export option remains available for legacy strata data.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">Keep the board<br>and input in view.</h2>
+        <p>On narrow screens, discoveries and controls sit to the right of the board, with the text field at the bottom. Buttons are at least 44px tall, and rendering quality can be adjusted.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / three.js / Vite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/fossil/images/desktop.webp" data-enlarge aria-label="Enlarge the opening screen">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Fossils of Words <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/fossil/images/desktop.webp" width="1409" height="763" alt="Fossils of Words showing a 3D board of stacked lettered stones and discovered words on the right." fetchpriority="high">
+        </a>
+        <figcaption><span>Stack letters and discover words among their neighbors.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/fossil/images/strata.webp" data-enlarge aria-label="Enlarge the board of stacked letters">
+          <img src="/works/fossil/images/strata.webp" width="1409" height="763" alt="A board with stacked characters for moon, sky and rain, alongside a growing record of discoveries." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The remaining letters shape the next discovery.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/fossil/images/selected.webp" data-enlarge aria-label="Enlarge the instructions">
+          <img src="/works/fossil/images/selected.webp" width="1409" height="763" alt="Instructions explaining falling letters, word matching in eight directions, chain reactions and saving." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Explore the rules for falling, discovery and chains.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/fossil/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile screen">
+            <img src="/works/fossil/images/mobile.webp" width="375" height="812" alt="A mobile screen with discoveries and pause controls to the right of the 3D board and a text field below." loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Watch the board while entering the next letters.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/arts/fossil/">Open Fossils of Words (Japanese) <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

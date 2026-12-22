@@ -1,0 +1,1 @@
+function n(){const r=[...document.querySelectorAll("[data-filter]")],o=[...document.querySelectorAll(".work-card")];for(const e of r)e.addEventListener("click",()=>{for(const t of r)t.setAttribute("aria-pressed",String(t===e));for(const t of o)t.hidden=e.dataset.filter!=="all"&&t.dataset.cat!==e.dataset.filter;dispatchEvent(new Event("resize"))})}export{n as initFilter};

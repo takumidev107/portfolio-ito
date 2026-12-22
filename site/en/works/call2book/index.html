@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call2Book — Project details | proworks</title>
+  <meta name="description" content="Call2Book project: a business web app that turns AI-assisted phone conversations into bookings through available slots, read-back and explicit confirmation, with a landing page illustrating the flow.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Apps <span>/</span> AI-assisted calls / booking management</p>
+        <h1>Call2Book</h1>
+        <p class="case-lead">Turn a conversation<br>into the next booking.</p>
+      </div>
+      <div class="case-overview">
+        <p>A business web app for offering appointments by phone, agreeing on a time and confirming a booking within the conversation. Before dialing, it checks consent and do-not-call status. The AI identifies itself, explains the purpose, offers available slots and places a temporary hold. A booking is confirmed only after a read-back and an explicit yes. The page before login presents this sequence as a scroll-driven landing page.</p>
+        <a class="work-link" href="/web-apps/call2book/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project. Outbound calls, notifications and AI requests are simulated and are not actually made.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">From phone conversation<br>to confirmed booking.</h2>
+        <p>Booking calls involve checking availability, finding a slot, confirming details and recording the result. Call2Book organizes that work into campaigns, calls, bookings and callbacks, bringing AI-assisted conversations and human review into one workspace.</p>
+        <p>Safeguards define the workflow. The AI cannot directly edit booking data; it can only call validated business tools. A request not to call again immediately updates the do-not-call list. Calls are not audio-recorded, and every action is kept in an audit log.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">A voice waveform<br>becomes a calendar.</h2>
+        <p>Navy and cream evoke a reception desk at night, with mint for voice and vermilion for confirmation. Scrolling aligns the hero waveform into calendar cells, then lights a single cell. Eleven photographic images were created with imagegen and given depth through parallax.</p>
+        <p>In the conversation scene, scrolling advances speech bubbles beside a weekly calendar. A slot moves from candidate to temporary hold to confirmed, finishing with a vermilion stamp. A single line runs down from the hero and ends as a check mark beside the booking slip.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Approval, calls and bookings<br>in one workspace.</h2>
+        <p>Campaigns pass through creation, submission and approval before starting, with the option to separate creator and approver roles. Simulated calls follow identity verification, preferred-date collection, available-slot suggestions, read-back and explicit confirmation. Confirmed bookings can be changed or canceled in booking management; changes are recorded as versions of the same booking.</p>
+        <p>Concurrent attempts to reserve the same slot are rejected as conflicts once capacity is reached. In a load test of 1,000 simultaneous requests, exactly one succeeded for a slot with capacity one. The management screens also handle emergency stops, do-not-call entries, callback owners and deadlines, and reconciliation of sync and notification results.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">The full conversation<br>on a smaller screen.</h2>
+        <p>On mobile, horizontal steps and conversation scenes become vertical, with speech bubbles above the calendar. Business screens use a collapsible menu whose lower controls remain reachable on short screens. Reduced-motion settings show the confirmed state without animation.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>0.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, architecture, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Vite<br>Fastify / SQLite<br>GSAP / Lenis</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/call2book/images/desktop.webp" data-enlarge aria-label="Enlarge the desktop opening with a nighttime reception desk, waveform and call-in-progress card">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Call2Book <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/call2book/images/desktop.webp" width="1409" height="763" alt="Desktop opening with a nighttime reception desk photo, a headline about turning conversation into a booking, a mint waveform and a call-in-progress card reading 00:42" fetchpriority="high">
+        </a>
+        <figcaption><span>A voice waveform over a reception desk at night.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/call2book/images/talk.webp" data-enlarge aria-label="Enlarge the conversation with a booking confirmation, a confirmed 10:00 slot and a BOOKED A-4821 stamp">
+          <img src="/works/call2book/images/talk.webp" width="1409" height="763" alt="Conversation scene with the final booking-confirmed speech bubble, a vermilion 10:00 slot in the weekly calendar and a BOOKED A-4821 stamp" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>An explicit yes gives the booking its confirmation stamp.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/call2book/images/workspace.webp" data-enlarge aria-label="Enlarge booking management with one booking confirmed through a simulated call">
+          <img src="/works/call2book/images/workspace.webp" width="1409" height="763" alt="Navy navigation beside a cream booking management screen showing one introductory trial session on October 8 at 09:15, confirmed through a simulated call, with customer, staff member, status and source call" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Call records and bookings in one workspace.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/call2book/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile opening with a nighttime reception photo, headline, waveform and call card stacked vertically">
+            <img src="/works/call2book/images/mobile.webp" width="375" height="812" alt="Mobile opening with a nighttime reception desk photo, a headline about turning conversation into a booking, demo start button, waveform and call-in-progress card arranged vertically" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>The same nighttime reception, in portrait orientation.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-apps/call2book/en/">Open Call2Book <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

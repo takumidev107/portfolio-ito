@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>言葉の化石 — 作品紹介 | proworks</title>
+  <meta name="description" content="言葉の化石の制作例。文字を積み、縦・横・斜めにつながる単語を発見する立体ブロック作品。落下と連鎖、端末内辞書、保存の設計を紹介します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">アート <span>／</span> 文字と発見のWebGL</p>
+        <h1>言葉の化石</h1>
+        <p class="case-lead">文字を積む。<br>意味が生まれる。</p>
+      </div>
+      <div class="case-overview">
+        <p>入力した文字が一つずつ石のブロックになり、9列・12段の盤面へ落ちていくWebGL作品です。縦・横・斜めに単語がつながると光って消え、上の文字が落ちて次の発見につながります。盤面はブラウザに自動保存し、JSONで持ち出せます。</p>
+        <a class="work-link" href="/arts/fossil/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">隣り合う文字から</span><br><span style="white-space:nowrap">思いがけない</span><wbr><span style="white-space:nowrap">言葉を見つける</span></h2>
+        <p>入力した言葉を文字へほどき、以前に置いた文字との新しい組み合わせを楽しむ作品にしました。単語が消えた隙間へ上の文字が落ちることで、別の単語が生まれる連鎖も起こります。</p>
+        <p>開くと空の盤面が現れます。文字の落ちる列は自動で決まり、「さくら」を落とすボタンからも試せます。見つかった単語は画面脇に記録されます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title">暗い空間に文字の石を積む</h2>
+        <p>鉱物を思わせる青緑、砂色、灰色のブロックに明朝体の文字を載せました。盤面の奥行きと落下、単語が見つかった瞬間の光と粒子で、文字同士の出会いを見せます。</p>
+        <p>盤面をドラッグすると角度を変えられます。立体表示が使えない環境では同じ108マスの平面表示へ切り替わり、文字の入力と単語の発見を続けられます。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">8方向へ探して</span><wbr><span style="white-space:nowrap">隙間から連鎖する</span></h2>
+        <p>1回に32文字まで入力でき、最も低い列へ順に積まれます。2文字以上の直線でつながる単語を8方向へ探し、長い単語を優先して消去します。着地ごとに判定するため、入力の途中で短い単語が先に消えることもあります。</p>
+        <p>判定は端末内の約4万語の辞書で行い、入力を外部へ送信しません。一時停止、盤面の自動保存、JSONの書き出し・読み込みに対応します。以前の地層データがある場合は、旧データを書き出す入口も残しています。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマートフォンへの対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">小さな画面でも</span><wbr><span style="white-space:nowrap">盤面と入力を一緒に見る</span></h2>
+        <p>狭い画面では盤面の右に発見記録と操作をまとめ、文字の入力欄を最下部に置きます。操作ボタンは高さ44px以上を確保し、描画品質も切り替えられます。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / three.js / Vite</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/desktop.webp" data-enlarge aria-label="トップ画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 言葉の化石 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/desktop.webp" width="1409" height="763" alt="文字の石を積んだ立体盤面と、右側に見つかった単語を表示する言葉の化石" fetchpriority="high">
+        </a>
+        <figcaption><span>文字を積んで隣り合う言葉を見つける</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/strata.webp" data-enlarge aria-label="文字を積んだ盤面を拡大">
+          <img src="./images/strata.webp" width="1409" height="763" alt="月や空、雨などの文字を入力して積み重ね、発見記録が増えた盤面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>残った文字が次の発見をつくる</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/selected.webp" data-enlarge aria-label="遊び方を拡大">
+          <img src="./images/selected.webp" width="1409" height="763" alt="文字の落下、8方向の単語判定、連鎖と保存について説明する遊び方" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>落下・発見・連鎖のルールを確かめる</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="立体盤面の右に発見記録と停止操作、下に文字の入力欄を配置したスマートフォン画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>盤面を眺めながら次の文字を入力</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/arts/fossil/">言葉の化石を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

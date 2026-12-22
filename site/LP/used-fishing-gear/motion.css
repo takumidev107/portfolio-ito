@@ -1,0 +1,9 @@
+/* Readable by default: JavaScript opts into layered presentations. */
+.sonar-enhanced .scan-panels{display:grid;position:relative;min-width:0}
+.sonar-enhanced .scan-panel{grid-area:1/1;margin:0;min-width:0}
+.sonar-enhanced .scan-panel:not(.is-active){opacity:0;pointer-events:none}
+.sonar-enhanced .scan-panel.is-active{opacity:1;z-index:1}
+.items-enhanced .items-window{overflow:hidden;scrollbar-width:none}
+.grade-wipe{animation:grade-wipe .65s cubic-bezier(.2,.7,.2,1) both}
+@keyframes grade-wipe{from{clip-path:inset(0 100% 0 0);transform:scale(1.035)}to{clip-path:inset(0);transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}.water-transition,.cast-line,.water-world canvas,.light-shafts,.fishing-line{display:none}.deep-texture{transform:none!important}.process-intro{position:static}.shop-float,.memo-card{transform:none}.scan-line{display:none}.hero-photo,.hero-copy,.media-parallax img{transform:none!important}}

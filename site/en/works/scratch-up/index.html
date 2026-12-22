@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scratch Up — Project details | proworks</title>
+  <meta name="description" content="An online scratch-card service with a die-cut sticker header, AudioWorklet scratch sounds and haptic feedback, and 11 prize boxes across five themes presented as booklets and a lineup.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Apps <span>/</span> Online scratch-card prize draws</p>
+        <h1>Scratch Up</h1>
+        <p class="case-lead">Like turning lemon-yellow pages,<br>scratch through the story.</p>
+      </div>
+      <div class="case-overview">
+        <p>An online scratch-card service for a fictional operator. One demo combines a header of individual die-cut navigation stickers, an AudioWorklet-powered scratching experience that reveals symbols beneath silver foil, 11 boxes across five themes, and a lineup presented in two-page spreads. Themes include idol performers, anime, YouTubers, monster-collecting games and cute, relaxed characters.</p>
+        <a class="work-link" href="/web-apps/scratch-up/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">This work is an original adaptation of a commissioned project. Coin purchases and prize shipping are simulated; no real charges or deliveries take place.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Every prize and its odds,<br>before the draw.</h2>
+        <p>Each box&#x27;s prize ladder shows total and remaining entries, plus original quantities, remaining quantities and odds for every prize tier. Even the lowest tier awards a prize. The server determines results when the purchase is confirmed; scratching technique and speed do not change them.</p>
+        <p>All prizes are merchandise for original fictional character properties. Attachment to the work matters as well as the box contents. The original-IP introduction page became the Lineup, presenting 11 works across five themes as two-page zine spreads.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Lemon paper and risograph ink,<br>with a handmade zine feel.</h2>
+        <p>Lemon-yellow paper pairs with fluorescent pink and risograph blue accents. Headings use handwritten-style Yusei Magic, body text M PLUS Rounded 1c, and numbers DM Mono. Only symbolic elements such as navigation and stickers are tilted; text, numbers, tables and forms stay level for readability.</p>
+        <p>Draw details form a tall draw booklet. The cover carries the artwork and title; inside are a remaining-entry scale and prize ladder. Round stickers marked 1, 3, 5 and 10 select the draw quantity when placed in a frame.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Speed and direction<br>change the scratch sound.</h2>
+        <p>Pointer Events and getCoalescedEvents capture fast finger movements, with speed and pressure controlling stroke width. A Worker measures a reduced-size coverage mask; once enough foil has been scratched away, the remainder peels off automatically.</p>
+        <p>AudioWorklet generates friction sounds that follow scratch speed and direction, with a different timbre for each box. Prize tiers trigger fanfares and vibration; devices without vibration, including iOS, use a small screen shake. Bulk reveal and animation-skip controls are also available.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">One header row,<br>scrolling sideways.</h2>
+        <p>On mobile, sticker navigation stays in one horizontally scrolling header row, with a faded right edge. Bands above and below the sample card let visitors place a finger there to scroll the page vertically.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional service</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design, visual design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>HTML / CSS / JavaScript<br>Vite / Node.js / SQLite<br>AudioWorklet / Web Worker</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/scratch-up/images/desktop.webp" data-enlarge aria-label="Enlarge homepage">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Scratch Up <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/scratch-up/images/desktop.webp" width="1409" height="763" alt="Homepage with pink and blue halftone dots on lemon-yellow paper, a die-cut sticker header and a silver sample card with star-pattern foil and a rub-here prompt" fetchpriority="high">
+        </a>
+        <figcaption><span>Before the scratch, nothing is revealed.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/scratch-up/images/ledger.webp" data-enlarge aria-label="Enlarge draw booklet details">
+          <img src="/works/scratch-up/images/ledger.webp" width="1409" height="763" alt="Draw booklet with a three-member idol group on the cover, a prize ladder showing a bonus for the final entry and each tier&#x27;s remaining prizes, and quantity stickers and total coins on the right" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>After the cover comes the prize ladder.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/scratch-up/images/scratch.webp" data-enlarge aria-label="Enlarge a partially scratched card">
+          <img src="/works/scratch-up/images/scratch.webp" width="1409" height="763" alt="Scratch and results screen with part of the silver foil removed from a pale green card to reveal a circular symbol; unscratched areas retain a scratch-here prompt and star pattern" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Each stroke reveals more of the symbol.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/scratch-up/images/mobile.webp" data-enlarge aria-label="Enlarge mobile view">
+            <img src="/works/scratch-up/images/mobile.webp" width="375" height="812" alt="Mobile homepage with horizontally scrolling sticker navigation above a silver sample card and stacked buttons to view 11 boxes or reveal without scratching" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Use the top and bottom bands to scroll the page.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-apps/scratch-up/en/">Open Scratch Up <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

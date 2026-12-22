@@ -1,0 +1,845 @@
+<!doctype html>
+<html data-portfolio-revision="20261130000512675-97db8ea9" lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      const resetPageTop = () => scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      resetPageTop();
+      addEventListener('load', resetPageTop);
+      addEventListener('pageshow', () => { resetPageTop(); requestAnimationFrame(resetPageTop); });
+    </script>
+    <meta name="theme-color" content="#101110">
+    <title>proworks — Portfolio</title>
+    <meta name="description" content="Websites, apps, art and games. Explore and try the interactive portfolio of proworks.">
+    <link rel="canonical" href="/en/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="proworks — From ideas to experiences.">
+    <meta property="og:description" content="Ideas brought to life through design and technology. A gallery of experiences you can try.">
+    <meta property="og:url" content="/en/">
+    <meta property="og:image" content="/proworks/landing/developer-character.webp">
+    <meta property="og:image:width" content="1254">
+    <meta property="og:image:height" content="1254">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:alt" content="proworks — original developer character">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:locale" content="en_US">
+    <link rel="icon" href="/favicon.ico" sizes="48x48 32x32 16x16">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="/assets/hero-sculpture.png" fetchpriority="high">
+    <link rel="stylesheet" href="/styles.css?v=20261028-en">
+    <script src="/assets/vendor/gsap.min.js" integrity="sha384-XmJ9SoHtVOHoQUcKvFAzVXwdkKo1Ie3bhmSoIAkcdsHGaIrVJIkmozyq0FJeb/Ly" defer></script>
+    <script src="/assets/vendor/ScrollTrigger.min.js" integrity="sha384-wl5TeDVvOWt30Pbf8aSo2ZrzsOjddu3avOBvHe+p+OhJt9gP6w9YXmDkN5DK2/dF" defer></script>
+    <script src="/main.js?v=20261028-en" defer></script>
+  </head>
+  <body id="top">
+    <div class="page-atmosphere" aria-hidden="true"></div>
+    <a class="skip-link" href="#works">Skip to projects</a>
+    <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></symbol>
+      <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol>
+    </svg>
+    <header class="site-header wrap">
+      <a class="wordmark" href="#top" aria-label="proworks home">proworks<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="/proworks/#about">About <span class="nav-note">(Japanese)</span></a>
+        <a class="nav-cta" href="#works">Projects <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-story" id="hero" data-scroll-video="loading" data-loader="loading" aria-labelledby="hero-title">
+        <div class="hero-stage">
+          <div class="hero-visual" aria-hidden="true">
+            <img class="hero-fallback" src="/assets/hero-asura-scroll.jpg" alt="" width="1344" height="768" fetchpriority="high">
+            <video class="hero-video" muted playsinline preload="metadata" poster="/assets/hero-asura-scroll.jpg"></video>
+            <img class="hero-return" src="/assets/hero-sculpture.png" alt="" width="1254" height="1254">
+            <span class="hero-vignette"></span>
+          </div>
+
+          <button class="hero-loader" type="button" disabled aria-label="Loading video">
+            <svg class="hero-loader-mandala" viewBox="-320 -320 640 640" aria-hidden="true"></svg>
+            <span class="hero-loader-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="hero-loader-scan" aria-hidden="true"></span>
+            <span class="hero-loader-panel">
+              <span class="hero-loader-brand">proworks <i>// FORGE SEQUENCE</i></span>
+              <span class="hero-loader-mark" aria-hidden="true"><i></i><i></i><b></b></span>
+              <span class="hero-loader-copy"><span>Forging an experience</span><strong>Begin the experience</strong></span>
+              <span class="hero-loader-percent">0%</span>
+              <span class="hero-loader-track" aria-hidden="true"><span></span></span>
+              <span class="hero-loader-enter"><i>Start</i><b>CLICK / ENTER</b></span>
+            </span>
+          </button>
+
+          <div class="hero-content hero-copy" data-scene="intro" data-start="0" data-end="0.19">
+            <h1 id="hero-title">From ideas<br><span>to experiences.</span></h1>
+            <p class="hero-lead">Ideas brought to life.</p>
+            <p class="hero-description">Websites, apps, art and games.<br>Experiences made with design and technology.</p>
+            <a class="explore" href="#works"><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></span><span>Explore projects</span></a>
+          </div>
+
+          <div class="hero-copy hero-copy--right" data-scene="awaken" data-start="0.18" data-end="0.37">
+            <p class="hero-kicker">Independent developer</p>
+            <p class="hero-chapter"><span>Build what I love.</span><br><span>As much as I like.</span></p>
+          </div>
+
+          <div class="hero-copy" data-scene="carve" data-start="0.38" data-end="0.58">
+            <p class="hero-kicker">Freelance</p>
+            <p class="hero-chapter"><span>Free to create.</span><br><span>On my own terms.</span></p>
+          </div>
+
+          <div class="hero-copy hero-copy--right" data-scene="logo" data-start="0.59" data-end="0.76">
+            <p class="hero-kicker">Engineering</p>
+            <p class="hero-chapter"><span>Curiosity drives</span><br><span>innovation.</span></p>
+          </div>
+
+          <div class="hero-scroll-progress" aria-hidden="true"><span></span></div>
+          <p class="hero-scroll-hint" aria-hidden="true">SCROLL TO FORGE</p>
+          <p class="hero-video-status sr-only" role="status" aria-live="polite">Loading video.</p>
+        </div>
+      </section>
+
+      <section class="works wrap" id="works" aria-labelledby="works-title">
+        <div class="section-heading"><h2 id="works-title">Projects</h2><p>Web services for your business</p></div>
+        <div class="filters" role="group" aria-label="Project categories" hidden><!-- PORTFOLIO_FILTERS_START -->
+          <button type="button" data-filter="all" data-label="All" aria-pressed="true" aria-controls="project-list">All <span data-count="all">101</span></button>
+          <button type="button" data-filter="websites" data-label="Websites" aria-pressed="false" aria-controls="project-list">Websites <span data-count="websites">25</span></button>
+          <button type="button" data-filter="lp" data-label="Landing Pages" aria-pressed="false" aria-controls="project-list">Landing Pages <span data-count="lp">15</span></button>
+          <button type="button" data-filter="wordpress" data-label="WordPress" aria-pressed="false" aria-controls="project-list">WordPress <span data-count="wordpress">04</span></button>
+          <button type="button" data-filter="figma" data-label="Figma" aria-pressed="false" aria-controls="project-list">Figma <span data-count="figma">04</span></button>
+          <button type="button" data-filter="wix" data-label="Wix" aria-pressed="false" aria-controls="project-list">Wix <span data-count="wix">02</span></button>
+          <button type="button" data-filter="studio" data-label="Studio" aria-pressed="false" aria-controls="project-list">Studio <span data-count="studio">03</span></button>
+          <button type="button" data-filter="shopify" data-label="Shopify" aria-pressed="false" aria-controls="project-list">Shopify <span data-count="shopify">01</span></button>
+          <button type="button" data-filter="services" data-label="Web Services" aria-pressed="false" aria-controls="project-list">Web Services <span data-count="services">14</span></button>
+          <button type="button" data-filter="webapps" data-label="Web Apps" aria-pressed="false" aria-controls="project-list">Web Apps <span data-count="webapps">08</span></button>
+          <button type="button" data-filter="apps" data-label="Apps" aria-pressed="false" aria-controls="project-list">Apps <span data-count="apps">04</span></button>
+          <button type="button" data-filter="arts" data-label="Art" aria-pressed="false" aria-controls="project-list">Art <span data-count="arts">03</span></button>
+          <button type="button" data-filter="games" data-label="Games" aria-pressed="false" aria-controls="project-list">Games <span data-count="games">13</span></button>
+          <button type="button" data-filter="other" data-label="Other" aria-pressed="false" aria-controls="project-list">Other <span data-count="other">05</span></button>
+<!-- PORTFOLIO_FILTERS_END --></div>
+        <p class="sr-only" id="filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div class="project-grid" id="project-list">
+          <!-- PORTFOLIO_PROJECTS_START -->
+          <article class="project" data-project-id="yukishiro" data-category-order="0" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/yukishiro/" aria-label="View Yukishiro Farm project details">
+              <div class="project-image"><img src="/assets/yukishiro-cover.webp" alt="Yukishiro Farm homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / E-COMMERCE</p><div class="project-title"><h3>Yukishiro Farm — farm shop</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A farm shop website offering seasonal vegetables and subscriptions alongside stories and views from the fields.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/yukishiro/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="block-shooter" data-category-order="0" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/block-shooter/" aria-label="View Block Breaker Coaster project details">
+              <div class="project-image"><img src="/assets/block-shooter-cover.webp" alt="Block Breaker Coaster game screenshot." width="1410" height="771" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / PUZZLE SHOOTING</p><div class="project-title"><h3>Block Breaker Coaster — puzzle shooter</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A puzzle shooter with seven shot types. Fill gaps, race through transparent tubes and take on 3D bosses on the way to the ending.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/block-shooter/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="survivor" data-category-order="1" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/survivor/" aria-label="View Scrap Hunter project details">
+              <div class="project-image"><img src="/assets/survivor-cover.webp" alt="Scrap Hunter game screenshot." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / SURVIVOR ROGUELITE</p><div class="project-title"><h3>Scrap Hunter — salvage roguelite</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A solo roguelite spanning three machines and three abandoned planets. Automatic attacks and a choice of three upgrades help evolve your equipment.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/survivor/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="excavator" data-category-order="2" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/excavator/" aria-label="View Little Site Foreman project details">
+              <div class="project-image"><img src="/assets/excavator-cover.webp" alt="Little Site Foreman: an articulated excavator at work on a dig site." width="1916" height="821" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / PHYSICS SIMULATION</p><div class="project-title"><h3>Little Site Foreman — construction physics game</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A physics game with articulated construction machinery, five worksites and free play. Dig, clear forests and tackle embankments, ravines and unmanned machines.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/excavator/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="rhythm" data-category-order="3" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/rhythm/" aria-label="View Rhythm Job Theater project details">
+              <div class="project-image"><img src="/assets/rhythm-cover.webp" alt="Rhythm Job Theater: the rhythm game title screen, with eight troupes including hammering robots and rabbits catching mochi rice cakes, on stage before a full audience." width="1916" height="821" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / RHYTHM ACTION</p><div class="project-title"><h3>Rhythm Job Theater — two-button rhythm game</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A two-button rhythm game where each completed act brings another troupe to the theater, gradually filling the empty seats.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/rhythm/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="aonagi" data-category-order="1" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/aonagi/" aria-label="View AONAGI project details">
+              <div class="project-image"><img src="/assets/aonagi-cover.webp" alt="AONAGI homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>AONAGI — marine research</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A corporate website presenting marine surveys, analysis, conservation work and project experience.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/aonagi/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hitoyo" data-category-order="2" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/hitoyo/" aria-label="View Hitoyo Bakery project details">
+              <div class="project-image"><img src="/assets/hitoyo-cover.webp" alt="Hitoyo Bakery homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Hitoyo Bakery — neighborhood bakery</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A neighborhood bakery website sharing fresh bread and everyday life in the shop.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/hitoyo/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hiwadai-eye" data-category-order="3" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/hiwadai-eye/" aria-label="View HIWADAI EYE CLINIC project details">
+              <div class="project-image"><img src="/assets/hiwadai-eye-cover.webp" alt="HIWADAI EYE CLINIC homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>HIWADAI EYE CLINIC — eye care website</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An eye clinic website explaining treatments, the steps of a visit and how to get there.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/hiwadai-eye/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kotobune" data-category-order="4" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/kotobune/" aria-label="View Kotobune project details">
+              <div class="project-image"><img src="/assets/kotobune-cover.webp" alt="Kotobune homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Kotobune — tax accounting</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A tax accounting firm&#39;s website explaining its tax and business advisory services, fees and working process.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/kotobune/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="nukuri" data-category-order="5" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/nukuri/" aria-label="View NUKURI project details">
+              <div class="project-image"><img src="/assets/nukuri-cover.webp" alt="NUKURI homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>NUKURI — premium baby products</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A premium baby products website telling the stories behind the materials and their makers.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/nukuri/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="shirakaba-no-sato" data-category-order="6" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/shirakaba-no-sato/" aria-label="View SHIRAKABA NO SATO project details">
+              <div class="project-image"><img src="/assets/shirakaba-no-sato-cover.webp" alt="SHIRAKABA NO SATO homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / HOSPITALITY</p><div class="project-title"><h3>SHIRAKABA NO SATO — hot spring inn</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A hot spring inn website introducing rooms, baths and dining, with accommodation booking.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/shirakaba-no-sato/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="sonaebiyori" data-category-order="7" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/sonaebiyori/" aria-label="View Sonaebiyori project details">
+              <div class="project-image"><img src="/assets/sonaebiyori-cover.webp" alt="Sonaebiyori homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Sonaebiyori — senior care search</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A portal for finding suitable senior care facilities and arranging consultations about moving in.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/sonaebiyori/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="soratsuzuri" data-category-order="8" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/soratsuzuri/" aria-label="View SORATSUZURI project details">
+              <div class="project-image"><img src="/assets/soratsuzuri-cover.webp" alt="SORATSUZURI homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>SORATSUZURI — aerial filming &amp; drone shows</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A corporate website presenting aerial filming and drone show projects, with guidance on commissioning work.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/soratsuzuri/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tsukishiro-dental" data-category-order="9" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/tsukishiro-dental/" aria-label="View Tsukishiro Dental Clinic project details">
+              <div class="project-image"><img src="/assets/tsukishiro-dental-cover.webp" alt="Tsukishiro Dental Clinic homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / HEALTHCARE</p><div class="project-title"><h3>Tsukishiro Dental Clinic — dental care website</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A dental clinic website with a welcoming interface for exploring treatments and booking appointments.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/tsukishiro-dental/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="shinose" data-category-order="10" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/shinose/" aria-label="View Shinose Electric project details">
+              <div class="project-image"><img src="/assets/shinose-cover.webp" alt="Shinose Electric homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Shinose Electric — electrical contracting</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An electrical contractor&#39;s website presenting completed installations and work on site.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/shinose/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pharmachain" data-category-order="11" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pharmachain/" aria-label="View PHARMACHAIN project details">
+              <div class="project-image"><img src="/assets/pharmachain-cover.webp" alt="PHARMACHAIN homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>PHARMACHAIN — pharmaceutical supply consulting</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A consulting firm&#39;s website explaining challenges in pharmaceutical supply and the support it provides.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pharmachain/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="towami" data-category-order="12" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/towami/" aria-label="View TOWAMI project details">
+              <div class="project-image"><img src="/assets/towami-cover.webp" alt="TOWAMI homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>TOWAMI — security services</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A security company&#39;s website presenting its services, recruitment and company information.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/towami/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tokiwano" data-category-order="13" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/tokiwano/" aria-label="View Tokiwano project details">
+              <div class="project-image"><img src="/assets/tokiwano-cover.webp" alt="Tokiwano homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Tokiwano — administrative procedures</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A website for an administrative filings office, explaining the procedures it handles and likely fees.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/tokiwano/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="clover" data-category-order="14" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/clover/" aria-label="View Clover project details">
+              <div class="project-image"><img src="/assets/clover-cover.webp" alt="Clover homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Clover — injury care clinic</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A clinic website guiding visitors from information about symptoms to appointments and directions.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/clover/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="arcline" data-category-order="15" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/arcline/" aria-label="View ARCLINE project details">
+              <div class="project-image"><img src="/assets/arcline-cover.webp" alt="ARCLINE homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>ARCLINE — golf lessons</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A golf school website that helps visitors choose lessons by coach and personal goals.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/arcline/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="yukino" data-category-order="16" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/yukino/" aria-label="View Yukino project details">
+              <div class="project-image"><img src="/assets/yukino-cover.webp" alt="Yukino homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Yukino — home building &amp; renovation</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A local home builder&#39;s website presenting timber homes and completed projects.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/yukino/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tobei" data-category-order="17" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/tobei/" aria-label="View Tobei Sake Brewery project details">
+              <div class="project-image"><img src="/assets/tobei-cover.webp" alt="Tobei Sake Brewery homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>Tobei Sake Brewery — brewery website</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A sake brewery website sharing its history and brewing process and guiding visitors to brewery tours.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/tobei/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="theoria" data-category-order="18" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/theoria/" aria-label="View THEORIA project details">
+              <div class="project-image"><img src="/assets/theoria-cover.webp" alt="THEORIA homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>THEORIA — English &amp; math tutoring</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A tutoring school website presenting English and math courses by school year and learning goals.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/theoria/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="corsage" data-category-order="0" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/corsage/" aria-label="View Hair Salon Corsage project details">
+              <div class="project-image"><img src="/assets/corsage-cover.webp" alt="Hair Salon Corsage homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SALON SITE &amp; BOOKING</p><div class="project-title"><h3>Hair Salon Corsage — salon booking</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A salon service guiding clients from choosing a treatment to booking an appointment.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/corsage/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="salons-up" data-category-order="0" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/salons-up/" aria-label="View Salons Up project details">
+              <div class="project-image"><img src="/assets/salons-up-cover.webp" alt="Salons Up homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SALON PORTAL</p><div class="project-title"><h3>Salons Up — salon search &amp; booking</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A platform for finding salons, choosing treatments and making appointments.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/salons-up/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="scratch-up" data-category-order="1" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/scratch-up/" aria-label="View Scratch Up project details">
+              <div class="project-image"><img src="/assets/scratch-up-cover.webp" alt="Scratch Up homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SCRATCH KUJI APP</p><div class="project-title"><h3>Scratch Up — online scratch cards</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An online service for choosing and buying scratch cards with prizes.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/scratch-up/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="oripa-gacha" data-category-order="2" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/oripa-gacha/" aria-label="View Oripa Gacha project details">
+              <div class="project-image"><img src="/assets/oripa-gacha-cover.webp" alt="Oripa Gacha homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / ORIPA GACHA APP</p><div class="project-title"><h3>Oripa Gacha — mystery trading cards</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An online shop for oripa, mystery packs of trading cards offered through random draws.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/oripa-gacha/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mitsumate" data-category-order="3" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/mitsumate/" aria-label="View MITSUMATE project details">
+              <div class="project-image"><img src="/assets/mitsumate-cover.webp" alt="MITSUMATE homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / WEB APP</p><div class="project-title"><h3>MITSUMATE — AI-assisted estimates</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A service that uses AI to draft estimates from project requirements.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/mitsumate/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="remote-workers" data-category-order="1" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/remote-workers/" aria-label="View Remote Workers project details">
+              <div class="project-image"><img src="/assets/remote-workers-cover.webp" alt="Remote Workers homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / WORK MARKETPLACE</p><div class="project-title"><h3>Remote Workers — freelance marketplace</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A freelance marketplace connecting posted jobs with applicants.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/remote-workers/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mokudai" data-category-order="19" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/mokudai/" aria-label="View MOKUDAI URUSHI project details">
+              <div class="project-image"><img src="/assets/mokudai-cover.webp" alt="MOKUDAI URUSHI homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>MOKUDAI URUSHI — lacquerware workshop</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A craft workshop website presenting woodwork and urushi lacquerware in Japanese and English.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/mokudai/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="agrimatch" data-category-order="2" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/agrimatch/" aria-label="View AgriMatch project details">
+              <div class="project-image"><img src="/assets/agrimatch-cover.webp" alt="AgriMatch homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / AGRI JOB MATCHING</p><div class="project-title"><h3>AgriMatch — agricultural recruitment</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A recruitment service connecting international workers with jobs in agriculture.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/agrimatch/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tsugutte" data-category-order="3" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/tsugutte/" aria-label="View TSUGUTTE project details">
+              <div class="project-image"><img src="/assets/tsugutte-cover.webp" alt="TSUGUTTE homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / M&amp;A MATCHING</p><div class="project-title"><h3>TSUGUTTE — business acquisition matching</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A business acquisition platform connecting owners who want to sell with prospective successors.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/tsugutte/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="oshibit" data-category-order="4" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/oshibit/" aria-label="View Oshibito project details">
+              <div class="project-image"><img src="/assets/oshibit-cover.webp" alt="Oshibito homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / OSHI CROWDFUNDING</p><div class="project-title"><h3>Oshibito — crowdfunding</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A crowdfunding service connecting project creators with supporters.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/oshibit/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="ez-crane" data-category-order="4" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/ez-crane/" aria-label="View EZ Crane project details">
+              <div class="project-image"><img src="/assets/ez-crane-cover.webp" alt="EZ Crane homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / ONLINE CRANE GAME</p><div class="project-title"><h3>EZ Crane — online crane game</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An online crane game that can be played in a browser.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/ez-crane/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="q-match" data-category-order="5" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/q-match/" aria-label="View Q-Match project details">
+              <div class="project-image"><img src="/assets/q-match-cover.webp" alt="Q-Match homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / JOB MATCHING</p><div class="project-title"><h3>Q-Match — job matching</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A job matching service connecting employers&#39; listings with applications.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/q-match/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kalimba" data-category-order="6" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/kalimba/" aria-label="View Kalimba project details">
+              <div class="project-image"><img src="/assets/kalimba-cover.webp" alt="Kalimba homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / RENTAL ROOM</p><div class="project-title"><h3>Kalimba — space rental platform</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A platform for finding and booking rental spaces to suit different activities.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/kalimba/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="cafe-mog" data-category-order="7" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/cafe-mog/" aria-label="View Cafe Mog project details">
+              <div class="project-image"><img src="/assets/cafe-mog-cover.webp" alt="Cafe Mog homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / CAFE DISCOVERY APP</p><div class="project-title"><h3>Cafe Mog — video social network for cafes</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A social network for checking a cafe&#39;s seats and atmosphere in seven-second videos before booking.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/cafe-mog/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="staffy" data-category-order="8" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/staffy/" aria-label="View Staffy project details">
+              <div class="project-image"><img src="/assets/staffy-cover.webp" alt="Staffy homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SOCIAL APP</p><div class="project-title"><h3>Staffy — hospitality social network</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A social network for restaurant staff to share updates and connect with one another.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/staffy/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="animaly" data-category-order="9" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/animaly/" aria-label="View Animaly project details">
+              <div class="project-image"><img src="/assets/animaly-cover.webp" alt="Animaly homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / REAL ESTATE APP</p><div class="project-title"><h3>Animaly — pet-friendly rentals</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A rental search service for finding homes where pets are welcome.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/animaly/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="furimanbo" data-category-order="10" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/furimanbo/" aria-label="View Furimanbo project details">
+              <div class="project-image"><img src="/assets/furimanbo-cover.webp" alt="Furimanbo homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / MARKETPLACE APP</p><div class="project-title"><h3>Furimanbo — resale marketplace</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A resale marketplace where users can list and buy items.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/furimanbo/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="write-hub" data-category-order="11" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/write-hub/" aria-label="View write-hub project details">
+              <div class="project-image"><img src="/assets/write-hub-cover.webp" alt="write-hub homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / CREATOR PLATFORM</p><div class="project-title"><h3>write-hub — article publishing</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A platform for writing, publishing and reading articles.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/write-hub/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="sushi-order-system" data-category-order="0" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/sushi-order-system/" aria-label="View Sushi Order System project details">
+              <div class="project-image"><img src="/assets/sushi-order-system-cover.webp" alt="Sushi Order System homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / SUSHI ORDER</p><div class="project-title"><h3>Sushi Order System — restaurant ordering</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A restaurant ordering system that lets guests place orders from terminals at their tables.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/apps/sushi-order-system/">Open demo (Japanese) <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="garden" data-category-order="0" data-category="art">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/garden/" aria-label="View Garden of Gravity project details">
+              <div class="project-image"><img src="/assets/garden-cover.webp" alt="Garden of Gravity: purple trails of light swirl like flowers in the interactive artwork." width="1440" height="900" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">ART / GENERATIVE WEBGL</p><div class="project-title"><h3>Garden of Gravity — generative particle art</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Place points of attraction and repulsion to shape flowers and spirals from glowing particles and trails. Save compositions in the browser or transfer them as JSON.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/garden/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="fossil" data-category-order="1" data-category="art">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/fossil/" aria-label="View Fossils of Words project details">
+              <div class="project-image"><img src="/assets/fossil-cover.webp" alt="Fossils of Words: a 3D board of stacked lettered stones alongside a list of discovered words." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">ART / TYPOGRAPHIC WEBGL</p><div class="project-title"><h3>Fossils of Words — generative word art</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Stack lettered stones and discover words across a 3D board. As letters disappear, the gaps create new chains in this generative artwork.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/fossil/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="rain" data-category-order="2" data-category="art">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/rain/" aria-label="View City Without Rain project details">
+              <div class="project-image"><img src="/assets/rain-cover.webp?v=20261006-alley" alt="City Without Rain: a lantern-lit alley at night, with another city appearing in the water rippling with rain." width="1440" height="900" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">ART / REFRACTIVE WEBGL</p><div class="project-title"><h3>City Without Rain — interactive rain art</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Explore a nighttime alley built in Blender. As the rain intensifies, another city appears in the water and the cafe windows.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/rain/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="open-porker" data-category-order="1" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/open-porker/" aria-label="View Open Porker project details">
+              <div class="project-image"><img src="/assets/open-porker-cover.webp" alt="Open Porker homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / P2P POKER</p><div class="project-title"><h3>Open Porker — online poker</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An online poker game that can be played in a browser.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/open-porker/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kankindo" data-category-order="0" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/kankindo/" aria-label="View KANKINDO project details">
+              <div class="project-image"><img src="/assets/kankindo-cover.webp" alt="KANKINDO homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>KANKINDO — precious metal buying</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A shop landing page explaining how precious metals are appraised and purchased.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/kankindo/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="clinic-reserve" data-category-order="5" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/clinic-reserve/" aria-label="View Morinoha Dental Clinic project details">
+              <div class="project-image"><img src="/assets/clinic-reserve-cover.webp" alt="Morinoha Dental Clinic homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB APP / DENTAL CLINIC &amp; RESERVATION</p><div class="project-title"><h3>Morinoha Dental Clinic — dental clinic booking</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A clinic website with appointment booking and schedule management.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/clinic-reserve/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="acne-care" data-category-order="1" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/acne-care/" aria-label="View SENILCA project details">
+              <div class="project-image"><img src="/assets/acne-care-cover.webp" alt="SENILCA homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>SENILCA — facial cleanser</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A product landing page presenting a facial cleanser&#39;s features and gentle approach to skin care.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/acne-care/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="custom-bridal-rings" data-category-order="2" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/custom-bridal-rings/" aria-label="View YUIMONSHA project details">
+              <div class="project-image"><img src="/assets/custom-bridal-rings-cover.webp" alt="YUIMONSHA homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>YUIMONSHA — bespoke wedding rings</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A landing page for a wedding ring workshop where couples choose the materials and shape of their rings.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/custom-bridal-rings/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="entertainment-audition" data-category-order="3" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/entertainment-audition/" aria-label="View RAZEMIO project details">
+              <div class="project-image"><img src="/assets/entertainment-audition-cover.webp" alt="RAZEMIO homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>RAZEMIO — talent auditions</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A landing page explaining entry requirements and the selection process for a new talent audition.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/entertainment-audition/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="estate-cleanout" data-category-order="4" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/estate-cleanout/" aria-label="View OMOIRO project details">
+              <div class="project-image"><img src="/assets/estate-cleanout-cover.webp" alt="OMOIRO homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>OMOIRO — estate clearances</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A service landing page explaining estate clearances, from the first consultation to sorting and removal.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/estate-cleanout/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="fortune-telling" data-category-order="5" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/fortune-telling/" aria-label="View Misuzu Hoshino project details">
+              <div class="project-image"><img src="/assets/fortune-telling-cover.webp" alt="Misuzu Hoshino homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>Misuzu Hoshino — fortune-telling consultations</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A landing page introducing fortune-telling consultations and ways to book a session.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/fortune-telling/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tell-me" data-category-order="12" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/tell-me/" aria-label="View Oracles project details">
+              <div class="project-image"><img src="/assets/tell-me-cover.webp" alt="Oracles homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / ONLINE CONSULTATION</p><div class="project-title"><h3>Oracles — fortune-teller booking</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A platform for finding and booking fortune-tellers whose services fit the client&#39;s questions.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/tell-me/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="call2book" data-category-order="6" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/call2book/" aria-label="View Call2Book project details">
+              <div class="project-image"><img src="/assets/call2book-cover.webp" alt="Call2Book homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / AI VOICE BOOKING</p><div class="project-title"><h3>Call2Book — AI-assisted phone reservations</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A service that uses AI to assist with taking reservations by phone.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/call2book/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="steakhouse" data-category-order="6" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/steakhouse/" aria-label="View BRAISENOTE project details">
+              <div class="project-image"><img src="/assets/steakhouse-cover.webp" alt="BRAISENOTE homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>BRAISENOTE — steakhouse franchising</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A recruitment landing page explaining steakhouse franchising and the steps to opening a restaurant.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/steakhouse/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="lalala-q4" data-category-order="7" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/lalala-q4/" aria-label="View LALALA PAYROLL project details">
+              <div class="project-image"><img src="/assets/lalala-q4-cover.webp" alt="LALALA PAYROLL homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>LALALA PAYROLL — payroll outsourcing</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A landing page introducing payroll outsourcing and the steps to get started.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/lalala-q4/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="miranage" data-category-order="8" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/miranage/" aria-label="View MIRANAGE project details">
+              <div class="project-image"><img src="/assets/miranage-cover.webp" alt="MIRANAGE homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>MIRANAGE — at-home light-based beauty device</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A product landing page introducing an at-home light-based beauty device and how to use it.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/miranage/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="used-fishing-gear" data-category-order="9" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/used-fishing-gear/" aria-label="View F. BASE project details">
+              <div class="project-image"><img src="/assets/used-fishing-gear-cover.webp" alt="F. BASE homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>F. BASE — used fishing tackle</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A landing page explaining the appraisal and purchase of used fishing tackle.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/used-fishing-gear/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="night-bra" data-category-order="10" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/night-bra/" aria-label="View LUNEVITO project details">
+              <div class="project-image"><img src="/assets/night-bra-cover.webp" alt="LUNEVITO homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>LUNEVITO — nightwear bra</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A sales landing page presenting the comfort and features of a bra designed for sleep.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/night-bra/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pilates-studio" data-category-order="11" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pilates-studio/" aria-label="View TEMPOLA PILATES project details">
+              <div class="project-image"><img src="/assets/pilates-studio-cover.webp" alt="TEMPOLA PILATES homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>TEMPOLA PILATES — reformer Pilates</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A landing page introducing reformer Pilates lessons and how to join a studio.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pilates-studio/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="fitstudion" data-category-order="2" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/fitstudion/" aria-label="View FitStudion project details">
+              <div class="project-image"><img src="/assets/fitstudion-cover.webp" alt="FitStudion homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / STUDIO BOOKING</p><div class="project-title"><h3>FitStudion — studio booking</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A system for finding available studio time and making a booking.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/apps/fitstudion/">Open demo (Japanese) <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="moving-up" data-category-order="13" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/moving-up/" aria-label="View moving-up project details">
+              <div class="project-image"><img src="/assets/moving-up-cover.webp" alt="moving-up homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / MOVING COMPARISON</p><div class="project-title"><h3>moving-up — moving company comparison</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A service for comparing moving companies against a customer&#39;s requirements.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/moving-up/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hyperchat" data-category-order="3" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/hyperchat/" aria-label="View HyperChat project details">
+              <div class="project-image"><img src="/assets/hyperchat-cover.webp" alt="HyperChat homepage." width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / LIVE STREAMING</p><div class="project-title"><h3>HyperChat — live streaming</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A live streaming system with payment features.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/hyperchat/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="roguelike-dungeon" data-category-order="4" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/roguelike-dungeon/" aria-label="View ENDLESS LANTERN project details">
+              <div class="project-image"><img src="/assets/roguelike-dungeon-cover.webp" alt="The game title beside an illustration of an explorer carrying a lantern toward stairs beyond a stone arch." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / ROGUELIKE DUNGEON</p><div class="project-title"><h3>ENDLESS LANTERN — dungeon roguelike</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A solo roguelike in which enemies move with every turn. Manage hunger and supplies, bring back your finds and switch between 2D and 3D views.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/roguelike-dungeon/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="dating-sim" data-category-order="5" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/dating-sim/" aria-label="View After School, a Future with You project details">
+              <div class="project-image"><img src="/assets/dating-sim-cover.webp" alt="After School, a Future with You: the game title over a seaside classroom scene with two students, one wearing glasses and holding books, the other carrying a camera." width="1440" height="900" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / SCHOOL LIFE SIM</p><div class="project-title"><h3>After School, a Future with You — school life simulation</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Spend three school years in a seaside town, planning each week&#39;s activities and building friendships and romances with six characters through graduation.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/dating-sim/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="rpg" data-category-order="6" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/rpg/" aria-label="View ASHCROWN REQUIEM project details">
+              <div class="project-image"><img src="/assets/rpg-cover.webp" alt="A gold crown emblem and the game title over an isometric view of a village at night." width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / FANTASY RPG</p><div class="project-title"><h3>ASHCROWN REQUIEM — browser RPG</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A six-chapter browser RPG about searching for a missing sister with four companions. Plan the whole party&#39;s actions around enemy tells and discover three endings.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/rpg/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="real-estate" data-category-order="20" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/real-estate/" aria-label="View Tokyo Smile Real Estate project details">
+              <div class="project-image"><img src="/assets/real-estate-cover.webp" alt="Tokyo Smile Real Estate homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / REAL ESTATE</p><div class="project-title"><h3>Tokyo Smile Real Estate — rental property search</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A rental agency website where matching properties light up windows in a cityscape. A scroll-controlled video takes visitors from a window out into the city.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/real-estate/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="outdoor" data-category-order="21" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/outdoor/" aria-label="View KANATOKO project details">
+              <div class="project-image"><img src="/assets/outdoor-cover.webp" alt="KANATOKO homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / OUTDOOR STORE</p><div class="project-title"><h3>KANATOKO — camping equipment</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A camping equipment brand website with a scroll-controlled journey upriver through a valley at dawn and a store visitors can try from cart to checkout.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/outdoor/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="driver-recruit" data-category-order="12" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/driver-recruit/" aria-label="View Sunrise Transport project details">
+              <div class="project-image"><img src="/assets/driver-recruit-cover.webp" alt="Sunrise Transport homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>Sunrise Transport — driver recruitment</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A recruitment landing page explaining night-route driving jobs and how to apply through LINE, a messaging app widely used in Japan.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/driver-recruit/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="nursery-recruit" data-category-order="13" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/nursery-recruit/" aria-label="View Kuruminoko Nursery School project details">
+              <div class="project-image"><img src="/assets/nursery-recruit-cover.webp" alt="Kuruminoko Nursery School homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>Kuruminoko Nursery School — nursery recruitment</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A recruitment landing page explaining work at a nursery and how to book a visit through LINE, a messaging app widely used in Japan.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/nursery-recruit/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="raku-press" data-category-order="0" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/raku-press/" aria-label="View RakuPress project details">
+              <div class="project-image"><img src="/assets/raku-press-cover.webp" alt="A black RakuPress software box with yellow lettering on a red background and a smiling basket full of shopping." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WORDPRESS PLUGIN</p><div class="project-title"><h3>RakuPress — Rakuten product publishing</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A WordPress plugin that finds products on the Rakuten marketplace and displays them in posts using shortcodes. Saved criteria can also generate product posts automatically.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/raku-press/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="reins-press" data-category-order="1" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/reins-press/" aria-label="View REINS PRESS project details">
+              <div class="project-image"><img src="/assets/reins-press-cover.webp" alt="A black software box with yellow REINS PRESS lettering on a navy background and a smiling house beside a magnifying glass." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WORDPRESS PLUGIN</p><div class="project-title"><h3>REINS PRESS — property listing import</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A WordPress plugin that imports incoming property sale listings into a real estate theme and can automatically remove outdated listings.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/reins-press/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="carimellow" data-category-order="2" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/carimellow/" aria-label="View Carimellow project details">
+              <div class="project-image"><img src="/assets/carimellow-cover.webp" alt="A black Carimellow software box with yellow lettering on a light blue background, a smiling rainbow umbrella and shopping bags." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WINDOWS APP</p><div class="project-title"><h3>Carimellow — Mercari listing monitor</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A Windows app that monitors listings on Mercari, a resale marketplace, and alerts users to matching arrivals with sound and pop-ups. It can also advance through checkout when enabled.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/carimellow/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pine" data-category-order="3" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pine/" aria-label="View Pine project details">
+              <div class="project-image"><img src="/assets/pine-cover.webp" alt="A black Pine software box with yellow lettering on a purple background and a smiling pineapple wearing heart-shaped sunglasses." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WINDOWS APP</p><div class="project-title"><h3>Pine — Instagram automation</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A Windows app that automates Instagram influencer searches, follower data collection and direct messages, with manual and scheduled runs.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pine/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pyzon" data-category-order="4" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pyzon/" aria-label="View PYZON project details">
+              <div class="project-image"><img src="/assets/pyzon-cover.webp" alt="A black software box with yellow PYZON lettering on a green background and a smiling snake coiled on a pile of gold coins." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WINDOWS APP</p><div class="project-title"><h3>PYZON — Amazon stock &amp; price monitor</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A Windows app that monitors Amazon stock and prices and advances to checkout when conditions match. It submits the final order only when that setting is enabled.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pyzon/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kaitai" data-category-order="22" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/kaitai/" aria-label="View KAITAI KING project details">
+              <div class="project-image"><img src="/assets/kaitai-cover.webp" alt="KAITAI KING homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / DEMOLITION &amp; TOOLS</p><div class="project-title"><h3>KAITAI KING — demolition &amp; tools</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A demolition company website and tool shop. A scroll-controlled video uses ten time-lapse shots, while the shop lets visitors try cost estimates, bulk orders and payment by invoice.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/kaitai/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kart-race" data-category-order="7" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/kart-race/" aria-label="View PIXEL KART CIRCUIT project details">
+              <div class="project-image"><img src="/assets/kart-race-cover.webp" alt="Four karts line up at a sunset starting gate and grandstand, beside the PIXEL KART CIRCUIT title and race mode buttons." width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / KART RACING</p><div class="project-title"><h3>PIXEL KART CIRCUIT — 3D kart racing</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Race eight karts over three laps of a seaside course at dusk. Build up drift boosts and use items to trade places in this 3D kart racer.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/kart-race/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="shooting" data-category-order="8" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/shooting/" aria-label="View Space Saber project details">
+              <div class="project-image"><img src="/assets/shooting-cover.webp" alt="The Space Saber title and menu over teal grasslands beneath a purple sky, with rocks and plants bearing magenta fruit." width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / RAIL SHOOTER</p><div class="project-title"><h3>Space Saber — 3D rail shooter</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A six-stage 3D rail shooter spanning alien grasslands, caves, space and a mothership. Lock on and fire to sync shot sounds and destruction effects with the music.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/shooting/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="turn-based-strategy" data-category-order="9" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/turn-based-strategy/" aria-label="View CROWNBOUND project details">
+              <div class="project-image"><img src="/assets/turn-based-strategy-cover.webp" alt="The game title and menu beside a clifftop castle and mountain ranges at sunset." width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / TURN-BASED STRATEGY</p><div class="project-title"><h3>CROWNBOUND — turn-based strategy</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A turn-based strategy game about protecting a king, recruiting troops and capturing towns. Includes a 12-chapter campaign, matches with two to four factions and a map editor.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/turn-based-strategy/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="escape-game" data-category-order="10" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/escape-game/" aria-label="View MIST LANTERN OBSERVATORY project details">
+              <div class="project-image"><img src="/assets/escape-game-cover.webp" alt="The title and menu in a lamplit observatory lobby on a stormy night, with a lighthouse beyond the rain-streaked window." width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / ESCAPE ROOM</p><div class="project-title"><h3>MIST LANTERN OBSERVATORY — 3D escape game</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A 3D escape game set in a lighthouse observatory on a stormy night. Use old records and machinery to restore access, power and light.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/escape-game/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mining-adventure" data-category-order="11" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/mining-adventure/" aria-label="View DEEP VEIN project details">
+              <div class="project-image"><img src="/assets/mining-adventure-cover.webp" alt="A side view of a mining town at dusk, with a small rig, storage, supplies and a red lift tower. Gauges show health, fuel, heat, depth and cargo." width="1408" height="792" style="object-position:50% 45%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / MINING ADVENTURE</p><div class="project-title"><h3>DEEP VEIN — mining adventure</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A 2.5D mining adventure. Bring ore back to upgrade a small mining rig, defeat bosses across six layers and work toward a depth of 1,200 meters.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/mining-adventure/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="farming-life-sim" data-category-order="12" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/farming-life-sim/" aria-label="View Echigo Life project details">
+              <div class="project-image"><img src="/assets/farming-life-sim-cover.webp" alt="Echigo Life: pixel art of flooded rice paddies and stone irrigation channels below snowy mountains, with a tiled farmhouse and cherry blossoms." width="1408" height="792" style="object-position:55% 55%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / FARMING LIFE</p><div class="project-title"><h3>Echigo Life — rural life simulation</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A 2D rural life game set in a snowy village. Tend fields and rice paddies, raise livestock and live alongside 12 residents, with seasonal festivals and an old mine to explore.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/farming-life-sim/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="line-safety-check" data-category-order="7" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/line-safety-check/" aria-label="View Anshinia project details">
+              <div class="project-image"><img src="/assets/line-safety-check-cover.webp" alt="Anshinia homepage: a smiling grey-haired woman in glasses." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LINE CHECK-IN</p><div class="project-title"><h3>Anshinia — daily LINE check-ins for older parents</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A check-in service that sends a morning LINE message to parents living alone and notifies the family when no reply comes.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/line-safety-check/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mens-esthetic" data-category-order="23" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/mens-esthetic/" aria-label="View Baby Face Place Shizuoka project details">
+              <div class="project-image"><img src="/assets/mens-esthetic-cover.webp" alt="Baby Face Place Shizuoka homepage: black silk behind a large title." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / RELAXATION SALON</p><div class="project-title"><h3>Baby Face Place Shizuoka — men&#39;s relaxation salon</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A website for a men&#39;s relaxation salon in Shizuoka. A black silk curtain falls away to reveal a seven-shot night video controlled by scrolling, and twelve therapists appear like magazine covers.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/mens-esthetic/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hvac" data-category-order="24" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/hvac/" aria-label="View Blue Sky Air Conditioning project details">
+              <div class="project-image"><img src="/assets/hvac-cover.webp" alt="Blue Sky Air Conditioning homepage: a summer sky above a residential area." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / AIR CONDITIONING</p><div class="project-title"><h3>Blue Sky Air Conditioning — local air conditioning contractor</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A website for an air conditioning contractor serving homes and shops. As visitors scroll, the room temperature falls from 34°C to 24°C, a video moves from the sky into a room, and an air conditioner replacement check can be tried.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/hvac/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pillow" data-category-order="14" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pillow/" aria-label="View Breeze Pillow project details">
+              <div class="project-image"><img src="/assets/pillow-cover.webp" alt="Breeze Pillow homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / MAKUAKE LP</p><div class="project-title"><h3>Breeze Pillow — side-sleeping pillow crowdfunding</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A crowdfunding landing page that explains a side-sleeping pillow for people concerned about snoring and leads through choosing a reward to the order confirmation.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pillow/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pillow-figma" data-category-order="0" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pillow-figma/" aria-label="View Breeze Pillow (Figma) project details">
+              <div class="project-image"><img src="/assets/pillow-figma-cover.webp" alt="The Figma board of the Breeze Pillow crowdfunding page." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / CROWDFUNDING LP</p><div class="project-title"><h3>Side-sleeping pillow crowdfunding page in Figma</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">The crowdfunding landing page rebuilt in Figma as a 1080-wide board of 25 blocks, with a clickable prototype that leads from the board&#39;s buttons through the five checkout screens.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pillow-figma/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="lighting-design" data-category-order="0" data-category="studio">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/lighting-design/" aria-label="View Noctiluca Lighting Design (Studio) project details">
+              <div class="project-image"><img src="/assets/lighting-design-cover.webp" alt="Noctiluca Lighting Design homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">STUDIO / CORPORATE SITE</p><div class="project-title"><h3>Noctiluca Lighting Design — lighting design office website in Studio</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A lighting design office&#39;s company website laid out in Figma and finished in Studio, with a homepage where a light opens in the dark and projects and news on the Studio CMS.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/lighting-design/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="steel-recruit" data-category-order="0" data-category="wix">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/steel-recruit/" aria-label="View Masato Kozai Recruitment Site (Wix Studio) project details">
+              <div class="project-image"><img src="/assets/steel-recruit-cover.webp" alt="Masato Kozai recruitment site homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WIX / RECRUIT SITE</p><div class="project-title"><h3>Masato Kozai — steel trader recruitment site in Wix Studio</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A recruitment site for a steel trader in Okayama built in Wix Studio from a blank site, with job descriptions and employee interviews on the CMS and news on Wix Blog so the recruiting team can update it.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/steel-recruit/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="bosai-association" data-category-order="1" data-category="wix">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/bosai-association/" aria-label="View Gensai Cities Asia (Wix Studio) project details">
+              <div class="project-image"><img src="/assets/bosai-association-cover.webp" alt="Gensai Cities Asia homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WIX / ASSOCIATION SITE</p><div class="project-title"><h3>Gensai Cities Asia — disaster risk reduction association website in Wix Studio</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A Japanese and English website for an association linking Japanese cities&#39; disaster experience with cities across Asia, built in Wix Studio from a blank site, with forums on the CMS and news, events and publications on Wix apps so the secretariat can update both languages.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/bosai-association/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="animal-hospital" data-category-order="0" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/animal-hospital/" aria-label="View Acacia Animal Hospital (WordPress) project details">
+              <div class="project-image"><img src="/assets/animal-hospital-cover.webp" alt="Acacia Animal Hospital homepage: a Shiba Inu in the waiting room." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / CORPORATE SITE</p><div class="project-title"><h3>Acacia Animal Hospital — neighborhood veterinary clinic website in WordPress</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A company website for a neighborhood clinic for dogs and cats, built in WordPress with the text and photos of its eight pages in one part per page and the news in posts, so the clinic can update it in the admin screens after launch.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/animal-hospital/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="deco-tune" data-category-order="1" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/deco-tune/" aria-label="View DecoLabo Tune (WordPress) project details">
+              <div class="project-image"><img src="/assets/deco-tune-cover.webp" alt="DecoLabo Tune homepage: a phone case decorated with pink stones, pearls, a ribbon and a heart." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / EC SITE</p><div class="project-title"><h3>DecoLabo Tune — decorated phone case online store in WordPress</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">An online store for heavily decorated phone cases built with WooCommerce in WordPress. Visitors can place a real order as guests, from the 40 products to the order confirmation, and the shop updates its products and news in the admin screens.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/deco-tune/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="lighting-design-figma" data-category-order="1" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/lighting-design-figma/" aria-label="View Noctiluca Lighting Design (Figma) project details">
+              <div class="project-image"><img src="/assets/lighting-design-figma-cover.webp" alt="The Figma board of the Noctiluca Lighting Design website." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / CORPORATE SITE</p><div class="project-title"><h3>Noctiluca Lighting Design — lighting design office website in Figma</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A lighting design office&#39;s company website laid out in Figma as 13 frames 1440 pixels wide, with frame names, Auto Layout and photos set up so that it imports cleanly into Studio.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/lighting-design-figma/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="esthetic-salon" data-category-order="2" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/esthetic-salon/" aria-label="View &amp; Skincare (WordPress) project details">
+              <div class="project-image"><img src="/assets/esthetic-salon-cover.webp" alt="&amp; Skincare homepage: a large photo of the therapist resting both hands on a guest&#39;s temples, with the title and booking buttons on the left." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / SALON SITE</p><div class="project-title"><h3>&amp; Skincare — one-therapist facial salon website in WordPress</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A website for a facial salon run by one therapist in a Tokyo apartment, built in WordPress. The owner edits five things in the admin screens&#39; input fields alone: menus and prices, campaigns, customer reviews, the blog and availability.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/esthetic-salon/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="auto-parts" data-category-order="0" data-category="shopify">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/auto-parts/" aria-label="View DriveUp (Shopify) project details">
+              <div class="project-image"><img src="/assets/auto-parts-cover.webp" alt="DriveUp homepage in Japanese: used cars and engines on pallets outside a parts warehouse at dusk, with the headline Checked in Japan." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">SHOPIFY / BILINGUAL EC</p><div class="project-title"><h3>DriveUp — bilingual auto parts store in Shopify</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A Japanese and English online store, priced in yen, for used Japanese car parts, used cars and new parts, built on Shopify&#39;s Horizon theme. New parts work up to the cart, used items can only be quoted and are kept out of the cart, and the staff update stock status in the admin.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/auto-parts/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pet-hotel" data-category-order="3" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/pet-hotel/" aria-label="View Wonderful Home (WordPress) project details">
+              <div class="project-image"><img src="/assets/pet-hotel-cover.webp" alt="Wonderful Home homepage: a puppy asleep beside a shiba on a knitted blanket, the photo cut into the shape of a shiba, with the title on the left." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / PET HOTEL</p><div class="project-title"><h3>Wonderful Home — dog hotel and senior dog home website in WordPress</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A website for a dog hotel and senior dog home in a house in Ome, Tokyo, built in WordPress. The site counts the openings from the rooms and the bookings, and one admin screen changes the price table, the availability calendar and the booking estimate together.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/pet-hotel/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="insurance-recruit" data-category-order="1" data-category="studio">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/insurance-recruit/" aria-label="View Sonpo Allstars (Studio) project details">
+              <div class="project-image"><img src="/assets/insurance-recruit-cover.webp" alt="Sonpo Allstars recruitment site homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">STUDIO / RECRUIT SITE</p><div class="project-title"><h3>Sonpo Allstars — non-life insurer recruitment site in Studio</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A mid-career recruitment site for a non-life insurer in Sendai, laid out in Figma and finished in Studio, with a constellation that lights up as the homepage scrolls and five career stories on the Studio CMS.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/insurance-recruit/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="family-funeral" data-category-order="2" data-category="studio">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/family-funeral/" aria-label="View Minna no Osoushiki (Studio) project details">
+              <div class="project-image"><img src="/assets/family-funeral-cover.webp" alt="Minna no Osoushiki homepage." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">STUDIO / FUNERAL HOME</p><div class="project-title"><h3>Minna no Osoushiki — funeral home website in Studio</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A company website for a family funeral home with three halls in Utsunomiya, laid out in Figma and finished in Studio, with sections that brighten from night to morning, a table of tax-inclusive plans and the halls on the Studio CMS.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/family-funeral/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="family-funeral-figma" data-category-order="2" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/family-funeral-figma/" aria-label="View Minna no Osoushiki (Figma) project details">
+              <div class="project-image"><img src="/assets/family-funeral-figma-cover.webp" alt="The Figma board of the Minna no Osoushiki website." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / FUNERAL HOME</p><div class="project-title"><h3>Minna no Osoushiki — funeral home website in Figma</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A family funeral home&#39;s company website laid out in Figma as frames 1440 pixels wide plus windows for a Studio import, with the hero, logo mark and heading rule changed after launch brought back into the file.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/family-funeral-figma/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="insurance-recruit-figma" data-category-order="3" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/en/works/insurance-recruit-figma/" aria-label="View Sonpo Allstars (Figma) project details">
+              <div class="project-image"><img src="/assets/insurance-recruit-figma-cover.webp" alt="The Figma board of the Sonpo Allstars recruitment site." width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / RECRUIT SITE</p><div class="project-title"><h3>Sonpo Allstars — non-life insurer recruitment site in Figma</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">A non-life insurer&#39;s mid-career recruitment site laid out in Figma as 11 frames for a Studio import, with the constellation&#39;s stars and lines built as frames so each can light up on its own in Studio.</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/en/works/insurance-recruit-figma/">View project details <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+<!-- PORTFOLIO_PROJECTS_END -->
+        </div>
+        <div class="empty-state" hidden><p class="empty-label" id="empty-category">Apps</p><h3>More to explore soon.</h3><p>Projects in this category are in progress.<br>Explore the published websites in the meantime.</p><button type="button" class="text-button" id="show-all">View all projects <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></button></div>
+      </section>
+
+      <section class="about wrap" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p class="about-statement"><span>A portfolio to explore.</span><br><span>See it.</span> <span>Try it.</span></p>
+        <div class="about-description"><p>The works in this portfolio are original adaptations of commissioned projects. You can explore the designs and try features such as booking.</p><p>These are demos. No real bookings or payments are made.</p></div>
+      </section>
+    </main>
+    <footer class="site-footer wrap"><a class="footer-wordmark" href="#top">proworks.</a><p>© 2026 proworks</p><a class="back-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></footer>
+  </body>
+</html>

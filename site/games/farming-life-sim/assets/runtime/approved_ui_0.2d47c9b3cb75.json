@@ -1,0 +1,197 @@
+{
+  "frames": {
+    "icon_ui_bag": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_ui_defend": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_ui_interact": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_ui_journal": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_ui_menu": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_ui_run": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "icon_ui_use": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_ui_0.2d47c9b3cb75.png",
+    "size": {
+      "w": 280,
+      "h": 40
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "icon_ui_bag",
+        "source": "item/icon_ui_bag/icon.png",
+        "sha256": "472efa3043a00981ee7de9791a0ed3aab8855cb22a4e388947e6af9f691aed57"
+      },
+      {
+        "id": "icon_ui_defend",
+        "source": "item/icon_ui_defend/icon.png",
+        "sha256": "253a081c652a6500bef6860abc14d0418b11c39ce6583afe12ec8600e006fd5a"
+      },
+      {
+        "id": "icon_ui_interact",
+        "source": "item/icon_ui_interact/icon.png",
+        "sha256": "78ea0d758a1d5cddc7e94443b45bc205bf597d4acf721fbdf304e45a058f595a"
+      },
+      {
+        "id": "icon_ui_journal",
+        "source": "item/icon_ui_journal/icon.png",
+        "sha256": "0974c66ea219ec9c53d001d9c83e2d13be22db50381a34a6687c4970fa6f1027"
+      },
+      {
+        "id": "icon_ui_menu",
+        "source": "item/icon_ui_menu/icon.png",
+        "sha256": "7d8bb21f0b29e9c2f951229fb015491408e09a670909a25e1c641be21ae451d6"
+      },
+      {
+        "id": "icon_ui_run",
+        "source": "item/icon_ui_run/icon.png",
+        "sha256": "0cf9714ab4265abcbddbc1d65ef111378819204394ab7f4128004fbe5aa293be"
+      },
+      {
+        "id": "icon_ui_use",
+        "source": "item/icon_ui_use/icon.png",
+        "sha256": "bd47affb493de6dc6017a3020fd9772688116b40c33598f4d949e5d4e932acd1"
+      }
+    ]
+  }
+}

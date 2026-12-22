@@ -1,0 +1,1 @@
+function e(e,t=50,n=50,r=50){let i=Math.min(1,Math.max(0,e));if(i<=.001)return``;let a=Math.abs(1-2*i)*t,o=+(i>.5),s=`${n} ${r-t}`;return`M${s}A${t} ${t} 0 0 1 ${`${n} ${r+t}`}A${a.toFixed(2)} ${t} 0 0 ${o} ${s}Z`}export{e as t};

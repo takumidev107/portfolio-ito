@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>After School, a Future with You — Project details | proworks</title>
+  <meta name="description" content="After School, a Future with You: a browser school life simulation spanning three years in a seaside town, with friendship and romance with six characters through graduation.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> school life / romance simulation</p>
+        <h1 aria-label="After School, a Future with You">After School, a Future with You</h1>
+        <p class="case-lead">After-school choices shape<br>a promise three years away.</p>
+      </div>
+      <div class="case-overview">
+        <p>A browser school life simulation covering three years and 156 weeks at Hoshimi High School in a seaside town. Each week, choose activities and companions while developing six abilities and relationships with six students: Hinata from the photography club, Mio from literature, Fuka from track and field, Kotone from popular music, Sara from astronomy and model-making, and Yui from the student council. A partly blank map found in the observation room becomes a map of the future you fill in over three years, leading to both friendship and romance endings.</p>
+        <a class="work-link" href="/games/dating-sim/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Understanding takes<br>more than a good guess.</h2>
+        <p>Each of the six characters has concerns they do not readily share. An understanding marker is recorded only when both conditions are met: hearing it from the person in conversation and taking an agreed action together. These markers are required for character endings, so guessing the right dialogue option is not enough.</p>
+        <p>Invitations can be accepted, declined, rescheduled or shortened. After canceling a promise, dialogue tailored to the reason helps repair the relationship. There are 210 events and 18 endings: two shared, 12 character-specific and four future-path endings.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Illustrated characters<br>in a 3D classroom.</h2>
+        <p>Text uses HTML, character portraits use Canvas, and backgrounds use three.js geometry. Twelve locations, including classrooms, the observation room and the seaside, are built from desks, shelves and even the sea outside the windows. Time of day, seasons, rain and progress on the observation-room exhibit appear in the scenery. Without WebGL, the game switches to daytime, evening and nighttime stills rendered from the same scenes.</p>
+        <p>Each of the six characters has school and casual outfits with eight expressions, totaling 96 variants, plus two full illustrations per character. Cream paper tones pair with deep teal and serif title lettering and headings. Sixteen short melodies and location-specific ambient sounds play through Web Audio, without external audio assets.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Plan a week<br>of after-school life.</h2>
+        <p>The weekly planner lets players choose activities and companions for weekday after-school and weekend slots. Each choice immediately previews changes in abilities and fatigue. Six abilities develop: academics, fitness, expression, empathy, sensitivity and independence. Scheduling alone does not advance time, and the game pauses when a conversation begins. Rest is a valid plan for tired days.</p>
+        <p>Collaborative projects offer three small activities: photography, rhythm and star charts. Each allows up to three attempts, with one result chosen to keep. Scores provide no advantage to abilities or relationships, and players can continue with a standard result if an activity is difficult.</p>
+        <p>The browser holds three autosaves, six manual saves and one quick save. JSON export allows transfer to another device. The album keeps photos, illustrations and events; read status, illustrations and the latest 24 photos carry into the next playthrough. Once opened, the game can launch offline in the same browser.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">Put mobile navigation<br>in the bottom tabs.</h2>
+        <p>On mobile, four bottom tabs lead to the weekly planner, locations, future-map notebook and personal profile. A card for choosing today's activity overlays the character portrait. Dialogue uses larger text in the lower half, with history, skip-read and auto-advance controls retained. Sound starts muted and can be enabled in settings.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>JavaScript / three.js / Canvas 2D / Vite / Web Audio / IndexedDB / Service Worker</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/dating-sim/images/dialogue.webp?v=20261017" data-enlarge aria-label="Enlarge the dialogue screen">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> After School, a Future with You <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/dating-sim/images/dialogue.webp?v=20261017" width="1440" height="900" alt="Hinata from the photography club stands in the 3D observation room above dialogue beginning with a remark that the object is a map, with history, skip-read, auto-advance and save buttons" fetchpriority="high">
+        </a>
+        <figcaption><span>An illustrated character in a 3D observation room.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/dating-sim/images/title.webp?v=20261017" data-enlarge aria-label="Enlarge the title screen">
+          <img src="/works/dating-sim/images/title.webp?v=20261017" width="1440" height="900" alt="Title screen for After School, a Future with You, with serif lettering and New game and Continue buttons over an illustration of two students in a seaside classroom: one wearing glasses and holding books, the other carrying a camera" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Cream paper tones and deep-teal title lettering.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/dating-sim/images/planner.webp?v=20261017" data-enlarge aria-label="Enlarge the weekly planner">
+          <img src="/works/dating-sim/images/planner.webp?v=20261017" width="1440" height="900" alt="Weekly planner with Tuesday-to-Saturday slots for activities such as photography, self-study and astronomy projects, played alone or with Hinata, with ability and fatigue changes below each row" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Plan a whole week of after-school activities.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/dating-sim/images/mobile.webp?v=20261017" data-enlarge aria-label="Enlarge the mobile view">
+            <img src="/works/dating-sim/images/mobile.webp?v=20261017" width="375" height="812" alt="Mobile home screen in spring of year one, with a card for today&#x27;s activity over Hinata&#x27;s portrait and bottom tabs for the weekly planner, locations, future-map notebook and personal profile" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Bottom tabs keep mobile destinations together.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/dating-sim/en/">Open After School, a Future with You <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

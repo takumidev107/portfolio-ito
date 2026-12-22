@@ -1,0 +1,2172 @@
+{
+  "frames": {
+    "object_board": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_bush": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_forage_chestnut": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_forage_greens": {
+      "frame": {
+        "x": 124,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_forage_mushroom": {
+      "frame": {
+        "x": 164,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_forage_stone": {
+      "frame": {
+        "x": 204,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_forage_wood": {
+      "frame": {
+        "x": 244,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_cart_old": {
+      "frame": {
+        "x": 284,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_crate": {
+      "frame": {
+        "x": 324,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_crystal": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_exit": {
+      "frame": {
+        "x": 404,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_mirror__s00": {
+      "frame": {
+        "x": 444,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_mirror__s01": {
+      "frame": {
+        "x": 484,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_mirror__s02": {
+      "frame": {
+        "x": 524,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_mirror__s03": {
+      "frame": {
+        "x": 564,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_plate__s00": {
+      "frame": {
+        "x": 604,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_plate__s01": {
+      "frame": {
+        "x": 644,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_puddle": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_rails": {
+      "frame": {
+        "x": 724,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "object_mine_sign": {
+      "frame": {
+        "x": 764,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_sluice__s00": {
+      "frame": {
+        "x": 804,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "object_mine_sluice__s01": {
+      "frame": {
+        "x": 876,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    },
+    "object_mine_stairs_down": {
+      "frame": {
+        "x": 948,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_mine_stalagmite": {
+      "frame": {
+        "x": 988,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_mine_terminal": {
+      "frame": {
+        "x": 1028,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "object_ore_coal": {
+      "frame": {
+        "x": 1068,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_ore_copper": {
+      "frame": {
+        "x": 1108,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_ore_iron": {
+      "frame": {
+        "x": 1148,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_ore_stone": {
+      "frame": {
+        "x": 1188,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_rock": {
+      "frame": {
+        "x": 1228,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_shipping": {
+      "frame": {
+        "x": 1268,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_stump": {
+      "frame": {
+        "x": 1308,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "object_tree": {
+      "frame": {
+        "x": 1348,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "object_tree_autumn": {
+      "frame": {
+        "x": 1452,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "object_tree_spring": {
+      "frame": {
+        "x": 1556,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "object_tree_summer": {
+      "frame": {
+        "x": 1660,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "object_tree_winter": {
+      "frame": {
+        "x": 1764,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "object_well": {
+      "frame": {
+        "x": 1868,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "tree_apple_autumn": {
+      "frame": {
+        "x": 1908,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_fruit": {
+      "frame": {
+        "x": 4,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_s01": {
+      "frame": {
+        "x": 108,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_s02": {
+      "frame": {
+        "x": 212,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_s03": {
+      "frame": {
+        "x": 316,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_spring": {
+      "frame": {
+        "x": 420,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_summer": {
+      "frame": {
+        "x": 524,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_apple_winter": {
+      "frame": {
+        "x": 628,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_autumn": {
+      "frame": {
+        "x": 732,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_fruit": {
+      "frame": {
+        "x": 836,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_s01": {
+      "frame": {
+        "x": 940,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_s02": {
+      "frame": {
+        "x": 1044,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_s03": {
+      "frame": {
+        "x": 1148,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_spring": {
+      "frame": {
+        "x": 1252,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_summer": {
+      "frame": {
+        "x": 1356,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_cherry_winter": {
+      "frame": {
+        "x": 1460,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_autumn": {
+      "frame": {
+        "x": 1564,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_fruit": {
+      "frame": {
+        "x": 1668,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_s01": {
+      "frame": {
+        "x": 1772,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_s02": {
+      "frame": {
+        "x": 1876,
+        "y": 140,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_s03": {
+      "frame": {
+        "x": 4,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_spring": {
+      "frame": {
+        "x": 108,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_summer": {
+      "frame": {
+        "x": 212,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_peach_winter": {
+      "frame": {
+        "x": 316,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_autumn": {
+      "frame": {
+        "x": 420,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_fruit": {
+      "frame": {
+        "x": 524,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_s01": {
+      "frame": {
+        "x": 628,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_s02": {
+      "frame": {
+        "x": 732,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_s03": {
+      "frame": {
+        "x": 836,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_spring": {
+      "frame": {
+        "x": 940,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_summer": {
+      "frame": {
+        "x": 1044,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_pear_winter": {
+      "frame": {
+        "x": 1148,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_autumn": {
+      "frame": {
+        "x": 1252,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_fruit": {
+      "frame": {
+        "x": 1356,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_s01": {
+      "frame": {
+        "x": 1460,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_s02": {
+      "frame": {
+        "x": 1564,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_s03": {
+      "frame": {
+        "x": 1668,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_spring": {
+      "frame": {
+        "x": 1772,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_summer": {
+      "frame": {
+        "x": 1876,
+        "y": 276,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_persimmon_winter": {
+      "frame": {
+        "x": 4,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_autumn": {
+      "frame": {
+        "x": 108,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_fruit": {
+      "frame": {
+        "x": 212,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_s01": {
+      "frame": {
+        "x": 316,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_s02": {
+      "frame": {
+        "x": 420,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_s03": {
+      "frame": {
+        "x": 524,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_spring": {
+      "frame": {
+        "x": 628,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_summer": {
+      "frame": {
+        "x": 732,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    },
+    "tree_plum_winter": {
+      "frame": {
+        "x": 836,
+        "y": 412,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_object_0.aec614965b4d.png",
+    "size": {
+      "w": 2008,
+      "h": 544
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "object_board",
+        "source": "object/object_board/main.png",
+        "sha256": "517fcd0e5a4e71bce46140a549866b705eb01f14aa188bc27d08f61b747397aa"
+      },
+      {
+        "id": "object_bush",
+        "source": "object/object_bush/main.png",
+        "sha256": "8f2a43a92ba14383165afc8152b1216168bd037617e4272045ca21dedec94359"
+      },
+      {
+        "id": "object_forage_chestnut",
+        "source": "object/object_forage_chestnut/main.png",
+        "sha256": "ef064b9ff03c76ce089f243c24dd3f32a160b00793a02de97fbc9da1b9748893"
+      },
+      {
+        "id": "object_forage_greens",
+        "source": "object/object_forage_greens/main.png",
+        "sha256": "f2106c29d136f5397d3e7fd0d01124466ab391814405b6cf14207a2588d57bad"
+      },
+      {
+        "id": "object_forage_mushroom",
+        "source": "object/object_forage_mushroom/main.png",
+        "sha256": "f84e995b6a11c7dbe05f8ed4692e6b6f873ce188d0be42f60722c85fc065ce03"
+      },
+      {
+        "id": "object_forage_stone",
+        "source": "object/object_forage_stone/main.png",
+        "sha256": "3ac92b454df05383308b94ece4c7666087f63834964da55514466a26028509f7"
+      },
+      {
+        "id": "object_forage_wood",
+        "source": "object/object_forage_wood/main.png",
+        "sha256": "228735a555d450e4bbd63e3e0b88d8bb002c4fb348699e87d64a54abeaa88f96"
+      },
+      {
+        "id": "object_mine_cart_old",
+        "source": "object/object_mine_cart_old/main.png",
+        "sha256": "a3929723b47e1840e516e9a08137522b00bfc8251bef02710b78fb03db07e0a0"
+      },
+      {
+        "id": "object_mine_crate",
+        "source": "object/object_mine_crate/main.png",
+        "sha256": "9dd0029a7b63a199211295c4e9ef0d93144cffa2c3a7105febe328abed12efa9"
+      },
+      {
+        "id": "object_mine_crystal",
+        "source": "object/object_mine_crystal/main.png",
+        "sha256": "5af12331793a90f92aa7027a617a7a794c439b4c862b2c64b13c8bde4dc367d0"
+      },
+      {
+        "id": "object_mine_exit",
+        "source": "object/object_mine_exit/main.png",
+        "sha256": "5024d224676a2045772063a31454618bda5ff4e2969f8e1d3450cc422de84352"
+      },
+      {
+        "id": "object_mine_mirror__s00",
+        "source": "object/object_mine_mirror/s00.png",
+        "sha256": "3a66fd2c1aad515a57f6e08f3cf70087dcfdc19a21a5da5f0b6077a04972bd1a"
+      },
+      {
+        "id": "object_mine_mirror__s01",
+        "source": "object/object_mine_mirror/s01.png",
+        "sha256": "1c8a7401a47dafd373335b07939fce21eaf51b726ab1e08d979b6bc588c51088"
+      },
+      {
+        "id": "object_mine_mirror__s02",
+        "source": "object/object_mine_mirror/s02.png",
+        "sha256": "205c6ad8202d8b2c8990f5e524a487bbc3cb9be197b7cd9acfa5eaccf892dbcf"
+      },
+      {
+        "id": "object_mine_mirror__s03",
+        "source": "object/object_mine_mirror/s03.png",
+        "sha256": "ab20fb314270a496e5d5f8c0e69836aa99329050f95bb9e4952a55aac6f2f85b"
+      },
+      {
+        "id": "object_mine_plate__s00",
+        "source": "object/object_mine_plate/s00.png",
+        "sha256": "71993f4969f6b8c04cb51911ce0934f50fe9bfa44a971f71c715eea5d5684f90"
+      },
+      {
+        "id": "object_mine_plate__s01",
+        "source": "object/object_mine_plate/s01.png",
+        "sha256": "d0e0a119dc4ea1ddca09dff2cc1bedc5f75a5536a1e2c449b1848a7ca29ecf0a"
+      },
+      {
+        "id": "object_mine_puddle",
+        "source": "object/object_mine_puddle/main.png",
+        "sha256": "8f21b9b14ef0bfe328c3e624899af8ce18ef13f6e9f9cd16f233b4fb145b8830"
+      },
+      {
+        "id": "object_mine_rails",
+        "source": "object/object_mine_rails/main.png",
+        "sha256": "73cc9d7f780b57e1f7c0d4082c703d1fd3859e399dae6ed19c164aeaa500d3b6"
+      },
+      {
+        "id": "object_mine_sign",
+        "source": "object/object_mine_sign/main.png",
+        "sha256": "fed8c4427bed533d102612b8d17897ad4ffb51d99ceb4dff63c19b1496256605"
+      },
+      {
+        "id": "object_mine_sluice__s00",
+        "source": "object/object_mine_sluice/s00.png",
+        "sha256": "b5fed3a4b16f42bd8602d31aa237eba926adb6a433fb29b0a7b3695daa1f49a1"
+      },
+      {
+        "id": "object_mine_sluice__s01",
+        "source": "object/object_mine_sluice/s01.png",
+        "sha256": "2df4df28fcd0ce0faa941553cbda486ce7ff21fc719f1edd9069e0dad3657da2"
+      },
+      {
+        "id": "object_mine_stairs_down",
+        "source": "object/object_mine_stairs_down/main.png",
+        "sha256": "211b0d6d5a105020231fe942675dbbc749dec33eb2d94d57098100a9e47be241"
+      },
+      {
+        "id": "object_mine_stalagmite",
+        "source": "object/object_mine_stalagmite/main.png",
+        "sha256": "8840a13c5ae390470e7d5b8547839cf2990f2bbd7a6824d9e93c7a92810422b2"
+      },
+      {
+        "id": "object_mine_terminal",
+        "source": "object/object_mine_terminal/main.png",
+        "sha256": "5d4f0c15c26d9703516c4bce1b6ceb98cebc910802d4f4a347b2468e8fecde48"
+      },
+      {
+        "id": "object_ore_coal",
+        "source": "object/object_ore_coal/main.png",
+        "sha256": "0937a3181061bf9540ee62443c11dd5285f3aebcbb5e63a0484328159b3a99d0"
+      },
+      {
+        "id": "object_ore_copper",
+        "source": "object/object_ore_copper/main.png",
+        "sha256": "7413632d13ff85978fd375698011d4cabc1c15dd5ab52ff5f59d2fe56f16e031"
+      },
+      {
+        "id": "object_ore_iron",
+        "source": "object/object_ore_iron/main.png",
+        "sha256": "3d38095d10e3f177c8c9f75be3c474e6f74c5b2cabd5cc68d2d9f024d179b40a"
+      },
+      {
+        "id": "object_ore_stone",
+        "source": "object/object_ore_stone/main.png",
+        "sha256": "43da6a04786f9af0b8295ceb8c1d9387bff6ed223b14a655a4aae721eea34053"
+      },
+      {
+        "id": "object_rock",
+        "source": "object/object_rock/main.png",
+        "sha256": "0e58aee2a9fcdc12671871621620ce0e9e5adfeaab551f8cb359ced645cb377f"
+      },
+      {
+        "id": "object_shipping",
+        "source": "object/object_shipping/main.png",
+        "sha256": "158670af29a110054e41cc4c806f6f5578d1ec60f3c28f212759cae28d6ef1be"
+      },
+      {
+        "id": "object_stump",
+        "source": "object/object_stump/main.png",
+        "sha256": "64efbfe2037098a433b67b3c61f48945be7b9c140b3f20362b9b0382973e1ad1"
+      },
+      {
+        "id": "object_tree",
+        "source": "object/object_tree/main.png",
+        "sha256": "4a9478124f930ddd9632e8b1a436e64dea3c314d62534c519c6e078f3a8228f1"
+      },
+      {
+        "id": "object_tree_autumn",
+        "source": "object/object_tree_autumn/main.png",
+        "sha256": "608780e969b8c76dbab64bc4c84885f9167b5f0381d58d2aaeca331244f0e39e"
+      },
+      {
+        "id": "object_tree_spring",
+        "source": "object/object_tree_spring/main.png",
+        "sha256": "4c5b188233781482f1fb62d3cbabb3ab72bbfc1bf9914efb28256453601c9f94"
+      },
+      {
+        "id": "object_tree_summer",
+        "source": "object/object_tree_summer/main.png",
+        "sha256": "4a9478124f930ddd9632e8b1a436e64dea3c314d62534c519c6e078f3a8228f1"
+      },
+      {
+        "id": "object_tree_winter",
+        "source": "object/object_tree_winter/main.png",
+        "sha256": "5cda340cc43447c51958312b894f1177cdd463cca4c1d7596044cbe9da5f4536"
+      },
+      {
+        "id": "object_well",
+        "source": "object/object_well/main.png",
+        "sha256": "52d3c580caa724222049b52c8cb88becf051cdbfbb1078cec582ab2d1a327da6"
+      },
+      {
+        "id": "tree_apple_autumn",
+        "source": "object/tree_apple_autumn/main.png",
+        "sha256": "95b836564bc8adfc28f6417eb685ee35e2fb25cd50438437b875d21c9b1a85b2"
+      },
+      {
+        "id": "tree_apple_fruit",
+        "source": "object/tree_apple_fruit/main.png",
+        "sha256": "8fbdfe91342c0ff2ef7dbb5064020a80bf5904a667a3dc6d285d7d20bfc95a19"
+      },
+      {
+        "id": "tree_apple_s01",
+        "source": "object/tree_apple_s01/main.png",
+        "sha256": "680a61f25c83feeea0a7c6bfb4168afce1d51be0b237d3a54298a193b3af3802"
+      },
+      {
+        "id": "tree_apple_s02",
+        "source": "object/tree_apple_s02/main.png",
+        "sha256": "f01885218afa00f1bb8ff917da51b0e42c609373cbb62b3365778d2d954f8524"
+      },
+      {
+        "id": "tree_apple_s03",
+        "source": "object/tree_apple_s03/main.png",
+        "sha256": "8fe7f65e1bc805f1d3375cd8e44fbdec9139c7de681a33d4a15f122762d5ae9b"
+      },
+      {
+        "id": "tree_apple_spring",
+        "source": "object/tree_apple_spring/main.png",
+        "sha256": "bf4286558e48092f64a411edee0779919e598bcecf36cb0b4101073f1b680ab1"
+      },
+      {
+        "id": "tree_apple_summer",
+        "source": "object/tree_apple_summer/main.png",
+        "sha256": "dfb0ed50a1e6cdeb65eb5e28c660083c445558958fe4c9b86d056dfe42e9244b"
+      },
+      {
+        "id": "tree_apple_winter",
+        "source": "object/tree_apple_winter/main.png",
+        "sha256": "b094de2eff633f4ff67f1884413470a4725bf36eb4ae8c3d8ba4a20f5f49dd61"
+      },
+      {
+        "id": "tree_cherry_autumn",
+        "source": "object/tree_cherry_autumn/main.png",
+        "sha256": "027621ae5a726e1ee2f83027fdae973278756c52a97b5d537ae1283578a5ab68"
+      },
+      {
+        "id": "tree_cherry_fruit",
+        "source": "object/tree_cherry_fruit/main.png",
+        "sha256": "69c51ad1fcb65bed72f472a18551736c3d4c420b0db30c0a01dd4b69022b9682"
+      },
+      {
+        "id": "tree_cherry_s01",
+        "source": "object/tree_cherry_s01/main.png",
+        "sha256": "568faa6187a1b5ccf06aa7ddddbc0a2f9433837bef0b3cd48db439d02bfd177f"
+      },
+      {
+        "id": "tree_cherry_s02",
+        "source": "object/tree_cherry_s02/main.png",
+        "sha256": "21d5f77c1642cf79959eef04de790779b75b9c26d38889ecab5c9a2181f52f10"
+      },
+      {
+        "id": "tree_cherry_s03",
+        "source": "object/tree_cherry_s03/main.png",
+        "sha256": "7823a1620eb69608f0795092fd7bbbf70af922e8d2c483d4a2c1797ad555ee9f"
+      },
+      {
+        "id": "tree_cherry_spring",
+        "source": "object/tree_cherry_spring/main.png",
+        "sha256": "9f9bfdfd5a68d60528cde231725e6ee46c22e62e11ba0b4a60cfde1b9e37271d"
+      },
+      {
+        "id": "tree_cherry_summer",
+        "source": "object/tree_cherry_summer/main.png",
+        "sha256": "5c5bb63fe3000fe3b003ab62c8af36ca22449562d0a90fbfcfe2d589cbf8b63b"
+      },
+      {
+        "id": "tree_cherry_winter",
+        "source": "object/tree_cherry_winter/main.png",
+        "sha256": "46f06246d02082526f7f7fcfbc526931a626978a2a718945ca5cf17244035e75"
+      },
+      {
+        "id": "tree_peach_autumn",
+        "source": "object/tree_peach_autumn/main.png",
+        "sha256": "873c4ac403655bd8a608bc148c6118182b0d12ba0c82b50e6018cfc5a7020fe8"
+      },
+      {
+        "id": "tree_peach_fruit",
+        "source": "object/tree_peach_fruit/main.png",
+        "sha256": "d172322de14c65fec10cd25265aa4219cc7794bc431ae9939ff5176d534e6a47"
+      },
+      {
+        "id": "tree_peach_s01",
+        "source": "object/tree_peach_s01/main.png",
+        "sha256": "be5a456904bb8b5b2004a8c23e5fbf4f92534b8bf818347e8bbf5f15f86f1ae2"
+      },
+      {
+        "id": "tree_peach_s02",
+        "source": "object/tree_peach_s02/main.png",
+        "sha256": "fb8d2f73e5884f299c4c1fd149d06f09a9e29d2ed3679adf237c57dab2ae9136"
+      },
+      {
+        "id": "tree_peach_s03",
+        "source": "object/tree_peach_s03/main.png",
+        "sha256": "fb55ba25b66851c8145c8d57dd58948153f915b99b99dc11076d9f7fb110a459"
+      },
+      {
+        "id": "tree_peach_spring",
+        "source": "object/tree_peach_spring/main.png",
+        "sha256": "828743f8da22ab139fe897e87b4b0d127561d682fb1f566e3a5541d581ea0bf1"
+      },
+      {
+        "id": "tree_peach_summer",
+        "source": "object/tree_peach_summer/main.png",
+        "sha256": "0f7524a3268737ff2b1af01f7ec1b264d382f7a70dd59685a02cc49d572b39e5"
+      },
+      {
+        "id": "tree_peach_winter",
+        "source": "object/tree_peach_winter/main.png",
+        "sha256": "c61051826806b1b6ce4b16238e05224ad9161bee18d2da32da39ab174a7d1e97"
+      },
+      {
+        "id": "tree_pear_autumn",
+        "source": "object/tree_pear_autumn/main.png",
+        "sha256": "6bc6590fab7cd52e9ae4281a70b8032b44dc7e640aa0154f8b9ac8a2656a4e11"
+      },
+      {
+        "id": "tree_pear_fruit",
+        "source": "object/tree_pear_fruit/main.png",
+        "sha256": "cfe6445ddc2d7e68e9fb4aa7050957d188d51181c2adb2d1f6280f2f2732810a"
+      },
+      {
+        "id": "tree_pear_s01",
+        "source": "object/tree_pear_s01/main.png",
+        "sha256": "49e27c0973e0a2fec195a094b09e69e4efcc68a22313e6b39774af5222eb063a"
+      },
+      {
+        "id": "tree_pear_s02",
+        "source": "object/tree_pear_s02/main.png",
+        "sha256": "b8b8aef52719d0e8a53ec66b2843530e19836deff448171d76a06279a558ca59"
+      },
+      {
+        "id": "tree_pear_s03",
+        "source": "object/tree_pear_s03/main.png",
+        "sha256": "ee9ae87cfd746ec3e793e41098049b63fae1caf23f6cde2f0b6718c043a02932"
+      },
+      {
+        "id": "tree_pear_spring",
+        "source": "object/tree_pear_spring/main.png",
+        "sha256": "b6dcd0e1aa85f8a02c976fb38a62c67126d350c9c17522316da37a8c563c239e"
+      },
+      {
+        "id": "tree_pear_summer",
+        "source": "object/tree_pear_summer/main.png",
+        "sha256": "a9f9c43e0065dedc7dd34fa1c3c5182dc3d6e7dd7bcad5c5e65200cffdc150f5"
+      },
+      {
+        "id": "tree_pear_winter",
+        "source": "object/tree_pear_winter/main.png",
+        "sha256": "b047ba1734ba147310a958c1d35662ad0fdb5e096e23337d956837099087c9b2"
+      },
+      {
+        "id": "tree_persimmon_autumn",
+        "source": "object/tree_persimmon_autumn/main.png",
+        "sha256": "8938915986edeecae56b592883fa5816fde19bb4f8acbd3909505ced4f08dea3"
+      },
+      {
+        "id": "tree_persimmon_fruit",
+        "source": "object/tree_persimmon_fruit/main.png",
+        "sha256": "3125db2743a5260e8caae92d035e82dc8e68ed81a847dbe4d8ebf58410339175"
+      },
+      {
+        "id": "tree_persimmon_s01",
+        "source": "object/tree_persimmon_s01/main.png",
+        "sha256": "6624f6e43d81385fefeb120ba3c05cea5bdff05d4eee5b26664051efd43d4e93"
+      },
+      {
+        "id": "tree_persimmon_s02",
+        "source": "object/tree_persimmon_s02/main.png",
+        "sha256": "01d69464c6a18edd4842f5808d9047e16f43b4386819510c41aabcc9a2abc472"
+      },
+      {
+        "id": "tree_persimmon_s03",
+        "source": "object/tree_persimmon_s03/main.png",
+        "sha256": "8e93d5149e537bc335faccea0b15b85d58aaaf920b56e48ed5430b2f7ce03a32"
+      },
+      {
+        "id": "tree_persimmon_spring",
+        "source": "object/tree_persimmon_spring/main.png",
+        "sha256": "9694e0ee2087c7ae35533dc3fb6d12e35ed4823af775db122426730602b4c500"
+      },
+      {
+        "id": "tree_persimmon_summer",
+        "source": "object/tree_persimmon_summer/main.png",
+        "sha256": "6a932872924a0beb90c66067137d7da52ce8e45c491d551faf1100c44af95baa"
+      },
+      {
+        "id": "tree_persimmon_winter",
+        "source": "object/tree_persimmon_winter/main.png",
+        "sha256": "25b47dbd315bc53214cc29e61f163d4d86465683c4ef824aad05e2f2ffe69b3a"
+      },
+      {
+        "id": "tree_plum_autumn",
+        "source": "object/tree_plum_autumn/main.png",
+        "sha256": "c1febce369d022c402dd0be1fc5aefaa592ff4de0ed77454f4d55b40c06aed92"
+      },
+      {
+        "id": "tree_plum_fruit",
+        "source": "object/tree_plum_fruit/main.png",
+        "sha256": "538d85cd9dd808f6c284dc02e9c18f34a0550042eb86162a2ec80b91a55f20f4"
+      },
+      {
+        "id": "tree_plum_s01",
+        "source": "object/tree_plum_s01/main.png",
+        "sha256": "d8ce7ae0a70d322287abcc9012cb50ea5cfd732646cd3bd90738f99ffc17b0c2"
+      },
+      {
+        "id": "tree_plum_s02",
+        "source": "object/tree_plum_s02/main.png",
+        "sha256": "1d803ef069aa5a10d06d47f70b595a0e46151731e974218c51e964d85e6b2712"
+      },
+      {
+        "id": "tree_plum_s03",
+        "source": "object/tree_plum_s03/main.png",
+        "sha256": "0bb0a9b71bdb7c78414973a8a83e67e4fae60174397617827f2044a0e0d5ef71"
+      },
+      {
+        "id": "tree_plum_spring",
+        "source": "object/tree_plum_spring/main.png",
+        "sha256": "92c543b0955f8a656d56e58490b0872fb83e7062ac31fa7bdcecb4732080b2d8"
+      },
+      {
+        "id": "tree_plum_summer",
+        "source": "object/tree_plum_summer/main.png",
+        "sha256": "9ff2da05efe639f42684acfbed65d263d5d7c28ea457ec38d83e487b938aecbc"
+      },
+      {
+        "id": "tree_plum_winter",
+        "source": "object/tree_plum_winter/main.png",
+        "sha256": "06eba47c9dfea449a806b64343801398a70af00e0f70c1a158de1311c55c16b1"
+      }
+    ]
+  }
+}

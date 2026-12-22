@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "sunset_bay",
+  "name": "サンセット湾",
+  "closed": true,
+  "laps": 3,
+  "defaultRoadHalfWidth": 5,
+  "shoulderWidth": 3,
+  "centerPoints": [
+    {"x":0,"z":0},{"x":0,"z":85},{"x":40,"z":135},
+    {"x":115,"z":135},{"x":150,"z":90},{"x":115,"z":40},
+    {"x":150,"z":-20},{"x":115,"z":-80},{"x":40,"z":-85},{"x":0,"z":-55}
+  ],
+  "checkpoints": [0.18,0.41,0.65,0.86],
+  "roadZones": [{"startS":20,"endS":65,"surface":"sand","side":"right","fromLateral":3.7}],
+  "spawns": [
+    {"s":15,"lateral":-1.6},{"s":15,"lateral":1.6},
+    {"s":11.8,"lateral":-1.6},{"s":11.8,"lateral":1.6},
+    {"s":8.6,"lateral":-1.6},{"s":8.6,"lateral":1.6},
+    {"s":5.4,"lateral":-1.6},{"s":5.4,"lateral":1.6}
+  ],
+  "items": [
+    {"s":70,"lateral":-2.4},{"s":70,"lateral":0},{"s":70,"lateral":2.4},
+    {"s":260,"lateral":-2.4},{"s":260,"lateral":0},{"s":260,"lateral":2.4},
+    {"s":470,"lateral":-2.4},{"s":470,"lateral":0},{"s":470,"lateral":2.4}
+  ],
+  "obstacles": [
+    {"id":"barrel01","s":175,"lateral":3.2,"radius":0.7},
+    {"id":"barrel02","s":179,"lateral":3.2,"radius":0.7},
+    {"id":"barrel03","s":380,"lateral":-3.2,"radius":0.7}
+  ],
+  "decorations": []
+}

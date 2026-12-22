@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>みんなのお葬式（Figma） — 作品紹介 | proworks</title>
+  <meta name="description" content="栃木県宇都宮市の家族葬の葬儀社「みんなのお葬式」の企業サイトを、Figmaで幅1440の枠に組んだデザインの制作例。Studioに取り込む前提でページと小窓の枠をどう分けたかと、公開した後に替えたヒーロー・ロゴの印・見出しの罫をFigmaにも戻した点を解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .case-overview > p:first-child a { text-decoration: underline; }
+    .proto-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; min-width: 222px; min-height: 56px; margin-top: 12px; padding: 18px 28px; border: 1px solid var(--accent); border-radius: 4px; color: #fff; font-weight: 700; text-decoration: none; }
+    .proto-link:hover { background: var(--accent); }
+    .case-overview .proto-link { display: flex; width: fit-content; }
+    .case-actions { display: inline-grid; max-width: 100%; }
+    .case-actions .proto-link { width: auto; }
+    .case-actions .work-link { border: 1px solid transparent; }
+    .proto-tour { grid-column: 1 / -1; }
+    .proto-tour > p:not(.section-number) { max-width: 760px; }
+    .proto-screens { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+    .proto-screens figure { margin: 0; }
+    .proto-screens img { display: block; width: 100%; height: auto; border: 1px solid #42453c; }
+    .proto-screens figcaption { margin-top: 12px; color: #c4c6bd; font-size: 14px; line-height: 1.7; }
+    .proto-screens figcaption span { margin-right: 10px; color: var(--accent); font-size: 12px; letter-spacing: .1em; }
+    .board-tour { grid-column: 1 / -1; }
+    .board-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 80px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); column-gap: 64px; align-items: start; padding-top: 48px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { grid-column: 2; grid-row: 1; position: sticky; top: 32px; max-width: 600px; }
+    .tour-shot { grid-column: 1; grid-row: 1; margin: 0; border: 1px solid #42453c; background: #fff; }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .footer-visit { overflow-wrap: anywhere; }
+    .proto-compare { grid-column: 1 / -1; }
+    .proto-compare > p { max-width: 760px; }
+    .compare-panes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+    .compare-pane { margin: 0; min-width: 0; }
+    .compare-pane figcaption { margin-bottom: 12px; color: #c4c6bd; font-size: 14px; letter-spacing: .04em; }
+    .compare-pane iframe { display: block; width: 100%; height: min(78vh, 760px); border: 1px solid #42453c; background: #fff; }
+    @media (max-width: 900px) {
+      .proto-compare { grid-row: 4; }
+      .compare-panes { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 28px; }
+      .compare-pane iframe { height: 560px; }
+      .case-intent { grid-row: 5; }
+      .case-design { grid-row: 6; }
+      .visual-design { grid-row: 7; }
+      .case-feature { grid-row: 8; }
+      .visual-feature { grid-row: 9; }
+      .case-responsive { grid-row: 10; }
+      .visual-responsive { grid-row: 11; }
+      .case-info { grid-row: 12; }
+      .proto-tour { grid-row: 13; }
+      .proto-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+      .board-tour { grid-row: 14; }
+      .tour-list { margin-top: 36px; gap: 48px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 20px; padding-top: 32px; }
+      .tour-text, .tour-shot { grid-column: auto; grid-row: auto; }
+      .tour-text { position: static; }
+      .tour-shot { max-width: 400px; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Figma <span>／</span> 企業サイト</p>
+        <h1 aria-label="みんなのお葬式"><span style="white-space: nowrap">みんなの</span><wbr><span style="white-space: nowrap">お葬式</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">葬儀社の企業サイトを</span><br><span style="white-space:nowrap">10の枠に組む</span></p>
+      </div>
+      <div class="case-overview">
+        <p>家族葬の葬儀社の企業サイト（<a href="/works/family-funeral/">Studioで作ったみんなのお葬式</a>）の元になった、Figmaのデザインファイルです。トップ・プランと費用・式場・お問い合わせ・プライバシーポリシーの5ページを幅1440の枠にし、式場の詳細・メニュー・電話の案内・送信の完了・スマホの下の電話の帯の5枠と一緒に、1枚のキャンバスに並べました。地は白菊の白、文字は紫紺の墨、帯は藤の薄色、差し色は朝焼けの薄紅で、見出しはBIZ UDP明朝、本文と料金の数字はBIZ UDPゴシックです。このファイルをFigma to Studioで取り込み、レスポンシブ・CMS・動きはStudioの側で足しました。公開した後にStudioで替えたヒーローの写真・ロゴの印・見出しの罫は、このファイルにも同じ形で戻しています。</p>
+        <div class="case-actions">
+          <a class="work-link" href="https://www.figma.com/design/2TcZQGxWRG2jnYQWA9JoyN?node-id=2-2" target="_blank" rel="noopener">Figma で開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。Figmaのファイルは閲覧のみで共有しています（ログインしなくても見られます）。</p>
+      </div>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/board.webp" data-enlarge aria-label="板を2段に並べた画像を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Figma ／ みんなのお葬式 Studio <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/board.webp" width="1409" height="763" alt="Figmaの暗いキャンバスに、10の枠を2段に並べた画像。上の段は左からトップ・プランと費用・式場・お問い合わせ・プライバシーポリシー・式場の詳細、下の段はメニュー・電話の案内・送信の完了の小窓とスマホの下の電話の帯" fetchpriority="high">
+        </a>
+        <figcaption><span><span style="white-space:nowrap">幅1440の6枠と小窓などの4枠を</span><wbr><span style="white-space:nowrap">上から約2,400pxで切り出して並べる</span></span><span class="figure-index">01 / 03</span></figcaption>
+      </figure>
+    </div>
+    <div class="case-copy">
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">Studioに取り込む</span><wbr><span style="white-space:nowrap">元データとして組む</span></h2>
+        <p>このファイルは見せるための絵ではなく、Studioに取り込むための元データです。1作品目のノクチルカ照明設計で、Figma to Studioに入るのはレイヤーの入れ子・Auto Layoutの向きと間隔と余白・リンク・画像・文字の値までで、色と文字のスタイルとコンポーネントは空で入ると分かっていました。そこでスタイルもコンポーネントも作らず、色と文字の値をそのまま入れています。</p>
+        <p>ヘッダーとフッターはトップの枠にだけ置き、相談の帯はプランと費用・式場・式場の詳細の枠の終わりに置きました。スマホの下の電話の帯は1枚の枠にしています。Studioでこの4つを部品にして、全6ページに置いています。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 組み方のポイント</p>
+        <h2 id="design-title"><span style="white-space:nowrap">「/」で始まる枠だけが</span><wbr><span style="white-space:nowrap">ページになる</span></h2>
+        <p>5ページの枠は名前を「/」「/plans」「/halls」のようにパスの形にしました。取り込みのMulti-page Modeでは、名前が「/」で始まる枠が1枚ずつStudioのページになります。幅は1440、高さは1,274〜7,719pxです。ページの間のリンク21本はFigmaのプロトタイプのリンクとして付けてあり、取り込むとStudioのページのリンクになります。</p>
+        <p>式場の詳細（CMSの動的ページ）と3つの小窓は、名前を「/」で始めない枠にしました。Studioでは静的なページを後から動的ページやモーダルに変えられないためです。Studioの「＋」で動的ページとモーダルを作ってから、Figma to StudioのCopy to Clipboardで枠の中身を貼っています。メニューとスマホの電話の帯は幅390、電話の案内と送信の完了は幅480で組みました。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 書体と写真</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">BIZ UDPの2書体は</span><wbr><span style="white-space:nowrap">取り込みのまま入る</span></h2>
+        <p>見出しのBIZ UDP明朝は、FigmaのデスクトップではRegular・Medium・Blackの3つだけでBoldが無かったので、Medium（500）で組みました。前の2作品では取り込みでNoto Sans JPに落ちた書体がありましたが、この作品ではBIZ UDP明朝とBIZ UDPゴシックが2つとも取り込みのまま入りました。</p>
+        <p>写真はプラグインの中で幅640pxのJPEGに縮めて枠の背景に入れ、場所だけを決めました。本番の写真はStudioのアセットに上げ直しています。文は架空クライアントのデータ（dummy-client.json）から自作の開発用プラグインで流し込み、組んだ後に、広い画面ではみ出す横並びと、スマホの大きさで幅に収まらない見出しを数えています。今のファイルではどちらも0件です（見出しは63件）。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 公開した後の直し</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">Studioで替えた3か所を</span><wbr><span style="white-space:nowrap">Figmaにも戻す</span></h2>
+        <p>公開した後に、ヒーローの写真を夜明けの式場の前でスタッフがご家族を迎える写真に、ロゴの印を薄紅の小さな人を藤色と紺の2人が包む画像に、見出しの上の短い線を左の縦の罫に替えました。Studioで直した後、このファイルもプラグインで組み直し、この3か所を公開しているサイトに合わせています。</p>
+        <p>見出しの罫は、Studioでは見出しの文字の箱にborderLeftとpaddingLeftを書いて引いています。線の箱を横に並べると、題字が1字ずつ折れたためです。Figmaでも線の箱は置かず、文字の枠の線を左だけ2pxにして、文字との間を18px空けました。ヒーローの夜明けの幕もStudioと同じく横のグラデーションにしています。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>Figmaでのデザイン（Studioに取り込む前提の組み）</dd></div>
+          <div><dt>使用ツール</dt><dd>Figma・自作の開発用プラグイン・Figma to Studio</dd></div>
+          <div><dt>板の大きさ</dt><dd>1440 × 1,274〜7,719px の6枠と小窓・電話の帯の4枠</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="トップの枠の切り出しを拡大">
+          <img src="./images/design.webp" width="1409" height="763" alt="トップの枠の3つの場面。左はヒーローと2つの入口とお電話から火葬までの流れ、中央はプランと料金と式場、右はスタッフとよくある質問と会社案内" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">全体を見る <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>トップの3つの場面（ヒーローと入口・プランと式場・スタッフと質問）</span><span class="figure-index">02 / 03</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="下層ページの切り出しを拡大">
+          <img src="./images/feature.webp" width="1409" height="763" alt="下層の3枠。左はプランと費用、中央は式場の詳細（宝木ホール）、右はお問い合わせ" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">全体を見る <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>下層ページの型（プランと費用・式場の詳細・お問い合わせ）</span><span class="figure-index">03 / 03</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="https://www.figma.com/design/2TcZQGxWRG2jnYQWA9JoyN?node-id=2-2" target="_blank" rel="noopener">みんなのお葬式のFigmaのファイルを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

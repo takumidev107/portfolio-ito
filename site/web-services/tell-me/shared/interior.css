@@ -1,0 +1,37 @@
+/* Shared visual layer; functional selectors and layouts remain in their original stylesheets. */
+body{background:var(--ivory);color:var(--ink);line-height:1.9}h1,h2,h3,.brand,.promise-strip h3{font-family:var(--serif)}.eyebrow,.price,.stat strong,.tarot-number,.tarot-title,.card-bottom strong,.promise-strip span{font-family:var(--display)}
+body>header,body>.header{position:sticky;top:0;z-index:30;max-width:none;background:var(--midnight);color:var(--ivory);padding:22px max(24px,calc((100vw - 1200px)/2));transition:padding .25s}body.header-compact>header{padding-block:10px}body>header .brand{flex-shrink:0}body>header .role-label{color:var(--mist)}.role-label select{background:var(--indigo);color:var(--ivory);border-color:var(--gold)}body>#navigation{background:var(--midnight);color:var(--ivory);border-color:#c9a45c44}#navigation a[aria-current]{border-color:var(--gold)}#navigation a:hover{background:var(--indigo);color:var(--ivory)}body>header .button{color:var(--ivory)}
+body>footer,body>.footer{background:var(--midnight);color:var(--mist);padding-block:60px}.footer>.brand,footer .brand{display:flex;justify-content:center;color:var(--ivory)}.button{border-color:var(--gold);border-radius:24px 24px 4px 4px;background:var(--midnight);color:var(--ivory);min-height:44px}.button.secondary{color:var(--ink);border-color:var(--gold)}.button:hover{background:var(--indigo);color:var(--ivory)}.text-button,.icon-button,.dialog-close,.close{min-height:44px;min-width:44px}:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--gold)}
+.catalog-hero,.hero{background:var(--midnight);color:var(--ivory);padding:48px;margin-top:0;border-radius:3px;overflow:hidden}.catalog-hero p:not(.eyebrow),.hero p{color:var(--mist)}.catalog-hero .eyebrow,.hero .eyebrow{color:var(--gold-soft)}.catalog-hero .text-link,.hero .button{color:var(--ivory)}.catalog-hero>img,.hero>img{border-radius:50% 50% 3px 3px;object-fit:cover;height:380px}.panel,.card,.journal,.chat-panel,.stats,.meter,table{background:#faf6ef;border-color:var(--line)}.panel.soft,.empty,.message,blockquote,.search-bar,.filter{background:var(--panel)}.field input,.field textarea,.field select{background:#fffdf8;border-color:var(--line)}.notice{border-color:var(--gold)}.badge{background:var(--panel);color:var(--ink)}dialog{background:var(--ivory);border-color:var(--gold)}#toast{background:var(--midnight);color:var(--ivory);border:1px solid var(--gold)}
+.advisor-card{background:var(--ivory);border-color:var(--gold);box-shadow:none;transition:transform .35s,border-color .35s}.advisor-card:hover{transform:translateY(-6px);border-color:var(--gold-soft)}.tarot-art{--tarot-bg:var(--midnight);--tarot-light:var(--gold-soft)}.tarot-tone-1 .tarot-art{--tarot-bg:var(--indigo);--tarot-light:var(--gold-soft)}.tarot-tone-2 .tarot-art{--tarot-bg:var(--plum);--tarot-light:var(--gold-soft)}.tarot-tone-3 .tarot-art{--tarot-bg:#183e34;--tarot-light:var(--gold-soft)}.tarot-tone-4 .tarot-art{--tarot-bg:#704632;--tarot-light:var(--gold-soft)}.tarot-tone-5 .tarot-art{--tarot-bg:var(--midnight);--tarot-light:var(--gold-soft)}.advisor-grid .enter-pending{opacity:0;transform:translateY(26px)}.advisor-grid .enter-visible{transition:opacity .6s,transform .6s;transition-delay:var(--enter-delay,0ms)}
+.service-welcome{grid-column:1/-1;border:1px solid var(--gold);background:var(--midnight);color:var(--ivory);padding:60px 30px;text-align:center}.service-welcome .orbit{width:120px;height:120px;margin:0 auto 24px}.service-welcome p{max-width:630px;margin:0 auto 28px}.static-page main{max-width:840px;padding-top:80px}.static-page h2{margin-top:48px}
+body>header .button.secondary{color:var(--ivory)}
+@media(max-width:767px){body>header,body>.header{padding:16px 20px;gap:14px;flex-wrap:wrap}.brand img{width:158px}.header .lp-link{font-size:11px}.role-label{width:100%}.role-label select{max-width:100%}.catalog-hero,.hero{padding:30px 22px;gap:24px}.catalog-hero h1,.hero h1{font-size:clamp(26px,7.2vw,36px);letter-spacing:.035em}.catalog-hero>img,.hero>img{height:290px}#account-nav{font-size:12px;display:flex;flex-wrap:wrap;gap:8px}.static-page main{padding:45px 24px}}
+body>header,.catalog-hero,.hero,.service-welcome{--button-border:var(--gold-soft);--button-text:var(--ivory);--focus-ring:var(--gold-soft)}
+body>header .brand img{width:200px}
+body>header .button.secondary{color:var(--button-text);border-color:var(--button-border)}
+body #navigation a{font-size:14px}
+.catalog-hero,.hero{margin-bottom:64px}
+.advisor-body>p:not(.eyebrow),.panel p,.promise-strip p,.hero p,.catalog-hero p:not(.eyebrow),.empty p{font-size:15px}
+.advisor-body .eyebrow,.eyebrow,.note,.muted,.card-bottom small,.field small,.role-label,.lp-link{font-size:13px!important}
+.notice{font-size:15px}
+body>header .button:not(.secondary):not(.danger),.hero .button:not(.secondary):not(.danger){color:var(--midnight)}
+@media(max-width:767px){body>header .brand img{width:200px}.catalog-hero h1,.hero h1{word-break:normal;text-wrap:balance}.catalog-hero,.hero{margin-bottom:56px}}
+.catalog-hero .actions .button:not(.secondary){color:var(--midnight)}
+.catalog-hero .actions .button.secondary{color:var(--ivory)}
+/* Shared type floors also cover role-specific views, dialogs and live notices. */
+body :is(main,dialog,#call-panel) :is(p,li,dd):not(.eyebrow):not(.price){font-size:var(--text-body)}
+body :is(.note,.muted){font-size:var(--text-body)!important}
+body :is(main,dialog,#call-panel) :is(th,td,dt,label,input,select,textarea),body .role-label{font-size:var(--text-control)!important}
+body :is(main,dialog,#call-panel) small,body :is(.badge,.tag,.account-name,.section-title>span){font-size:var(--text-caption)}
+body .advisor-body .eyebrow,body .card-bottom small,body .price small{font-size:var(--text-caption)!important}
+body :is(.field small,.form-error,.recovery-note),body #toast,body #live-notice{font-size:var(--text-body)}
+body :is(nav,footer) a{font-size:var(--text-caption)}
+body footer p{font-size:var(--text-body)}
+body .button,body button:not(.close):not(.dialog-close){font-size:var(--text-control);max-width:100%;white-space:normal;word-break:normal;overflow-wrap:normal}
+body :is(td,th) .button{white-space:nowrap}
+body :is(.actions,.admin-tabs){flex-wrap:wrap}
+body :is(.two,.two-columns,.room-grid,.call-grid,.row,.booking-row)>*{min-width:0}
+body :is(.table-wrap,main,dialog){overflow-x:auto}
+body :is(td,th){overflow-wrap:anywhere}
+@media(max-width:767px){body :is(main,dialog,#call-panel) :is(input,select,textarea){font-size:16px!important}body .booking-row{flex-wrap:wrap}body .catalog-hero .actions{gap:14px}}

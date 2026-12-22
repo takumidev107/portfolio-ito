@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Call2Book — 作品紹介 | proworks</title>
+  <meta name="description" content="Call2Bookの制作例。AIの電話の会話から、空き枠の提示・復唱・明示の確認を経て予約を確定する業務用ウェブアプリと、その流れをスクロールで見せるLPを紹介します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ウェブアプリ <span>／</span> AI通話・予約管理</p>
+        <h1>Call2Book</h1>
+        <p class="case-lead">その会話を次の予約へ</p>
+      </div>
+      <div class="case-overview">
+        <p>電話で予約をご案内し、会話の中で日程を決めて予約を確定するまでを扱う、業務用のウェブアプリです。架電の前に同意と架電拒否を確かめ、AIが名乗って用件を伝え、空き枠を提示して仮押さえし、復唱と明示の「はい」があったときだけ予約を確定します。ログイン前の画面は、この流れをスクロールでたどるLPにしました。</p>
+        <a class="work-link" href="/web-apps/call2book/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。電話の発信・通知・AIの呼び出しは模擬で、実際には行いません。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">電話の会話を</span><wbr><span style="white-space:nowrap">確かな予約に変える</span></h2>
+        <p>予約の案内電話は、相手の都合を聞き、空きを探し、内容を確かめて記録する、手間のかかる仕事です。Call2Bookでは、この流れをキャンペーン・通話・予約・折返しの画面に分け、AIの通話と人の確認をひとつのワークスペースで扱えるようにしました。</p>
+        <p>安全側を先に決めています。AIには予約データを直接書き換えさせず、検証済みの業務ツールだけを呼ばせます。「今後かけないで」は即座に架電拒否リストへ反映し、通話は録音しません。操作はすべて監査ログに残ります。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">声の波形が</span><wbr><span style="white-space:nowrap">カレンダーのマス目になる</span></h2>
+        <p>夜の受付カウンターを思わせる濃紺と生成りに、声を表すミント、確定を表す朱を合わせました。ヒーローでは声の波形がスクロールでカレンダーのマス目に整列し、1マスだけが灯ります。写真11点はimagegenで制作し、パララックスで奥行きを付けています。</p>
+        <p>会話の場面では、スクロールに合わせて通話の吹き出しが進み、隣の週カレンダーで空き枠が候補から仮押さえ、確定へと変わって、最後に朱のスタンプが押されます。ヒーローから伸びる1本の線がページを下り、最後は予約票の横でチェックの形に結ばれます。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">承認から通話と予約までを</span><wbr><span style="white-space:nowrap">一つの画面で</span></h2>
+        <p>キャンペーンは作成・申請・承認を経てから開始し、作成者と承認者を分けられます。模擬通話では、本人確認・希望日の聞き取り・空き枠の提示・復唱・明示の確認という順番で会話が進み、確定した予約は予約管理で変更・取消できます。変更は同じ予約の版として記録されます。</p>
+        <p>同じ枠への同時の予約は、容量を超えた分を競合として断ります。負荷試験では1,000件を同時に送っても、成功したのは容量1件の枠に1件だけでした。緊急停止、架電拒否、折返しの担当と期限、同期・通知の結果の照合も、管理画面から扱えます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマートフォンへの対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">小さな画面でも</span><wbr><span style="white-space:nowrap">会話から確定まで</span></h2>
+        <p>スマートフォンでは横に進むステップや会話の場面を縦に組み替え、吹き出しとカレンダーを上下に並べて同じ流れをたどれるようにしました。業務画面はメニューを開閉式にし、背の低い画面でもメニューの下端の操作に届くようにしています。動きを減らす設定では、確定した状態を静かに表示します。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>0.1.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・デザイン・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / React / Vite<br>Fastify / SQLite<br>GSAP / Lenis</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/desktop.webp" data-enlarge aria-label="夜の受付カウンターと声の波形、通話中のカードを表示したPCのトップ画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Call2Book <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/desktop.webp" width="1409" height="763" alt="夜の受付カウンターの写真に「その会話を、次の予約へ。」という見出し、ミント色の声の波形と「通話中 00:42」のカードを重ねたPCのトップ画面" fetchpriority="high">
+        </a>
+        <figcaption><span>声の波形と夜の受付カウンター</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/talk.webp" data-enlarge aria-label="予約確定の吹き出しと10時の確定枠、BOOKED A-4821のスタンプが並ぶ会話画面を拡大">
+          <img src="./images/talk.webp" width="1409" height="763" alt="「ご予約を確定しました」という最後の吹き出しと、週カレンダーの10時の朱色の確定枠、BOOKED A-4821のスタンプを並べた会話画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>「はい」のひと言で予約に朱が押される</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/workspace.webp" data-enlarge aria-label="模擬通話で確定した予約1件を表示した予約管理画面を拡大">
+          <img src="./images/workspace.webp" width="1409" height="763" alt="濃紺のメニューと生成りの予約管理画面。模擬通話で確定した10月8日9時15分の初回体験セッション1件に、顧客・担当者・確定状態・作成元の通話を表示" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>通話の記録と予約をひとつの画面で</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="夜の受付写真と見出し、声の波形、通話中のカードを縦に配置したスマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="夜の受付カウンターの写真に「その会話を、次の予約へ。」という見出し、デモの開始ボタン、声の波形と通話中のカードを縦に配置したスマートフォンのトップ画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>縦の画面にも同じ夜の受付を</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/web-apps/call2book/">Call2Bookを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

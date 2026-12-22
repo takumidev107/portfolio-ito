@@ -1,0 +1,18 @@
+{
+  "publicContact": {
+    "title": "ご相談・お見積り | proworks",
+    "forms": 0,
+    "channels": [
+      {
+        "text": "EMAIL\naurorasky787@gmail.com\n↗",
+        "href": "mailto:aurorasky787@gmail.com"
+      },
+      {
+        "text": "CHATWORK ID\npikachu107\n↗",
+        "href": "https://www.chatwork.com/pikachu107"
+      }
+    ],
+    "brand": "proworks\nWEB DEVELOPMENT"
+  },
+  "errors": []
+}

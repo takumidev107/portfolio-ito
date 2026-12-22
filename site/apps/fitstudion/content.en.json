@@ -1,0 +1,714 @@
+[
+  {
+    "page_name": "Home",
+    "image_prompt": "Wide hero photo of a modern Japanese group-exercise studio just before a class starts. Empty numbered floor positions in a grid on light oak flooring, mirrored wall on the left, deep navy acoustic panels, one warm coral accent line along the ceiling. Soft indirect lighting, no people, no readable text, no logos. Realistic architectural photography, 21:9.",
+    "sections": [
+      {
+        "heading": "Make every slot count.",
+        "body": "FitStudion uses booking credits alongside your monthly membership fee. A regular class booking uses one credit, which recovers after a period set by your plan. Limiting the number of slots held at once makes it easier to book classes you intend to attend. Additional visits beyond four per month on the Four-a-Month plan and same-day slots do not use credits."
+      },
+      {
+        "heading": "Classes you can join today",
+        "body": "See available classes at a nearby club later today, including same-day seats released five minutes after the start. These listings use the same data as the member app, but another member may book after you view them. Availability is checked again when you select a seat and confirm your booking."
+      },
+      {
+        "heading": "Book the seat you want",
+        "body": "Choose your position on the studio seat map: near the mirror, at the back, by the entrance or on a specific bike. If it is your first class, choose a seat near the back. You will never be required to move to the front."
+      },
+      {
+        "heading": "Enter by ticket number",
+        "body": "Entry tickets are numbered in the order bookings are confirmed. Entry begins ten minutes before class, in ticket order. There is no need to queue early."
+      },
+      {
+        "heading": "12 clubs across Greater Tokyo",
+        "body": "Ikebukuro, Takadanobaba, Kinshicho, Oimachi, Sangenjaya, Kichijoji, Kawasaki, Yokohama, Omiya, Funabashi, Kashiwa and Tachikawa. Every club has Studio A, Studio B and a cycling studio."
+      },
+      {
+        "heading": "Start with a visit",
+        "body": "Drop in for a tour without a reservation. Your first trial class is free. Bring comfortable workout clothes and indoor shoes."
+      }
+    ]
+  },
+  {
+    "page_name": "Clubs and directions",
+    "image_prompt": "Flat illustrated map-style artwork of the Tokyo metropolitan area with twelve simple pin markers, deep navy background, off-white landmass shapes, coral pins. No real place names, no readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "12 clubs across Greater Tokyo",
+        "body": "Our 12 clubs include seven in Tokyo (Minami-Ikebukuro, Takadanobaba, Kinshicho, Oimachi, Sangenjaya, Kichijoji and Tachikawa North Exit), two in Kanagawa (Kawasaki Ogawacho and Yokohama East Exit), one in Saitama (Omiya West Exit) and two in Chiba (Funabashi Honcho and Kashiwa Station). All are within an eight-minute walk of a station."
+      },
+      {
+        "heading": "Find your club",
+        "body": "Filter by railway line, walking distance, opening hours, studio capacity and bicycle or car parking. Full-Time, Daytime and Nights & Holidays members can use all 12 clubs during their plan's access hours. The Home Club Only option covers one registered club; visits to other clubs cost ¥1,100 each."
+      },
+      {
+        "heading": "Opening hours and closed days",
+        "body": "Most clubs open from 07:00 to 23:00. Kinshicho and Yokohama East Exit open at 06:30; Sangenjaya and Funabashi Honcho close at 22:30. Each club closes on either the second Tuesday or third Wednesday of the month."
+      },
+      {
+        "heading": "Facilities by club",
+        "body": "Studio A has 24–42 seats, Studio B has 18–24 and cycling studios have 20–36 bikes. Yokohama East Exit is the largest; Sangenjaya and Kashiwa Station are the smallest. Capacity affects booking availability, so we show it in the club list."
+      }
+    ]
+  },
+  {
+    "page_name": "Club details",
+    "image_prompt": "Interior photo of a Japanese fitness club reception and lounge. Light oak counter, navy wall, coral accent, plants, lockers visible through a doorway. No people, no readable text, no logos. Realistic photography, 3:2.",
+    "sections": [
+      {
+        "heading": "About this club",
+        "body": "Each club page brings together the capacity of its three studios, today's classes, availability, a floor guide and directions. You can browse without a membership."
+      },
+      {
+        "heading": "Three types of studio",
+        "body": "Studio A hosts programs using steps and pads, with mirrors at the front and side. Studio B is for yoga and Pilates, with a solid wood floor and mats available to borrow. The cycling studio saves resistance settings for each bike."
+      },
+      {
+        "heading": "How seats are numbered",
+        "body": "Seats are numbered by distance from the mirror. Lower numbers are closer to the mirror; higher numbers are farther back. Tachikawa North Exit updated its layout in September 2026, and old seat numbers are converted automatically."
+      },
+      {
+        "heading": "Floor guide",
+        "body": "The floor plan shows reception, lockers, showers, changing areas, exercise machines and the three studios. On your first visit, staff will show you the shortest route from reception."
+      },
+      {
+        "heading": "Facilities and rentals",
+        "body": "All clubs have showers. Bath and face towel rental costs ¥330 per visit or ¥1,650 per month. Indoor shoes are not available to rent."
+      }
+    ]
+  },
+  {
+    "page_name": "Plans and memberships",
+    "image_prompt": "Abstract flat illustration of four stacked cards of different heights in navy and off-white with one coral card, suggesting membership tiers. Plus a small row of coin-like circles beside them suggesting credits. No text, no numbers, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Four membership plans",
+        "body": "Full-Time: ¥12,980; Daytime: ¥9,680; Nights & Holidays: ¥8,580; Four-a-Month: ¥7,480. All prices are monthly and include tax. Daytime access is Monday–Saturday, 10:00–18:00, including public holidays but excluding Sundays. The entire class must fall within these hours. Nights & Holidays covers weekdays from 18:00 and all opening hours on weekends and Japanese public holidays."
+      },
+      {
+        "heading": "Home Club Only option",
+        "body": "Register one club to receive a ¥1,100 monthly discount on your plan. Each visit to another club costs ¥1,100. Submit plan changes by the 20th for them to take effect on the first day of the following month."
+      },
+      {
+        "heading": "Booking credits by plan",
+        "body": "Full-Time includes eight credits, Daytime and Nights & Holidays include six, and Four-a-Month includes four. Each booking uses one credit. Credits recover individually from the time they were used: after 72 hours for Full-Time, 96 hours for Daytime and Nights & Holidays, or 168 hours for Four-a-Month. Recovery is automatic up to your limit; unused recovery does not carry over."
+      },
+      {
+        "heading": "Beyond four visits per month",
+        "body": "Four-a-Month usage is counted by the month in which the class starts, in Japan Standard Time. It includes bookings, attendance, non-refundable cancellations and no-shows. Each visit from the fifth onwards costs ¥1,650 and uses no credits. Cancelling a refundable booking also restores that month's visit allowance, but fees on other confirmed bookings do not change retrospectively."
+      },
+      {
+        "heading": "Joining and registration fees",
+        "body": "The joining fee is ¥5,500 and the registration fee is ¥2,200. Your first month's membership is prorated. Your full credit allowance is issued the day after your first visit."
+      },
+      {
+        "heading": "Pausing or ending membership",
+        "body": "Pause membership for ¥2,200 per month for up to three consecutive months. Credit issuance and recovery stop while your membership is paused. Submit a cancellation request by the 20th to end your membership at the end of that month."
+      }
+    ]
+  },
+  {
+    "page_name": "Class schedule",
+    "image_prompt": "Abstract flat illustration of a weekly timetable grid, navy background, off-white cells, a few coral filled cells and a few hollow ones suggesting open and full slots. No readable text, no numbers, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Weekly schedule",
+        "body": "Filter by club, weekday, studio, program and intensity. Available, full and waitlisted classes are identified by both colour and symbols, so you do not need to rely on colour alone."
+      },
+      {
+        "heading": "When booking opens",
+        "body": "Booking opens ten days before each class, at the class start time. For example, a class on September 20 at 19:30 opens for booking on September 10 at 19:30, JST."
+      },
+      {
+        "heading": "Cancellation deadline",
+        "body": "Cancel at least 30 minutes before the start to receive an immediate refund of the booking's used credit if it has not recovered. Credits already recovered or processed at the balance limit are not refunded again. Regular cancellations less than 30 minutes before class are non-refundable. Cancelling a booking is never treated as a no-show."
+      },
+      {
+        "heading": "Waitlists",
+        "body": "Join one waitlist per class, with up to three active waitlists at once. When a seat opens, eligibility is checked in registration order and bookings are confirmed automatically until 30 minutes before class. A credit is used only when the booking is confirmed. From the fifth visit on Four-a-Month, the agreed additional fee applies and no credit is used."
+      },
+      {
+        "heading": "Same-day slots",
+        "body": "Seats not checked in five minutes after the start are released to members already in the club. Same-day slots use no credits and receive a separate ticket number beginning with T."
+      }
+    ]
+  },
+  {
+    "page_name": "Class programs",
+    "image_prompt": "Abstract flat composition suggesting different exercise modalities as simple geometric icons in a row: a mat rectangle, a step platform, a bike wheel, a boxing-glove-like rounded shape. Navy and off-white with coral accents. No text, no people, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Studio A programs",
+        "body": "Choose from Body Combat 60, Step Basics 45, Core Burn 30, Dance Fit 50 and Functional 45. Most are intensity level 3–4. Core Burn 30 offers a shorter session after work."
+      },
+      {
+        "heading": "Studio B programs",
+        "body": "Choose from Hatha Yoga 60, Restorative Yoga 50, Mat Pilates 50 and Stretch & Conditioning 40. Intensity ranges from 1 to 2. We recommend Stretch & Conditioning 40 as a first class when returning to exercise."
+      },
+      {
+        "heading": "Cycling programs",
+        "body": "Choose from Cycle Beat 45, Cycle Hill Climb 50 and Cycle Beginner 30. Start with Cycle Beginner 30 if you are new. This 30-minute class focuses on setup and posture without increasing resistance."
+      },
+      {
+        "heading": "Understanding intensity",
+        "body": "Intensity is rated from 1 to 5. At level 1, breathing stays comfortable; at level 3, conversation becomes broken; at level 5, continuous conversation is difficult. The experience can vary by instructor, so each profile describes their teaching approach."
+      },
+      {
+        "heading": "Your first class",
+        "body": "Choose a seat near the back for a new program. The seat map marks beginner-friendly positions there. It is fine to stop if you lose track of a movement. Instructors always make time to pause and explain."
+      }
+    ]
+  },
+  {
+    "page_name": "Our instructors",
+    "image_prompt": "Group of four Japanese fitness instructors standing side by side in a studio, waist-up, plain navy athletic wear, mirrored wall softly blurred behind them. Natural light, neutral expressions. No text, no logos, no brand marks. 16:9.",
+    "sections": [
+      {
+        "heading": "Meet our instructors",
+        "body": "Our team has ten instructors. View their programs, experience, qualifications, assigned clubs and teaching styles. The same information is available from the booking screen."
+      },
+      {
+        "heading": "Why teaching style matters",
+        "body": "Instructors differ in how often they explain, their music volume and how they encourage use of the front row. Intensity alone does not tell the whole story. Profiles explain approaches such as pausing to demonstrate movements or avoiding the front row for first-time participants."
+      },
+      {
+        "heading": "Talk to your instructor",
+        "body": "If you have concerns about your back or knees, speak to your instructor before class and agree on alternative movements. Instructors for Mat Pilates 50 and Stretch & Conditioning 40 plan their sessions with these conversations in mind."
+      },
+      {
+        "heading": "Instructor changes",
+        "body": "If a class is cancelled or its instructor changes at short notice, booked members are informed through app notifications and notices at the club. Cancellations due to an instructor change qualify for refunds even within 30 minutes of the start. Used credits that have not recovered are returned; credits already recovered or processed at the limit are not refunded again."
+      }
+    ]
+  },
+  {
+    "page_name": "Facilities and equipment",
+    "image_prompt": "Isometric flat floor-plan illustration of a fitness club: two rectangular studios, a cycle studio with a grid of small circles, a machine area, locker rooms and showers. Navy, off-white and coral. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Three studios at every club",
+        "body": "Every club has Studio A (24–42 seats), Studio B (18–24 seats) and a cycling studio (20–36 bikes). Studio A has mirrors at the front and side; Studio B has mirrors at the front only."
+      },
+      {
+        "heading": "Choosing your position",
+        "body": "Seats are numbered by distance from the mirror. Front seats make it easy to check your form; rear seats attract less attention. Seats near the entrance make it easier to step out and are recommended if you have concerns about how you may feel during class. Each bike retains its previous resistance settings."
+      },
+      {
+        "heading": "Exercise machines",
+        "body": "Clubs have cardio machines, free weights and a stretching area. No booking is needed. Use them during opening hours within your plan's access rules, without spending credits."
+      },
+      {
+        "heading": "Lockers, showers and changing areas",
+        "body": "Day-use lockers are free. Annual locker rentals cost ¥1,100 per month. Showers are private, with a suggested ten-minute limit during busy periods."
+      },
+      {
+        "heading": "Rentals",
+        "body": "Bath and face towel rental costs ¥330 per visit or ¥1,650 per month. Yoga mats are free to borrow. Indoor shoes are not available to rent."
+      }
+    ]
+  },
+  {
+    "page_name": "Visits and trial classes",
+    "image_prompt": "Photo of a Japanese fitness club entrance corridor with a welcome counter, warm lighting, light oak and navy interior, a folded towel and a water bottle on the counter. No people, no readable text, no logos. Realistic photography, 3:2.",
+    "sections": [
+      {
+        "heading": "Drop in for a tour",
+        "body": "Visit during opening hours without a reservation. Ask reception for a tour, and a staff member will show you the floor and studios. Allow around 15 minutes."
+      },
+      {
+        "heading": "One free trial class",
+        "body": "Your first trial class is free. Choose a class in advance and apply at reception. Popular classes may fill with member bookings, so we ask for a second choice as well."
+      },
+      {
+        "heading": "What to bring",
+        "body": "Bring comfortable workout clothes, indoor shoes, a drink and a towel. Yoga mats are free to borrow. Please bring your own indoor shoes, as we do not rent them. Trainers are suitable for cycling classes."
+      },
+      {
+        "heading": "How long to allow",
+        "body": "Allow 15 minutes for reception and changing, the class duration, and 20 minutes for information afterwards. For a 60-minute trial class, plan for about one hour and 45 minutes from arrival to departure."
+      },
+      {
+        "heading": "Joining on the day",
+        "body": "Join on the day of your trial and we will waive the ¥5,500 joining fee. The ¥2,200 registration fee and prorated first month's membership still apply."
+      }
+    ]
+  },
+  {
+    "page_name": "How to join",
+    "image_prompt": "Flat horizontal five-step process illustration with numbered circles connected by a line, navy background, off-white circles, the last one coral. No readable text inside the circles, no logos. Vector, 21:9.",
+    "sections": [
+      {
+        "heading": "1. Apply",
+        "body": "Apply online or at a club. Choose your membership plan, whether to add Home Club Only, and your preferred start date. Register your payment method at this stage."
+      },
+      {
+        "heading": "2. Your first visit",
+        "body": "Reception will issue your membership card and explain the lockers, studio locations and seat numbering. Allow around 30 minutes."
+      },
+      {
+        "heading": "3. Receive your credits",
+        "body": "Your full booking credit allowance is issued at 00:00 JST on the day after your first visit. You can use the exercise machines before your credits arrive."
+      },
+      {
+        "heading": "4. Make your first booking",
+        "body": "Find a class in the app, choose a seat and book. Select a rear seat for your first class in a program. If you are new to cycling, start with Cycle Beginner 30."
+      },
+      {
+        "heading": "5. Enter your class",
+        "body": "Entry starts ten minutes before class, in ticket number order. Numbers follow the order bookings were confirmed. If you have not entered by ten minutes after the start, a no-show is recorded."
+      },
+      {
+        "heading": "What you need",
+        "body": "Bring identification, the details needed to register your payment method, and the initial fees: ¥5,500 joining fee, ¥2,200 registration fee and your prorated first month's membership."
+      }
+    ]
+  },
+  {
+    "page_name": "Frequently asked questions",
+    "image_prompt": "Abstract flat illustration of stacked speech-bubble shapes in navy and off-white with one coral bubble. No text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "When do credits recover?",
+        "body": "Credits recover individually from the moment they are used: after 72 hours for Full-Time, 96 hours for Daytime and Nights & Holidays, and 168 hours for Four-a-Month. Credits are not issued as a monthly batch, so crossing into a new month does not change recovery timing. Your balance never exceeds the plan limit."
+      },
+      {
+        "heading": "Will I get a credit back if I cancel?",
+        "body": "Cancel at least 30 minutes before class to receive the used credit back if it has not recovered. Credits already recovered or processed at the limit are not returned again. Regular late cancellations are non-refundable, but cancellations due to a cancelled class or instructor change qualify regardless of time. Your history records whether a refund was issued and why."
+      },
+      {
+        "heading": "What happens after a no-show?",
+        "body": "A booking is automatically marked as a no-show if neither a visit nor class entry is confirmed by ten minutes after the start. Two no-shows in the same month stop credit issuance and recovery for the rest of that month. You may still attend booked classes and use same-day slots. Recovery resumes on the first of the next month; the date appears in My account. Arriving within the deadline but finding no seat does not count as a no-show."
+      },
+      {
+        "heading": "Can I always choose my seat?",
+        "body": "Choose from available seats when booking. Choice may be limited when a class is nearly full. For same-day entry, reception assigns one of the remaining seats."
+      },
+      {
+        "heading": "How are ticket numbers assigned?",
+        "body": "Tickets follow the order bookings are confirmed, so earlier bookings receive lower numbers. Waitlist bookings receive the next number when promoted. Same-day slots use separate numbers beginning with T."
+      },
+      {
+        "heading": "Can I visit another club?",
+        "body": "With Home Club Only, visits to other clubs cost ¥1,100 each. When you book another club's class in the app, the confirmation screen shows the additional fee."
+      },
+      {
+        "heading": "How can I pause my membership?",
+        "body": "Apply by the 20th to pause from the following month. The fee is ¥2,200 per month for up to three consecutive months. Credit issuance and recovery stop during the pause."
+      },
+      {
+        "heading": "How can I end my membership?",
+        "body": "Apply by the 20th to leave at the end of that month. Requests from the 21st take effect at the end of the following month. Booking and entry records are retained for one year after membership ends, then deleted."
+      }
+    ]
+  },
+  {
+    "page_name": "News",
+    "image_prompt": "Abstract flat illustration of a vertical list of card shapes with small date-chip rectangles, navy background, off-white cards, one coral chip. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "What we publish here",
+        "body": "Find temporary closures, program changes and class cancellations, new club openings, system maintenance and changes to terms. Updates affecting bookings are also sent through app notifications."
+      },
+      {
+        "heading": "Recent updates",
+        "body": "Tachikawa North Exit Studio A seat map update (September 5, 2026); September temporary closures (September 2, 2026); October program changes (August 28, 2026); credit recovery time review (August 20, 2026); system maintenance (August 12, 2026)."
+      },
+      {
+        "heading": "Closures and credits",
+        "body": "If a temporary closure cancels a class, used credits that have not recovered are returned automatically. Credits already recovered or processed at the limit are not refunded again. No application is needed. My account records the refund outcome and reason in your credit history."
+      },
+      {
+        "heading": "Entry during maintenance",
+        "body": "Bookings, cancellations and digital entry processing pause during system maintenance. During this period, use ticket numbers issued by the previous day and name lookup at reception."
+      }
+    ]
+  },
+  {
+    "page_name": "Privacy policy",
+    "image_prompt": "Abstract flat illustration of a shield outline containing a simple document shape, navy and off-white with a coral keyhole accent. No text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Information we collect",
+        "body": "We collect your name, date of birth, contact details, payment information, membership type, home club, booking history, entry and exit records, class attendance and no-show records. This also includes health information you choose to share."
+      },
+      {
+        "heading": "How we use entry and booking records",
+        "body": "Entry and exit records support facility safety and class demand planning. We do not share identifiable records outside the club. Booking history is accessible to you, staff and administrators at your assigned club, and head office administrators."
+      },
+      {
+        "heading": "No-show records",
+        "body": "No-shows are counted by month and used only to decide credit suspensions. The reason and reinstatement date are always shown to you. No-show records are never shared with other members."
+      },
+      {
+        "heading": "Retention periods",
+        "body": "Records are kept while your membership is active. Booking history and entry and exit records are retained for one year after you leave, then deleted. Accounting records are kept for the period required by law."
+      },
+      {
+        "heading": "Third parties and data requests",
+        "body": "We do not provide your data to third parties except where required by law. Request access, correction or deletion of your data at reception or through the enquiry form."
+      }
+    ]
+  },
+  {
+    "page_name": "About the service",
+    "image_prompt": "Abstract flat illustration of a browser window frame containing a small circular arrow suggesting a reset, navy and off-white with coral arrow. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "No real-world actions take place",
+        "body": "Membership applications, class bookings, credit use and payments take place within the screen only."
+      },
+      {
+        "heading": "Explore four roles as a guest",
+        "body": "Switch between member, staff, club administrator and head office administrator. Role switching is for exploring the service and is different from production sign-in."
+      },
+      {
+        "heading": "Data resets over time",
+        "body": "Bookings, cancellations, entry actions and settings changes are stored separately for each browser. After a period of inactivity, they return to their initial state. Your actions do not affect anyone else's experience."
+      }
+    ]
+  },
+  {
+    "page_name": "Sign in / Guest access",
+    "image_prompt": "Abstract flat illustration of four rounded avatar silhouettes in a row with one highlighted, suggesting switching between roles. Navy and off-white with a coral highlight ring. No faces, no text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Sign in",
+        "body": "Sign in with your member number or email address and password."
+      },
+      {
+        "heading": "Try it as a guest",
+        "body": "Explore four roles without registering. Members use a mobile-sized app; staff handle today's entries; club administrators manage their own classes and members; head office administrators oversee all 12 clubs and their settings."
+      },
+      {
+        "heading": "Each role has different access",
+        "body": "Staff can handle same-day entry and release same-day slots. Plan changes and manual credit adjustments require a club administrator or higher. Only head office administrators can set membership types and recovery times."
+      },
+      {
+        "heading": "While using guest access",
+        "body": "Guest changes reset after a period of time. If you open different roles in multiple tabs, the role selected most recently takes precedence."
+      }
+    ]
+  },
+  {
+    "page_name": "App home",
+    "image_prompt": "Mobile app UI mockup frame (portrait) showing an abstract dashboard: a row of small coin-like circles at the top, a large card below, and two smaller cards. Navy background, off-white cards, coral accents. No readable text, no logos. Vector, 9:16.",
+    "sections": [
+      {
+        "heading": "Your credit balance",
+        "body": "Your current balance and limit appear at the top. Each used credit has its own recovery time, with a countdown to the next recovery, such as one credit returning in two hours."
+      },
+      {
+        "heading": "Your next booking",
+        "body": "Your next booking is shown prominently, with the club, program, start time, seat number, ticket number and check-in deadline in one card. The card changes colour two hours before class."
+      },
+      {
+        "heading": "Available classes today",
+        "body": "See classes with open seats later today at nearby clubs, including same-day seats released five minutes after the start. Same-day slots do not use credits."
+      },
+      {
+        "heading": "Notifications",
+        "body": "Updates affecting your bookings, such as cancellations, instructor changes, temporary closures and maintenance, take priority. If your credits are suspended, the reason and reinstatement date remain visible here."
+      }
+    ]
+  },
+  {
+    "page_name": "Find a class",
+    "image_prompt": "Mobile app UI mockup frame (portrait) showing an abstract list of lesson cards with filter chips at the top. Navy background, off-white cards, coral chips. No readable text, no logos. Vector, 9:16.",
+    "sections": [
+      {
+        "heading": "Filters",
+        "body": "Filter by date, club, program, intensity, availability and instructor. With Home Club Only, classes at other clubs are marked with an additional-fee indicator."
+      },
+      {
+        "heading": "Reading availability",
+        "body": "Remaining seats are shown as a number. Full classes have a Join waitlist button. Each class explains why booking may be unavailable, such as access hours, insufficient credits or booking not yet open."
+      },
+      {
+        "heading": "Waitlists",
+        "body": "Join one waitlist per class and up to three at once. When a seat opens, eligibility is checked in registration order and promotion is automatic until 30 minutes before class. You receive a notification when a booking is confirmed, with credits and fees recorded under the conditions you reviewed. The fifth and later monthly visits on Four-a-Month use no credits."
+      },
+      {
+        "heading": "Before booking opens",
+        "body": "Each class opens for booking ten days before its start, at the same time of day. Until then, the opening date and time are displayed."
+      }
+    ]
+  },
+  {
+    "page_name": "Choose a seat and book",
+    "image_prompt": "Mobile app UI mockup frame (portrait) showing an abstract studio seat map: a grid of small rounded squares, some filled navy, some off-white, one coral highlighted, with a mirror bar along the top edge. No readable text, no logos. Vector, 9:16.",
+    "sections": [
+      {
+        "heading": "Choose from the seat map",
+        "body": "Seats are numbered by distance from the mirror, with lower numbers nearer the front. Occupied, available and selected seats differ in both colour and shape."
+      },
+      {
+        "heading": "Beginner-friendly seats",
+        "body": "Seats at the back are marked as beginner-friendly. They attract less attention if you need to pause. In the cycling studio, low-resistance bikes have a separate marker."
+      },
+      {
+        "heading": "Review your credits",
+        "body": "Before you confirm, review the credits required, your remaining balance and the next recovery time. If you do not have enough credits, booking is stopped and the next recovery time is shown."
+      },
+      {
+        "heading": "Confirm your booking",
+        "body": "Confirmation assigns your entry ticket number in booking order. The screen then shows the cancellation deadline, 30 minutes before class, and the check-in deadline, ten minutes after the start."
+      }
+    ]
+  },
+  {
+    "page_name": "Booking confirmation / Entry ticket",
+    "image_prompt": "Mobile app UI mockup frame (portrait) showing a large ticket-shaped card with a perforated edge and a big blank number area, navy background, off-white ticket, coral accent stripe. No readable text or digits, no logos. Vector, 9:16.",
+    "sections": [
+      {
+        "heading": "Your ticket number",
+        "body": "Tickets are numbered in booking order. Entry starts ten minutes before class in this order. Find your number any time in your booking list or app home."
+      },
+      {
+        "heading": "Check-in deadline",
+        "body": "Have reception record your visit and entry before ten minutes after the start. Seats are released after five minutes, so your original seat may no longer be available. If no alternative remains, your arrival is recorded as a full class rather than a no-show. A club administrator can review and reverse a no-show recorded after the deadline."
+      },
+      {
+        "heading": "Cancellation deadline",
+        "body": "Regular cancellations at least 30 minutes before class qualify for a refund of the used credit if it has not recovered. Credits already recovered or processed at the limit are not refunded again. Later regular cancellations are non-refundable."
+      },
+      {
+        "heading": "On the day",
+        "body": "Tell reception your ticket number or show the app screen. If the number cannot be looked up, staff can search by name. Entry does not depend on a scanning device."
+      },
+      {
+        "heading": "Add to your calendar",
+        "body": "Add the booking to your calendar from the confirmation screen. It includes the club, program, start time, seat number and ticket number."
+      }
+    ]
+  },
+  {
+    "page_name": "Bookings / Changes and cancellations",
+    "image_prompt": "Mobile app UI mockup frame (portrait) showing a vertical list of reservation cards each with a small status chip, navy background, off-white cards, one coral chip. No readable text, no logos. Vector, 9:16.",
+    "sections": [
+      {
+        "heading": "Upcoming bookings",
+        "body": "Confirmed bookings, waitlists and same-day slots are grouped by status. Your position is shown for each waitlist."
+      },
+      {
+        "heading": "Cancelling",
+        "body": "For regular cancellations at least 30 minutes before class, the used credit is returned if it has not recovered. Credits already recovered or processed at the limit are not refunded again. Later regular cancellations are non-refundable. The seat is released and eligible waitlisted members are promoted in order."
+      },
+      {
+        "heading": "Changing the date or time",
+        "body": "Cancel the original booking and make a new one. Refunds and the new booking's credits and fees are calculated separately. Regular cancellations within 30 minutes are non-refundable, so check the outcome before cancelling. Changing seats within the same class preserves your ticket number and confirmed charges."
+      },
+      {
+        "heading": "Waitlist promotion",
+        "body": "When a seat opens, eligibility is checked in order until 30 minutes before class. If a member lacks credits or is outside their plan's access hours, the reason is recorded and the next member is considered. Credits and fees are recorded on confirmation. The fifth and later monthly visits on Four-a-Month use no credits."
+      },
+      {
+        "heading": "Past bookings",
+        "body": "Your history distinguishes attendance, cancellations and no-shows. No-show records are also available in My account."
+      }
+    ]
+  },
+  {
+    "page_name": "Class entry / Check-in",
+    "image_prompt": "Photo of a fitness club entrance gate with a small tablet stand on a counter, light oak and navy interior, warm lighting. No people, no readable text, no logos. Realistic photography, 3:2.",
+    "sections": [
+      {
+        "heading": "When entry opens",
+        "body": "Entry begins ten minutes before class, in ticket number order, to the seat you booked. You do not need to queue in number order; reception calls your number."
+      },
+      {
+        "heading": "How to enter",
+        "body": "Show the entry ticket in your app or tell reception your ticket number. Staff can search by name if you do not know it. Name lookup is the main route so you can enter even when scanning equipment is unavailable."
+      },
+      {
+        "heading": "If you are late",
+        "body": "Unclaimed seats are released five minutes after the start. If you arrive between five and ten minutes after the start, tell reception first. You will receive your original seat if it is free, or an available alternative. A booking with no recorded arrival at ten minutes after the start is marked as a no-show."
+      },
+      {
+        "heading": "If your seat is taken",
+        "body": "If your original seat has been assigned as a same-day slot, reception will look for another seat. A seat is never assigned to two people. If none remains, your arrival is recorded as a full class, not a no-show. Unrecovered credits and simulated additional fees are refunded once; recovered credits are not refunded again."
+      }
+    ]
+  },
+  {
+    "page_name": "My account",
+    "image_prompt": "Mobile app UI mockup frame (portrait) showing an abstract profile screen: a circular avatar placeholder, a row of coin-like circles, and a history list. Navy background, off-white elements, coral accents. No faces, no readable text, no logos. Vector, 9:16.",
+    "sections": [
+      {
+        "heading": "Membership details",
+        "body": "View your plan, home club, next billing date and payment method. Plan changes requested by the 20th take effect on the first of the following month."
+      },
+      {
+        "heading": "Credit history",
+        "body": "View timestamped records of use, recovery, refunds and suspensions. Refunds for cancelled classes or closures include a reason. Manual adjustments also record who made them, when and why."
+      },
+      {
+        "heading": "Visit history",
+        "body": "View attended classes, dates, clubs and seat numbers, with attendance, cancellation and no-show status."
+      },
+      {
+        "heading": "No-shows and reinstatement",
+        "body": "See your no-show count for the current month. Two no-shows suspend credit issuance and recovery, with the reinstatement date shown as the first of the next month. You can still attend booked classes and use same-day slots while suspended."
+      },
+      {
+        "heading": "Pausing or leaving",
+        "body": "Pause for ¥2,200 per month for up to three consecutive months. Apply by the 20th to end membership at the end of the same month. Before either request, review what happens to your credit balance and existing bookings."
+      }
+    ]
+  },
+  {
+    "page_name": "Staff reception / Today",
+    "image_prompt": "Desktop admin UI mockup showing an abstract queue list with numbered rows and two action buttons, light background, navy text blocks, coral primary button. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Today's entry processing",
+        "body": "Ten minutes before class, booked members appear in ticket order. Select a number or search by name to record entry. The process is designed to take two actions per member."
+      },
+      {
+        "heading": "Name lookup comes first",
+        "body": "Entry does not depend on a scanner or camera. Use either a ticket number or a name, keeping reception working even when equipment is unavailable."
+      },
+      {
+        "heading": "Late arrivals and no-shows",
+        "body": "Bookings without entry at ten minutes after the start are automatically marked as no-shows. Staff cannot reverse them; this requires a club administrator."
+      },
+      {
+        "heading": "Releasing same-day slots",
+        "body": "Unclaimed seats are released five minutes after the start. Members already in the club can take these slots through the app, or reception can assign one manually."
+      },
+      {
+        "heading": "Staff permission limits",
+        "body": "Staff cannot change plans, adjust credits manually, reverse no-shows or create class slots. These actions require a club administrator or higher."
+      }
+    ]
+  },
+  {
+    "page_name": "Club dashboard",
+    "image_prompt": "Desktop admin UI mockup showing an abstract dashboard with four stat tiles, a bar chart and a seat-grid widget. Light background, navy elements, coral accents. No readable text or numbers, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Today's classes",
+        "body": "Classes appear in time order with bookings, remaining seats, waitlist size and entered members. A button to reception appears ten minutes before the start."
+      },
+      {
+        "heading": "How seats fill",
+        "body": "Studio seat maps show which positions fill first. Compare programs that fill from the mirror with those that fill from the back, helping you review slot allocation."
+      },
+      {
+        "heading": "No-show patterns",
+        "body": "View today's and this month's no-shows by class and time slot. Concentrations in particular slots may suggest reviewing the start time or instructor."
+      },
+      {
+        "heading": "Same-day slot usage",
+        "body": "See the proportion of released seats that were filled. Time slots that remain empty may have more capacity than demand."
+      },
+      {
+        "heading": "Today's follow-ups",
+        "body": "Review pending class-cancellation messages, unannounced instructor changes and requests to lift credit suspensions."
+      }
+    ]
+  },
+  {
+    "page_name": "Classes and slot management",
+    "image_prompt": "Desktop admin UI mockup showing an abstract weekly calendar with draggable event blocks in navy and coral on a light background. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Create and copy slots",
+        "body": "Create class slots on the weekly calendar. Copy the previous week and edit only the slots that change. Booking opens ten days before each class."
+      },
+      {
+        "heading": "Assign studios and capacity",
+        "body": "Choose Studio A, Studio B or Cycling, then set the number of seats to use. You can set capacity below the physical total to leave the back of a studio free."
+      },
+      {
+        "heading": "Assign instructors",
+        "body": "Choose an instructor qualified to teach the program. An instructor cannot be assigned to overlapping time slots."
+      },
+      {
+        "heading": "Cancel classes or change instructors",
+        "body": "Cancelling a class notifies booked members and returns used credits that have not recovered. Credits already recovered or processed at the limit are not refunded again. Changing an instructor does not itself issue a refund, but subsequent member cancellations qualify even within the usual 30-minute deadline."
+      },
+      {
+        "heading": "Edit seat maps",
+        "body": "Change the seat numbering layout. Existing bookings are remapped automatically and members are notified of the old and new seat correspondence. Tachikawa North Exit used this feature for its September 2026 update."
+      }
+    ]
+  },
+  {
+    "page_name": "Member management",
+    "image_prompt": "Desktop admin UI mockup showing an abstract data table with a search bar and a side detail panel. Light background, navy rows, coral primary button. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Find a member",
+        "body": "Search by member number, name, phone, home club or membership type. The default filter shows members whose home club is yours. You can search other clubs' members, but plan changes are handled only by their home club."
+      },
+      {
+        "heading": "Plan changes",
+        "body": "Accept changes to membership type and Home Club Only. Requests by the 20th take effect on the first of the following month. The confirmation screen shows the new credit limit and recovery time because these also change with the plan."
+      },
+      {
+        "heading": "Manual credit adjustments",
+        "body": "Return credits used because of equipment faults or club errors. A reason is required. The member's credit history records who made the adjustment, when and why."
+      },
+      {
+        "heading": "Reverse a no-show",
+        "body": "After reviewing the member's account, reverse the no-show with a required, recorded reason. The month's remaining valid no-shows are recalculated. Credit issuance and recovery resume if the suspension threshold is no longer met; otherwise suspension continues."
+      },
+      {
+        "heading": "Pause and cancellation requests",
+        "body": "Accept or cancel membership requests. Paused members are listed with their pause period and return date."
+      }
+    ]
+  },
+  {
+    "page_name": "Head office dashboard",
+    "image_prompt": "Desktop admin UI mockup showing an abstract multi-store comparison dashboard: a horizontal bar list of twelve rows and two line charts. Light background, navy elements, coral highlights. No readable text or numbers, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Compare all 12 clubs",
+        "body": "Compare occupancy (bookings divided by seats) and entry rate (entries divided by bookings) side by side. High occupancy with low entry indicates seats held by members who do not attend."
+      },
+      {
+        "heading": "Fill rate by program",
+        "body": "See where each program fills and where capacity remains, across clubs and time slots. Use this to inform schedule changes."
+      },
+      {
+        "heading": "No-show rates",
+        "body": "View no-show rates by club, program and time slot. Highlight slots above the company average."
+      },
+      {
+        "heading": "Effects of credit settings",
+        "body": "Compare entry and no-show rates before and after recovery-time changes. The August 2026 example reducing recovery from 108 to 96 hours is identified with its period and source as sample comparison data. It is shown separately from statistics accumulated through your actions."
+      },
+      {
+        "heading": "Members and plans",
+        "body": "View member counts by plan, usage of Home Club Only and the number of paused memberships."
+      }
+    ]
+  },
+  {
+    "page_name": "Plans, credits and permissions",
+    "image_prompt": "Desktop admin UI mockup showing an abstract settings form with grouped input rows, toggles and a permission matrix grid. Light background, navy elements, coral toggles. No readable text, no logos. Vector, 16:9.",
+    "sections": [
+      {
+        "heading": "Plans and monthly fees",
+        "body": "Add plans and set monthly fees, access hours and eligible clubs. Changes apply from the next billing cycle, with existing members notified in advance."
+      },
+      {
+        "heading": "Credit limits and recovery time",
+        "body": "Set each plan's credit limit and time to recover one used credit. Changes recalculate pending recoveries from their original usage times. Review the affected member count and before-and-after schedules before applying. Completed recoveries and limit-processing results are not rewritten."
+      },
+      {
+        "heading": "Five booking parameters",
+        "body": "Set booking opening time (default: ten days before at the same time), cancellation deadline (30 minutes before), check-in deadline (ten minutes after), and maximum active waitlists (three). You can also change the same-day seat release time (five minutes after)."
+      },
+      {
+        "heading": "No-show rules and measures",
+        "body": "Set the no-show cutoff, suspension threshold (two by default) and reinstatement timing (the first of the next month by default). Edit the message members see when suspended here too."
+      },
+      {
+        "heading": "Assign permissions",
+        "body": "Assign permissions across staff, club administrator and head office administrator roles. By default, staff process entries, club administrators adjust credits and reverse no-shows, and only head office administrators configure plans and credits."
+      }
+    ]
+  }
+]

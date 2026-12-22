@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>スクラップハンター — 作品紹介 | proworks</title>
+  <meta name="description" content="スクラップハンター0.6.0の制作例。Lv10からのブレード進化、予兆で攻略するボス、段階的な育成とバックアップ付き新規開始を備えた、1人用ブラウザローグライトです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 見下ろし型ローグライト</p>
+        <h1 aria-label="スクラップハンター"><span style="white-space: nowrap">スクラップ</span><wbr><span style="white-space: nowrap">ハンター</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">戦いは自動に任せて</span><wbr><span style="white-space:nowrap">選ぶのはプレイヤー</span></p>
+      </div>
+      <div class="case-overview">
+        <p>廃棄された惑星から資源を持ち帰る、ブラウザで遊ぶ1人用のローグライトです。攻撃は自動で行われ、経験値がたまるたびに3つの候補から強化を選びます。15層の分岐する地図を1面約3分ずつ進み、5・10・15層のボスを目指します。機体を失っても装備とレベルは残り、拾ったチップでスキルツリーを広げて、また出撃します。</p>
+        <a class="work-link" href="/games/survivor/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">手を動かす量より</span><wbr><span style="white-space:nowrap">選ぶ回数を増やす</span></h2>
+        <p>プレイ中に続ける操作は移動だけに絞り、戦いの判断はレベルアップのたびに出る3つの候補と、地図の分かれ道へ集めました。武器を取り付ける向きと補助装備の組み合わせで、出撃ごとに違う機体ができあがります。</p>
+        <p>コンセプトは「死にながら強くなる」。機体を失っても装備・レベル・チップは持ち越します。スキルツリーでは武器枠や進化などの機能を増やし、武器9種・補助装備10種の解放Lvを1段階ずつ購入します。解放Lvは強化カードで育てられる上限で、購入だけでは装備や実際のレベルは変わりません。武器枠を最大まで解放し、鉄60で補助スロットを増設すれば、武器9系統と補助10種を同時に装備できます。進化武器は元の武器の上位形です。</p>
+        <p>解放Lvが高くなるほど必要なチップも増え、装備Lv10の解放には鉄200・結晶50・軌道8を使います。0.6.0より前に購入した解放Lvや手持ちのチップは引き継ぎ、価格の差額は徴収しません。ボスコアは5つの対象ボス面で、同じキャンペーン中は各面の初回クリア時に1個だけ手に入ります。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">暗い廃星の色で</span><wbr><span style="white-space:nowrap">情報を描き分ける</span></h2>
+        <p>濃紺の地に水色を合わせ、パネルは角丸と細い罫線でまとめました。装備と警告は琥珀色、レベルアップと結果は薄緑と、意味ごとに色を変えています。</p>
+        <p>3Dは外部素材を使わず、単純な立体とプログラムで描いた床だけで組みました。3つの地帯ごとに床の模様・舞う粒・光の色・環境音を変え、倒した敵は部品の破片になって飛び散ります。通常の回転ブレードは一定の半径で回ります。実際の装備をLv10まで育て、スキルツリーの進化回路を解放すると、精鋭箱で「拡縮ブレード」へ進化できます。追加の補助装備は不要です。進化後だけ3秒周期で軌道が拡大・収縮し、補助なしでは半径2.1〜4.9mの範囲を、見えている刃と当たり判定が一緒に動きます。効果音は CC0 の録音で、敵と武器は色だけでなく形でも見分けられるように設計しています。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">山場は短く止めて見せて</span><wbr><span style="white-space:nowrap">いつでも飛ばせる</span></h2>
+        <p>面ごとに落雷・穴・ベルトコンベア・廃材プレス・暗闇・重力井戸のギミックがあり、障害物の並びは出撃のたびに変わります。穴は以前の4倍の8個または12個に増やし、半径1.5〜2.5mへ小型化。予兆から開いて再び閉じ、すべてが閉じたタイミングで位置と大きさをランダムに変えます。重力井戸からは加速で脱出します。暗闇では自機の近くと時折走る細い光線を頼りに進み、瞬間移動の予告円と敵のシールド方向を見て回り込みます。</p>
+        <p>5体のボスはHPと防御を強化し、種類に応じて加速・減速・分裂・追尾する弾、横や弧を描く移動、ジャンプ着地などを追加しました。攻撃前の予兆と攻撃後の隙を見て対応できます。終盤の2体は回数制限付きで回復を試みますが、詠唱中に集中攻撃すると阻止できます。</p>
+        <p>出撃、番人とボスの登場、突破、機体喪失は数秒だけゲームを止めて札とカメラで見せ、どれもボタンやキーで飛ばせます。結果画面では撃破やスコアを数え上げ、15層のボスを倒すと短いエンディングが流れます。</p>
+        <p>移動はWASD・矢印キー・ゲームパッドの左スティック・画面左下の仮想スティックに対応し、攻撃は自動です。Shiftで加速、Xで機体固有スキルを使い、加速と潜行は8方向に対応します（Zで加速、Ctrlでもスキル）。Spaceは決定や演出スキップに使います。一時的な処理遅れで停止しにくくなるよう負荷の判定を改善し、遅れが続く場合は一時停止して再開を案内します。中断するとその時点が保存され、読み込み直してもタイトルから続きを再開できます。保存先はブラウザの中だけで、会員登録や決済、通信対戦の機能は持ちません。</p>
+        <p>「最初から始める」では、確認後に現在の進行と中断データを一組でバックアップしてから、Lv1・装備なし・チップ0の新しいキャンペーンへ切り替えます。初期武器はドリル・放電器・ドローンから1つを選びます。記録管理から以前の進行を復元でき、復元の取り消しにも対応します。音量や表示の設定はそのまま引き継ぎます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">画面の幅に合わせて</span><wbr><span style="white-space:nowrap">操作の方法も変える</span></h2>
+        <p>スマートフォン幅では上部の表示を1行にまとめ、装備の一覧は一時停止中だけ出して、戦場を広く見せます。プレイ中は左下の仮想スティックと右下の加速・スキルのボタンで操作します。スキルツリーは一覧と詳細を全画面で切り替え、購入後も選択位置を保ちます。戦闘後に開いたツリーからは結果画面へ戻れます。320px幅から縦・横の表示に対応し、OSの「動きを減らす」の設定にも合わせて、揺れや舞う粒を止めます。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>0.6.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / three.js / Vite</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/desktop.webp?v=20260929" data-enlarge aria-label="戦闘画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> スクラップハンター <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/desktop.webp?v=20260929" width="1409" height="763" alt="雨の降る錆びた鉄板の床で、ドリルを付けた自機を赤い敵が取り囲み、足元に落雷の予告の円が光る戦闘画面" fetchpriority="high">
+        </a>
+        <figcaption><span>雨と落雷の面。地帯ごとに床と光が変わる。</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/select.webp?v=20260929" data-enlarge aria-label="回収ルートの地図を拡大">
+          <img src="./images/select.webp?v=20260929" width="1409" height="763" alt="突破した面と進める面を線でつないだ分岐する地図と、選んだ面の種類・ギミック・手に入るチップを並べた回収ルートの画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>15層の分かれ道から次の面を選ぶ</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/play.webp?v=20260929" data-enlarge aria-label="ボスの登場の画面を拡大">
+          <img src="./images/play.webp?v=20260929" width="1409" height="763" alt="上下に黒い帯が入り、結晶坑道のボス「穿孔機」の名前の札と、とげの付いた巨大な機体を大きく映したボスの登場の画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>ボスの登場は止めて大きく見せる</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp?v=20260929" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp?v=20260929" width="375" height="812" alt="上部に1行のHP・経験値と残り時間、左下に仮想スティック、右下に潜行と加速のボタンを置いたスマートフォンの戦闘画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>1行のHUDで戦場を広く見せる</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/survivor/">スクラップハンターを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

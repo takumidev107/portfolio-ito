@@ -1,0 +1,47 @@
+{
+  "frames": {
+    "object_quarry_mine_entrance": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 64,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_outdoor_quarry_0.ed284159c270.png",
+    "size": {
+      "w": 72,
+      "h": 72
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "object_quarry_mine_entrance",
+        "source": "object/object_quarry_mine_entrance/main.png",
+        "sha256": "8c14cbabfe8895f7cc6a987a44be407270cb30ad011b2e5cddff0ab3c2183a24"
+      }
+    ]
+  }
+}

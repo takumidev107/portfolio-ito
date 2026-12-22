@@ -1,0 +1,125 @@
+/* The language control occupies existing header whitespace. */
+.language-switch{display:inline-flex;align-items:center;justify-content:center;min-width:58px;min-height:44px;padding:4px 8px;border:1px solid var(--line);border-radius:3px;background:var(--paper);font-size:12px;line-height:1.2;white-space:nowrap;flex-shrink:0}
+.site-header>.language-switch{position:absolute;left:calc(4% + 255px);top:50%;transform:translateY(-50%)}
+.workspace-top>.language-switch{margin-left:auto;margin-right:16px}
+html[lang="en"]{word-break:normal;overflow-wrap:normal}
+html[lang="en"] body{font-family:Arial,'Noto Sans JP',sans-serif;letter-spacing:0}
+html[lang="en"] h1,html[lang="en"] h2,html[lang="en"] h3{word-break:normal;overflow-wrap:normal;line-height:1.25;letter-spacing:-.025em}
+html[lang="en"] .phrase{display:inline;white-space:normal}
+html[lang="en"] .english-brand{width:235px;color:var(--ink);line-height:1.05}
+html[lang="en"] .english-brand>span{display:block;font:400 32px/1.05 Fraunces,Georgia,serif;letter-spacing:-.04em}
+html[lang="en"] .english-brand>small{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-top:5px}
+html[lang="en"] .site-header{gap:20px}
+html[lang="en"] .site-header nav{gap:20px}
+html[lang="en"] .head-reserve{gap:10px;white-space:nowrap}
+html[lang="en"] .hero h1{font-family:Fraunces,Georgia,serif;font-size:clamp(55px,6.1vw,96px);white-space:normal;line-height:1.05;letter-spacing:-.05em}
+html[lang="en"] .hero-line{display:block;width:auto;max-width:100%}
+html[lang="en"] .hero-letter{white-space:nowrap}
+html[lang="en"] .hero-copy{width:60%;padding-right:3%}
+html[lang="en"] .hero-description{max-width:32em}
+html[lang="en"] .hero-copy>.text-link{max-width:100%;width:fit-content}
+html[lang="en"] .place-label{font-size:11px;letter-spacing:0;flex-wrap:wrap;gap:0 18px}
+html[lang="en"] .hero-bottom{flex-wrap:wrap}
+html[lang="en"] .day-start{white-space:normal}
+html[lang="en"] #earliest-slot{gap:18px;flex-wrap:wrap}
+html[lang="en"] #earliest-slot>a{gap:16px;flex-wrap:wrap}
+html[lang="en"] .chapter-heading h2{font-size:clamp(28px,3vw,43px);max-width:22ch}
+html[lang="en"] .chapter p,html[lang="en"] .chapter small{overflow-wrap:normal}
+html[lang="en"] .promises h3{font-size:32px}
+html[lang="en"] .care-title{line-height:1.3}
+html[lang="en"] .care-duration small{font-size:12px}
+html[lang="en"] .person-quote{line-height:1.7}
+html[lang="en"] .route-map text{font-size:13px}
+html[lang="en"] .today-hours em{writing-mode:horizontal-tb;font-size:10px}
+html[lang="en"] .hours-panel th,html[lang="en"] .hours-panel td{padding-inline:6px;font-size:12px}
+html[lang="en"] .booking-aside dl{grid-template-columns:95px minmax(0,1fr)}
+html[lang="en"] .booking-aside dd{overflow-wrap:normal}
+html[lang="en"] .option{line-height:1.4;text-align:left;min-width:0}
+html[lang="en"] .option small{margin-top:4px}
+html[lang="en"] .option>span{min-width:0}
+html[lang="en"] .lunch-break{writing-mode:horizontal-tb;width:90px;white-space:normal;text-align:center;align-self:center}
+html[lang="en"] .confirmation{grid-template-columns:140px minmax(0,1fr)}
+html[lang="en"] .sidebar .english-brand{width:190px}
+html[lang="en"] .sidebar .english-brand>span{font-size:27px}
+html[lang="en"] .sidebar nav button{font-size:12px}
+html[lang="en"] .workspace-top{gap:12px}
+html[lang="en"] .workspace-top>span:first-child{min-width:0}
+html[lang="en"] .stats>div>span{display:block;padding-right:20px;line-height:1.5}
+html[lang="en"] .kanban{grid-template-columns:repeat(6,minmax(170px,1fr));overflow-x:auto;max-width:100%;padding-bottom:12px}
+html[lang="en"] .kanban-column h2{white-space:normal;min-height:30px}
+html[lang="en"] .patient-card,html[lang="en"] .week-event{overflow-wrap:normal}
+html[lang="en"] .week-calendar{grid-template-columns:repeat(7,minmax(140px,1fr));overflow-x:auto;max-width:100%}
+html[lang="en"] dialog h2{padding-right:22px}
+html[lang="en"] dialog p{overflow-wrap:break-word}
+html[lang="en"] #toast{max-width:calc(100vw - 32px);white-space:normal}
+@media(min-width:701px) and (max-width:1250px){
+  html[lang="en"] .site-header nav{display:none}
+  html[lang="en"] .head-reserve{margin-left:auto}
+  html[lang="en"] .mobile-menu{display:block}
+}
+@media(min-width:701px) and (max-width:1100px){
+  html[lang="ja"] .site-header>.language-switch{left:auto;right:4%;top:88px;transform:none;box-shadow:0 2px 8px #1d262b12}
+  html[lang="en"] .site-header>.language-switch{left:calc(4% + 210px)}
+  html[lang="en"] .english-brand{width:200px}
+}
+@media(min-width:701px) and (max-width:900px){
+  html[lang="en"] .service-options{grid-template-columns:1fr}
+  html[lang="en"] .day-band{flex-direction:column;gap:18px}
+  html[lang="en"] .time-period{width:100%;flex:auto}
+  html[lang="en"] .lunch-break{width:100%;align-self:auto;border-inline:0;border-block:1px solid var(--line);padding:7px}
+  html[lang="en"] .form-actions{flex-wrap:wrap;gap:12px}
+  html[lang="en"] .form-actions .button{max-width:100%;min-width:0;font-size:14px;padding:12px 14px;gap:12px;white-space:normal}
+  html[lang="en"] .form-actions .primary{flex-basis:100%}
+}
+@media(max-width:700px){
+  /* An attached tab keeps the original Japanese header's height and controls intact. */
+  .site-header>.language-switch{left:auto;right:17px;top:61px;transform:none;min-width:58px;box-shadow:0 2px 8px #1d262b12}
+  .site-header.header-hidden>.language-switch{visibility:hidden}
+  body:has(#chapter-menu:not([hidden])) .site-header>.language-switch{visibility:hidden}
+  html[lang="en"] .site-header{padding-left:20px;gap:8px}
+  html[lang="en"] .site-header .english-brand{width:175px}
+  html[lang="en"] .site-header .english-brand>span{font-size:29px}
+  html[lang="en"] .site-header .english-brand>small{font-size:10px}
+  html[lang="en"] .hero-copy{width:100%;padding-right:0}
+  html[lang="en"] .hero h1{font-size:clamp(40px,10.8vw,68px);line-height:1.1;margin:18px 0}
+  html[lang="en"] .hero-line{display:block!important}
+  html[lang="en"] .place-label{max-width:calc(100% - 64px);font-size:11px;display:block;line-height:1.5}
+  html[lang="en"] .place-label>span{display:block}
+  html[lang="en"] .hero-time>span{font-size:12px}
+  html[lang="en"] .hero-description{font-size:14px}
+  html[lang="en"] .chapter-heading h2{font-size:29px;max-width:100%}
+  html[lang="en"] .promises>div{grid-template-columns:82px minmax(0,1fr);gap:12px}
+  html[lang="en"] .promises h3{font-size:25px}
+  html[lang="en"] .care-row{grid-template-columns:68px minmax(0,1fr);gap:14px}
+  html[lang="en"] .care-title{font-size:19px}
+  html[lang="en"] .care-row>.text-link{width:auto}
+  html[lang="en"] .people h3{font-size:29px}
+  html[lang="en"] .hours-panel th,html[lang="en"] .hours-panel td{font-size:10px;padding-inline:3px}
+  html[lang="en"] .hours-panel th:first-child{font-size:10px}
+  html[lang="en"] .today-hours em{font-size:9px;line-height:26px}
+  html[lang="en"] .steps>span{display:flex;flex-direction:column;gap:5px;max-width:31%;font-size:11px}
+  html[lang="en"] .steps b{font-size:20px}
+  html[lang="en"] .page-heading h1{font-size:31px}
+  html[lang="en"] .page-time small{font-size:11px;margin-left:10px}
+  html[lang="en"] .booking-main h2{font-size:20px}
+  html[lang="en"] .option{font-size:12px}
+  html[lang="en"] .booking-aside dl{grid-template-columns:86px minmax(0,1fr)}
+  html[lang="en"] .date-grid small{font-size:11px}
+  html[lang="en"] .lunch-break{width:100%;align-self:auto}
+  html[lang="en"] .confirmation{grid-template-columns:92px minmax(0,1fr)}
+  html[lang="en"] .confirmation dd{overflow-wrap:anywhere}
+  html[lang="en"] .form-actions .button{min-width:0;font-size:13px}
+  html[lang="en"] .sidebar{grid-template-columns:minmax(0,1fr) auto;gap:12px 8px}
+  html[lang="en"] .sidebar .english-brand{width:128px}
+  html[lang="en"] .sidebar .english-brand>span{font-size:24px}
+  html[lang="en"] .sidebar .english-brand>small{font-size:9px}
+  html[lang="en"] .sidebar-bottom{max-width:145px;font-size:11px}
+  html[lang="en"] .staff-account{font-size:11px}
+  html[lang="en"] .staff-account small{font-size:10px}
+  html[lang="en"] .workspace-top{min-height:68px;height:auto;padding-block:10px;font-size:11px;gap:5px}
+  html[lang="en"] .workspace-top>.language-switch{margin-right:4px;min-width:52px;font-size:11px}
+  html[lang="en"] .workspace-top .live-dot{font-size:10px;white-space:nowrap}
+  html[lang="en"] .workspace-title h1{font-size:27px}
+  html[lang="en"] .stats>div>span{font-size:12px}
+  html[lang="en"] .workspace-tools>div{max-width:100%}
+}

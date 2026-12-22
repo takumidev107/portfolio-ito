@@ -1,0 +1,1 @@
+import{j as s}from"./app-7ac-wdTn.js";import{j as e,b as o,a as n,c as i}from"./enums-C5zM0nAg.js";const t="inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium";function p({status:a}){return s.jsx("span",{className:`${t} ${o[a]}`,children:e[a]})}function c({status:a}){return s.jsx("span",{className:`${t} ${i[a]}`,children:n[a]})}export{c as A,p as J};

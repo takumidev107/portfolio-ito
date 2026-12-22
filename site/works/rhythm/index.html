@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>リズムおしごと劇場 — 作品紹介 | proworks</title>
+  <meta name="description" content="リズムおしごと劇場の制作例。演目をクリアするたびに一座が加わり、空の劇場が満員へ近づく、ブラウザで遊ぶ2ボタンの音楽ゲームを紹介します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 2ボタンの音楽ゲーム</p>
+        <h1>リズム<br>おしごと劇場</h1>
+        <p class="case-lead">空の劇場が満員になるまで</p>
+      </div>
+      <div class="case-overview">
+        <p>仕事の動きをリズムへ置き換えた、ブラウザで遊ぶ1人用の音楽ゲームです。ノーツが流れるレーンを出さず、舞台の動きと短い合図だけで拍を取ります。演目をクリアするたびに一座が劇場に加わり、空だった客席が満員へ近づいていきます。</p>
+        <a class="work-link" href="/games/rhythm/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">一座の旅が</span><wbr><span style="white-space:nowrap">カーテンコールで完結する</span></h2>
+        <p>ハンマー工場やおもちキャッチなど、八つの演目にはそれぞれの一座がいます。70点以上でクリアするとその一座が劇場に加わり、客席の区画に観客が座ります。最後の「おしごと大フィナーレ」では八つの演目を再演したあと全員が舞台に集まり、70点以上ならカーテンコールが開きます。加わった順に一座がお辞儀をして最高得点を掲げ、満員御礼で幕を閉じます。</p>
+        <p>タイトルには観劇モードを置き、フィナーレを自動演奏で最後まで見られるようにしました。観劇モードは記録や解放に書き込みません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title">客席越しに舞台を見る</h2>
+        <p>カメラは客席の中ほどから舞台を見る構図を基本にし、手前に観客の影を置きました。観客は演奏の出来に合わせて手拍子から総立ちへと盛り上がり、最後の一打で照明が落ちて拍手が起こります。</p>
+        <p>3DモデルはQuaternius（CC0）の素材をBlenderのスクリプトで加工し、頂点の間引きとテクスチャの縮小、共通のお辞儀と歓声の動きを足しています。曲はOpenTracksの楽曲を加工して配信し、効果音はKenneyとOpenGameArtのCC0素材から演目ごとに選びました。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">曲を解析して</span><wbr><span style="white-space:nowrap">譜面を自動で組む</span></h2>
+        <p>譜面は曲の打点・区間・盛り上がりを解析し、演目ごとの動きの組み合わせと難しさの表から自動で組み立てています。判定は音声側の時計を基準にしていて、描画の速さに引きずられません。</p>
+        <p>操作はAとBの二つだけで、キーボード・画面のボタン・ゲームパッドのどれからでも入力できます。はじめに十六拍のタイミング調整で入力のずれを測ります。記録はブラウザの中だけに保存され、会員登録や決済、通信対戦の機能は持ちません。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">縦の画面では</span><wbr><span style="white-space:nowrap">ひな壇に並べ直す</span></h2>
+        <p>スマートフォンの縦画面では、全員集合をひな壇の段に並べ直し、AとBのボタンを下端へ固定して舞台の合図と重ならない位置に置いています。演目選びは、カードの操作と読み上げを保ったまま、背景に3Dの劇場を表示します。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / three.js / Vite / Web Audio API / Blender / Python</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/title.webp" data-enlarge aria-label="タイトル画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> リズムおしごと劇場 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/title.webp" width="1409" height="763" alt="満員の客席の前の舞台に、ハンマーを振るロボやもちをつかまえるうさぎ、寿司を握るパンダなど八つの一座が集まるイラストを置き、左にリズムおしごと劇場の見出しと公演をはじめる・観劇モードのボタンを並べたタイトル画面" fetchpriority="high">
+        </a>
+        <figcaption><span>八つの一座が集まる劇場の入口</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/finale.webp" data-enlarge aria-label="全員集合の演奏画面を拡大">
+          <img src="./images/finale.webp" width="1409" height="763" alt="紙吹雪の舞う紫の舞台のひな壇に、ロボ・森の合唱隊・ペンギン・うさぎ・パンダ・作業員・恐竜・宇宙船の八つの一座が並び、下にみんなで！の合図とピッタリの判定を出した最終演目の画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>最後の演目で八つの一座が舞台にそろう</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/curtain.webp" data-enlarge aria-label="カーテンコールの画面を拡大">
+          <img src="./images/curtain.webp" width="1409" height="763" alt="ひな壇に並んだ八つの一座の前に、満員御礼の大きな文字とご来場ありがとうございましたの一文を出したカーテンコールの画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>満員御礼で幕を閉じるカーテンコール</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="縦長の画面で、八つの一座をひな壇の段に詰めて並べ、下にみんなで！の合図とピッタリの判定、手前に観客の影を置いた最終演目の画面" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>縦の画面ではひな壇に並べ直す</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/rhythm/">リズムおしごと劇場を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

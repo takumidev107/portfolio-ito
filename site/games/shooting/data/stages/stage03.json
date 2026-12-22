@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 1,
+  "id": "stage03",
+  "name": {
+    "ja": "地脈の狭洞",
+    "en": "VEINBOUND CAVERN"
+  },
+  "place": {
+    "ja": "異星の洞窟",
+    "en": "ALIEN CAVERN"
+  },
+  "nameKey": "stage.stage03.name",
+  "worldSpeed": 42,
+  "enemyAttackStartZ": -110,
+  "bossTriggerSec": 90,
+  "bossId": "vein-devourer",
+  "environment": {
+    "theme": "cavern",
+    "ground": "cave",
+    "fogHex": "#484459",
+    "ambientHex": "#9bb3b1",
+    "hudHex": "#b3e6d6"
+  },
+  "spawnBands": [
+    {
+      "startSec": 0,
+      "endSec": 15,
+      "everySec": 1.1,
+      "choices": [
+        "mica-cloud",
+        "gorge-skimmer",
+        "virel-scout"
+      ],
+      "count": 7,
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 2.7,
+      "gapX": 2.8,
+      "spawnZ": -140
+    },
+    {
+      "startSec": 15,
+      "endSec": 30,
+      "everySec": 1.1,
+      "choices": [
+        "vault-faller",
+        "mica-cloud",
+        "rill-cross"
+      ],
+      "count": 7,
+      "formation": "arc",
+      "xCenter": 0,
+      "yCenter": 2.7,
+      "gapX": 2.8,
+      "spawnZ": -140
+    },
+    {
+      "startSec": 30,
+      "endSec": 45,
+      "everySec": 1.1,
+      "choices": [
+        "slate-crawler",
+        "gorge-skimmer",
+        "mica-cloud"
+      ],
+      "count": 7,
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.7,
+      "gapX": 2.8,
+      "spawnZ": -160
+    },
+    {
+      "startSec": 45,
+      "endSec": 60,
+      "everySec": 1.1,
+      "choices": [
+        "mica-cloud",
+        "vault-faller",
+        "rill-cross"
+      ],
+      "count": 7,
+      "formation": "chevron",
+      "xCenter": 0,
+      "yCenter": 2.7,
+      "gapX": 2.8,
+      "spawnZ": -140
+    },
+    {
+      "startSec": 60,
+      "endSec": 75,
+      "everySec": 1.1,
+      "choices": [
+        "mica-cloud",
+        "gorge-skimmer",
+        "rill-cross"
+      ],
+      "count": 7,
+      "formation": "arc",
+      "xCenter": 0,
+      "yCenter": 2.7,
+      "gapX": 2.8,
+      "spawnZ": -140
+    },
+    {
+      "startSec": 75,
+      "endSec": 90,
+      "everySec": 1.1,
+      "choices": [
+        "mica-cloud",
+        "vault-faller",
+        "gorge-skimmer"
+      ],
+      "count": 7,
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 2.7,
+      "gapX": 2.8,
+      "spawnZ": -140
+    },
+    {
+      "startSec": 45,
+      "endSec": 45.1,
+      "everySec": 1,
+      "choices": [
+        "rift-burrower"
+      ],
+      "count": 1,
+      "formation": "line",
+      "xCenter": 0,
+      "yCenter": 1.8,
+      "gapX": 0,
+      "spawnZ": -25,
+      "elite": true,
+      "warningSec": 2.5
+    }
+  ],
+  "obstacles": [
+    {
+      "type": "pillar",
+      "shape": "stone-pillar",
+      "atSec": 12,
+      "x": -6,
+      "y": 2,
+      "z": -95,
+      "halfExtents": [
+        1.1,
+        3.8,
+        1.2
+      ],
+      "warningSec": 2.4
+    },
+    {
+      "type": "pillar",
+      "shape": "stone-pillar",
+      "atSec": 25,
+      "x": 6,
+      "y": 2,
+      "z": -95,
+      "halfExtents": [
+        1.1,
+        3.8,
+        1.2
+      ],
+      "motion": {
+        "vx": -0.6,
+        "vy": 0
+      },
+      "warningSec": 2.7
+    },
+    {
+      "type": "rock",
+      "shape": "cave-rock",
+      "atSec": 38,
+      "x": 1,
+      "y": 4.8,
+      "z": -95,
+      "halfExtents": [
+        1.3,
+        1.1,
+        1.1
+      ],
+      "warningSec": 2.4,
+      "hp": 80
+    },
+    {
+      "type": "pillar",
+      "shape": "stone-pillar",
+      "atSec": 54,
+      "x": -5.8,
+      "y": 2,
+      "z": -95,
+      "halfExtents": [
+        1.1,
+        3.8,
+        1.2
+      ],
+      "warningSec": 2.4
+    },
+    {
+      "type": "rock",
+      "shape": "cave-rock",
+      "atSec": 67,
+      "x": 3,
+      "y": 0.2,
+      "z": -95,
+      "halfExtents": [
+        1.4,
+        1.1,
+        1.2
+      ],
+      "motion": {
+        "vx": -0.35,
+        "vy": 0.15
+      },
+      "warningSec": 2.7,
+      "hp": 80
+    },
+    {
+      "type": "pillar",
+      "shape": "stone-pillar",
+      "atSec": 81,
+      "x": 6,
+      "y": 2,
+      "z": -95,
+      "halfExtents": [
+        1.1,
+        3.8,
+        1.2
+      ],
+      "warningSec": 2.4
+    }
+  ],
+  "rankThresholds": {
+    "S": 32000,
+    "A": 24000,
+    "B": 15000
+  },
+  "parSec": 132,
+  "transition": {
+    "id": "cavern-entry",
+    "sec": 5
+  },
+  "assets": {
+    "models": "stage03",
+    "music": "stage03",
+    "bossMusic": "boss"
+  }
+}

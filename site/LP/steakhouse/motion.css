@@ -1,0 +1,10 @@
+/* Progressive enhancement: content and photos are visible without JavaScript. */
+.scan-line{position:absolute;top:0;bottom:0;width:1px;background:white;z-index:4;left:0;opacity:0;pointer-events:none}
+.photo-curtain{position:absolute;inset:0;pointer-events:none;background:var(--tomato);transform:scaleX(0);transform-origin:right}
+.js .menu-item:hover .photograph,.js .menu-item:focus-visible .photograph{opacity:0!important;transition:opacity .3s}
+.js .menu-item .photograph{transition:opacity .3s}
+.motion-desktop .training-viewport,.motion-desktop .process-viewport{overflow:visible}
+.motion-desktop .training-pin,.motion-desktop .process-pin,.motion-desktop .training-track,.motion-desktop .process-track{will-change:transform}
+.scene-interactive[data-phase="0"] .store-labels,.scene-interactive[data-phase="1"] .kitchen-labels,.scene-interactive[data-phase="2"] .kitchen-labels,.scene-interactive[data-phase="2"] .store-labels,.scene-interactive.is-moving .kitchen-labels,.scene-interactive.is-moving .store-labels{visibility:hidden}
+.scene-interactive[data-phase="0"] .map-labels,.scene-interactive[data-phase="1"] .map-labels{visibility:hidden}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.twin .photograph{clip-path:none!important;transform:none!important;opacity:1!important}.js .menu-item:hover .photograph,.js .menu-item:focus-visible .photograph{opacity:1!important}.site-header.is-hidden{transform:none}.store-wall{transform:none!important}}

@@ -1,0 +1,522 @@
+{
+  "frames": {
+    "portrait_n01_haru__neutral": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n01_haru__sad": {
+      "frame": {
+        "x": 140,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n01_haru__smile": {
+      "frame": {
+        "x": 276,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n01_haru__surprised": {
+      "frame": {
+        "x": 412,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n01_haru__worried": {
+      "frame": {
+        "x": 548,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n02_mio__neutral": {
+      "frame": {
+        "x": 684,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n02_mio__sad": {
+      "frame": {
+        "x": 820,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n02_mio__smile": {
+      "frame": {
+        "x": 956,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n02_mio__surprised": {
+      "frame": {
+        "x": 1092,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n02_mio__worried": {
+      "frame": {
+        "x": 1228,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n03_ren__neutral": {
+      "frame": {
+        "x": 1364,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n03_ren__sad": {
+      "frame": {
+        "x": 1500,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n03_ren__smile": {
+      "frame": {
+        "x": 1636,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n03_ren__surprised": {
+      "frame": {
+        "x": 1772,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n03_ren__worried": {
+      "frame": {
+        "x": 1908,
+        "y": 4,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n04_sana__neutral": {
+      "frame": {
+        "x": 4,
+        "y": 140,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n04_sana__sad": {
+      "frame": {
+        "x": 140,
+        "y": 140,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n04_sana__smile": {
+      "frame": {
+        "x": 276,
+        "y": 140,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n04_sana__surprised": {
+      "frame": {
+        "x": 412,
+        "y": 140,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    },
+    "portrait_n04_sana__worried": {
+      "frame": {
+        "x": 548,
+        "y": 140,
+        "w": 128,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 128,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_portrait_0.b9a444ddd6d5.png",
+    "size": {
+      "w": 2040,
+      "h": 272
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "portrait_n01_haru__neutral",
+        "source": "portrait/portrait_n01_haru/neutral.png",
+        "sha256": "fda8fd4d368a32e4953e90ff0efe65ebb74eed7020693631e61388549e9be2da"
+      },
+      {
+        "id": "portrait_n01_haru__sad",
+        "source": "portrait/portrait_n01_haru/sad.png",
+        "sha256": "381c39bfb1a25d53bcf16f4377237ea2a88bec3590c8ea1b958ee327ab1277b5"
+      },
+      {
+        "id": "portrait_n01_haru__smile",
+        "source": "portrait/portrait_n01_haru/smile.png",
+        "sha256": "9b12187706220ee1cb957f57738dcd47f90e6ba4010070bf9c5f769e34e108ac"
+      },
+      {
+        "id": "portrait_n01_haru__surprised",
+        "source": "portrait/portrait_n01_haru/surprised.png",
+        "sha256": "705cfc250f9b41d0f74185a5d4a9c9b817f3825f003aad5aae2cb7d990482597"
+      },
+      {
+        "id": "portrait_n01_haru__worried",
+        "source": "portrait/portrait_n01_haru/worried.png",
+        "sha256": "2ff1f864026d527af41e8ec68505e1b9e43807e19cea4b7c7d0593f52fb02d04"
+      },
+      {
+        "id": "portrait_n02_mio__neutral",
+        "source": "portrait/portrait_n02_mio/neutral.png",
+        "sha256": "c55e9f57149400fa39ebb54da79a64fbe6d018ef2b4b80937da38613537ecf88"
+      },
+      {
+        "id": "portrait_n02_mio__sad",
+        "source": "portrait/portrait_n02_mio/sad.png",
+        "sha256": "b8f824c898d5d0c0f4e575cf64ff6d4386d42dbad5870e6f4e74014cb304e954"
+      },
+      {
+        "id": "portrait_n02_mio__smile",
+        "source": "portrait/portrait_n02_mio/smile.png",
+        "sha256": "3e1fd253b8206cad21ce61b4d4c757af0bacdefe9eb937c60be999113e74c44f"
+      },
+      {
+        "id": "portrait_n02_mio__surprised",
+        "source": "portrait/portrait_n02_mio/surprised.png",
+        "sha256": "543f1f56e1c68ff593de8f29b123a6eb19583960f8cae1ac92bf0701e35f9d59"
+      },
+      {
+        "id": "portrait_n02_mio__worried",
+        "source": "portrait/portrait_n02_mio/worried.png",
+        "sha256": "e98308e10a7b02204f5f0a9bf2e1b5c04b186b224075b4aaff9a636e34f640e8"
+      },
+      {
+        "id": "portrait_n03_ren__neutral",
+        "source": "portrait/portrait_n03_ren/neutral.png",
+        "sha256": "d0697ddcaf1aaa538eae8a8133f15f5401e7aff3dbf135dffec4cbdb07de15dc"
+      },
+      {
+        "id": "portrait_n03_ren__sad",
+        "source": "portrait/portrait_n03_ren/sad.png",
+        "sha256": "5812e517f4e6aa825c8e7bea868934804d82e8efff1480e7290076302aa3b915"
+      },
+      {
+        "id": "portrait_n03_ren__smile",
+        "source": "portrait/portrait_n03_ren/smile.png",
+        "sha256": "22e9e9ec4f4ca8b5e304847608d6ab474d0aa0a83a1586b9238fc5dfd23f927e"
+      },
+      {
+        "id": "portrait_n03_ren__surprised",
+        "source": "portrait/portrait_n03_ren/surprised.png",
+        "sha256": "d185526f91c6bdd69b28687d2ce0021acf8565ad8f483de1c261bfb6b879681d"
+      },
+      {
+        "id": "portrait_n03_ren__worried",
+        "source": "portrait/portrait_n03_ren/worried.png",
+        "sha256": "06e292fd74fd072effa6300bc1d964156d54ffaa2c23abfa73ebdefe9263fdcc"
+      },
+      {
+        "id": "portrait_n04_sana__neutral",
+        "source": "portrait/portrait_n04_sana/neutral.png",
+        "sha256": "4a588bc5d47e50fc59bfd126e126c6c522f350b85619a5a4d8ba7db24fa67ed8"
+      },
+      {
+        "id": "portrait_n04_sana__sad",
+        "source": "portrait/portrait_n04_sana/sad.png",
+        "sha256": "8683d216ac3b950c167d82165dfa61480c668f8a9457bdefd38d035d8eaaf0d4"
+      },
+      {
+        "id": "portrait_n04_sana__smile",
+        "source": "portrait/portrait_n04_sana/smile.png",
+        "sha256": "7f8d0edc8fef17fc06e0da03909d43bdd6336c8b17db910fa39e8ef4c8288e74"
+      },
+      {
+        "id": "portrait_n04_sana__surprised",
+        "source": "portrait/portrait_n04_sana/surprised.png",
+        "sha256": "fdd0f9ef6b72b7352b8b6f98fd722a46ac56a522df125f572574c451470496eb"
+      },
+      {
+        "id": "portrait_n04_sana__worried",
+        "source": "portrait/portrait_n04_sana/worried.png",
+        "sha256": "6524b395f3400d11f8c34cae323b11a3c5fd18e91cbae797a69c3493f23b330e"
+      }
+    ]
+  }
+}

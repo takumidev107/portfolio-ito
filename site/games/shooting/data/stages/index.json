@@ -1,0 +1,4 @@
+{
+  "schemaVersion": 1,
+  "stages": ["stage01", "stage02", "stage03", "stage04", "stage05", "stage06"]
+}

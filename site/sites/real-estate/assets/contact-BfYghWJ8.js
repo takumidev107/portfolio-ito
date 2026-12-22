@@ -1,0 +1,1 @@
+import{t as o}from"./main-BK7eJSPi.js";import{p as a}from"./properties-DMnvgXqW.js";const i=new URLSearchParams(location.search).get("property"),e=a.find(r=>r.id===i),t=document.querySelector("[data-property-field]");e&&t&&(t.hidden=!1,t.querySelector("input").value=o("{0}（{1}・{2}・{3}）",e.name,e.id,e.ward,e.layout));

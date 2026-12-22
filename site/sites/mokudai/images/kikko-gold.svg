@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="116" viewBox="0 0 100 116">
+  <defs>
+    <g id="kikko" fill="none" stroke="#b18b3b" stroke-width="5" stroke-linejoin="miter">
+      <path d="M-6-29V-4L-28 9M6-29V-4L28 9M-22 19L0 6L22 19"/>
+    </g>
+  </defs>
+  <g opacity="0.2">
+    <use href="#kikko" x="25" y="0"/><use href="#kikko" x="75" y="29"/>
+    <use href="#kikko" x="25" y="58"/><use href="#kikko" x="75" y="87"/>
+    <use href="#kikko" x="25" y="116"/>
+    <use href="#kikko" x="-25" y="29"/><use href="#kikko" x="-25" y="87"/>
+    <use href="#kikko" x="125" y="0"/><use href="#kikko" x="125" y="58"/><use href="#kikko" x="125" y="116"/>
+  </g>
+</svg>

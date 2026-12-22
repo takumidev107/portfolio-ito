@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "skybreak-mvp-config",
+  "simulation": {
+    "hz": 60,
+    "maxStepsPerFrame": 4
+  },
+  "world": {
+    "playerZ": 0,
+    "groundY": -3.2,
+    "spawnZ": -140,
+    "cullBehindZ": 14,
+    "cullFarZ": -220
+  },
+  "camera": {
+    "fovDeg": 65,
+    "near": 0.1,
+    "far": 240,
+    "position": [0, 2.4, 11.5],
+    "lookAt": [0, 1.5, -40],
+    "aimPlaneZ": -80
+  },
+  "player": {
+    "armorMax": 100,
+    "moveSpeed": 14,
+    "acceleration": 84,
+    "deceleration": 101,
+    "routeModel": { "moveSpeed": 10, "acceleration": 60, "deceleration": 72 },
+    "hitRadius": 0.65,
+    "bounds": { "xMin": -7.5, "xMax": 7.5, "yMin": -1.6, "yMax": 6 },
+    "hitIFrameSec": 1.0,
+    "stageClearArmorHeal": 25
+  },
+  "dash": {
+    "durationSec": 0.38,
+    "invulnSec": 0.22,
+    "cooldownSec": 3.5,
+    "speed": 26
+  },
+  "weapons": {
+    "normal": { "intervalSec": 0.12, "damage": 10, "speed": 120, "ttlSec": 1.8, "radius": 0.14, "maxProjectiles": 128 },
+    "charge": { "chargeSec": 1.0, "damage": 45, "cooldownSec": 2.8, "radius": 0.65, "effectDurationSec": 0.18 },
+    "pulse": { "gaugeMax": 100, "cost": 100, "damageNormal": 20, "damageBoss": 10, "gaugePerKill": 10, "gaugePerGraze": 2 }
+  },
+  "enemyWeapons": {
+    "beam": { "warnSecMin": 0.9, "durationSec": 0.6, "halfWidth": 0.45, "sweepDegPerSecMax": 40, "damage": 25 },
+    "missile": { "speed": 22, "turnRateDegPerSec": 70, "homingStopDistance": 8, "lifetimeSec": 3.5, "maxActive": 6, "hp": 10, "damage": 20, "radius": 0.45 },
+    "mine": { "armSec": 0.8, "triggerRadius": 2.2, "blastRadius": 2.6, "fuseSec": 0.6, "lifetimeSec": 6, "hp": 10, "damage": 25 },
+    "debris": { "warnSecMin": 0.9, "speed": 30, "radius": 1.0, "damage": 20 }
+  },
+  "score": { "comboTimeoutSec": 3, "comboPerStep": 5, "comboMaxSteps": 19, "comboBonusPerStep": 0.1, "grazePoints": 10 },
+  "difficulty": {
+    "casual": { "damageMultiplier": 0.75, "enemyHpMultiplier": 0.8, "enemyShotSpeedMultiplier": 0.8, "maxEnemies": 12, "bossLanes": 2, "obstacleWarningScale": 1.4, "aimAssistDefault": true },
+    "standard": { "damageMultiplier": 1, "enemyHpMultiplier": 1, "enemyShotSpeedMultiplier": 1, "maxEnemies": 18, "bossLanes": 3, "obstacleWarningScale": 1, "aimAssistDefault": true },
+    "expert": { "damageMultiplier": 1.25, "enemyHpMultiplier": 1.2, "enemyShotSpeedMultiplier": 1.15, "maxEnemies": 24, "bossLanes": 4, "obstacleWarningScale": 1, "aimAssistDefault": false }
+  },
+  "graphics": { "quality": "auto", "dprCapLow": 1, "dprCapMedium": 1.5, "dprCapHigh": 2, "hudDprCap": 2 },
+  "aimAssist": { "mouseRadiusCssPx": 40, "gamepadRadiusCssPx": 90, "maxCorrectionDeg": 6 }
+}

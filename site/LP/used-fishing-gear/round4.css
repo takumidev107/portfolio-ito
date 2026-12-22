@@ -1,0 +1,18 @@
+/* The static fallback fades at the section edge, not above its clipped bounds. */
+.closing{background:#02080F}
+.closing-photo{inset:0;mask-image:linear-gradient(transparent,#000 22%,#000 82%,transparent)}
+.closing-waves{display:none;position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:-1}
+.week small{font-size:12px}
+
+/* A native scroll reveal: no additional pin or spacer. Photo above, water below. */
+.closing-enhanced .closing{height:180svh;min-height:0;align-items:flex-end}
+.closing-enhanced .closing-photo{clip-path:url(#morning-cut);mask-image:linear-gradient(transparent 0px,#000 64px,#000 calc(100% - 100px),transparent)}
+.closing-enhanced .closing-photo img{height:100svh;max-height:none;will-change:transform}
+.closing-enhanced .closing-waves{display:block}
+.closing-enhanced .closing-copy{padding-top:40px;padding-bottom:18svh}
+.closing-waves path{fill:none}
+.closing-light{stroke:#8AC8F4;stroke-width:42;opacity:.24;filter:blur(16px)}
+.closing-reflection{stroke:#EAF5FF;stroke-width:14;opacity:.25;filter:blur(3px)}
+.closing-wave-back{stroke:#AACFEB;stroke-width:3;opacity:.4}
+.closing-wave-front{stroke:#EEF8FF;stroke-width:1.5;opacity:.8}
+.closing-foam{fill:#E9F5FF;opacity:.65}

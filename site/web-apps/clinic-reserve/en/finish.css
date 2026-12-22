@@ -1,0 +1,30 @@
+@import './english.css?v=9049f44f38db';
+/* Round 3: content is printed above the wall, never under a blend overlay. */
+#app{isolation:isolate}.light-wall{z-index:0}#leaf-shadows{z-index:0;mix-blend-mode:normal;pointer-events:none}#sunflecks{display:none}.day-story,.booking-page,.inner-page{position:relative;z-index:1;background:transparent}footer{z-index:1}.photo-window,.noon-window{background:var(--paper)}.booking-main,.booking-aside,.notifications,.empty{background:var(--paper)}
+.about{padding-top:100px}.about-pin{overflow:visible}.about .soft-light{inset:5% 10%;width:80%;height:90%;max-width:80%;z-index:0;background:radial-gradient(ellipse closest-side at 50% 45%,#fff 0%,#fffffff0 32%,#ffffff70 58%,#ffffff00 92%);transform-origin:center;pointer-events:none}.hero-bottom{position:relative;transform:none}.is-opening .hero-description,.is-opening .hero-copy>.button,.is-opening .hero-copy>.text-link,.is-opening .hero-bottom{opacity:0}
+h1,h2,h3,.page-heading+p,.login-page>p,.empty p,.section-lead,.hero-description,.visit-intro p,.care-intro p{word-break:auto-phrase;text-wrap:balance}.phrase{display:inline-block;white-space:nowrap}.mobile-break{display:none}.page-heading{display:flex;gap:36px;align-items:center;margin:15px 0 20px}.page-heading h1{font-size:46px;line-height:1.5;font-weight:300;margin:0}.page-time{font:300 80px/1 Fraunces;letter-spacing:-.06em;white-space:nowrap}.page-time small{display:block;font:13px/1.5 'Noto Sans JP';letter-spacing:0;margin-top:10px}.empty{padding:32px 24px;max-width:670px}.empty h2{font-size:25px;line-height:1.6;margin:16px 0}.empty .empty-clock{display:block;width:65px;height:65px;margin:0 auto;color:var(--ink)}.empty p{font-size:15px;max-width:400px;margin:0 auto 22px}.my-grid{margin-top:32px}.appointment{background:var(--paper);padding:24px}.booking-page>.page-heading+p,.inner-page>.page-heading+p{font-size:16px}
+@media(max-width:700px){.about{padding-top:85px}.about .soft-light{inset:5% 10%;max-width:80%}.mobile-break{display:block}.chapter-heading h2{font-size:28px}.page-heading{gap:15px;align-items:start;flex-direction:column;margin:20px 0}.page-time{font-size:62px}.page-time small{display:inline-block;margin:0 0 0 16px;vertical-align:middle;font-size:12px}.page-heading h1{font-size:32px}.empty{padding:27px 18px}.empty h2{font-size:24px}.sidebar{display:grid;grid-template-columns:1fr auto;gap:12px;padding:18px 16px}.sidebar>.brand{grid-column:1}.sidebar-bottom{position:static;grid-column:2;grid-row:1 / span 2;display:flex;flex-direction:column;gap:8px;align-items:flex-end;max-width:170px}.sidebar nav{grid-column:1/-1;margin-top:4px;grid-row:3}.staff-account{gap:8px;text-align:right}.staff-account>span{line-height:1.6}.staff-account button{min-width:40px;min-height:40px}.sidebar .brand img{width:150px}.login-page>h1{font-size:30px}dialog h2{font-size:24px}dialog h3{font-size:19px}}
+@media(prefers-reduced-motion:reduce){.is-opening .hero-description,.is-opening .hero-copy>.button,.is-opening .hero-copy>.text-link,.is-opening .hero-bottom{opacity:1}.soft-light{display:none}}
+/* Readable pre-motion content and overflow protection. */
+html,body{overflow-x:clip}
+.photo-window{background:transparent}.photo-window img,.photo-window picture{background:var(--paper)}.photo-window:not(.hero-window) figcaption{padding:8px 0 0;background:transparent;color:var(--muted)}
+body:not(.motion-ready) .visit-viewport,body:not(.motion-ready) .gallery-viewport{overflow-x:auto;overscroll-behavior-x:contain}
+body:not(.motion-ready) .hero-letter,body:not(.motion-ready) .hero-description,body:not(.motion-ready) .hero-copy>.button,body:not(.motion-ready) .hero-copy>.text-link,body:not(.motion-ready) .hero-bottom{opacity:1!important;transform:none!important}
+body:not(.motion-ready) .dawn-wall,body:not(.motion-ready) .clock-before{display:none}body:not(.motion-ready) .clock-after{transform:none!important}body:not(.motion-ready) .hero-window picture{filter:none!important;clip-path:none!important}body:not(.motion-ready) .soft-light{display:none}
+body:not(.motion-ready) .photo-window{clip-path:none!important}body:not(.motion-ready) .story-line,body:not(.motion-ready) .promises>div,body:not(.motion-ready) [data-lines]{opacity:1!important}
+/* Round 5: full-bleed surfaces; reserve space only inside reading areas. */
+@media(min-width:701px){
+  body[data-route=home]{--reading-inset:max(166px,10vw)} /* Includes room for hanging Japanese punctuation. */
+  .day-story{width:100%}
+  .day-story .chapter,.hero-bottom,body[data-route=home] footer{padding-right:var(--reading-inset)}
+  .day-story .noon{padding-inline:0}.noon-copy{padding-right:var(--reading-inset)}
+  .hero-window figcaption{right:var(--reading-inset)}
+  .hero-bottom{flex-wrap:wrap}
+  .visit-viewport,.gallery-viewport{max-width:100%;overflow:hidden;mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 100px),transparent 100%)}
+  .visit-track,.gallery-track{padding-right:100px}
+  .sundial{right:18px}.hero h1{font-size:clamp(80px,6.8vw,112px)}
+}
+@media(max-width:700px){.sundial{transition:transform .3s,visibility .3s}.header-away .sundial:not(:focus-within){transform:translateY(-100px);visibility:hidden}.visit-viewport{overflow:visible!important}}
+.reduced-day .visit-viewport,.reduced-day .gallery-viewport{overflow-x:auto}
+@media(max-width:700px){body:has(.site-header:focus-within) .sundial{transform:none;visibility:visible}}
+@media(min-width:701px){.hero{display:grid;grid-template-columns:1fr;grid-template-rows:1fr auto}.hero-copy{grid-area:1/1}.hero-window{position:relative;grid-area:1/1;inset:auto;height:auto;align-self:stretch;justify-self:end}.hero-window picture{position:absolute;inset:0}.hero-bottom{grid-area:2/1}}

@@ -1,0 +1,410 @@
+{
+  "done": 70,
+  "http": [
+    {
+      "url": "http://localhost:8080/apps/fitstudion/en/api/v1/session/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/en/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/en/api/v1/public/lessons/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/en/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/en/api/v1/public/instructors/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/en/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/en/api/v1/public/programs/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/en/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/en/api/v1/public/plans/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/en/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/en/api/v1/public/clubs/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/en/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/api/v1/session/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/api/v1/public/lessons/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/api/v1/public/instructors/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/api/v1/public/plans/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/api/v1/public/clubs/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/fitstudion/api/v1/public/programs/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/fitstudion/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/hyperchat/api/media/",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/hyperchat/en/",
+        "/apps/hyperchat/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/sushi-order-system/api/v1/demo/start",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/sushi-order-system/admin/assets/e/",
+        "/apps/sushi-order-system/en/admin/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/apps/sushi-order-system/api/v1/demo/state",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/apps/sushi-order-system/en/",
+        "/apps/sushi-order-system/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/stages/stage03.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/stages/stage02.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/bosses.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/game.config.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/stages/stage01.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/stages/stage05.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/stages/stage04.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/games/shooting/data/stages/stage06.json",
+      "status": 404,
+      "type": "fetch",
+      "owners": [
+        "/games/shooting/en/",
+        "/games/shooting/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/sites/real-estate/images/property/int-09.webp",
+      "status": 404,
+      "type": "image",
+      "owners": [
+        "/sites/real-estate/en/search/",
+        "/sites/real-estate/search/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/sites/real-estate/images/property/int-08.webp",
+      "status": 404,
+      "type": "image",
+      "owners": [
+        "/sites/real-estate/en/search/",
+        "/sites/real-estate/search/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/sites/real-estate/images/property/int-03.webp",
+      "status": 404,
+      "type": "image",
+      "owners": [
+        "/sites/real-estate/en/search/",
+        "/sites/real-estate/search/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/sites/real-estate/images/property/int-07.webp",
+      "status": 404,
+      "type": "image",
+      "owners": [
+        "/sites/real-estate/en/search/",
+        "/sites/real-estate/search/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/sites/real-estate/images/property/int-12.webp",
+      "status": 404,
+      "type": "image",
+      "owners": [
+        "/sites/real-estate/en/search/",
+        "/sites/real-estate/search/"
+      ]
+    },
+    {
+      "url": "http://localhost:8080/sites/real-estate/images/property/int-05.webp",
+      "status": 404,
+      "type": "image",
+      "owners": [
+        "/sites/real-estate/en/search/",
+        "/sites/real-estate/search/"
+      ]
+    }
+  ],
+  "errors": [],
+  "brokenImages": [
+    {
+      "route": "/sites/real-estate/en/search/",
+      "images": [
+        "http://localhost:8080/sites/real-estate/images/property/int-09.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-05.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-07.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-03.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-08.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-12.webp"
+      ]
+    },
+    {
+      "route": "/sites/real-estate/search/",
+      "images": [
+        "http://localhost:8080/sites/real-estate/images/property/int-09.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-05.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-07.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-03.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-08.webp",
+        "http://localhost:8080/sites/real-estate/images/property/int-12.webp"
+      ]
+    }
+  ],
+  "overflow": [],
+  "auditFailures": [
+    {
+      "route": "/LP/kankindo/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/LP/kankindo/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/LP/kankindo/\", wai"
+    },
+    {
+      "route": "/LP/lalala-q4/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/LP/lalala-q4/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/LP/lalala-q4/\", w"
+    },
+    {
+      "route": "/LP/used-fishing-gear/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/LP/used-fishing-gear/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/LP/used-f"
+    },
+    {
+      "route": "/proworks/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/proworks/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/proworks/\", waiting u"
+    },
+    {
+      "route": "/sites/hiwadai-eye/access/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/hiwadai-eye/access/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites"
+    },
+    {
+      "route": "/sites/hiwadai-eye/en/access/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/hiwadai-eye/en/access/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/si"
+    },
+    {
+      "route": "/sites/hiwadai-eye/en/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/hiwadai-eye/en/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/hiw"
+    },
+    {
+      "route": "/sites/hiwadai-eye/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/hiwadai-eye/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/hiwada"
+    },
+    {
+      "route": "/sites/hvac/area/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/hvac/area/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/hvac/are"
+    },
+    {
+      "route": "/sites/hvac/en/area/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/hvac/en/area/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/hvac/"
+    },
+    {
+      "route": "/sites/kaitai/agency/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/kaitai/agency/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/kait"
+    },
+    {
+      "route": "/sites/kaitai/en/agency/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/kaitai/en/agency/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/k"
+    },
+    {
+      "route": "/sites/kotobune/column/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/kotobune/column/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/ko"
+    },
+    {
+      "route": "/sites/kotobune/en/column/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/kotobune/en/column/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites"
+    },
+    {
+      "route": "/sites/mens-esthetic/en/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/mens-esthetic/en/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/m"
+    },
+    {
+      "route": "/sites/mens-esthetic/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/mens-esthetic/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/mens"
+    },
+    {
+      "route": "/sites/mokudai/artisans/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/mokudai/artisans/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/m"
+    },
+    {
+      "route": "/sites/mokudai/en/artisans/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/mokudai/en/artisans/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/site"
+    },
+    {
+      "route": "/sites/mokudai/en/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/mokudai/en/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/mokudai"
+    },
+    {
+      "route": "/sites/mokudai/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/mokudai/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/mokudai/\","
+    },
+    {
+      "route": "/sites/nukuri/company/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/nukuri/company/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/nuk"
+    },
+    {
+      "route": "/sites/nukuri/en/company/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/nukuri/en/company/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/"
+    },
+    {
+      "route": "/sites/nukuri/en/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/nukuri/en/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/nukuri/e"
+    },
+    {
+      "route": "/sites/nukuri/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/nukuri/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/nukuri/\", w"
+    },
+    {
+      "route": "/sites/outdoor/cart/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/outdoor/cart/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/outdo"
+    },
+    {
+      "route": "/sites/outdoor/club/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/outdoor/club/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/outdo"
+    },
+    {
+      "route": "/sites/outdoor/en/cart/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/outdoor/en/cart/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/ou"
+    },
+    {
+      "route": "/sites/outdoor/en/club/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/outdoor/en/club/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/ou"
+    },
+    {
+      "route": "/sites/outdoor/en/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/outdoor/en/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/outdoor"
+    },
+    {
+      "route": "/sites/outdoor/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/outdoor/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/outdoor/\","
+    },
+    {
+      "route": "/sites/pharmachain/cases/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/pharmachain/cases/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sites/"
+    },
+    {
+      "route": "/sites/pharmachain/en/cases/",
+      "error": "page.goto: net::ERR_CONNECTION_REFUSED at http://localhost:8080/sites/pharmachain/en/cases/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:8080/sit"
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+.gallery-page { min-height: 100svh; background: radial-gradient(ellipse at 65% 0, #0b203333, transparent 550px), #04060b; }
+.gallery-header { max-width: 1440px; margin: auto; padding: 0 48px; height: 92px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #8edafa15; }
+.gallery-back { display: inline-flex; align-items: center; gap: 10px; font-size: 11px; color: #9bb0c9; transition: color .2s; }
+.gallery-back:hover, .gallery-footer a:hover { color: #8edafa; }
+.gallery-back > span { font: 400 20px var(--english); }
+.gallery-main { max-width: 1440px; padding: 0 48px; margin: auto; }
+.gallery-intro { padding: 83px 0 50px; }
+.gallery-eyebrow { margin: 0 0 24px; color: #8edafa; font: 800 10px var(--english); letter-spacing: .24em; }
+.gallery-eyebrow > span { color: #5c7894; font-size: 8px; margin-left: 12px; letter-spacing: .15em; }
+.gallery-intro h1 { font-size: clamp(30px, 3.4vw, 48px); line-height: 1.6; }
+.gallery-mobile-break { display: none; }
+.gallery-lead { font-size: 13px; color: #9bb0c9; line-height: 2; letter-spacing: .04em; margin-top: 22px; }
+.gallery-filters { display: flex; flex-wrap: wrap; gap: 10px; padding-bottom: 34px; border-bottom: 1px solid #8edafa1a; }
+.gallery-filters > button { display: flex; align-items: center; gap: 10px; min-height: 38px; padding: 9px 15px; border: 1px solid #8edafa24; border-radius: 999px; background: #0c172366; color: #9bb0c9; font-size: 11px; transition: border-color .2s, color .2s, background .2s; }
+.gallery-filters > button > span { color: #7690a8; font: 600 10px var(--english); }
+.gallery-filters > button:hover { border-color: #8edafa88; color: #eaf3ff; }
+.gallery-filters > button[aria-pressed='true'] { border-color: #42b9fb99; background: #0a9ff021; color: #c5eeff; box-shadow: inset 0 1px 0 #8edafa18; }
+.gallery-filters > button[aria-pressed='true'] > span { color: #8edafa; }
+.gallery-results-header { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; margin: 36px 0 24px; }
+.gallery-result-kicker { margin: 0 0 9px; font: 800 9px var(--english); color: #42b9fb; letter-spacing: .21em; }
+.gallery-results-header h2 { font: 700 23px/1.6 var(--serif); letter-spacing: .06em; margin: 0; }
+.gallery-results-header h2 > span { margin-left: 18px; color: #5b829f; font: 500 18px var(--english); }
+.gallery-search { display: flex; align-items: center; gap: 10px; width: 270px; min-height: 40px; border-bottom: 1px solid #8edafa44; }
+.gallery-search svg { width: 17px; height: 17px; fill: none; stroke: #8ba8c2; stroke-width: 1; flex-shrink: 0; }
+.gallery-search input { width: 100%; border: 0; background: none; color: #eaf3ff; font: 400 11px 'Zen Kaku Gothic New', sans-serif; padding: 10px 0; outline: none; }
+.gallery-search:focus-within { border-color: #8edafa; }
+.gallery-search input::placeholder { color: #7892ab; }
+.gallery-result-status { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.gallery-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 42px 24px; }
+.work-card { min-width: 0; }
+.work-card > a { display: block; }
+.work-card-image { position: relative; aspect-ratio: 1440 / 792; overflow: hidden; border: 1px solid #8edafa24; border-radius: 6px; background: #0c1521; }
+.work-card-image > img { width: 100%; height: 100%; object-fit: cover; object-position: top; display: block; transition: transform .5s, opacity .5s; }
+.work-card-image > span { position: absolute; inset: auto 0 0; display: flex; justify-content: space-between; align-items: center; padding: 30px 18px 14px; background: linear-gradient(transparent, #04060be6); font: 800 9px var(--english); color: #eaf3ff; letter-spacing: .15em; opacity: 0; transform: translateY(8px); transition: opacity .3s, transform .3s; }
+.work-card-image i { font: 400 19px var(--english); font-style: normal; }
+.work-card a:hover .work-card-image > img { transform: scale(1.035); opacity: .8; }
+.work-card a:hover .work-card-image > span, .work-card a:focus-visible .work-card-image > span { opacity: 1; transform: translateY(0); }
+.work-card-text { padding: 17px 0 0; }
+.work-card-text > p:first-child { font: 700 8px/1.5 var(--english); letter-spacing: .12em; color: #7295b2; margin: 0 0 9px; }
+.work-card-text > div { display: flex; align-items: flex-start; gap: 18px; justify-content: space-between; }
+.work-card h3 { font-size: 15px; line-height: 1.7; margin: 0; font-weight: 500; color: #d9e7f5; }
+.work-card-text > div > span { flex-shrink: 0; color: #8edafa; font: 400 21px var(--english); }
+.work-card .work-card-description { margin: 10px 0 0; color: #859cb2; font-size: 11px; line-height: 1.9; }
+.gallery-empty { padding: 70px 20px; text-align: center; color: #9bb0c9; font-size: 14px; }
+.gallery-empty button { padding: 10px 18px; color: #8edafa; border: 1px solid #8edafa33; background: #0a9ff010; border-radius: 999px; }
+.gallery-footer { margin-top: 74px; padding: 26px 0 32px; border-top: 1px solid #8edafa1a; display: flex; justify-content: space-between; align-items: center; color: #9bb0c9; font-size: 11px; }
+.gallery-footer > span { font: 700 8px var(--english); color: #5e7a93; letter-spacing: .16em; }
+@media (max-width: 980px) {
+  .gallery-header, .gallery-main { padding-inline: 24px; }
+  .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gallery-intro { padding-top: 60px; }
+}
+@media (max-width: 520px) {
+  .gallery-header { height: 78px; padding-inline: 18px; }
+  .gallery-main { padding-inline: 18px; }
+  .gallery-back { font-size: 9px; gap: 6px; }
+  .gallery-intro { padding: 44px 0 28px; }
+  .gallery-intro h1 { font-size: 30px; }
+  .gallery-mobile-break { display: inline; }
+  .gallery-eyebrow { font-size: 9px; margin-bottom: 19px; }
+  .gallery-eyebrow > span { display: block; margin: 8px 0 0; font-size: 7px; }
+  .gallery-lead { font-size: 11px; margin-top: 18px; }
+  .gallery-filters { gap: 8px; padding-bottom: 26px; }
+  .gallery-filters > button { min-height: 36px; font-size: 10px; padding: 8px 12px; gap: 7px; }
+  .gallery-results-header { flex-direction: column; align-items: stretch; gap: 14px; margin: 28px 0 22px; }
+  .gallery-results-header h2 { font-size: 22px; }
+  .gallery-search { width: 100%; }
+  .gallery-grid { grid-template-columns: 1fr; gap: 32px; }
+  .work-card h3 { font-size: 15px; }
+  .work-card .work-card-description { font-size: 12px; }
+  .work-card-image > span { opacity: 1; transform: none; }
+  .gallery-footer { margin-top: 48px; }
+}

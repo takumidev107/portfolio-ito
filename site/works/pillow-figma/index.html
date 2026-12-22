@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ブリーズピロー（Figma） — 作品紹介 | proworks</title>
+  <meta name="description" content="横向き寝の枕「ブリーズピロー」の応援購入LPを、Figmaで幅1080の縦長の板に組み直したデザインの制作例。29の変数・19の文字のスタイル・8つの部品と、申し込みの5画面をつないだプロトタイプ、25のブロックごとのデザインのポイントを解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .case-overview > p:first-child a { text-decoration: underline; }
+    .proto-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; min-width: 222px; min-height: 56px; margin-top: 12px; padding: 18px 28px; border: 1px solid var(--accent); border-radius: 4px; color: #fff; font-weight: 700; text-decoration: none; }
+    .proto-link:hover { background: var(--accent); }
+    .case-overview .proto-link { display: flex; width: fit-content; }
+    .case-actions { display: inline-grid; max-width: 100%; }
+    .case-actions .proto-link { width: auto; }
+    .case-actions .work-link { border: 1px solid transparent; }
+    .proto-tour { grid-column: 1 / -1; }
+    .proto-tour > p:not(.section-number) { max-width: 760px; }
+    .proto-screens { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+    .proto-screens figure { margin: 0; }
+    .proto-screens img { display: block; width: 100%; height: auto; border: 1px solid #42453c; }
+    .proto-screens figcaption { margin-top: 12px; color: #c4c6bd; font-size: 14px; line-height: 1.7; }
+    .proto-screens figcaption span { margin-right: 10px; color: var(--accent); font-size: 12px; letter-spacing: .1em; }
+    .board-tour { grid-column: 1 / -1; }
+    .board-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 80px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); column-gap: 64px; align-items: start; padding-top: 48px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { grid-column: 2; grid-row: 1; position: sticky; top: 32px; max-width: 600px; }
+    .tour-shot { grid-column: 1; grid-row: 1; margin: 0; border: 1px solid #42453c; background: #fff; }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .footer-visit { overflow-wrap: anywhere; }
+    .proto-compare { grid-column: 1 / -1; }
+    .proto-compare > p { max-width: 760px; }
+    .compare-panes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+    .compare-pane { margin: 0; min-width: 0; }
+    .compare-pane figcaption { margin-bottom: 12px; color: #c4c6bd; font-size: 14px; letter-spacing: .04em; }
+    .compare-pane iframe { display: block; width: 100%; height: min(78vh, 760px); border: 1px solid #42453c; background: #fff; }
+    @media (max-width: 900px) {
+      .proto-compare { grid-row: 4; }
+      .compare-panes { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 28px; }
+      .compare-pane iframe { height: 560px; }
+      .case-intent { grid-row: 5; }
+      .case-design { grid-row: 6; }
+      .visual-design { grid-row: 7; }
+      .case-feature { grid-row: 8; }
+      .visual-feature { grid-row: 9; }
+      .case-responsive { grid-row: 10; }
+      .visual-responsive { grid-row: 11; }
+      .case-info { grid-row: 12; }
+      .proto-tour { grid-row: 13; }
+      .proto-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+      .board-tour { grid-row: 14; }
+      .tour-list { margin-top: 36px; gap: 48px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 20px; padding-top: 32px; }
+      .tour-text, .tour-shot { grid-column: auto; grid-row: auto; }
+      .tour-text { position: static; }
+      .tour-shot { max-width: 400px; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Figma <span>／</span> クラウドファンディングLP</p>
+        <h1>ブリーズピロー</h1>
+        <p class="case-lead"><span style="white-space:nowrap">応援購入のLPを</span><br><span style="white-space:nowrap">1080幅の板に組み直す</span></p>
+      </div>
+      <div class="case-overview">
+        <p>コードで作った<a href="/works/pillow/">ブリーズピローの応援購入LP</a>を、Figmaの中で幅1080の縦長の板として組み直したデザインファイルです。応援購入のページは1080幅の画像を縦に並べて作ることが多いため、その幅に合わせました。色・余白・角丸を29の変数に、文字を19のスタイルに、ボタンや小見出しなどを8つの部品にまとめ、25のブロックと1つの帯をAuto Layoutで組んでいます。申し込みの5画面も足し、板のボタンからクリックで進めるプロトタイプにしました。下の「プロトタイプ」と「ブロックごとのポイント」で解説します。</p>
+        <div class="case-actions">
+          <a class="work-link" href="https://www.figma.com/design/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239" target="_blank" rel="noopener">Figma で開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a class="proto-link" href="https://www.figma.com/proto/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A239&amp;page-id=1%3A238" target="_blank" rel="noopener">プロトタイプを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。Figmaのファイルは閲覧のみで共有しています（ログインしなくても見られます）。</p>
+      </div>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/board.webp" data-enlarge aria-label="板を4か所で切り出して並べた画像を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Figma ／ ブリーズピロー 応援購入LP <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/board.webp" width="1409" height="763" alt="Figmaの暗いキャンバスに、幅1080の板を4か所で切り出して並べた画像。左から02 ファーストビュー、10 夜の章、17 3つの構造、23 リターンと保証から下の部分" fetchpriority="high">
+        </a>
+        <figcaption><span>幅1080・高さ60,139の板を4か所で切り出す</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section proto-compare" aria-labelledby="compare-title">
+      <h2 id="compare-title"><span style="white-space:nowrap">デザインのファイルと</span><wbr><span style="white-space:nowrap">プロトタイプを並べて</span></h2>
+      <p>デザインのファイルは、拡大や移動をして板の中を見られます。プロトタイプは、板のボタンから申し込みの画面へ進めます。どちらも板の先頭から始まります。</p>
+      <div class="compare-panes">
+        <figure class="compare-pane">
+          <figcaption>デザインのファイル</figcaption>
+          <iframe src="https://embed.figma.com/design/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=5-346&amp;embed-host=share" title="Figmaのデザインのファイル（ブリーズピロー 応援購入LP）" loading="lazy" allowfullscreen></iframe>
+        </figure>
+        <figure class="compare-pane">
+          <figcaption>プロトタイプ</figcaption>
+          <iframe src="https://embed.figma.com/proto/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A239&amp;page-id=1%3A238&amp;embed-host=share" title="Figmaのプロトタイプ（ブリーズピロー 応援購入LP）" loading="lazy" allowfullscreen></iframe>
+        </figure>
+      </div>
+    </section>
+    <div class="case-copy">
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title">スマホの組みを2.77倍に</h2>
+        <p>LPのスマートフォン（幅390）の組みを、1080÷390＝約2.77倍にして板に移しました。PCの組み（1024px以上）はコードの側にだけあります。</p>
+        <p>2.77倍にすると、LPの10〜12pxの注記や札は28〜33pxになります。画像として縮めて見られても読めるよう、板の文字はすべて36px以上にそろえました。板で新しく足した言葉はありません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの基礎</p>
+        <h2 id="design-title"><span style="white-space:nowrap">色も余白も文字も</span><wbr><span style="white-space:nowrap">名前で選べるように</span></h2>
+        <p>色14・透けた色4・余白7・角丸4の29個を変数にし、塗り・線・余白・角丸を変数に結びました。余白はLPの値を2.77倍すると半端な数がばらつくので、上下は22・33・55・78・111・176の6段、左右は56に寄せています。</p>
+        <p>文字のスタイルは見出し6・本文8・数字5の19個で、見出しと数字はLINE Seed JP、本文はNoto Sans JPです。LPでは13〜128pxの十数通りあった数字の大きさは、36・44・72・140・180の5段に寄せ、価格や割合や年号をこのどれかに当てました。効果のスタイルは影とぼかしの5つ、部品は返金保証の一言つきのボタン・眉・番号のピン・モニターの感想・ヘッダー・下の帯の6つと、申し込みの画面のための申し込みのヘッダー・進み具合の2つで、文字はコンポーネントのプロパティで差し替えます。</p>
+        <p>画面の上に固定するヘッダーと、スマートフォンの下に出るボタンは画面の部品なので、板には入れず「デザインの基礎」のページに置きました。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 組み方と点検</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">プラグインで組み</span><wbr><span style="white-space:nowrap">板をまるごと点検</span></h2>
+        <p>変数・スタイル・部品と「デザインの基礎」のページ、25のブロックと帯は、自作の開発用プラグインで作りました。ロゴとアイコンはLPと同じく、画像生成で描いた絵をなぞったSVGを読み込み、線と影の色を変数に結んでいます。各ブロックは縦のAuto Layoutで、中の枠もAuto Layoutです（絵の部品を重ねる枠だけは例外）。LPの動く絵は、動きを減らす設定で止まる最後の形を描いています。</p>
+        <p>組んだあとで板を点検し、36px未満の文字・スタイルの無い文字・変数に結んでいない単色の塗り・Auto Layoutでない枠が、どれも0であることを確かめました。板の文字は書き出してLPの本文と照らし合わせ、304個すべてがLPにあることも確かめています。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 見つけたこと</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">変数に結んだ塗りは</span><wbr><span style="white-space:nowrap">不透明度が効かない</span></h2>
+        <p>塗りを変数に結ぶと、その塗りは変数の色の不透明度で描かれ、塗りに付けた不透明度は無視されました。写真の上の白い札や夜の章の枠線のように透けた色が要る所は、透けた値を持つ色の変数（accentの8%・night-inkの18%・paperの80%と95%）を作って結んでいます。</p>
+        <p>取り込んだSVGの塗りを変数に結び直したときも透け具合が消えたので、透け具合はその形の不透明度へ移しました。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.1.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>Figmaでのデザイン（LPの組み直し）</dd></div>
+          <div><dt>使用ツール</dt><dd>Figma・自作の開発用プラグイン</dd></div>
+          <div><dt>板の大きさ</dt><dd>1080 × 60,139px（25ブロックと帯）</dd></div>
+          <div><dt>プロトタイプ</dt><dd>申し込みの5画面（1080 × 2338px）・つなぎ16本</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/basics.webp" data-enlarge aria-label="デザインの基礎のページの全体を拡大">
+          <img src="./images/basics-top.webp" width="1409" height="763" alt="「デザインの基礎」のページの上の部分。左から色の変数18個の見本、見出しと本文の文字のスタイルの見本、余白7段と角丸4段、返金保証の一言つきのボタン・眉・番号のピン・モニターの感想・ヘッダー・下の帯・申し込みのヘッダー・進み具合の部品" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">全体を見る <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">変数・スタイル・部品を</span><wbr><span style="white-space:nowrap">1枚のページにまとめる</span></span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/auto-layout.webp" data-enlarge aria-label="ブロック20のAuto Layoutの設定を開いた画面を拡大">
+          <img src="./images/auto-layout.webp" width="1622" height="916" alt="Figmaで20 ほかの対策との違いを選んだ画面。左のレイヤーに25のブロック、中央に5列の比べる表、右のパネルに縦のオートレイアウト・間隔78・左右のパディング0・上下176・塗りcolor/panel" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">表のブロックは左右の</span><wbr><span style="white-space:nowrap">余白を外して板の端まで</span></span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/variables.webp" data-enlarge aria-label="色の変数の一覧を開いた画面を拡大">
+          <img src="./images/variables.webp" width="1622" height="916" alt="Figmaのバリアブルの画面。ブリーズピローのコレクションに29個、color 18・space 7・radius 4のグループ。色の一覧の末尾のaccent-8・night-ink-18・paper-80・paper-95は、不透明度8%・18%・80%・95%を持つ" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>透けた色は不透明度を持つ変数にする</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section proto-tour" aria-labelledby="proto-title">
+      <p class="section-number" aria-hidden="true">05 — プロトタイプ</p>
+      <h2 id="proto-title"><span style="white-space:nowrap">板のボタンから</span><wbr><span style="white-space:nowrap">申し込みの5画面へ</span></h2>
+      <p>板だけでは部品の見本にしか見えないので、LPの申し込みの5画面（リターン・お届け先・お支払い・ご確認・完了）を足し、板のボタンからクリックで進めるプロトタイプにしました。画面はスマートフォンの390×844を2.77倍した1080×2338で、画面の枠で中身を切り抜いて縦にスクロールさせています。上の申し込みのヘッダーと、リターンの画面の下の合計の帯は、スクロールしても動きません。</p>
+      <p>板の「リターンを見る」はLPと同じく23のリターンへ0.8秒でスクロールし、2つの「リターンを選ぶ」はリターンの画面へ進みます。進むボタンは画面を左へ押し出し、戻るリンクは右へ戻します（0.3秒）。ヘッダーの「プロジェクトに戻る」と完了の画面のボタンは、溶けるように板へ戻ります。つなぎは16本です。</p>
+      <p>お届け先の欄・選んだお支払い方法・確認の中身は入った形で描き、プロトタイプでできることは進む・戻るだけにしました。部品には申し込みのヘッダーと、いまの段を5つのバリアントで切り替える進み具合を足し、ボタンの部品には返金保証の一言を出すか消すかのプロパティを付けて、画面の進むボタンでは一言を消しています。画面の文字も36px以上で、LPの申し込みの文と照らし合わせました。違うのは、LPが計算で作る値（価格・残り・合計・番号）と見本の入力値と、語の途中で折れないよう足した改行だけです。</p>
+      <a class="proto-link" href="https://www.figma.com/proto/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A239&amp;page-id=1%3A238" target="_blank" rel="noopener">プロトタイプを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      <ol class="proto-screens">
+        <li><figure><img src="./images/order/1.webp" width="540" height="1169" alt="1 リターン。進み具合の1が青い丸、見出し「リターンを選ぶ」、超早割30%OFFのブリーズピロー1個を数量1で選んだカードと2個セットのカード、下に合計13,090円と「お届け先へ進む」のボタンの帯" loading="lazy" decoding="async"><figcaption><span>1</span>リターン</figcaption></figure></li>
+        <li><figure><img src="./images/order/2.webp" width="540" height="1169" alt="2 お届け先。リターンの段がチェックになった進み具合と、お名前・ふりがな・郵便番号・都道府県・市区町村・番地の欄に見本の値を入れた入力欄" loading="lazy" decoding="async"><figcaption><span>2</span>お届け先</figcaption></figure></li>
+        <li><figure><img src="./images/order/3.webp" width="540" height="1169" alt="3 お支払い。クレジットカードを選んだ3つのお支払い方法と、「確認へ進む」のボタンと「お届け先に戻る」のリンク" loading="lazy" decoding="async"><figcaption><span>3</span>お支払い</figcaption></figure></li>
+        <li><figure><img src="./images/order/4.webp" width="540" height="1169" alt="4 ご確認。リターンと合計13,090円、お届け先、お支払い方法、お届けの時期のカード" loading="lazy" decoding="async"><figcaption><span>4</span>ご確認</figcaption></figure></li>
+        <li><figure><img src="./images/order/5.webp" width="540" height="1169" alt="5 完了。チェックの印と「応援購入ありがとうございます」、応援購入の番号SY20261111-4827、これからのお知らせの3つの段、「プロジェクトのページへ戻る」のボタン" loading="lazy" decoding="async"><figcaption><span>5</span>完了</figcaption></figure></li>
+      </ol>
+    </section>
+    <section class="case-section board-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">06 — ブロックごとのポイント</p>
+      <h2 id="tour-title">25のブロックを上から順に</h2>
+      <p>板の25のブロックと帯を、<a href="/LP/pillow/">元のLP</a>からどう組み直したかとあわせて紹介します。画像は板から書き出して縮めたものです。実際の大きさはFigmaのファイルで見られます。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>サムネイル</h3>
+            <p>一覧に小さく並ぶ画像なので、商品の写真のカード（角丸 m）に、白い札の商品名・題字・いびき音の数字を重ねました。青い札の「平均58%減」は、58だけを数字の「中」、ほかを「札」の段にして、1つの文字のレイヤーの中で大きさを分けています。注記も36pxです。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/01.webp" width="800" height="576" alt="01 サムネイル。枕の写真に商品名の札と題字「横向きで寝息おだやかに。」と青い札「いびき音 平均58%減」を重ね、下に注記" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>ファーストビュー</h3>
+            <p>中央に見出しを置き、枕の写真に2つの吹き出しを重ねました。吹き出しの地はpaperの95%と「吹き出し」の影で、写真がわずかに透けます。指す線はaccentです。</p>
+            <p>下の3つの札は144pxのアイコンと「ラベル」の文字です。アイコンはLPと同じSVGで、線をink、影をsky-2に結びました。最後に返金保証の一言つきのボタンの部品を置き、一言の印は塗りの盾をgoldにしています。ボタンの文字は、部品のプロパティで「リターンを見る」にしています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/02.webp" width="800" height="1467" alt="02 ファーストビュー。見出し「上を向いても枕が横へ戻す。」、センターリッジとブリーズポケットの吹き出しを重ねた枕の写真、3つの札、「リターンを見る」のボタン" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>ヒーロー</h3>
+            <p>写真に文字を重ねるブロックです。写真と、inkの40%から0へのグラデーションを枠の塗りに重ね、文字はAuto Layoutの子にしました。枠の高さは1350に決め、中身に合わせて縮めません。文字には「写真の上の文字」の影を付けています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/03.webp" width="800" height="1000" alt="03 ヒーロー。上を暗くした寝室の写真に白い文字「明かりを消したらふたりで夢の中へ。」" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>Q&amp;A</h3>
+            <p>問いの箱から、ruleからaccentへのグラデーションの線で答えへつなぎます。LPで19pxだった問いの文字は「H3」にそろえ、QとAは「見出し/小」にしました。答えはディスプレイの見出しで、「向き」だけをaccentの色にしています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/04.webp" width="800" height="1904" alt="04 Q&amp;A。問いの箱「枕を替えて何が変わるの？」から線でつないだ答え「変わるのは眠っているときの向きです。」と、横向きで眠る男性の写真" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>しくみ</h3>
+            <p>LPの図はSVGの中に文字があります。板では文字を外に出してFigmaの文字にし、図は形だけを取り込みました。図の説明をあとから直せます。2つの図の枠はruleの線と角丸 mで、下に凡例と注記を置きました。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/05.webp" width="800" height="2178" alt="05 しくみ。仰向けと横向きで舌のつけ根と空気の通り道を比べる2つの図と凡例" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>朝には上を向いている</h3>
+            <p>ある1晩の寝る向きの帯は、区間ごとの長方形を横に並べて描きました。区間の幅は、LPの割合（22時から6時までの横向きと仰向け）から計算しています。帯は角丸 pillで切り抜き、14晩のうちの「約4晩」は数字の「大」です。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/06.webp" width="800" height="1264" alt="06 朝には上を向いている。22時から6時までの寝る向きの帯と、「約4晩」の数字" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>07</span>形のひみつ</h3>
+            <p>LPでは頭が尾根から転がる動く絵です。板は動かないので、はじめの頭を薄く残し、転がる向きを点線の矢印で示しました。3つの段の札は、LPで折り返す位置に合わせて2行にしています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/07.webp" width="800" height="1120" alt="07 形のひみつ。水色の地に、尾根に乗った頭が横へ転がる絵と、3つの段の札" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>08</span>測ってみた</h3>
+            <p>「平均58%減」は、58だけを数字の「特大」、ほかを「中」にしました。比べる棒は、いつもの枕を100、ブリーズピローを42の長さにして、色はsky-2とaccentです。名前の列は288に決め、棒の長さは残りの幅から割合で計算しています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/08.webp" width="800" height="1017" alt="08 測ってみた。「平均58%減」の大きな数字と、いつもの枕とブリーズピローの2本の棒" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>09</span>朝も昼も</h3>
+            <p>6つの場面の丸い写真（300×300、角丸 pill）を、折り返すAuto Layoutで3つずつ並べました。添え書きは36pxだと1行8字までなので、語の切れ目で2行にそろえています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/09.webp" width="800" height="1293" alt="09 朝も昼も。6つの場面の丸い写真を3つずつ2行に並べ、それぞれに2行の添え書き" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>帯</span>自分にあったまくらを</h3>
+            <p>夜の章の前に挟んだ、番号のない帯です。積み上げた枕に長い首をあずけて眠るキリンの写真に、「自分にあったまくらを」の一言を重ねました。明るい壁の上なので暗いグラデーションは敷かず、文字はinkのまま、03・15と同じく枠の高さを1350に決めています。板の上では09と10のあいだに並ぶよう、名前を「09.5」にしました。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/09.5.webp" width="800" height="1000" alt="自分にあったまくらを の帯。積み上げた5つの枕に長い首をあずけて眠るキリンの写真の左上に、紺の文字「自分にあったまくらを」" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>10</span>夜の章 いくつ当てはまりますか</h3>
+            <p>ここから3つのブロックは夜の章で、地はnightです。板の幅いっぱいの写真（高さ720）の下に、6つのチェックの枠を2列に並べ、行ごとに高さをそろえました。</p>
+            <p>枠線はnight-inkの18%で、白い線が強く出ません。アイコンはLPと同じSVGを88pxで置き、線をnight-ink、影をnight-inkの18%に結びました。札はLPで折り返す位置で改行し、1行8字が収まるよう枠の左右の余白をxsにしています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/10.webp" width="800" height="1699" alt="10 夜の章。紺の地に夜の寝室の写真と、6つのチェックの枠" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>11</span>いびきを気にしているあなたへ</h3>
+            <p>11と12は、プラグインの同じ関数で組みました。夜の地に写真（高さ1210）、左に8pxの線（night-sub）を引いたH3、本文、締めの小見出しの順です。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/11.webp" width="800" height="1887" alt="11 いびきを気にしているあなたへ。紺の地にベッドの端に座る男性の写真と、左に線を引いた見出しと本文" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>12</span>そばで聞いているご家族へ</h3>
+            <p>11と同じ組み方に、ご家族の側の文を入れました。2つの話が同じ形で並びます。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/12.webp" width="800" height="1696" alt="12 そばで聞いているご家族へ。紺の地に目を開けたまま横になる女性の写真と、見出しと本文" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>13</span>いびきを言われた経験</h3>
+            <p>円グラフは楕円のarcDataで、43%の弧をskyの輪に重ねて描きました。43は数字の「特大」、%は「中」です。下の箱のH3には、「眠る姿勢。」だけディスプレイの見出しとaccentを混ぜています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/13.webp" width="800" height="1726" alt="13 いびきを言われた経験。43%の円グラフと、「見落としがちなのは眠る姿勢。」の箱" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>14</span>つくった人</h3>
+            <p>地はpanelです。つくった人の写真（高さ1210）の下に、眉の部品・名前・本文・H3（ink-2）とaccentの小見出し・試作の写真・4枚のあゆみのカードを並べました。</p>
+            <p>カードの年号と数は数字の「中」とaccentで、2列の行ごとに高さをそろえています。最後の文の「7つ」は、文の途中に数字の「小」を混ぜました。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/14.webp" width="800" height="3287" alt="14 つくった人。試作の枕を持つ代表の写真、本文、作業台に並んだ試作の写真、4枚のあゆみのカード" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>15</span>肩をたたかれずに</h3>
+            <p>03と同じ写真に文字を重ねる型ですが、文字を枠の下に寄せ、グラデーションも下から上へ向けました。枠の高さは1350です。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/15.webp" width="800" height="1000" alt="15 肩をたたかれずに。下を暗くした写真に白い文字「肩をたたかれずに朝を迎える。」" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>16</span>ロール＆ステイ構造</h3>
+            <p>地はskyです。分解図の写真（高さ726）の上の番号は、番号のピンの部品のインスタンスです。写真の上のピンにだけ、外側に白い縁（paperの80%、11px）を足しました。下の一覧にも同じピンを使っています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/16.webp" width="800" height="1429" alt="16 ロール＆ステイ構造。水色の地に枕の分解図と3つの番号のピン、ピンを使った一覧" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>17</span>3つの構造</h3>
+            <p>3枚のカード（paper・角丸 m）の「POINT 01」は、数字の「札」とaccentです。LPの押す・沈む動く絵は、最後の形をskyの線で囲んで描きました。</p>
+            <p>カードの中にモニターの感想の小さな箱（sky）とチェックのアイコンを置き、3枚目には68cmと約63cmの幅の棒を長さの比で描いています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/17.webp" width="800" height="3331" alt="17 3つの構造。水色の地に3枚のカード。中央を押した枕の絵、くぼみを押した絵、真上から見た枕と幅の棒" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>18</span>横向きのまま目覚めた朝</h3>
+            <p>割合の行は、名前と棒を縦に積み、右に数字を置きました。ブリーズピローの84%は数字の「大」とaccent、いつもの枕の27%は「中」です。間の下向きの矢印はsky-2のSVGです。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/18.webp" width="800" height="904" alt="18 横向きのまま目覚めた朝。いつもの枕27%とブリーズピロー84%の棒と、間の下向きの矢印" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>19</span>ふたりの寝室で</h3>
+            <p>写真（高さ645）・H2・本文の3つだけで組んだブロックです。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/19.webp" width="800" height="1282" alt="19 ふたりの寝室で。朝の寝室の写真と見出しと本文" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>20</span>ほかの対策との違い</h3>
+            <p>LPではスマートフォンで表が横にスクロールします。板にはスクロールが無いので、表だけ左右の余白を外して板の端まで広げ（列の幅は248と208が4つ）、5列を1枚に収めました。</p>
+            <p>36pxの文字が列に入るよう、見出しとセルの文字は語の切れ目で2行に折っています。ブリーズピローの列の地はaccentの8%です。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/20.webp" width="800" height="1691" alt="20 ほかの対策との違い。板の端まで広げた5列の比べる表。ブリーズピローの列だけ青い" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>21</span>モニターの感想</h3>
+            <p>5つ目の星は、その文字の範囲の塗りにグラデーションを掛け、90%の位置でgoldからruleへ切り替えて半分だけ金色にしました。グラデーションは文字の枠全体にかかるので、5つ目の真ん中が90%の位置になります。</p>
+            <p>LPで横にスクロールする感想の列は、2列にすると47pxの言葉が1行7字で細切れになるので、モニターの感想の部品を1列に縦に並べました。ご家族の感想だけ地をskyにしています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/21.webp" width="800" height="1991" alt="21 モニターの感想。星4.5の評価と、縦に並べた4人の感想の吹き出し" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>22</span>消耗品なし</h3>
+            <p>3年の費用は、テープを100、ブリーズピローを40の長さの棒で比べました。差額の19,760円は数字の5段の「中」で、LPより控えめですが段を増やしていません。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/22.webp" width="800" height="1047" alt="22 消耗品なし。テープとブリーズピローの3年の費用の棒と、「超早割なら3年で19,760円の差。」" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>23</span>リターンと保証</h3>
+            <p>割引の段の高さは、LPの132pxを2.77倍した366から20%ずつ低くし、上の角だけ角丸 xsの変数に結びました。選んだリターンのカードはaccentの線を6、ほかはruleの線を3にしています。</p>
+            <p>返金保証の印は、goldの丸に点線（dashPattern）の丸を重ねて描きました。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/23.webp" width="800" height="3044" alt="23 リターンと保証。13,090円の価格、5つの割引の段、3つのリターンのカード、返金保証の印、ボタン" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>24</span>素材と仕様・質問</h3>
+            <p>仕様の表は見出しの列を200にして、本文の列に19字の行を1行で収めました。LPで開け閉めできる「よくある質問」は、初めの2つを開いた形、残りを閉じた形で見せ、開いた問いには上向き、閉じた問いには下向きの山のアイコンを置いています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/24.webp" width="800" height="4117" alt="24 素材と仕様・質問。4枚の素材の写真、仕様の表、初めの2つを開いたよくある質問" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>25</span>クロージング</h3>
+            <p>03と同じ写真に文字を重ねる型（高さ1350）の下に、H2と返金保証の一言つきのボタンの部品を置きました。02と同じ部品で、文字だけ「リターンを選ぶ」に替えています。</p>
+          </div>
+          <figure class="tour-shot"><img src="./images/blocks/25.webp" width="800" height="1598" alt="25 クロージング。写真の上の白い文字「寝息をそよ風に。」と、見出し「今夜からふたりで眠ろう。」と「リターンを選ぶ」のボタン" loading="lazy" decoding="async"></figure>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="https://www.figma.com/design/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239" target="_blank" rel="noopener">ブリーズピローのFigmaのファイルを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

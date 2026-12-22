@@ -1,0 +1,47 @@
+{
+  "frames": {
+    "object_bench": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 64,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_outdoor_shared_0.bf15ba5cb3d7.png",
+    "size": {
+      "w": 72,
+      "h": 40
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "object_bench",
+        "source": "object/object_bench/main.png",
+        "sha256": "9f82c82c2b28ed618749ed07f7cd08a85943a2fb3571232961b553800fadc537"
+      }
+    ]
+  }
+}

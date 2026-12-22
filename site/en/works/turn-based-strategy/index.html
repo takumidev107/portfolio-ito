@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CROWNBOUND — Project details | proworks</title>
+  <meta name="description" content="CROWNBOUND is a browser-based turn-based strategy game about protecting a king, recruiting troops, capturing towns and using terrain and unit matchups to your advantage.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> Turn-based strategy</p>
+        <h1>CROWNBOUND</h1>
+        <p class="case-lead">Protect your king and advance through four kingdoms.</p>
+      </div>
+      <div class="case-overview">
+        <p>A browser-based turn-based strategy game in which players protect the young King Eldan, recruit troops, capture villages and cities for income, and use terrain and unit matchups to defeat enemy kings. A 12-chapter campaign begins at a watchtower at dawn, introducing new units each chapter before battles with three or four factions and ancient dragons. Free matches against the computer and two-to-four-player hotseat matches on one device are also available.</p>
+        <a class="work-link" href="/games/turn-based-strategy/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Classic territory strategy in a browser.</h2>
+        <p>The game brings classic territory-based strategy to the browser: move and attack with one unit at a time, then pass the turn once all have acted. Thirteen unit types, including swordsmen, spearmen, archers, knights, mages, griffins and ancient dragons, each have strengths and weaknesses. Forests help defense; mountains block arrow and spell lines of sight. Units consume food each turn, so distant troops need supplies from priests or bases.</p>
+        <p>Experienced units can choose a promotion from options specific to their type, with 11 advanced unit types in total. Game rules are separate from rendering. The same starting state and sequence of commands always produce the same result, including random outcomes.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Pixel-art units, with factions marked by color and shape.</h2>
+        <p>Front, back and side sprites were prepared for each unit, changing orientation as it walks. Seven terrain types each have four tile variations, and water moves gently. Arrows, magic and dragon fire fly during attacks, followed in sequence by damage numbers and counterattacks.</p>
+        <p>Factions use blue, orange, green and purple alongside shape markers such as diamonds, triangles and circles. Unit counts and HP bars appear above troops, making the board readable without relying on color alone.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">See accuracy and damage before attacking.</h2>
+        <p>Selecting a target shows hit probability, the damage range and whether it can counterattack before committing. Forecasts do not consume random numbers, so checking them repeatedly does not alter the outcome. Ten manual save slots and three autosave slots are available, along with JSON export and replay from the first move.</p>
+        <p>The map editor places terrain, facilities and units, sets starting funds and a round limit, and launches a playtest directly. It supports up to 100 undo steps, automatic map generation and map-playability validation. Five music tracks, two jingles and 12 sound effects were made for the game using music and sound-generation tools.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">Mouse and keyboard commands, with a mobile-width layout.</h2>
+        <p>In a desktop browser, click a unit and choose Move, Attack, Capture, Skill or Wait. Tab selects a unit that has not acted, E ends the turn and Space fast-forwards effects. At smartphone widths, the board and command panel stack vertically.</p>
+        <p>Settings include animation speed (off, 1×, 2× or 4×), reduced motion, text size and high contrast. After opening it once, the game remains playable at the same URL if the connection drops. A run of 1,000 computer-versus-computer matches checked for invalid commands and stalled progress.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design, artwork, audio &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Canvas 2D / Web Worker / IndexedDB / Web Audio / Vite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop (mouse &amp; keyboard) / smartphone-width layouts</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/turn-based-strategy/images/battle-forecast.webp?v=20261021" data-enlarge aria-label="Enlarge combat forecast screenshot">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> CROWNBOUND <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/turn-based-strategy/images/battle-forecast.webp?v=20261021" width="1408" height="792" alt="On a grassland battlefield, blue-marked griffin units from the Kingdom of Vald surround the green-marked King of Mileria at upper right. The side panel forecasts an attack on the king: 83% hit chance, 37–45 damage and a counterattack, above an Execute attack button. The top shows round 03/28 and 595 G." fetchpriority="high">
+        </a>
+        <figcaption><span>Check accuracy and damage before committing.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/turn-based-strategy/images/title.webp?v=20261021" data-enlarge aria-label="Enlarge title screen">
+          <img src="/works/turn-based-strategy/images/title.webp?v=20261021" width="1408" height="792" alt="Title screen with sunset mountains and a cliff-top castle behind the CROWNBOUND title. New game, Free match, Create map and Load save buttons sit on the left. A king in a blue cape stands on the road to the castle at lower right." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The story begins with a king looking toward a castle.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/turn-based-strategy/images/editor.webp?v=20261021" data-enlarge aria-label="Enlarge map editor screenshot">
+          <img src="/works/turn-based-strategy/images/editor.webp?v=20261021" width="1408" height="792" alt="Map editor with a central 24×12 map. Kings and troops from four blue, green, purple and orange factions occupy the corners, with cities and forts in the center. Terrain and placement tools sit on the left; round limit and starting funds on the right. Undo and Playtest buttons appear above, with a map-validation success message below." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Build a map and playtest it immediately.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="/works/turn-based-strategy/images/phone.webp?v=20261021" data-enlarge aria-label="Enlarge smartphone-width screenshots">
+          <img src="/works/turn-based-strategy/images/phone.webp?v=20261021" width="1408" height="792" alt="Two smartphone-width screens: the title and buttons stack vertically on the left; the battlefield on the right places round and funds at the top, the board in the middle, and objectives and an End turn button below." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>A vertical layout at smartphone widths.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/turn-based-strategy/en/">Open CROWNBOUND <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

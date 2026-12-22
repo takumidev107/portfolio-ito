@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王冠戦記 CROWNBOUND — 作品紹介 | proworks</title>
+  <meta name="description" content="王冠戦記 CROWNBOUNDの制作例。王を守りながら兵を雇い、町を占領し、地形と兵種の相性を読んで進む、ブラウザで遊ぶターン制の戦略ゲームです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> ターン制戦略</p>
+        <h1>王冠戦記</h1>
+        <p class="case-lead"><span style="white-space:nowrap">王を守り兵を雇い</span><wbr><span style="white-space:nowrap">四王の境界を進む</span></p>
+      </div>
+      <div class="case-overview">
+        <p>若き王エルダンを守りながら兵を雇い、村や都市を占領して資金を増やし、地形と兵種の相性を読んで敵の王を倒す、ブラウザで遊ぶターン制の戦略ゲームです。夜明けの見張り台から始まる全12章のキャンペーンでは、章ごとに新しい兵種が加わり、3勢力・4勢力の戦いや古竜との戦いへ進みます。CPU相手の自由対戦と、1台の端末を交代で使う2〜4人の対戦もできます。</p>
+        <a class="work-link" href="/games/turn-based-strategy/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">一手ごとに考える</span><br><span style="white-space:nowrap">昔ながらの</span><wbr><span style="white-space:nowrap">陣取りを今の画面で</span></h2>
+        <p>部隊を1体ずつ動かして攻撃し、全員が動き終えたら手番を渡す、昔ながらの陣取り型の戦略ゲームを、ブラウザですぐに遊べる形で作りました。剣兵・槍兵・弓兵・騎士・魔導士・グリフォン・古竜など13の兵種には得意と苦手があり、森は守りやすく、山は弓や魔法の射線をさえぎります。部隊は毎ターン食料を使うので、遠くへ出た部隊には司祭や拠点からの補給が要ります。</p>
+        <p>戦いで経験を積んだ部隊は、兵種ごとの候補から選んで上位の兵種へ昇格します（上位の兵種は全部で11種）。ルールの計算は画面の表示と切り離して作り、同じ初期状態に同じ命令を順に与えれば、乱数も含めて必ず同じ結果になります。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">ドット絵の兵と地形</span><br><span style="white-space:nowrap">勢力は色と形の</span><wbr><span style="white-space:nowrap">両方で見分ける</span></h2>
+        <p>兵は正面・背面・横向きの絵をこの作品のために用意し、歩くと向きが変わります。地形は7種類をそれぞれ4通りの柄で敷き詰め、水面はゆっくり揺れます。攻撃では矢や魔法や竜の炎が飛び、ダメージの数字と反撃が順に出ます。</p>
+        <p>勢力は青・橙・緑・紫の色に加えて、◆・▲・●などの形の印でも区別しています。部隊の上には人数とHPの帯を出し、色だけに頼らずに盤面を読めるようにしました。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">攻撃の前に</span><wbr><span style="white-space:nowrap">命中とダメージが分かる</span></h2>
+        <p>攻撃する相手を選ぶと、実行する前に命中の確率・ダメージの幅・反撃の有無が出ます。予測で乱数は使わないので、何度確かめても結果は変わりません。記録は手動10枠と自動3枠に保存でき、JSONファイルへの書き出しと、最初の一手からの再生もできます。</p>
+        <p>マップエディタでは、地形・施設・部隊を置いて初期資金と制限ラウンドを決め、そのまま試遊できます。100回まで元に戻せ、地図の自動生成と、遊べる地図かどうかの検査も入れました。BGM5曲・ジングル2曲・効果音12種は、作曲と効果音を作る道具でこの作品のために作りました。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">マウスと</span><wbr><span style="white-space:nowrap">キーボードで指揮し</span><br><span style="white-space:nowrap">スマートフォンの</span><wbr><span style="white-space:nowrap">幅にも収まる</span></h2>
+        <p>パソコンのブラウザでは、部隊をクリックして「移動」「攻撃」「占領」「特技」「待機」を選びます。Tabキーで未行動の部隊へ移り、Eキーでターンを終え、Spaceキーで演出を早送りできます。スマートフォンの幅では、盤面と指揮の欄が縦に並ぶ画面に組み替わります。</p>
+        <p>演出の速さ（なし・1倍・2倍・4倍）、動きを減らす設定、文字の大きさ、高いコントラストを選べます。一度開けば、回線が切れても同じURLで遊べます。CPU同士の1000試合の連続対戦で、不正な命令や進行の停止が起きないことを確かめました。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.1.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・画像・音・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / React / Canvas 2D / Web Worker / IndexedDB / Web Audio / Vite</dd></div>
+          <div><dt>対応画面</dt><dd>PC（マウス・キーボード）・スマートフォン幅</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/battle-forecast.webp?v=20261021" data-enlarge aria-label="攻撃予測の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> CROWNBOUND <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/battle-forecast.webp?v=20261021" width="1408" height="792" alt="草原の戦場の右上で、青い印のヴァルド王領のグリフォン隊が、緑の印のミレリア王の周りに集まっている画面。右の欄に「戦闘予測 王への攻撃」として命中83%・ダメージ37–45・反撃ありの数字と「攻撃を実行」のボタンが出ている。上部にラウンド03/28と資金595G" fetchpriority="high">
+        </a>
+        <figcaption><span>攻撃の前に命中とダメージを確かめる</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/title.webp?v=20261021" data-enlarge aria-label="タイトル画面を拡大">
+          <img src="./images/title.webp?v=20261021" width="1408" height="792" alt="夕焼けの山並みと崖の上の城を背に、左に「CROWN BOUND 王冠戦記」の題字と「はじめから」「自由対戦」「地図をつくる」「記録を開く」のボタンが並ぶタイトル画面。右下の城へ続く道に、青いマントの王が立っている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>城を見上げる王から物語が始まる</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/editor.webp?v=20261021" data-enlarge aria-label="マップエディタの画面を拡大">
+          <img src="./images/editor.webp?v=20261021" width="1408" height="792" alt="マップエディタの画面。中央に24×12の地図があり、四隅に青・緑・紫・橙の4勢力の王と兵、中央に都市と砦が置かれている。左に地形と配置の道具、右に制限ラウンドと各勢力の初期資金の欄、上に「元に戻す」「試遊する」のボタン、地図の下に「マップ検証に合格」と出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>地図を作ってそのまま試遊する</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/phone.webp?v=20261021" data-enlarge aria-label="スマートフォン幅の画面を拡大">
+          <img src="./images/phone.webp?v=20261021" width="1408" height="792" alt="スマートフォンの幅で表示した2つの画面。左はタイトル画面で題字とボタンが縦に並び、右は戦場で、上にラウンドと資金、中央に盤面、下に作戦目標と「ターン終了」のボタンが並んでいる" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>スマートフォンの幅では縦に組み替える</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/turn-based-strategy/">王冠戦記を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

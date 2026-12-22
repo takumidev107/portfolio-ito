@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Saber — Project details | proworks</title>
+  <meta name="description" content="Space Saber is a solo browser-based 3D rail shooter with six stages across alien grasslands, a city at dusk, caves, space, an asteroid field and a mothership, each ending in a boss fight.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> 3D rail shooter</p>
+        <h1>Space Saber</h1>
+        <p class="case-lead">From alien grasslands to the heart of a mothership.</p>
+      </div>
+      <div class="case-overview">
+        <p>A solo browser-based 3D rail shooter that carries players through six stages while they shoot down enemies. Stage 1, Verdant Frontier, begins with a spacecraft landing on grasslands where emerging plants and leaping beasts attack. Stage 2, Lumen Metropolis, threads between buildings, bridges, crane arms and closing gates. Stage 3, Veinbound Cavern, races through a tight cave between rock walls and ceilings. Stage 4, Astral Rift, pits the player against formations emerging from a mothership in space. Stage 5, Shatterstream, weaves through moving rocks toward the ship, and stage 6, The Inner Sanctum, takes the fight inside. Each stage ends with a large boss. Completing all six leads to an escape from the mothership, a return to a blue planet and a score summary for all six stages. Lock onto enemies one at a time, then hold fire to send homing shots in lock order.</p>
+        <a class="work-link" href="/games/shooting/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">New scenery, enemies and hazards in every stage.</h2>
+        <p>An earlier version changed the colors of three zones in a corridor of light, but play was much the same throughout. Version 3.0.0 reworked each stage&#x27;s setting, enemies, obstacles, boss and music to expand on classic arcade 3D shooters. Version 3.1.0 added the cave and space stages, 3 and 4. Version 3.2.0 added the asteroid field, mothership interior and ending, completing all six stages. For 3.3.0, frame-by-frame measurements of player movement in classic arcade footage informed faster movement and the ability to reach the screen edges.</p>
+        <p>Overly bright effects were reduced so the scenery stays visible, and a countdown shows the time remaining until the boss. As in the earlier version, shot sounds and destruction flashes follow the music&#x27;s beat.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Blender models in code-built worlds.</h2>
+        <p>The humanoid player craft with wings of light, 37 enemy types, six bosses and power-up items were made in Blender for this game. Stage 1 places plants with cyan and pale-purple fruit, rocks and mountains on grasslands beneath a purple sky. Stage 2 sets lit towers and elevated roads against a sunset. Stage 3 is a cave of stalactites, teal and amber minerals and glowing moss. Stage 4 layers stars at different depths as a planet slowly sinks from view. Stage 5 fills space with asteroids from foreground to distance as the mothership draws closer. Stage 6 is a dark metal interior lined with lights and pipes, with warning stripes on closing doors. Programmatically built scenery extends into distant mountains and buildings.</p>
+        <p>Bloom is weaker than in the earlier version, and only enemy attacks glow in warm colors. Enemy bullets have white-hot centers, red-orange edges and black outlines that stand out against bright ground and sky. Beams are red streaks; homing missiles, mines and thrown rocks have dark bodies with warm glowing parts. Player shots are blue streaks with bright white cores, accompanied by a small spark at the craft&#x27;s nose.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Lock on and fire to the beat.</h2>
+        <p>Each press of E or Shift locks one enemy ahead, up to six targets. Holding Space fires homing shots at them in sequence. Eleven synthesizer music tracks and 27 sound effects were made with music and sound-generation tools. Shot, lock and destruction sounds align to sixteenth notes. Repeated shots on the same beat merge into one louder sound so they remain audible.</p>
+        <p>Enemies use beams, homing missiles, mines and falling objects. Every attack is telegraphed and checks that an escape route is available before firing. On impact, the player craft flashes red, shakes and becomes translucent and invulnerable for one second. The stage 1 boss is a segmented wyvern that grows shorter as segments break. Stage 2 has three craft rotating in a triangle, speeding up as each is destroyed. Stage 3 has a giant insect that emerges from floors and walls after glowing cracks appear. Stage 4 has two battleships flanking the player, defeated one at a time. Stage 5 has three sword-bearing guardians that take turns swinging blades of light. Stage 6 has a brain protected by four eyes; all eyes must be destroyed before shots can damage the brain. Defeated enemies drop golden P items that raise attack power with each pickup, up to twice the base power.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">Tilt to fly, fight with one thumb.</h2>
+        <p>On desktop, use WASD or arrow keys to move, E or Shift to lock, hold Space to fire, C to charge, Ctrl to boost, Q for pulse, and Esc or P to pause. The same actions are available on a gamepad.</p>
+        <p>Hold a phone in portrait orientation and tilt it to fly. Tap with the right thumb to fire once, or hold to lock enemies ahead one at a time and release to fire at the locked targets. Swipe up to reveal boost, pulse, charge and pause buttons. Devices without tilt controls use an on-screen stick.</p>
+        <p>On desktop and mobile, the player can move in every direction to the screen edges, stopping short of the score and health displays. Camera placement adapts to the screen size, and the horizon rises as the player climbs. On portrait screens, the scenery tilts slightly with the player&#x27;s height to keep the craft at a consistent apparent size.</p>
+        <p>Quality settings include Auto, Low, Medium and High. Auto lowers quality when performance slows. Reduced-flashing and reduced-motion settings disable beat-synced light pulses, color separation on damage and camera zooms.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>3.3.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design, 3D models, audio &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>JavaScript / three.js / Vite / Web Audio / Blender</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop (keyboard &amp; gamepad) / mobile (touch &amp; tilt)</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/shooting/images/boss-intro.webp?v=20261023" data-enlarge aria-label="Enlarge stage 1 boss arrival screenshot">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> SPACE SABER <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/shooting/images/boss-intro.webp?v=20261023" width="1408" height="792" alt="A segmented wyvern boss arrives over teal grasslands under a purple sky, with a large incoming-boss warning and the name Aurel Wyrm at the center. The humanoid player craft spreads its light wings at lower left above rocks and plants with magenta fruit. A boss health bar appears above, with armor 100 at top left and time and score at top right." fetchpriority="high">
+        </a>
+        <figcaption><span>A wyvern boss arrives over alien grasslands.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/shooting/images/corridor.webp?v=20261023" data-enlarge aria-label="Enlarge stage 2 city screenshot">
+          <img src="/works/shooting/images/corridor.webp?v=20261023" width="1408" height="792" alt="A route between illuminated towers beneath a sunset sky. The player craft flies left of center with wings of light as winged enemies approach from both sides. The top shows the score and an incoming warning ×8; BOSS 0:33 appears at lower right." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Flying between city towers at dusk.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/shooting/images/boss-fight.webp?v=20261023" data-enlarge aria-label="Enlarge stage 5 boss fight screenshot">
+          <img src="/works/shooting/images/boss-fight.webp?v=20261023" width="1408" height="792" alt="A fight against the Trine Wardens, three bosses holding swords of light in navy space filled with asteroids. Two have lock frames numbered 01 and 02, and blue shots fly from the player on the left. A boss health bar sits above and E/SHIFT LOCK 2/6 appears below." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Lock onto the sword-bearing guardians and fire.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="/works/shooting/images/cave.webp?v=20261023" data-enlarge aria-label="Enlarge stage 3 cave screenshot">
+          <img src="/works/shooting/images/cave.webp?v=20261023" width="1408" height="792" alt="A dark cave between rock walls, with the light-winged player craft near the left wall. Sharp rocks rise from the floor and ceiling; floating rocks and teal and amber minerals continue into the distance. Orange attacks marked with warnings approach. The top shows the score and an incoming warning ×8, with BOSS 0:44 at lower right." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Skimming the walls of a narrow cave.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/shooting/en/">Open Space Saber <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

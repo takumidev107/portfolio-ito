@@ -1,0 +1,85 @@
+/* Services lead with the client's goal, followed by scope and a direct conversation. */
+.lp-section.lp-services { padding-block: 90px 100px; background: linear-gradient(180deg, #f7fbfd, #fff 42%); }
+.lp-services::before { content: none; }
+.services-intro { display: grid; grid-template-columns: minmax(0, 1fr) 320px; align-items: center; gap: 64px; margin-bottom: 65px; }
+.lp-services .lp-heading { max-width: none; margin: 0; padding: 0; }
+.lp-services .lp-section-dot { position: static; margin: 0 0 24px; }
+.lp-services .lp-heading > .lp-kicker { color: #397182; font-size: 15px; letter-spacing: .16em; }
+.lp-services .lp-heading > .lp-kicker::after { content: none; }
+.lp-services .lp-heading h2 { display: block; margin: 17px 0 0; font: 700 clamp(29px, 3.1vw, 44px)/1.65 'Zen Kaku Gothic New', sans-serif; letter-spacing: .035em; }
+.lp-services .lp-heading h2 br { display: initial; }
+.lp-services .lp-heading h2 em { color: #15849a; font-style: normal; }
+.lp-services .lp-heading .lp-lead { margin-top: 22px; font-size: 13px; line-height: 2.1; letter-spacing: .02em; }
+.services-partner { position: relative; padding: 30px; border: 1px solid #316076; border-radius: 16px; color: #e9f4f8; background: radial-gradient(ellipse at top right, #24596b, transparent 80%), #103449; box-shadow: 0 16px 35px #153b4c12; }
+.services-partner::before { content: ''; position: absolute; top: 31px; right: 25px; width: 9px; height: 9px; border-radius: 50%; background: #70ddd9; box-shadow: 0 0 0 6px #70ddd917; }
+.services-partner-label { color: #91dddf; font: 500 10px/1.6 'Oswald', sans-serif; letter-spacing: .13em; }
+.services-partner > p { margin: 18px 0 14px; font-size: 25px; font-weight: 700; line-height: 1.6; letter-spacing: .04em; }
+.services-partner-copy { color: #d0e1e9; font-size: 12px; line-height: 1.9; }
+.services-partner ul { display: grid; gap: 8px; margin: 22px 0 0; padding: 18px 0 0; border-top: 1px solid #ffffff24; list-style: none; font-size: 11px; line-height: 1.8; }
+.services-partner li::before { content: '✓'; margin-right: 8px; color: #91dddf; }
+.services-menu-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; padding-bottom: 18px; margin-bottom: 26px; border-bottom: 1px solid #dbe7ec; }
+.services-menu-heading p { margin: 0; font-size: 14px; font-weight: 700; }
+.services-menu-heading > span { color: #587889; font: 500 10px/1.5 'Oswald', sans-serif; letter-spacing: .1em; }
+.lp-services .service-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin: 0; padding: 0; max-width: none; }
+.lp-services .service-card:nth-child(n) { transform: none; }
+.lp-services .service-card { border: 1px solid #e0e9ee; border-radius: 12px; background: #fff; box-shadow: 0 8px 24px #243b5310; }
+.lp-services .service-card:hover { border-color: #79c7d3; box-shadow: 0 14px 35px #2455671c; }
+.lp-services .service-card > button { display: flex; flex-direction: column; text-align: left; }
+.lp-services .service-card-bar { align-self: stretch; background: #edf5f8; border-bottom: 1px solid #e0e9ee; }
+.lp-services .service-card-bar > span { font-size: 8px; letter-spacing: .06em; }
+.lp-services .service-card .service-art { width: calc(100% - 20px); height: auto; aspect-ratio: 1.85; margin: 10px 10px 0; border-radius: 6px; }
+.lp-services .service-card-copy { flex: 1; align-self: stretch; padding: 23px; }
+.lp-services .service-card-copy > .service-card-category { margin: 0 0 12px; color: #197a8e; font: 700 11px/1.7 'Zen Kaku Gothic New', sans-serif; letter-spacing: .025em; }
+.lp-services .service-card-category::before, .lp-services .service-card-category::after { content: none; }
+.lp-services .service-card h3 { order: 0; white-space: pre-line; margin: 0 0 15px; color: #12364b; font-size: clamp(19px, 1.8vw, 24px); line-height: 1.6; letter-spacing: .01em; }
+.lp-services .service-card-copy > p { color: #526f80; font-size: 12px; line-height: 1.95; }
+.service-card-topics { display: flex; flex-wrap: wrap; gap: 6px; padding-block: 20px; margin-top: auto; }
+.service-card-topics > span { padding: 4px 8px; border-radius: 4px; color: #486b7b; background: #f0f6f8; font-size: 10px; line-height: 1.6; }
+.lp-services .service-card-bottom { margin-top: 0; padding-top: 13px; }
+.lp-services .service-card-bottom small { color: #31576b; font: 600 10px/1.7 'Zen Kaku Gothic New', sans-serif; }
+.lp-services .service-card-bottom > span { width: 26px; height: 26px; background: #edf8fa; }
+.services-consultation { display: flex; align-items: center; justify-content: space-between; gap: 40px; margin-top: 48px; padding: 36px 40px; border: 1px solid #dbeaf0; border-radius: 12px; background: linear-gradient(110deg, #eef8fa, #f5f7fc); }
+.services-consultation .lp-kicker { margin-bottom: 12px; color: #367c8e; font-size: 9px; }
+.services-consultation h3 { margin: 0 0 12px; font-size: 24px; line-height: 1.6; }
+.services-consultation h3 br { display: none; }
+.services-consultation p:last-child { margin: 0; color: #526f80; font-size: 12px; line-height: 2; }
+.lp-services .services-consultation .lp-pill { flex-shrink: 0; padding-inline: 28px; color: #fff; background: #126e85; box-shadow: 0 5px 15px #126e8520; font-size: 12px; }
+.lp-dialog.service-dialog { width: min(650px, calc(100% - 32px)); }
+.service-dialog > .lp-kicker { margin-bottom: 14px; padding-right: 20px; color: #197a8e; font-size: 12px; letter-spacing: .04em; }
+.service-dialog h2 { white-space: pre-line; margin-bottom: 15px; font: 700 29px/1.6 'Zen Kaku Gothic New', sans-serif; }
+.service-dialog > .service-art { margin-block: 24px; max-height: 200px; }
+.service-dialog-section { margin-top: 26px; }
+.service-dialog-section h3, .service-dialog-consultation h3 { margin: 0 0 10px; font-size: 14px; }
+.service-dialog-section p, .service-dialog-consultation p { margin: 0; color: #526f80; font-size: 12px; line-height: 2; }
+.service-dialog-section ul { display: grid; gap: 12px; margin: 15px 0 0; padding: 0; list-style: none; }
+.service-dialog-section li { display: flex; align-items: flex-start; gap: 10px; font-size: 12px; line-height: 1.8; }
+.service-dialog-section li svg { width: 18px; height: 18px; flex-shrink: 0; margin-top: 2px; color: #16859a; }
+.service-dialog-consultation { margin-block: 28px; padding: 20px; border-radius: 8px; background: #f0f7fa; }
+.service-dialog > .lp-pill { color: #fff; background: #126e85; }
+
+@media (max-width: 1024px) {
+  .services-intro { grid-template-columns: minmax(0, 1fr) 280px; gap: 32px; }
+  .services-partner { padding: 25px; }
+  .lp-services .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .lp-services .service-card h3 { font-size: 24px; }
+  .services-consultation { align-items: flex-start; flex-direction: column; gap: 24px; }
+}
+@media (max-width: 680px) {
+  .lp-section.lp-services { padding-block: 65px; }
+  .services-intro { grid-template-columns: 1fr; gap: 30px; margin-bottom: 40px; }
+  .lp-services .lp-heading h2 { font-size: clamp(25px, 5.5vw, 35px); }
+  .lp-services .lp-heading .lp-lead { font-size: 12px; }
+  .lp-services .lp-heading .lp-lead br { display: none; }
+  .services-partner { padding: 25px; }
+  .services-partner > p { font-size: 23px; }
+  .lp-services .service-grid { grid-template-columns: 1fr; max-width: 420px; margin-inline: auto; }
+  .lp-services .service-card h3 { font-size: 25px; }
+  .lp-services .service-card-copy { padding: 24px; }
+  .services-menu-heading p { font-size: 12px; }
+  .services-consultation { margin-top: 32px; padding: 27px 24px; }
+  .services-consultation h3 { font-size: 23px; }
+  .services-consultation h3 br { display: initial; }
+  .services-consultation p:last-child br { display: none; }
+  .lp-services .services-consultation .lp-pill { padding-inline: 22px; gap: 14px; font-size: 11px; }
+  .service-dialog h2 { font-size: 25px; }
+}

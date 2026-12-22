@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>えちごライフ — 作品紹介 | proworks</title>
+  <meta name="description" content="えちごライフ ～どきどき就農物語～ の制作例。新潟の雪国の集落で畑と水田を育て、家畜や住民と暮らす、ブラウザで遊ぶ1人用の2D農村ライフゲームです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 農村ライフゲーム</p>
+        <h1>えちごライフ</h1>
+        <p class="case-lead"><span style="white-space:nowrap">雪国の集落で</span><wbr><span style="white-space:nowrap">畑と田んぼと暮らす</span></p>
+      </div>
+      <div class="case-overview">
+        <p>「えちごライフ ～どきどき就農物語～」は、新潟の雪国の集落「雪見沢地区」に移り住み、畑と水田を育て、家畜や住民と暮らす、ブラウザで遊ぶ1人用の2D農村ライフゲームです。春夏秋冬は各28日。作物を育てて出荷し、壊れた用水路や水車小屋を直しながら、集落の人たちとの物語を進めます。</p>
+        <a class="work-link" href="/games/farming-life-sim/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">田植えから稲刈りまで</span><wbr><span style="white-space:nowrap">一年を暮らしきる</span></h2>
+        <p>畑の野菜だけでなく、稲作を遊びの中心に置きました。春に用水路を直して田に水を引き、苗を植え、夏は水位を見て中干しをし、秋に稲刈りと精米をします。水田は8区画まで広げられ、配水図で水の行き先を確かめられます。</p>
+        <p>作物24種と果樹6種、鶏・牛・羊・アヒル・ヤギの5種の家畜、魚18種の釣り、料理36品・クラフト30品・家具40点があります。旧坑道は24階まであり、3体のボスは戦わずに仕掛けで解くこともできます。冬は雪が積もり、スコップで雪かきをして道を開けます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">ドット絵の村と</span><wbr><span style="white-space:nowrap">住民12人の物語</span></h2>
+        <p>絵はすべてドット絵です。画像生成で描いた原画を32ピクセルの升目に合わせて整え、地面・柵・石敷き・水滴はプログラムで組み立てました。瓦屋根の農家と田んぼ、雪をかぶった木など、季節ごとに村の景色が変わります。</p>
+        <p>集落には12人の住民が暮らし、日課に沿って働き、出歩きます。一人に3話ずつ、合わせて36話の物語があり、6人とは告白・交際・結婚まで進めます。季節ごとに2つの祭りがあり、天気が荒れた日は会場を移して開きます。BGM・環境音・効果音は作曲と効果音を作る道具で作り、場所と季節で鳴らし分けています。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">3つの保存枠と</span><wbr><span style="white-space:nowrap">書き出せる記録</span></h2>
+        <p>進行はブラウザの3つの保存枠に、手動の保存・翌朝・安全な移動の後に残ります。農場はJSONのファイルに書き出して別に保管できます。同じ保存枠を別のタブで開いたときは読み取りだけにして、記録が食い違わないようにしています。</p>
+        <p>主物語を終えた後も暮らしを続けられます。新しい段階を公開するたびに、前の版の保存を新しい形へ移す処理を足してきたので、最初に公開した版で遊んだ農場もそのまま続けられます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">キーボード・</span><wbr><span style="white-space:nowrap">タッチ・パッド</span><br><span style="white-space:nowrap">文字は200%まで</span></h2>
+        <p>パソコンではキーボードとマウス、スマートフォンでは画面の移動スティックとボタン、ゲームパッドでも遊べます。画面に常に出ているボタンはアイコンにし、少し当て続けるか長押しすると名前が吹き出しで出ます。</p>
+        <p>文字の大きさ100〜200%・高コントラスト・字幕・画面の揺れや点滅を抑える設定を用意し、縦持ちと横持ちの狭い画面でも表示どうしが重ならないことを確かめています。釣りは補助や自動の取り込みも選べます。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>0.1.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・ドット絵・音・実装</dd></div>
+          <div><dt>使用技術</dt><dd>TypeScript / Phaser 3 / Vite / IndexedDB / Web Audio</dd></div>
+          <div><dt>対応画面</dt><dd>PC（キーボード・マウス・ゲームパッド）・スマートフォン（タッチ）</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/farm.webp?v=20261025c" data-enlarge aria-label="夏の農場の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> えちごライフ <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/farm.webp?v=20261025c" width="1408" height="792" alt="夏の農場を見下ろした2Dのドット絵の画面。上に瓦屋根の木造の農家、中央に麦わら帽子の主人公と井戸、下にトマトやトウモロコシなどが実った畑が並び、右に用水路と木の橋がある。左上に「1年目 夏 13日 11:00 晴れ」、右上に所持金と体力とアイコンのボタン、下に工具の欄が出ている" fetchpriority="high">
+        </a>
+        <figcaption><span>農家の前に夏の畑が広がる</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/paddy.webp?v=20261025c" data-enlarge aria-label="水田と用水路の画面を拡大">
+          <img src="./images/paddy.webp?v=20261025c" width="1408" height="792" alt="水田と用水路の画面。上の畑にはナスやキュウリやメロンなどが実り、その下を通る青い用水路から区画ごとの水田へ水が引かれ、緑に育った稲が並んでいる。水田には「水位1 浅」の表示が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>用水路から田に水を引く</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/episode.webp?v=20261025b" data-enlarge aria-label="住民の物語の画面を拡大">
+          <img src="./images/episode.webp?v=20261025b" width="1408" height="792" alt="喫茶店の店内で、住民の小野 結衣の物語「薄い汁物」が始まった画面。中央の札に、主人公と結衣が並ぶ小さな場面の絵、結衣の顔の絵、「味を見ていたら、何度も作り直しちゃった。今日は汁物なんだけど。」という台詞と「次へ」のボタンが出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>住民一人ずつに3つの物語</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/festival.webp?v=20261025c" data-enlarge aria-label="祭りの会場の画面を拡大">
+          <img src="./images/festival.webp?v=20261025c" width="1408" height="792" alt="夏の祭り「雪見沢おどり」の会場の画面。草地に紅白の幕の祭り受付と太鼓、提灯を下げた縄があり、右に提灯を飾ったやぐらと茶屋が建ち、まわりに住民たちが集まっている。左上に「1年目 夏 21日 17:00 晴れ」と出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>季節ごとに2つの祭り</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/farming-life-sim/">えちごライフを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

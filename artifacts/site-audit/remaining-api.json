@@ -1,0 +1,359 @@
+[
+  {
+    "url": "http://localhost:8080/apps/sushi-order-system/api/v1/demo/state",
+    "method": "not recorded",
+    "pages": [
+      "/apps/sushi-order-system/en/",
+      "/apps/sushi-order-system/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/clinic-reserve/en/api/slots?date=2026-12-18&service=first&doctor=mori",
+    "method": "GET",
+    "pages": [
+      "/web-apps/clinic-reserve/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/clinic-reserve/en/api/slots?date=2026-12-18&service=first&doctor=aoki",
+    "method": "GET",
+    "pages": [
+      "/web-apps/clinic-reserve/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/clinic-reserve/api/slots?date=2026-12-18&service=first&doctor=mori",
+    "method": "GET",
+    "pages": [
+      "/web-apps/clinic-reserve/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/apps/sushi-order-system/api/v1/demo/start",
+    "method": "not recorded",
+    "pages": [
+      "/apps/sushi-order-system/admin/assets/e/",
+      "/apps/sushi-order-system/admin/",
+      "/apps/sushi-order-system/en/admin/",
+      "/apps/sushi-order-system/en/guest/",
+      "/apps/sushi-order-system/en/kds/",
+      "/apps/sushi-order-system/guest/",
+      "/apps/sushi-order-system/kds/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-nagiha/staff",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/oripa-gacha/api/live",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/oripa-gacha/en/rates/",
+      "/web-apps/oripa-gacha/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/clinic-reserve/api/slots?date=2026-12-18&service=first&doctor=aoki",
+    "method": "GET",
+    "pages": [
+      "/web-apps/clinic-reserve/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-itoi/staff",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-sen/staff",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-tsumugiwa/staff",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-komorebi/staff",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-mist/menus",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-sen/menus",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-mist/staff",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-nagiha/menus",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-komorebi/menus",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/scratch-up/en/api/state?role=admin",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/scratch-up/en/admin/coupons/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-itoi/menus",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/scratch-up/api/state?role=admin",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/scratch-up/admin/coupons/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-apps/salons-up/api/v1/stores/store-tsumugiwa/menus",
+    "method": "not recorded",
+    "pages": [
+      "/web-apps/salons-up/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/animaly/api/v1/listings?limit=3&lang=en",
+    "method": "GET",
+    "pages": [
+      "/web-services/animaly/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/cafe-mog/api/v1/cafes",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/cafe-mog/admin/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/cafe-mog/api/v1/cafes?lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/cafe-mog/en/admin/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/oshibit/api/v1/projects?limit=50",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/oshibit/about/fees/",
+      "/web-services/oshibit/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/oshibit/api/v1/executors",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/oshibit/about/fees/",
+      "/web-services/oshibit/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/oshibit/api/v1/projects?limit=50&lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/oshibit/en/about/fees/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/oshibit/api/v1/executors?lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/oshibit/en/about/fees/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/remote-workers/api/v1/workspace",
+    "method": "GET",
+    "pages": [
+      "/web-services/remote-workers/dashboard/",
+      "/web-services/remote-workers/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/remote-workers/api/v1/workspace?lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/remote-workers/en/dashboard/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tell-me/api/session",
+    "method": "GET",
+    "pages": [
+      "/web-services/tell-me/app/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tell-me/api/session?lang=en",
+    "method": "GET",
+    "pages": [
+      "/web-services/tell-me/en/app/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tell-me/api/v1/config?lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/tell-me/en/service/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tsugutte/api/demo?role=buyer&lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/tsugutte/en/",
+      "/web-services/tsugutte/en/listings/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tell-me/api/v1/config",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/tell-me/service/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tsugutte/api/demo?role=buyer",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/tsugutte/",
+      "/web-services/tsugutte/listings/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tsugutte/api/demo?role=seller",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/tsugutte/sell/new/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/tsugutte/api/demo?role=seller&lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/tsugutte/en/sell/new/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/write-hub/api/v1/articles?limit=3&lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/write-hub/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/write-hub/api/v1/rankings?lang=en",
+    "method": "not recorded",
+    "pages": [
+      "/web-services/write-hub/en/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/oshibit/api/v1/cheers?limit=9",
+    "method": "GET",
+    "pages": [
+      "/web-services/oshibit/"
+    ],
+    "status": 404
+  },
+  {
+    "url": "http://localhost:8080/web-services/oshibit/api/v1/activity/latest?limit=6",
+    "method": "GET",
+    "pages": [
+      "/web-services/oshibit/"
+    ],
+    "status": 404
+  }
+]

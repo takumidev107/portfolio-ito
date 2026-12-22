@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sushi Order System | Interactive Demo</title>
+  <link rel="stylesheet" href="/apps/sushi-order-system/demo.css">
+  <style>
+    *{box-sizing:border-box} body{margin:0;background:#fff8f0;color:#492e25;font:16px/1.8 sans-serif} main{width:min(960px,100%);margin:auto;padding:56px 24px} .eyebrow{color:#8b1a1a;font-weight:bold;letter-spacing:.12em} h1{font-size:clamp(28px,5vw,44px);line-height:1.4;margin:16px 0} @media(min-width:600px){html[lang="ja"] h1 br{display:none}} .lead{max-width:680px} .start{background:#8b1a1a;color:white;border:0;border-radius:8px;padding:16px 32px;font:700 18px sans-serif;cursor:pointer;margin:16px 0} .start:disabled{opacity:.6} .roles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:28px 0} .roles a{display:block;padding:24px;border:1px solid #e5cfc0;border-radius:10px;background:white;text-decoration:none;color:inherit} .roles h2{font-size:22px;margin:0 0 10px;color:#8b1a1a}.roles p{margin:0} .note{font-size:14px;color:#785d51;border-top:1px solid #e5cfc0;padding-top:20px} #error{color:#8b1a1a} @media(max-width:650px){main{padding:32px 18px}.roles{grid-template-columns:1fr}.roles a{padding:18px}}
+  </style>
+</head>
+<body><main>
+  <div class="eyebrow">Sushi Order System</div>
+  <h1>From ordering to checkout.<br>Try all three views.</h1>
+  <p class="lead">Order sushi as a guest, prepare and serve it in the kitchen, then complete checkout in Management. Switch views in the same browser to run your own virtual restaurant.</p>
+  <button id="start" class="start" type="button">Start demo</button>
+  <p id="state" aria-live="polite"></p><p id="error" role="alert"></p>
+  <div class="roles" aria-label="Choose a view">
+    <a href="./guest/"><h2>1. Guest</h2><p>Choose dishes, place an order, call staff and request your bill.</p></a>
+    <a href="./kds/"><h2>2. Kitchen</h2><p>Mark orders as preparing or served, and update item availability.</p></a>
+    <a href="./admin/"><h2>3. Management</h2><p>Open tables, review bills, complete checkout, edit the menu and check sales.</p></a>
+  </div>
+  <p class="note">No sign-in is needed. Sample orders and seven days of sales are included. The restaurant resets after 24 hours without activity. You can also choose “Reset demo” in any view. Staff, devices and restaurant settings are read-only.</p>
+</main><script src="/apps/sushi-order-system/portal.js" type="module"></script></body>
+</html>

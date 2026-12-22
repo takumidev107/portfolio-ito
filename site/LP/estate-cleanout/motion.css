@@ -1,0 +1,3 @@
+.js-motion .hero-tag.is-active{animation:tag-sway 7s ease-in-out infinite alternate}@keyframes tag-sway{from{transform:rotate(6deg)}to{transform:rotate(10deg)}}
+.js-motion .heading-mask>span,.js-motion .artifact,.js-motion .sort-card{will-change:transform}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.inventory-heading,.process-intro{position:static}#dust,.house-thread{display:none}.hero-photo,.parallax-photo,.case-image img{transform:none!important}}

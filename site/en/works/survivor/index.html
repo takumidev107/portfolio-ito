@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scrap Hunter — Project details | proworks</title>
+  <meta name="description" content="Scrap Hunter 0.6.0 is a solo browser roguelite with blade evolution from Lv10, bosses with readable attack cues, gradual progression and a backed-up fresh-start option.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> Top-down roguelite</p>
+        <h1 aria-label="Scrap Hunter">Scrap Hunter</h1>
+        <p class="case-lead">Automatic combat. Player-led choices.</p>
+      </div>
+      <div class="case-overview">
+        <p>A solo browser roguelite about bringing resources back from abandoned planets. Attacks are automatic, and each level-up offers three upgrades. A branching map spans 15 layers, with stages lasting about three minutes and bosses at layers 5, 10 and 15. Equipment and levels survive the loss of a machine; collected chips expand the skill tree before the next sortie.</p>
+        <a class="work-link" href="/games/survivor/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">More choices, fewer repeated inputs.</h2>
+        <p>Movement is the only continuous input during play. Combat decisions center on three level-up choices and branching routes. Weapon mounting directions and support equipment combinations create a different machine for each sortie.</p>
+        <p>The concept is to grow stronger through defeat. Equipment, levels and chips carry over after losing a machine. The skill tree unlocks features such as weapon slots and evolution, while level caps for nine weapon types and ten support items are bought one step at a time. A purchased cap sets how far upgrade cards can raise an item; buying it does not change equipped items or their current levels. Fully unlocking weapon slots and adding support slots for 60 Iron allows all nine weapon families and ten support items to be equipped together. Evolved weapons replace their base forms.</p>
+        <p>Higher level caps cost more chips. Unlocking equipment Lv10 costs 200 Iron, 50 Crystal and 8 Orbital chips. Caps and chips acquired before 0.6.0 carry over without charging the price difference. Five designated boss stages each award one Boss Core on their first clear within a campaign.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Color-coded information on dark abandoned worlds.</h2>
+        <p>Navy backgrounds and cyan accents pair with rounded panels and fine rules. Amber marks equipment and warnings; pale green marks level-ups and results.</p>
+        <p>The 3D world uses simple geometry and procedural floors, without external visual assets. Each of three zones has different floor patterns, particles, lighting and ambient sound. Defeated enemies scatter into component fragments. The standard rotating blade follows a fixed-radius orbit. Raising the equipped weapon to Lv10 and unlocking the Evolution Circuit allows an elite chest to evolve it into the Expanding Blade, without additional support equipment. Only the evolved version expands and contracts on a three-second cycle. Without support modifiers, its radius ranges from 2.1 to 4.9 m, with the visible blades and hitboxes moving together. Sound effects use CC0 recordings, and enemies and weapons differ by shape as well as color.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Brief, skippable moments of drama.</h2>
+        <p>Stage hazards include lightning, pits, conveyors, scrap presses, darkness and gravity wells, with obstacle layouts changing each sortie. Pits now number 8 or 12, four times the earlier count, with smaller radii of 1.5–2.5 m. They telegraph, open and close, then randomize their positions and sizes once all have closed. Boosting escapes gravity wells. In darkness, the player relies on nearby visibility and occasional narrow light beams, watching teleport warning circles and enemy shield directions to maneuver around them.</p>
+        <p>Five bosses have increased HP and defense, with attacks tailored to each type: accelerating, decelerating, splitting or homing projectiles, sideways or arcing movement, and jump landings. Telegraphs before attacks and openings afterward guide the response. Two late-game bosses attempt a limited number of heals, which focused fire during casting can interrupt.</p>
+        <p>Sorties, guardian and boss arrivals, stage clears and machine losses briefly pause play for title cards and camera sequences. Each can be skipped by button or key. Results count up defeats and score; beating the layer-15 boss triggers a short ending.</p>
+        <p>Movement supports WASD, arrow keys, the gamepad&#x27;s left stick and an on-screen stick at lower left. Attacks are automatic. Shift boosts and X uses the machine&#x27;s special skill; boosting and diving support eight directions. Z also boosts, and Ctrl also activates the skill. Space confirms choices or skips sequences. Improved load detection avoids pausing for brief slowdowns; persistent slowdown pauses the game and prompts a restart of play. Suspending saves the current state, which can be resumed from the title screen even after reloading. Saves stay in the browser; there are no accounts, payments or online matches.</p>
+        <p>After confirmation, Start over backs up current progress and suspended-play data together before creating a campaign at Lv1 with no equipment and zero chips. Players choose one starting weapon: Drill, Discharger or Drone. Save management can restore the previous campaign and undo a restoration. Audio and display settings carry over.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">Controls that adapt to screen width.</h2>
+        <p>On mobile, status information fits in one top row and equipment lists appear only while paused, leaving more room for the battlefield. A virtual stick sits at lower left, with boost and skill buttons at lower right. The skill tree switches between full-screen lists and details, retaining the selection after a purchase. A tree opened after battle returns to the results screen. Portrait and landscape layouts work from 320 px wide, and the operating system&#x27;s reduced-motion setting disables shaking and drifting particles.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>0.6.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / three.js / Vite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/survivor/images/desktop.webp?v=20260929" data-enlarge aria-label="Enlarge combat screenshot">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Scrap Hunter <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/survivor/images/desktop.webp?v=20260929" width="1409" height="763" alt="Combat on rain-soaked, rusty metal flooring. Red enemies surround a drill-equipped player machine as lightning warning circles glow beneath it." fetchpriority="high">
+        </a>
+        <figcaption><span>Rain and lightning, with floors and lighting unique to each zone.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/survivor/images/select.webp?v=20260929" data-enlarge aria-label="Enlarge salvage route map">
+          <img src="/works/survivor/images/select.webp?v=20260929" width="1409" height="763" alt="A branching salvage route map linking cleared and available stages, beside the selected stage&#x27;s type, hazards and available chips." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Choose the next stage on a 15-layer branching map.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/survivor/images/play.webp?v=20260929" data-enlarge aria-label="Enlarge boss arrival screenshot">
+          <img src="/works/survivor/images/play.webp?v=20260929" width="1409" height="763" alt="A letterboxed boss introduction shows the Crystal Mine boss, the Borer, as a large spiked machine beside its name card." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>A brief pause gives the boss a full-screen entrance.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/survivor/images/mobile.webp?v=20260929" data-enlarge aria-label="Enlarge mobile screenshot">
+            <img src="/works/survivor/images/mobile.webp?v=20260929" width="375" height="812" alt="Mobile combat with HP, experience and remaining time in one top row, a virtual stick at lower left, and dive and boost buttons at lower right." loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>A single-row HUD leaves more room for the battlefield.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/survivor/en/">Open Scrap Hunter <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 2,
+  "bosses": [
+    {
+      "id": "aurel-wyrm",
+      "name": {
+        "ja": "オーレル飛竜",
+        "en": "AUREL WYRM"
+      },
+      "radius": 5.2,
+      "baseScore": 6500,
+      "holdZ": -32,
+      "behavior": "serpent",
+      "phases": [
+        {
+          "atHpRatioLte": 1,
+          "warnSec": 1,
+          "attacks": [
+            "cinder-scales",
+            "ring-gap"
+          ]
+        },
+        {
+          "atHpRatioLte": 0.65,
+          "warnSec": 1,
+          "attacks": [
+            "ground-swoop",
+            "alternating-lanes"
+          ]
+        },
+        {
+          "atHpRatioLte": 0.3,
+          "warnSec": 1.1,
+          "attacks": [
+            "mouth-sweep",
+            "cinder-scales"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "head",
+          "role": "core",
+          "hp": 4700,
+          "radius": 3.9,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "scale-1",
+          "role": "segment",
+          "hp": 700,
+          "radius": 2.6,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "scale-2",
+          "role": "segment",
+          "hp": 700,
+          "radius": 2.6,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "scale-3",
+          "role": "segment",
+          "hp": 700,
+          "radius": 2.6,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "scale-4",
+          "role": "segment",
+          "hp": 700,
+          "radius": 2.6,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "scale-5",
+          "role": "segment",
+          "hp": 700,
+          "radius": 2.6,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "scale-6",
+          "role": "segment",
+          "hp": 700,
+          "radius": 2.6,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "tail",
+          "role": "segment",
+          "hp": 300,
+          "radius": 1.7,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": false,
+          "gatedBy": []
+        }
+      ]
+    },
+    {
+      "id": "triad-helix",
+      "name": {
+        "ja": "三耀機群",
+        "en": "TRIAD HELIX"
+      },
+      "radius": 4.6,
+      "baseScore": 7000,
+      "holdZ": -32,
+      "behavior": "formation",
+      "phases": [
+        {
+          "atHpRatioLte": 1,
+          "warnSec": 1.1,
+          "attacks": [
+            "tri-missiles",
+            "rotating-fan"
+          ]
+        },
+        {
+          "atHpRatioLte": 0.66,
+          "warnSec": 1.05,
+          "attacks": [
+            "link-wall",
+            "prism-beam"
+          ]
+        },
+        {
+          "atHpRatioLte": 0.33,
+          "warnSec": 1,
+          "attacks": [
+            "pod-dive",
+            "tri-missiles"
+          ]
+        }
+      ],
+      "parts": [
+        {
+          "id": "pod-a",
+          "role": "wing",
+          "hp": 2500,
+          "radius": 3.3,
+          "offset": [
+            -5.2,
+            -1.2,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "pod-b",
+          "role": "wing",
+          "hp": 2500,
+          "radius": 3.3,
+          "offset": [
+            5.2,
+            -1.2,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "pod-c",
+          "role": "eye",
+          "hp": 2500,
+          "radius": 3.3,
+          "offset": [
+            0,
+            3.6,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        }
+      ]
+    },
+    {
+      "id": "vein-devourer",
+      "name": {
+        "ja": "鉱脈の捕食者",
+        "en": "VEIN DEVOURER"
+      },
+      "radius": 10.1,
+      "baseScore": 12000,
+      "holdZ": -24,
+      "behavior": "burrow",
+      "burrow": {
+        "submergedSec": 0.45,
+        "warningSec": 1.2,
+        "surfaceSec": 2.3,
+        "attackSec": 1.5,
+        "surfaces": [
+          {
+            "x": -3.5,
+            "y": 1.8,
+            "from": "ground"
+          },
+          {
+            "x": 3.5,
+            "y": 1.8,
+            "from": "ground"
+          },
+          {
+            "x": 0,
+            "y": 1.8,
+            "from": "ground"
+          },
+          {
+            "x": -3.7,
+            "y": 3.2,
+            "from": "wall"
+          }
+        ]
+      },
+      "parts": [
+        {
+          "id": "mouth",
+          "role": "core",
+          "hp": 3650,
+          "radius": 2.4,
+          "offset": [
+            0,
+            0,
+            0
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "carapace-left",
+          "role": "segment",
+          "hp": 850,
+          "radius": 1.8,
+          "offset": [
+            -1.3,
+            -0.6,
+            -1.3
+          ],
+          "required": true,
+          "gatedBy": []
+        },
+        {
+          "id": "carapace-right",
+          "role": "segment",
+          "hp": 850,
+          "radius": 1.8,
+          "offset": [
+            1.3,
+            -0.6,
+            -1.3
+          ],
+          "required": true,
+          "gatedBy": []
+        }
+      ],
+      "phases": [
+        {
+          "atHpRatioLte": 1,
+          "warnSec": 1,
+          "attacks": [
+            "cave-spout",
+            "ring-gap"
+          ]
+        },
+        {
+          "atHpRatioLte": 0.66,
+          "warnSec": 1,
+          "attacks": [
+            "cave-surge",
+            "alternating-lanes"
+          ]
+        },
+        {
+          "atHpRatioLte": 0.33,
+          "warnSec": 1.1,
+          "attacks": [
+            "cave-fangs",
+            "cave-spout"
+          ]
+        }
+      ]
+    },
+    { "id":"rift-pincer", "name":{"ja":"断界の双艦","en":"RIFT PINCER"}, "radius":5.6, "baseScore":13000, "holdZ":-20, "behavior":"twin", "twin":{"followPlayer":true},
+      "parts":[
+        {"id":"hull-left","role":"core","hull":"left","hp":3350,"radius":2.3,"offset":[-4,0.3,0],"required":true,"gatedBy":[]},
+        {"id":"hull-right","role":"core","hull":"right","hp":3350,"radius":2.3,"offset":[4,-0.3,0],"required":true,"gatedBy":[]},
+        {"id":"turret-left","role":"arm","hull":"left","hp":380,"radius":0.8,"offset":[-4,2,1.5],"required":false,"gatedBy":[]},
+        {"id":"turret-right","role":"arm","hull":"right","hp":380,"radius":0.8,"offset":[4,1.4,1.5],"required":false,"gatedBy":[]}
+      ],
+      "phases":[
+        {"atHpRatioLte":1,"warnSec":1.1,"attacks":["space-crossfire","rotating-fan"]},
+        {"atHpRatioLte":0.66,"warnSec":1.05,"attacks":["space-barrage","prism-beam"]},
+        {"atHpRatioLte":0.33,"warnSec":1,"attacks":["space-launch","space-crossfire"]}
+      ]
+    },
+    {"id":"trine-wardens","name":{"ja":"三稜の衛士","en":"TRINE WARDENS"},"behavior":"squad","holdZ":-22,"radius":2,"baseScore":7000,"squad":{"bodies":["amber","jade","slate"],"slots":[[-6.4,0,-22],[0,2,-22],[6.4,0,-22]],"intervalSec":2.6,"moveSec":0.4,"phaseSpeedup":0.25,"swapOffsets":[2.5,13,-12]},"saber":{"length":32,"halfWidth":0.75,"sweepDeg":60,"sweepDegPerSec":30,"damage":25},"parts":[{"id":"amber-core","hull":"amber","role":"core","required":true,"offset":[0,0,0],"hp":1900,"radius":2,"gatedBy":[]},{"id":"jade-core","hull":"jade","role":"core","required":true,"offset":[0,0,0],"hp":1900,"radius":2,"gatedBy":[]},{"id":"slate-core","hull":"slate","role":"core","required":true,"offset":[0,0,0],"hp":1900,"radius":2,"gatedBy":[]}],"phases":[{"atHpRatioLte":1,"warnSec":0.9,"attacks":["squad-crosscut"]},{"atHpRatioLte":0.66,"warnSec":0.9,"attacks":["squad-pincer"]},{"atHpRatioLte":0.33,"warnSec":0.9,"attacks":["squad-lance"]}]},
+    {"id":"mneme-cortex","name":{"ja":"深層の記憶","en":"MNEME CORTEX"},"behavior":"serpent","holdZ":-28,"radius":3,"baseScore":12000,"parts":[{"id":"mneme-brain","role":"brain","required":true,"offset":[0,0,0],"hp":2600,"radius":2.8,"gatedBy":["mneme-eye-ul","mneme-eye-ur","mneme-eye-ll","mneme-eye-lr"]},{"id":"mneme-eye-ul","role":"eye","required":true,"offset":[-9.5,3,2],"hp":480,"radius":1.8,"gatedBy":[]},{"id":"mneme-eye-ur","role":"eye","required":true,"offset":[9.5,3,2],"hp":480,"radius":1.8,"gatedBy":[]},{"id":"mneme-eye-ll","role":"eye","required":true,"offset":[-9.5,-3,2],"hp":480,"radius":1.8,"gatedBy":[]},{"id":"mneme-eye-lr","role":"eye","required":true,"offset":[9.5,-3,2],"hp":480,"radius":1.8,"gatedBy":[]}],"phases":[{"atHpRatioLte":1,"warnSec":0.9,"attacks":["eye-salvo"]},{"atHpRatioLte":0.7,"warnSec":0.9,"attacks":["cortex-rings"]},{"atHpRatioLte":0.33,"warnSec":0.9,"attacks":["synapse-lash"]}]}
+  ]
+}

@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Breeze Pillow (Figma) — Project details | proworks</title>
+  <meta name="description" content="The Breeze Pillow crowdfunding landing page rebuilt in Figma as a tall board 1080 pixels wide, with 29 variables, 19 text styles, eight components, a clickable prototype of the five checkout screens and design notes for each of its 25 blocks.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+  <style>
+    .case-overview > p:first-child a { text-decoration: underline; }
+    .proto-link { display: inline-flex; align-items: center; justify-content: space-between; gap: 32px; min-width: 222px; min-height: 56px; margin-top: 12px; padding: 18px 28px; border: 1px solid var(--accent); border-radius: 4px; color: #fff; font-weight: 700; text-decoration: none; }
+    .proto-link:hover { background: var(--accent); }
+    .case-overview .proto-link { display: flex; width: fit-content; }
+    .case-actions { display: inline-grid; max-width: 100%; }
+    .case-actions .proto-link { width: auto; }
+    .case-actions .work-link { border: 1px solid transparent; }
+    .proto-tour { grid-column: 1 / -1; }
+    .proto-tour > p:not(.section-number) { max-width: 760px; }
+    .proto-screens { list-style: none; margin: 56px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 24px; }
+    .proto-screens figure { margin: 0; }
+    .proto-screens img { display: block; width: 100%; height: auto; border: 1px solid #42453c; }
+    .proto-screens figcaption { margin-top: 12px; color: #c4c6bd; font-size: 14px; line-height: 1.7; }
+    .proto-screens figcaption span { margin-right: 10px; color: var(--accent); font-size: 12px; letter-spacing: .1em; }
+    .board-tour { grid-column: 1 / -1; }
+    .board-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 80px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 400px) minmax(0, 1fr); column-gap: 64px; align-items: start; padding-top: 48px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { grid-column: 2; grid-row: 1; position: sticky; top: 32px; max-width: 600px; }
+    .tour-shot { grid-column: 1; grid-row: 1; margin: 0; border: 1px solid #42453c; background: #fff; }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .footer-visit { overflow-wrap: anywhere; }
+    .proto-compare { grid-column: 1 / -1; }
+    .proto-compare > p { max-width: 760px; }
+    .compare-panes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 40px; }
+    .compare-pane { margin: 0; min-width: 0; }
+    .compare-pane figcaption { margin-bottom: 12px; color: #c4c6bd; font-size: 14px; letter-spacing: .04em; }
+    .compare-pane iframe { display: block; width: 100%; height: min(78vh, 760px); border: 1px solid #42453c; background: #fff; }
+    @media (max-width: 900px) {
+      .proto-compare { grid-row: 4; }
+      .compare-panes { grid-template-columns: minmax(0, 1fr); gap: 28px; margin-top: 28px; }
+      .compare-pane iframe { height: 560px; }
+      .case-intent { grid-row: 5; }
+      .case-design { grid-row: 6; }
+      .visual-design { grid-row: 7; }
+      .case-feature { grid-row: 8; }
+      .visual-feature { grid-row: 9; }
+      .case-responsive { grid-row: 10; }
+      .visual-responsive { grid-row: 11; }
+      .case-info { grid-row: 12; }
+      .proto-tour { grid-row: 13; }
+      .proto-screens { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin-top: 36px; }
+      .board-tour { grid-row: 14; }
+      .tour-list { margin-top: 36px; gap: 48px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 20px; padding-top: 32px; }
+      .tour-text, .tour-shot { grid-column: auto; grid-row: auto; }
+      .tour-text { position: static; }
+      .tour-shot { max-width: 400px; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Figma <span>/</span> Crowdfunding landing page</p>
+        <h1>Breeze Pillow</h1>
+        <p class="case-lead">A crowdfunding page<br>rebuilt as a 1080-wide board.</p>
+      </div>
+      <div class="case-overview">
+        <p>A Figma design file that rebuilds the <a href="/en/works/pillow/">Breeze Pillow crowdfunding landing page</a>, originally built in code, as a tall board 1080 pixels wide. Crowdfunding pages are often made from 1080-wide images stacked vertically, so the board uses that width. Colours, spacing and corner radii are 29 variables, text uses 19 styles, and buttons, small headings and other parts are eight components. All 25 blocks and one photo band are built with Auto Layout. The five checkout screens were added too, so the board&#x27;s buttons lead into a clickable prototype. The prototype and block-by-block notes below explain both.</p>
+        <div class="case-actions">
+          <a class="work-link" href="https://www.figma.com/design/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239" target="_blank" rel="noopener">Open in Figma <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+          <a class="proto-link" href="https://www.figma.com/proto/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A239&amp;page-id=1%3A238" target="_blank" rel="noopener">Open the prototype <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        </div>
+        <p class="case-note">This work is an original adaptation of a commissioned project. The Figma file is shared view-only and can be opened without signing in.</p>
+      </div>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/pillow-figma/images/board.webp" data-enlarge aria-label="Enlarge the board cut at four points">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Figma / Breeze Pillow crowdfunding page <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/pillow-figma/images/board.webp" width="1409" height="763" alt="A dark Figma canvas with the 1080-wide board cut at four points and set side by side: from block 02 first view, 10 night section, 17 three structures and 23 rewards and guarantee downward" fetchpriority="high">
+        </a>
+        <figcaption><span>The 1080 × 60,139 board, cut at four points.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section proto-compare" aria-labelledby="compare-title">
+      <h2 id="compare-title">The design file and<br>the prototype side by side.</h2>
+      <p>In the design file you can zoom and pan to look around the board. In the prototype, the board&#x27;s buttons lead into the checkout screens. Both start at the top of the board.</p>
+      <div class="compare-panes">
+        <figure class="compare-pane">
+          <figcaption>Design file</figcaption>
+          <iframe src="https://embed.figma.com/design/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=5-346&amp;embed-host=share" title="Figma design file (Breeze Pillow crowdfunding landing page)" loading="lazy" allowfullscreen></iframe>
+        </figure>
+        <figure class="compare-pane">
+          <figcaption>Prototype</figcaption>
+          <iframe src="https://embed.figma.com/proto/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A239&amp;page-id=1%3A238&amp;embed-host=share" title="Figma prototype (Breeze Pillow crowdfunding landing page)" loading="lazy" allowfullscreen></iframe>
+        </figure>
+      </div>
+    </section>
+    <div class="case-copy">
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">The mobile layout<br>scaled by 2.77.</h2>
+        <p>The mobile layout of the landing page, 390 pixels wide, was moved onto the board at 1080 ÷ 390, about 2.77 times. The desktop layout (1024 pixels and wider) exists only in the code.</p>
+        <p>At 2.77 times, the page&#x27;s 10–12px notes and tags become 28–33px. So that the board stays readable even as a scaled-down image, every piece of text on it is at least 36px. No new words were added on the board.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design foundations</p>
+        <h2 id="design-title">Colour, spacing and type<br>chosen by name.</h2>
+        <p>Fourteen colours, four translucent colours, seven spacing values and four corner radii make up 29 variables, and fills, strokes, spacing and radii are bound to them. Multiplying the page&#x27;s spacing by 2.77 produced scattered odd values, so vertical spacing was snapped to six steps (22, 33, 55, 78, 111 and 176) and side margins to 56.</p>
+        <p>There are 19 text styles: six headings, eight body styles and five numeral styles. Headings and numerals use LINE Seed JP; body text uses Noto Sans JP. The page had more than a dozen numeral sizes between 13 and 128px; the board reduces them to five steps (36, 44, 72, 140 and 180), and every price, percentage and year uses one of them. There are five effect styles for shadows and blurs, and eight components: the button with its money-back line, the eyebrow label, the numbered pin, the monitor comment, the header and the bottom bar, plus the checkout header and the progress steps for the checkout screens. Their text is changed through component properties.</p>
+        <p>The fixed header and the bottom button on mobile belong to the screen rather than the page, so they sit on the Design foundations page instead of the board.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Build &amp; checks</p>
+        <h2 id="feature-title">Built by a plugin<br>checked as a whole.</h2>
+        <p>The variables, styles, components, the Design foundations page, all 25 blocks and the band were created with a custom development plugin. As on the landing page, the logos and icons are SVGs traced from drawings made with image generation, with their line and shadow colours bound to variables. Each block is a vertical Auto Layout frame, and the frames inside are Auto Layout too, except those that stack illustration parts. Animated illustrations on the page are drawn in the final pose they stop at when reduced motion is on.</p>
+        <p>After building, the board was audited: zero text under 36px, zero text without a style, zero solid fills not bound to a variable and zero frames without Auto Layout. The board&#x27;s text was also exported and compared with the page, confirming that all 304 text layers appear on the landing page.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — What I found</p>
+        <h2 id="responsive-title">Fills bound to variables<br>ignore their opacity.</h2>
+        <p>When a fill is bound to a variable, Figma draws it with the variable&#x27;s colour opacity and ignores the opacity set on the fill. Where a translucent colour was needed, such as the white labels over photos or the borders in the night section, I created colour variables that carry the translucency (accent at 8%, night-ink at 18%, paper at 80% and 95%) and bound those.</p>
+        <p>Rebinding the fills of imported SVGs to variables also removed their translucency, so it was moved to the opacity of each shape.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional business</dd></div>
+          <div><dt>Scope of work</dt><dd>Design in Figma (rebuilding the landing page)</dd></div>
+          <div><dt>Tools</dt><dd>Figma and a custom development plugin</dd></div>
+          <div><dt>Board size</dt><dd>1080 × 60,139px (25 blocks and a band)</dd></div>
+          <div><dt>Prototype</dt><dd>Five checkout screens (1080 × 2338px), 16 connections</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/pillow-figma/images/basics.webp" data-enlarge aria-label="Enlarge the whole Design foundations page">
+          <img src="/works/pillow-figma/images/basics-top.webp" width="1409" height="763" alt="Top of the Design foundations page: swatches for 18 colour variables, samples of the heading and body text styles, seven spacing steps and four radii, and the components: the button with its money-back line, eyebrow label, numbered pin, monitor comment, header, bottom bar, checkout header and progress steps" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">View all <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Variables, styles and components on one page.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/pillow-figma/images/auto-layout.webp" data-enlarge aria-label="Enlarge the Auto Layout settings of block 20">
+          <img src="/works/pillow-figma/images/auto-layout.webp" width="1622" height="916" alt="Figma with block 20, the comparison with other remedies, selected: 25 blocks in the layers panel, a five-column comparison table in the centre, and the design panel showing vertical Auto Layout, a gap of 78, side padding of 0, top and bottom padding of 176 and the color/panel fill" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The table block drops its side margins to reach the edges.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="/works/pillow-figma/images/variables.webp" data-enlarge aria-label="Enlarge the list of colour variables">
+          <img src="/works/pillow-figma/images/variables.webp" width="1622" height="916" alt="Figma&#x27;s variables panel: 29 variables in the Breeze Pillow collection, grouped as color 18, space 7 and radius 4. At the end of the colour list, accent-8, night-ink-18, paper-80 and paper-95 carry opacities of 8%, 18%, 80% and 95%" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Translucent colours become variables with opacity.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section proto-tour" aria-labelledby="proto-title">
+      <p class="section-number" aria-hidden="true">05 — Prototype</p>
+      <h2 id="proto-title">From the board&#x27;s buttons<br>to five checkout screens.</h2>
+      <p>On its own the board looked like little more than a set of component samples, so the landing page&#x27;s five checkout screens (reward, delivery, payment, review and done) were added and connected to the board&#x27;s buttons as a clickable prototype. Each screen is 1080 × 2338, the mobile 390 × 844 at 2.77 times, and clips its content so it scrolls vertically. The checkout header at the top and the total bar at the bottom of the reward screen stay fixed while the content scrolls.</p>
+      <p>As on the landing page, the board&#x27;s View rewards button scrolls to the rewards in block 23 (0.8 seconds), and both Choose a reward buttons go to the reward screen. Forward buttons push the screen out to the left and back links return it to the right (0.3 seconds). Back to the project in the header and the button on the done screen dissolve back to the board. There are 16 connections.</p>
+      <p>The delivery fields, the chosen payment method and the review contents are drawn already filled in, so the prototype only moves forward and back. Two components were added, the checkout header and progress steps that switch the current step through five variants, and the button component gained a property that shows or hides its money-back line, which is hidden on the screens&#x27; forward buttons. The screens&#x27; text is also at least 36px and was checked against the landing page&#x27;s checkout. The only differences are values the page calculates (prices, remaining stock, totals and the order number), the sample entries and line breaks added so words do not break mid-word.</p>
+      <a class="proto-link" href="https://www.figma.com/proto/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239&amp;scaling=scale-down&amp;content-scaling=fixed&amp;starting-point-node-id=1%3A239&amp;page-id=1%3A238" target="_blank" rel="noopener">Open the prototype <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      <ol class="proto-screens">
+        <li><figure><img src="/works/pillow-figma/images/order/1.webp" width="540" height="1169" alt="1 Reward. The first progress step is a blue circle, under the heading Choose a reward: the super-early-bird card for one Breeze Pillow at 30% off with a quantity of 1, the two-pillow set card, and a bottom bar with the 13,090 yen total and the button to go on to delivery" loading="lazy" decoding="async"><figcaption><span>1</span>Reward</figcaption></figure></li>
+        <li><figure><img src="/works/pillow-figma/images/order/2.webp" width="540" height="1169" alt="2 Delivery. The reward step now shows a check mark, and the name, reading, postcode, prefecture and address fields are filled with sample values" loading="lazy" decoding="async"><figcaption><span>2</span>Delivery</figcaption></figure></li>
+        <li><figure><img src="/works/pillow-figma/images/order/3.webp" width="540" height="1169" alt="3 Payment. Three payment methods with credit card selected, the button to go on to review and the link back to delivery" loading="lazy" decoding="async"><figcaption><span>3</span>Payment</figcaption></figure></li>
+        <li><figure><img src="/works/pillow-figma/images/order/4.webp" width="540" height="1169" alt="4 Review. Cards for the reward with its 13,090 yen total, the delivery address, the payment method and the delivery schedule" loading="lazy" decoding="async"><figcaption><span>4</span>Review</figcaption></figure></li>
+        <li><figure><img src="/works/pillow-figma/images/order/5.webp" width="540" height="1169" alt="5 Done. A check mark, a thank-you heading, the order number SY20261111-4827, three steps of upcoming notices and the button back to the project page" loading="lazy" decoding="async"><figcaption><span>5</span>Done</figcaption></figure></li>
+      </ol>
+    </section>
+    <section class="case-section board-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">06 — Block by block</p>
+      <h2 id="tour-title">25 blocks<br>from top to bottom.</h2>
+      <p>Each of the board&#x27;s 25 blocks and the band, with how it was rebuilt from the <a href="/LP/pillow/">original landing page (Japanese)</a>. The images are exported from the board and scaled down; the Figma file shows them at full size.</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>Thumbnail</h3>
+            <p>Because it appears as a small image in listings, the product photo card (radius m) carries a white product-name label, the title and the snoring figure. In the blue tag for snoring sound reduced by 58% on average, only 58 uses the medium numeral style and the rest uses the tag numeral style, so sizes change within a single text layer. The note is 36px too.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/01.webp" width="800" height="576" alt="Block 01, thumbnail: a pillow photo with a product-name label, the title about breathing quietly on your side and a blue tag showing snoring sound reduced by 58% on average, with a note below" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>First view</h3>
+            <p>The heading is centred, and two callouts sit over the pillow photo. Their background is paper at 95% with the speech-bubble shadow, so the photo shows through slightly. The pointer lines are accent.</p>
+            <p>Below, three tags pair 144px icons with the label text style. The icons are the same SVGs as on the landing page, with lines bound to ink and shadows to sky-2. Last comes the button component with its money-back line, marked by a filled shield in gold. Its label is set through a component property.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/02.webp" width="800" height="1467" alt="Block 02, first view: a centred heading, a pillow photo with callouts for the centre ridge and breathing pockets, three tags and a button to see the rewards" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>Hero</h3>
+            <p>A block with text over a photo. The photo and a gradient from ink at 40% to 0 are layered as the frame&#x27;s fills, and the text is an Auto Layout child. The frame is fixed at 1350 high and does not shrink to its content. The text carries the text-on-photo shadow.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/03.webp" width="800" height="1000" alt="Block 03, hero: white text over a bedroom photo darkened at the top" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>Q&amp;A</h3>
+            <p>A gradient line from rule to accent links the question box to the answer. The question text, 19px on the page, uses the H3 style, and Q and A use the small heading style. The answer is a display heading, with only the word for direction in accent.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/04.webp" width="800" height="1904" alt="Block 04, Q&amp;A: a question box about what changes with a new pillow, linked by a line to the answer that it changes the direction you face while sleeping, and a photo of a man sleeping on his side" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>How it works</h3>
+            <p>On the page, the diagram&#x27;s text sits inside the SVG. On the board, the text was moved out into Figma text and only the shapes were imported, so the labels can be edited later. Both diagram frames use a rule stroke and radius m, with a legend and a note below.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/05.webp" width="800" height="2178" alt="Block 05, how it works: two diagrams comparing the base of the tongue and the airway when lying on the back and on the side, with a legend" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>Facing up by morning</h3>
+            <p>One night&#x27;s sleeping positions are drawn as rectangles placed side by side, one per interval. Their widths are calculated from the page&#x27;s proportions (on the side or on the back, from 10 pm to 6 am). The bar is clipped with the pill radius, and about 4 nights out of 14 uses the large numeral style.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/06.webp" width="800" height="1264" alt="Block 06: a bar of sleeping positions from 10 pm to 6 am and the figure of about four nights" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>07</span>The secret of the shape</h3>
+            <p>On the page, an animation shows the head rolling off the ridge. Since the board cannot move, the starting head is left faint and a dotted arrow shows which way it rolls. The labels for the three steps break onto two lines where the page wraps them.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/07.webp" width="800" height="1120" alt="Block 07: on a pale blue background, a head rolling off the ridge to the side and three step labels" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>08</span>We measured it</h3>
+            <p>In the figure for 58% less on average, only 58 uses the extra-large numeral style and the rest uses medium. The bars compare the usual pillow at 100 with Breeze Pillow at 42, in sky-2 and accent. The name column is fixed at 288, and bar lengths are calculated as a proportion of the remaining width.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/08.webp" width="800" height="1017" alt="Block 08: a large figure of 58% less on average and two bars for the usual pillow and Breeze Pillow" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>09</span>Morning and day</h3>
+            <p>Six round photos (300 × 300, pill radius) sit three to a row in a wrapping Auto Layout. At 36px a caption line fits only eight Japanese characters, so each caption is broken into two lines at a word boundary.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/09.webp" width="800" height="1293" alt="Block 09: six round photos of scenes in two rows of three, each with a two-line caption" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>Band</span>Find the pillow that fits you</h3>
+            <p>An unnumbered band placed just before the night section. A photo of a giraffe asleep with its long neck resting on a stack of pillows carries the line &#x201C;Find the pillow that fits you&#x201D; in Japanese. The wall behind is light, so there is no dark gradient and the text stays ink. Like blocks 03 and 15, the frame height is fixed at 1350. It is named 09.5 so it sits between blocks 09 and 10 on the board.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/09.5.webp" width="800" height="1000" alt="The band: a giraffe asleep with its long neck on a stack of five pillows, with navy Japanese text in the top left reading &#x201C;Find the pillow that fits you&#x201D;" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>10</span>Night section: how many apply?</h3>
+            <p>The night section starts here and runs for three blocks on the night background. Below a photo spanning the full board width (720 high), six checklist boxes sit in two columns, with each row&#x27;s heights equalised.</p>
+            <p>The borders are night-ink at 18%, so the white lines stay soft. The icons are the landing page&#x27;s SVGs at 88px, with lines bound to night-ink and shadows to night-ink at 18%. The labels break where the page wraps them, and the boxes use xs side padding so eight characters still fit on a line.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/10.webp" width="800" height="1699" alt="Block 10, night section: a night bedroom photo on navy and six checklist boxes" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>11</span>To you, worried about snoring</h3>
+            <p>Blocks 11 and 12 are built by the same function in the plugin: a photo (1210 high) on the night background, an H3 with an 8px rule on its left (night-sub), body text and a closing subheading.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/11.webp" width="800" height="1887" alt="Block 11: on navy, a photo of a man sitting on the edge of a bed, a heading with a rule on its left and body text" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>12</span>To the family listening nearby</h3>
+            <p>The same build as 11, filled with text from the family&#x27;s side, so the two stories line up in the same form.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/12.webp" width="800" height="1696" alt="Block 12: on navy, a photo of a woman lying awake, a heading and body text" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>13</span>Told about snoring</h3>
+            <p>The donut chart uses an ellipse&#x27;s arcData to draw a 43% arc over a sky ring. 43 uses the extra-large numeral style and % the medium. In the box below, the H3 mixes in the display heading style and accent for its last phrase, about sleeping posture.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/13.webp" width="800" height="1726" alt="Block 13: a 43% donut chart and a box about sleeping posture" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>14</span>The maker</h3>
+            <p>On the panel background, the maker&#x27;s photo (1210 high) is followed by the eyebrow component, a name, body text, an H3 in ink-2 with an accent subheading, a photo of prototypes and four timeline cards.</p>
+            <p>The years and counts on the cards use the medium numeral style in accent, and each two-card row has equalised heights. In the final sentence, the number seven uses the small numeral style mid-sentence.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/14.webp" width="800" height="3287" alt="Block 14: the founder holding a prototype pillow, body text, prototypes on a workbench and four timeline cards" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>15</span>Without a tap on the shoulder</h3>
+            <p>The same text-over-photo pattern as 03, but the text is pushed to the bottom of the frame and the gradient runs upward. The frame is 1350 high.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/15.webp" width="800" height="1000" alt="Block 15: white text at the bottom of a photo darkened from below" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>16</span>Roll &amp; Stay structure</h3>
+            <p>On the sky background, the numbers over the exploded-view photo (726 high) are instances of the numbered pin component. Only the pins over the photo get an outside white border (paper at 80%, 11px). The list below uses the same pins.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/16.webp" width="800" height="1429" alt="Block 16: on pale blue, an exploded view of the pillow with three numbered pins and a list using the same pins" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>17</span>Three structures</h3>
+            <p>On the three cards (paper, radius m), the POINT 01 label uses the tag numeral style in accent. The press and sink animations from the page are drawn in their final pose inside a sky stroke.</p>
+            <p>The cards hold small monitor-comment boxes (sky) and check icons, and the third card draws width bars for 68 cm and about 63 cm in proportion.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/17.webp" width="800" height="3331" alt="Block 17: three cards on pale blue showing the pillow pressed in the middle, a side hollow being pressed, and a top view of the pillow with width bars" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>18</span>Mornings still on your side</h3>
+            <p>Each row stacks a name above a bar, with the figure on the right. Breeze Pillow&#x27;s 84% uses the large numeral style in accent; the usual pillow&#x27;s 27% uses medium. The downward arrow between them is an SVG in sky-2.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/18.webp" width="800" height="904" alt="Block 18: bars for the usual pillow at 27% and Breeze Pillow at 84%, with a downward arrow between them" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>19</span>In the shared bedroom</h3>
+            <p>A block built from just three things: a photo (645 high), an H2 and body text.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/19.webp" width="800" height="1282" alt="Block 19: a photo of the bedroom in the morning, a heading and body text" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>20</span>Compared with other remedies</h3>
+            <p>On mobile, the page&#x27;s table scrolls sideways. The board cannot scroll, so only the table drops its side margins and runs to the board edges (column widths of 248 plus four of 208), fitting all five columns.</p>
+            <p>So that 36px text fits the columns, headers and cells break onto two lines at word boundaries. The Breeze Pillow column is filled with accent at 8%.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/20.webp" width="800" height="1691" alt="Block 20: a five-column comparison table running to the board edges, with only the Breeze Pillow column in blue" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>21</span>Monitor comments</h3>
+            <p>The fifth star is half gold: a gradient on that character range switches from gold to rule at 90%. The gradient spans the whole text frame, so the middle of the fifth star falls at 90%.</p>
+            <p>Two columns would break the page&#x27;s sideways-scrolling comments into seven-character lines of 47px text, so the monitor comment components are stacked in one column. Only the family member&#x27;s comment has a sky background.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/21.webp" width="800" height="1991" alt="Block 21: a 4.5-star rating and four monitor comments stacked in speech bubbles" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>22</span>No consumables</h3>
+            <p>Three years of cost compare tape at 100 with Breeze Pillow at 40. The ¥19,760 difference uses the medium step of the five numeral styles, quieter than on the page, without adding a step.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/22.webp" width="800" height="1047" alt="Block 22: bars for three years of tape and Breeze Pillow, with the ¥19,760 difference" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>23</span>Rewards and guarantee</h3>
+            <p>The discount tiers start at 366, the page&#x27;s 132px times 2.77, and drop by 20% each, with only the top corners bound to the radius xs variable. The selected reward card has an accent stroke of 6; the others have a rule stroke of 3.</p>
+            <p>The money-back seal is a gold circle with a dotted circle (dashPattern) on top.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/23.webp" width="800" height="3044" alt="Block 23: a ¥13,090 price, five discount tiers, three reward cards, the money-back seal and a button" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>24</span>Materials, specs and questions</h3>
+            <p>In the spec table, the label column is set to 200 so the longest value, 19 characters, fits on one line. The FAQ, which opens and closes on the page, shows the first two questions open and the rest closed, with an upward chevron on open items and a downward one on closed items.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/24.webp" width="800" height="4117" alt="Block 24: four material photos, the spec table and the FAQ with the first two questions open" loading="lazy" decoding="async"></figure>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>25</span>Closing</h3>
+            <p>Below the same text-over-photo pattern as 03 (1350 high) are an H2 and the button component with its money-back line. It is the same component as in 02, with only its label changed.</p>
+          </div>
+          <figure class="tour-shot"><img src="/works/pillow-figma/images/blocks/25.webp" width="800" height="1598" alt="Block 25: white text over a photo, a heading and a button to choose a reward" loading="lazy" decoding="async"></figure>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="https://www.figma.com/design/ncANfNi7QS5xsB18NKzFv8/%E3%83%96%E3%83%AA%E3%83%BC%E3%82%BA%E3%83%94%E3%83%AD%E3%83%BC-%E5%BF%9C%E6%8F%B4%E8%B3%BC%E5%85%A5LP?node-id=1-239" target="_blank" rel="noopener">Open the Breeze Pillow Figma file <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

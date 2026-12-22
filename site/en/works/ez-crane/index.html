@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EZ Crane — Project details | proworks</title>
+  <meta name="description" content="EZ Crane project: a 3D crane cabinet in the browser, a replay you can scrub through, and a flow from free practice to simulated prize delivery.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Apps <span>/</span> online crane game</p>
+        <h1>EZ Crane</h1>
+        <p class="case-lead">Make the grab,<br>then rewind the action.</p>
+      </div>
+      <div class="case-overview">
+        <p>An online crane game with a cabinet built inside the browser. Choose a machine from the cabinet icons in the header, position the claw and grab a prize. A replay uses 481 frames returned by the server, letting players rewind their run with a timeline scrubber.</p>
+        <a class="work-link" href="/web-apps/ez-crane/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">This work is an original adaptation of a commissioned project. Credit purchases and prize delivery are simulated; no actual charges or shipping take place.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Learn the controls<br>with free practice.</h2>
+        <p>The experience starts before registration. Practice machines on the homepage require neither an account nor credits, and let players compare free movement with two-stage controls.</p>
+        <p>Practice prizes cannot be won or delivered, keeping practice separate from member machines. Registration adds credits, allowing players to aim for prizes with the same controls.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">A large 3D cabinet<br>beside its controls.</h2>
+        <p>A pale soda-blue background uses grape and cherry accents, leaving the strongest colors to plush-toy photographs and the 3D play scene. During play, the cabinet fills the left side; remaining time, direction buttons and front/side view controls sit on the right.</p>
+        <p>Capsule-shaped machine cards sit on shelves, making practice machines, member machines and already-won prizes easy to distinguish.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Finish a run,<br>then rewind the action.</h2>
+        <p>Move the claw with direction buttons or arrow keys, then press Grab to lower it. The time limit is 30 seconds. The server returns the same frames used to determine the result, so after play a timeline scrubber lets players follow the claw and prize trajectories at 0.5× or 2× speed. Replays can be shared by URL.</p>
+        <p>Won prizes can be submitted for delivery. The account page's delivery history shows three stages—received, preparing and shipped—on a timeline. Both credit purchases and delivery are simulated, with no actual charges or shipping.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">Stack the layout.<br>Play from the lower half.</h2>
+        <p>On mobile, header cabinet icons scroll horizontally and practice cards stack vertically. During play, the cabinet sits above direction and Grab buttons, keeping the controls within reach.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Online crane game</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, architecture, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>JavaScript / React / Vite<br>three.js / Rapier / Node.js / SQLite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/ez-crane/images/desktop.webp" data-enlarge aria-label="Enlarge the homepage">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> EZ Crane <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/ez-crane/images/desktop.webp" width="1409" height="763" alt="Homepage machine selection with a headline asking which prize to choose today, above shelves of photo cards featuring bear and rabbit plush toys" fetchpriority="high">
+        </a>
+        <figcaption><span>Choose a machine from the shelf.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/ez-crane/images/play.webp" data-enlarge aria-label="Enlarge the gameplay">
+          <img src="/works/ez-crane/images/play.webp" width="1409" height="763" alt="3D crane cabinet with a claw and bear plush toy, beside the remaining time, direction buttons and Grab button" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>A large cabinet with its controls alongside.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/ez-crane/images/account.webp" data-enlarge aria-label="Enlarge delivery history on the account page">
+          <img src="/works/ez-crane/images/account.webp" width="1409" height="763" alt="Simulated delivery screen with a credit balance above the delivery-history tab and a timeline showing received, preparing and shipped" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Follow delivery progress on a timeline.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/ez-crane/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile view">
+            <img src="/works/ez-crane/images/mobile.webp" width="375" height="812" alt="Mobile homepage with bear and rabbit plush-toy practice cards stacked beneath the headline" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Practice machine cards stack vertically.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-apps/ez-crane/en/">Open EZ Crane <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

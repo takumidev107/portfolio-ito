@@ -1,0 +1,14 @@
+{
+  "origin": "http://localhost:8080",
+  "pages": 5,
+  "imageElements": 114,
+  "pagesWithBrokenImages": 0,
+  "pagesWithRuntimeErrors": 0,
+  "pagesWithHttpErrors": 1,
+  "pagesWithFailedRequests": 0,
+  "pagesWithBrokenAnchors": 1,
+  "pagesWithDuplicateIds": 0,
+  "mobileOverflow": 0,
+  "auditFailures": 0,
+  "durationSeconds": 14
+}

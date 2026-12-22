@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Space Saber — 作品紹介 | proworks</title>
+  <meta name="description" content="Space Saberの制作例。異星の草原・夕暮れの都市・地下の洞窟・宇宙・小惑星帯・母艦の中の6面を前へ進みながら敵とボスを撃ち落とす、ブラウザで遊ぶ1人用の3Dレールシューティングです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> 3Dレールシューティング</p>
+        <h1>Space Saber</h1>
+        <p class="case-lead"><span style="white-space:nowrap">異星の草原から</span><wbr><span style="white-space:nowrap">母艦の奥まで飛ぶ</span></p>
+      </div>
+      <div class="case-overview">
+        <p>異星の草原・夕暮れの都市・地下の洞窟・宇宙・小惑星帯・母艦の中の6面を前へ進みながら、敵を撃ち落としていく、ブラウザで遊ぶ1人用の3Dレールシューティングです。1面の「ヴァーダント・フロンティア」は宇宙船で草原に降り立つ場面から始まり、地面から生える植物や跳ねる獣が襲ってきます。2面の「ルーメン・メトロポリス」では、ビルや橋、クレーンの腕、閉じるゲートの間をすり抜けます。3面の「地脈の狭洞」は岩の壁と天井に挟まれた狭い洞窟を高速で抜け、4面の「星間の断界」では母艦から出てくる編隊と宇宙で戦います。5面の「小惑星の奔流」で流れる岩の間を抜けて母艦に迫り、6面の「母艦の深奥」で艦の中へ入ります。それぞれの最後に大型のボスが待っていて、6面を終えると母艦から脱出して青い星へ帰るエンディングと、6面の点数のまとめが出ます。敵を1体ずつロックしてから連射すると、誘導弾がロックした順に飛んでいきます。</p>
+        <a class="work-link" href="/games/shooting/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">面ごとに景色と</span><wbr><span style="white-space:nowrap">敵と仕掛けを変える</span></h2>
+        <p>前の版は、光の回廊を進む3つの区域の色を変えていましたが、遊びの中身はどの区域もほぼ同じでした。3.0.0では、往年のアーケードの3Dシューティングを広げた作品を目標に、面ごとに舞台・敵・障害物・ボス・曲をすべて作り直しました。3.1.0で洞窟の3面と宇宙の4面を、3.2.0で小惑星帯の5面と母艦の中の6面とエンディングを足して、全6面がそろいました。3.3.0では、往年のアーケード版の映像をコマに分けて自機の動きを測り、自機を速くして、画面の端まで動けるようにしました。</p>
+        <p>まぶしすぎた光は景色が見えるところまで抑え、道中はボスまでの残り時間を出します。撃った弾の音と敵を倒した光は、前の版と同じく曲の拍にそろいます。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">機体はBlenderで</span><wbr><span style="white-space:nowrap">景色はコードで描く</span></h2>
+        <p>光の翼を持つ人型の自機、37種の敵、6体のボス、パワーアップのアイテムを、この作品のためにBlenderで作りました。1面は紫の空の下の草原に、水色や薄紫の実を付けた植物と岩と山並みを並べ、2面は窓の灯る高層ビルと高架を夕焼けの空の下に並べました。3面は岩の天井から鍾乳石が下がり、壁の鉱石と苔が青緑と琥珀に灯る洞窟、4面は奥行きの違う星の層の下に惑星が少しずつ沈んでいく宇宙、5面は手前から奥まで小惑星が流れ、奥の母艦が少しずつ近づく宇宙、6面は灯りの列と配管が続き、閉まる扉に警告の縞が付いた暗い金属の艦内です。景色はプログラムで組み立て、遠くの山やビルまで奥へ続いて見えるようにしています。</p>
+        <p>強い光をにじませる処理は前の版より弱め、敵の攻撃だけが暖色に光るようにしました。敵の弾は白く熱い芯から赤橙の縁へ光る玉に黒い縁取りを付け、明るい地面や空の上でも浮いて見えます。ビームは赤い光の筋、追尾ミサイル・機雷・投げてくる岩は、暗い本体に暖色に光る部品を付けた形です。自機の弾は白く光る芯を持つ青い光の筋で、撃つたびに機首に小さな火花が散ります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">ロックして連射すると</span><wbr><span style="white-space:nowrap">弾の音が拍にそろう</span></h2>
+        <p>E・Shiftを押すたびに正面の敵を1体ずつロックし、最大6体まで重ねられます。Spaceを押している間は、ロックした敵へ順番に誘導弾を連射します。シンセサイザーのBGM11曲と効果音27種は作曲と効果音を生成する道具で作り、自機の弾・ロック・撃破の音を曲の16分音符にそろえて鳴らします。連射で同じ拍に重なった音は1回にまとめて大きくし、音が埋もれないようにしました。</p>
+        <p>敵はビーム・追尾ミサイル・機雷・落下物などを撃ってきます。どの攻撃も予告を出し、逃げ道があることを確かめてから撃たせています。当たると機体が赤く光って揺れ、1秒のあいだ半透明になって次の攻撃を受けません。1面のボスは節の胴を持つ飛竜で、節を壊すと胴が短くなります。2面のボスは三角に並んで回る3機で、1機壊すごとに回りが速くなります。3面のボスは地面や壁から現れる巨大な虫で、出る前に地面が割れて光ります。4面のボスは自機を左右から挟む2隻の戦艦で、1隻ずつ沈めていきます。5面のボスは剣を持った3体の衛士で、入れ替わりながら光の剣を振ります。6面のボスは4つの目に守られた脳で、目をすべて壊すまで脳に弾が効きません。敵を倒すと金色の「P」が現れ、拾うたびに攻撃力が上がります（最大で2倍）。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">スマホは傾けて飛び</span><wbr><span style="white-space:nowrap">右の親指1本で戦う</span></h2>
+        <p>パソコンでは、WASD・矢印キーで移動、E・Shiftでロック、Spaceの長押しで射撃、Cでチャージ、Ctrlでブースト、Qでパルス、Esc・Pで一時停止です。ゲームパッドでも同じ操作ができます。</p>
+        <p>スマホは縦に持ち、本体を傾けて飛びます。右の親指でタップすると1発、長押しすると正面の敵を1体ずつロックし、指を離すとロックした敵へ連射します。上へ払うと、ブースト・パルス・チャージ・一時停止のボタンが出ます。傾きが使えない端末では、画面のスティックで動かします。</p>
+        <p>自機は、パソコンでもスマホでも、上下左右とも画面の端とスコアや体力の表示の手前まで動けます。カメラは画面の大きさに合わせて置き方を決め、自機が上がると地平線も上がります。スマホの縦の画面では、自機の大きさを保つため、自機の高さに合わせて景色が少し傾きます。</p>
+        <p>画質は自動・低・中・高から選べ、自動では動きの重さを見て画質を下げます。点滅を抑える設定と動きを減らす設定を入れると、拍に合わせた光の脈動・被弾の色ずれ・カメラの寄りが止まります。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>3.3.0</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・3Dモデル・音・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / three.js / Vite / Web Audio / Blender</dd></div>
+          <div><dt>対応画面</dt><dd>PC（キーボード・ゲームパッド）・スマホ（タッチ・傾き）</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/boss-intro.webp?v=20261023" data-enlarge aria-label="1面のボス登場の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> SPACE SABER <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/boss-intro.webp?v=20261023" width="1408" height="792" alt="紫の空と青緑の草原の上に、丸い胴を連ねた飛竜のボスが現れ、画面中央に「警告 / 大型機接近」と「オーレル飛竜」の名前が大きく出ている。手前の左に光の翼を広げた人型の自機が飛び、草原には赤紫の実を付けた植物と岩が並ぶ。上部にボスの体力バー、左上にアーマー100、右上に残り時間とスコアが出ている" fetchpriority="high">
+        </a>
+        <figcaption><span>異星の草原に飛竜のボスが現れる</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/corridor.webp?v=20261023" data-enlarge aria-label="2面の都市の画面を拡大">
+          <img src="./images/corridor.webp?v=20261023" width="1408" height="792" alt="夕焼けの空の下、窓の灯る高層ビルの間の道を進む画面。光の翼を広げた自機が中央の左を飛び、左右から翼の敵機が近づいてくる。上部にスコアと「接近警告 ×8」、右下にボスまでの残り「BOSS 0:33」が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>夕暮れの都市のビルの間を抜ける</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/boss-fight.webp?v=20261023" data-enlarge aria-label="5面のボス戦の画面を拡大">
+          <img src="./images/boss-fight.webp?v=20261023" width="1408" height="792" alt="小惑星が流れる紺の宇宙で、光の剣を立てて並ぶ3体の衛士のボス「三稜の衛士」と戦う画面。2体にロックの枠と01・02の番号が付き、左の自機から青い光の弾が飛んでいる。上部にボスの体力バー、下部に「E/SHIFT LOCK 2/6」が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>光の剣を持つ衛士をロックして撃ち込む</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="./images/cave.webp?v=20261023" data-enlarge aria-label="3面の洞窟の画面を拡大">
+          <img src="./images/cave.webp?v=20261023" width="1408" height="792" alt="岩の壁に挟まれた暗い洞窟を進む画面。左の壁ぎわを光の翼の自機が飛び、天井と床から尖った岩が伸び、奥には浮かぶ岩と青緑や琥珀に光る鉱石のかけらが続く。警告の印の付いた橙の攻撃が近づき、上部にスコアと「接近警告 ×8」、右下にボスまでの残り「BOSS 0:44」が出ている" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>狭い洞窟の壁ぎわを抜ける</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/shooting/">Space Saberを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

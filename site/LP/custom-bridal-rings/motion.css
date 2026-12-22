@@ -1,0 +1,3 @@
+/* Initial HTML remains readable without JavaScript. */
+.inquiry[open],.mobile-menu[open]{animation:panel-in 220ms ease both}.inquiry.is-closing,.mobile-menu.is-closing{animation:panel-out 200ms ease both}@keyframes panel-in{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}@keyframes panel-out{to{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){.hero-photo,.parallax-photo,.material-photo,.sample-photo img,.story-threads path,.crest *{transform:none!important;stroke-dashoffset:0!important}.gallery-viewport{overflow-x:auto!important}.gallery-track{transform:none!important}}

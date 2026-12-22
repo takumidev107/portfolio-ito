@@ -1,0 +1,846 @@
+<!doctype html>
+<html data-portfolio-revision="20261130000512675-97db8ea9" lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <script>
+      if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+      const resetPageTop = () => scrollTo({ top: 0, left: 0, behavior: 'instant' });
+      resetPageTop();
+      addEventListener('load', resetPageTop);
+      addEventListener('pageshow', () => { resetPageTop(); requestAnimationFrame(resetPageTop); });
+    </script>
+    <meta name="theme-color" content="#101110">
+    <title>proworks — ポートフォリオ</title>
+    <meta name="description" content="Webサイトから、アプリ、アート、ゲームまで。proworksの、触れて試せるポートフォリオギャラリー。">
+    <link rel="canonical" href="/proworks/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="proworks — 発想から、体験へ。">
+    <meta property="og:description" content="アイデアを触れられる体験に。デザインと技術でつくる、体験のギャラリー。">
+    <meta property="og:url" content="/proworks/">
+    <meta property="og:image" content="/proworks/landing/developer-character.webp">
+    <meta property="og:image:width" content="1254">
+    <meta property="og:image:height" content="1254">
+    <meta property="og:image:type" content="image/webp">
+    <meta property="og:image:alt" content="proworks — オリジナル男性キャラクター">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:locale" content="ja_JP">
+    <link rel="icon" href="./favicon.ico" sizes="48x48 32x32 16x16">
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="preload" as="image" href="./assets/hero-sculpture.png" fetchpriority="high">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./assets/vendor/gsap.min.js" integrity="sha384-XmJ9SoHtVOHoQUcKvFAzVXwdkKo1Ie3bhmSoIAkcdsHGaIrVJIkmozyq0FJeb/Ly" defer></script>
+    <script src="./assets/vendor/ScrollTrigger.min.js" integrity="sha384-wl5TeDVvOWt30Pbf8aSo2ZrzsOjddu3avOBvHe+p+OhJt9gP6w9YXmDkN5DK2/dF" defer></script>
+    <script src="./main.js?v=20260919-admin-refresh" defer></script>
+  </head>
+  <body id="top">
+    <div class="page-atmosphere" aria-hidden="true"></div>
+    <a class="skip-link" href="#works">作品一覧へスキップ</a>
+    <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <symbol id="arrow-diagonal" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+      <symbol id="arrow-down" viewBox="0 0 24 24"><path d="M12 3v18M5 14l7 7 7-7"/></symbol>
+      <symbol id="arrow-up" viewBox="0 0 24 24"><path d="M12 21V3M5 10l7-7 7 7"/></symbol>
+    </svg>
+    <header class="site-header wrap">
+      <a class="wordmark" href="#top" aria-label="proworks トップへ">proworks<span>.</span></a>
+      <nav aria-label="メインナビゲーション">
+        <a href="/proworks/#about">About</a>
+        <a class="proworks-entry-link" href="/proworks/#hero">proworks</a>
+        <a class="nav-cta" href="#works">作品を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero hero-story" id="hero" data-scroll-video="loading" data-loader="loading" aria-labelledby="hero-title">
+        <div class="hero-stage">
+          <div class="hero-visual" aria-hidden="true">
+            <img class="hero-fallback" src="./assets/hero-asura-scroll.jpg" alt="" width="1344" height="768" fetchpriority="high">
+            <video class="hero-video" muted playsinline preload="metadata" poster="./assets/hero-asura-scroll.jpg"></video>
+            <img class="hero-return" src="./assets/hero-sculpture.png" alt="" width="1254" height="1254">
+            <span class="hero-vignette"></span>
+          </div>
+
+          <button class="hero-loader" type="button" disabled aria-label="映像を読み込んでいます">
+            <svg class="hero-loader-mandala" viewBox="-320 -320 640 640" aria-hidden="true"></svg>
+            <span class="hero-loader-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <span class="hero-loader-scan" aria-hidden="true"></span>
+            <span class="hero-loader-panel">
+              <span class="hero-loader-brand">proworks <i>// FORGE SEQUENCE</i></span>
+              <span class="hero-loader-mark" aria-hidden="true"><i></i><i></i><b></b></span>
+              <span class="hero-loader-copy"><span>体験を鍛造しています</span><strong>阿修羅を目覚めさせる</strong></span>
+              <span class="hero-loader-percent">0%</span>
+              <span class="hero-loader-track" aria-hidden="true"><span></span></span>
+              <span class="hero-loader-enter"><i>開始</i><b>CLICK / ENTER</b></span>
+            </span>
+          </button>
+
+          <div class="hero-content hero-copy" data-scene="intro" data-start="0" data-end="0.19">
+            <h1 id="hero-title">発想から、<br><span>体験へ。</span></h1>
+            <p class="hero-lead">アイデアを<wbr>触れられる体験に。</p>
+            <p class="hero-description">Webサイトから、アプリ、アート、ゲームまで。<br>デザインと技術でつくる、体験のギャラリー。</p>
+            <a class="explore" href="#works"><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-down"/></svg></span><span>Explore works</span></a>
+          </div>
+
+          <div class="hero-copy hero-copy--right" data-scene="awaken" data-start="0.18" data-end="0.37">
+            <p class="hero-kicker">個人開発者</p>
+            <p class="hero-chapter"><span>好きなこと、</span><span>好きなだけ、</span><br><span>作る。</span></p>
+          </div>
+
+          <div class="hero-copy" data-scene="carve" data-start="0.38" data-end="0.58">
+            <p class="hero-kicker">フリーランス</p>
+            <p class="hero-chapter"><span>何にも縛られず、</span><br><span>自由に。</span></p>
+          </div>
+
+          <div class="hero-copy hero-copy--right" data-scene="logo" data-start="0.59" data-end="0.76">
+            <p class="hero-kicker">エンジニアリング</p>
+            <p class="hero-chapter"><span>好奇心こそ、</span><br><span>イノベーションだ。</span></p>
+          </div>
+
+          <div class="hero-scroll-progress" aria-hidden="true"><span></span></div>
+          <p class="hero-scroll-hint" aria-hidden="true">SCROLL TO FORGE</p>
+          <p class="hero-video-status sr-only" role="status" aria-live="polite">映像を読み込んでいます。</p>
+        </div>
+      </section>
+
+      <section class="works wrap" id="works" aria-labelledby="works-title">
+        <div class="section-heading"><h2 id="works-title">ポートフォリオ一覧</h2><p>儲かるウェブサービスをあなたに</p></div>
+        <div class="filters" role="group" aria-label="作品のカテゴリ" hidden><!-- PORTFOLIO_FILTERS_START -->
+          <button type="button" data-filter="all" data-label="すべて" aria-pressed="true" aria-controls="project-list">すべて <span data-count="all">101</span></button>
+          <button type="button" data-filter="websites" data-label="ウェブサイト" aria-pressed="false" aria-controls="project-list">ウェブサイト <span data-count="websites">25</span></button>
+          <button type="button" data-filter="lp" data-label="LP" aria-pressed="false" aria-controls="project-list">LP <span data-count="lp">15</span></button>
+          <button type="button" data-filter="wordpress" data-label="WordPress" aria-pressed="false" aria-controls="project-list">WordPress <span data-count="wordpress">04</span></button>
+          <button type="button" data-filter="figma" data-label="Figma" aria-pressed="false" aria-controls="project-list">Figma <span data-count="figma">04</span></button>
+          <button type="button" data-filter="wix" data-label="Wix" aria-pressed="false" aria-controls="project-list">Wix <span data-count="wix">02</span></button>
+          <button type="button" data-filter="studio" data-label="Studio" aria-pressed="false" aria-controls="project-list">Studio <span data-count="studio">03</span></button>
+          <button type="button" data-filter="shopify" data-label="Shopify" aria-pressed="false" aria-controls="project-list">Shopify <span data-count="shopify">01</span></button>
+          <button type="button" data-filter="services" data-label="ウェブサービス" aria-pressed="false" aria-controls="project-list">ウェブサービス <span data-count="services">14</span></button>
+          <button type="button" data-filter="webapps" data-label="ウェブアプリ" aria-pressed="false" aria-controls="project-list">ウェブアプリ <span data-count="webapps">08</span></button>
+          <button type="button" data-filter="apps" data-label="アプリ" aria-pressed="false" aria-controls="project-list">アプリ <span data-count="apps">04</span></button>
+          <button type="button" data-filter="arts" data-label="アート" aria-pressed="false" aria-controls="project-list">アート <span data-count="arts">03</span></button>
+          <button type="button" data-filter="games" data-label="ゲーム" aria-pressed="false" aria-controls="project-list">ゲーム <span data-count="games">13</span></button>
+          <button type="button" data-filter="other" data-label="その他" aria-pressed="false" aria-controls="project-list">その他 <span data-count="other">05</span></button>
+<!-- PORTFOLIO_FILTERS_END --></div>
+        <p class="sr-only" id="filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
+        <div class="project-grid" id="project-list">
+          <!-- PORTFOLIO_PROJECTS_START -->
+          <article class="project" data-project-id="yukishiro" data-category-order="0" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/yukishiro/" aria-label="農産物直売サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/yukishiro-cover.webp" alt="農産物直売サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / E-COMMERCE</p><div class="project-title"><h3>農産物直売サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">雪代農園の旬の野菜や定期便を、畑の風景とともに届ける直売サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/yukishiro/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="block-shooter" data-category-order="0" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/block-shooter/" aria-label="ブロック・ブレイカーコースターの紹介を見る">
+              <div class="project-image"><img src="./assets/block-shooter-cover.webp" alt="ブロック・ブレイカーコースターの画面スクリーンショット" width="1410" height="771" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / PUZZLE SHOOTING</p><div class="project-title"><h3>ブロック・ブレイカーコースター</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">7種類の弾で隙間を埋めて透明チューブを駆け、3Dのボスとエンディングへ挑むパズルシューティング。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/block-shooter/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="survivor" data-category-order="1" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/survivor/" aria-label="スクラップハンターの紹介を見る">
+              <div class="project-image"><img src="./assets/survivor-cover.webp" alt="スクラップハンターの画面スクリーンショット" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / SURVIVOR ROGUELITE</p><div class="project-title"><h3>スクラップハンター</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">3機体と3つの廃星を巡り、自動攻撃と3択強化で装備を進化させる一人用ローグライト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/survivor/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="excavator" data-category-order="2" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/excavator/" aria-label="小さな現場監督の紹介を見る">
+              <div class="project-image"><img src="./assets/excavator-cover.webp" alt="関節式ショベルカーで掘削現場を進める小さな現場監督のゲーム画面" width="1916" height="821" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / PHYSICS SIMULATION</p><div class="project-title"><h3>小さな現場監督</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">関節式重機を操り、掘削・森林・堤防・渓谷・無人重機の5現場と自由作業へ挑む物理ゲーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/excavator/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="rhythm" data-category-order="3" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/rhythm/" aria-label="リズムおしごと劇場の紹介を見る">
+              <div class="project-image"><img src="./assets/rhythm-cover.webp" alt="ハンマーを振るロボやもちをつかまえるうさぎなど八つの一座が、満員の客席の前の舞台に集まるリズムおしごと劇場のタイトル画面" width="1916" height="821" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / RHYTHM ACTION</p><div class="project-title"><h3>リズムおしごと劇場</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">演目をクリアするたびに一座が劇場に加わり、空の客席が満員へ近づく2ボタンの音楽ゲーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/rhythm/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="aonagi" data-category-order="1" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/aonagi/" aria-label="海洋環境調査企業サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/aonagi-cover.webp" alt="海洋環境調査企業サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>海洋環境調査企業サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">海洋調査・分析・保全の仕事と実績を伝える企業サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/aonagi/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hitoyo" data-category-order="2" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/hitoyo/" aria-label="地元密着型パン屋サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/hitoyo-cover.webp" alt="地元密着型パン屋サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>地元密着型パン屋サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">焼きたてのパンと店の日常を伝える、地域に根ざしたパン屋のサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/hitoyo/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hiwadai-eye" data-category-order="3" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/hiwadai-eye/" aria-label="眼科クリニックサイトの紹介を見る">
+              <div class="project-image"><img src="./assets/hiwadai-eye-cover.webp" alt="眼科クリニックサイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>眼科クリニックサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">診療内容・受診の流れ・来院案内をわかりやすく伝える眼科サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/hiwadai-eye/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kotobune" data-category-order="4" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/kotobune/" aria-label="税理士法人サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/kotobune-cover.webp" alt="税理士法人サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>税理士法人サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">税務と経営の相談内容、料金と進め方を伝える税理士法人サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/kotobune/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="nukuri" data-category-order="5" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/nukuri/" aria-label="高級ベビー用品ブランドサイトの紹介を見る">
+              <div class="project-image"><img src="./assets/nukuri-cover.webp" alt="高級ベビー用品ブランドサイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>高級ベビー用品ブランドサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">素材とつくり手の物語を伝える、高級ベビー用品ブランドサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/nukuri/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="shirakaba-no-sato" data-category-order="6" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/shirakaba-no-sato/" aria-label="高級温泉旅館サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/shirakaba-no-sato-cover.webp" alt="高級温泉旅館サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / HOSPITALITY</p><div class="project-title"><h3>高級温泉旅館サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">客室・温泉・料理と宿泊予約を案内する高級温泉旅館サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/shirakaba-no-sato/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="sonaebiyori" data-category-order="7" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/sonaebiyori/" aria-label="介護施設の入居相談ポータルサイトの紹介を見る">
+              <div class="project-image"><img src="./assets/sonaebiyori-cover.webp" alt="介護施設の入居相談ポータルサイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>介護施設の入居相談ポータルサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">希望に合う介護施設を探し、入居相談につなぐポータルサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/sonaebiyori/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="soratsuzuri" data-category-order="8" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/soratsuzuri/" aria-label="ドローン空撮・ショーの企業サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/soratsuzuri-cover.webp" alt="ドローン空撮・ショーの企業サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>ドローン空撮・ショーの企業サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">空撮とドローンショーの事例・依頼方法を伝える企業サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/soratsuzuri/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tsukishiro-dental" data-category-order="9" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/tsukishiro-dental/" aria-label="歯科クリニックサイトの紹介を見る">
+              <div class="project-image"><img src="./assets/tsukishiro-dental-cover.webp" alt="歯科クリニックサイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / HEALTHCARE</p><div class="project-title"><h3>歯科クリニックサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">診療案内と予約までを、やさしい画面で伝える歯科クリニックサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/tsukishiro-dental/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="shinose" data-category-order="10" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/shinose/" aria-label="電気設備会社法人サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/shinose-cover.webp" alt="電気設備会社法人サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>電気設備会社法人サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">電気設備の施工実績と現場の仕事を紹介する法人サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/shinose/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pharmachain" data-category-order="11" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pharmachain/" aria-label="コンサルティング会社法人サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/pharmachain-cover.webp" alt="コンサルティング会社法人サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>コンサルティング会社法人サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">医薬品供給の課題を整理し、支援内容を伝えるコンサルティング会社サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pharmachain/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="towami" data-category-order="12" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/towami/" aria-label="警備保障会社法人サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/towami-cover.webp" alt="警備保障会社法人サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>警備保障会社法人サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">警備業務・採用・会社情報を伝える警備保障会社サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/towami/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tokiwano" data-category-order="13" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/tokiwano/" aria-label="行政書士事務所法人サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/tokiwano-cover.webp" alt="行政書士事務所法人サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>行政書士事務所法人サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">相談できる手続きと料金の見通しを伝える行政書士事務所サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/tokiwano/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="clover" data-category-order="14" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/clover/" aria-label="整骨院サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/clover-cover.webp" alt="整骨院サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>整骨院サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">症状別の案内から予約・来院につなぐ整骨院サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/clover/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="arcline" data-category-order="15" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/arcline/" aria-label="ゴルフレッスンスクールサイトの紹介を見る">
+              <div class="project-image"><img src="./assets/arcline-cover.webp" alt="ゴルフレッスンスクールサイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>ゴルフレッスンスクールサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">コーチと目標から選べるレッスンを紹介するゴルフスクールサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/arcline/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="yukino" data-category-order="16" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/yukino/" aria-label="地域密着型工務店サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/yukino-cover.webp" alt="地域密着型工務店サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>地域密着型工務店サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">木の家づくりと施工事例を伝える地域密着型工務店サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/yukino/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tobei" data-category-order="17" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/tobei/" aria-label="老舗酒蔵紹介サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/tobei-cover.webp" alt="老舗酒蔵紹介サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>老舗酒蔵紹介サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">蔵の歴史と酒づくりを伝え、蔵見学へつなぐ老舗酒蔵紹介サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/tobei/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="theoria" data-category-order="18" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/theoria/" aria-label="英数専門の学習塾サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/theoria-cover.webp" alt="英数専門の学習塾サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>英数専門の学習塾サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">学年と目標に合わせた英数のコースを紹介する学習塾サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/theoria/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="corsage" data-category-order="0" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/corsage/" aria-label="サロン予約サービスの紹介を見る">
+              <div class="project-image"><img src="./assets/corsage-cover.webp" alt="サロン予約サービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SALON SITE &amp; BOOKING</p><div class="project-title"><h3>サロン予約サービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">美容室のメニュー選択から予約までを案内するサロン予約サービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/corsage/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="salons-up" data-category-order="0" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/salons-up/" aria-label="HOT PEPPERビューティ風予約プラットフォームの紹介を見る">
+              <div class="project-image"><img src="./assets/salons-up-cover.webp" alt="HOT PEPPERビューティ風予約プラットフォームのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SALON PORTAL</p><div class="project-title"><h3>HOT PEPPERビューティ風予約プラットフォーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">サロンの検索からメニュー選択・予約まで進められるプラットフォーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/salons-up/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="scratch-up" data-category-order="1" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/scratch-up/" aria-label="オンラインスクラッチくじ販売サービスの紹介を見る">
+              <div class="project-image"><img src="./assets/scratch-up-cover.webp" alt="オンラインスクラッチくじ販売サービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SCRATCH KUJI APP</p><div class="project-title"><h3>オンラインスクラッチくじ販売サービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">オンラインでスクラッチくじを選んで購入できるサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/scratch-up/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="oripa-gacha" data-category-order="2" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/oripa-gacha/" aria-label="オンラインオリパガチャ販売サービスの紹介を見る">
+              <div class="project-image"><img src="./assets/oripa-gacha-cover.webp" alt="オンラインオリパガチャ販売サービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / ORIPA GACHA APP</p><div class="project-title"><h3>オンラインオリパガチャ販売サービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">オンラインでオリパガチャを選んで購入できるサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/oripa-gacha/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mitsumate" data-category-order="3" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/mitsumate/" aria-label="AI自動見積りサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/mitsumate-cover.webp" alt="AI自動見積りサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / WEB APP</p><div class="project-title"><h3>AI自動見積りサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">依頼内容からAIで見積りを作成するサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/mitsumate/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="remote-workers" data-category-order="1" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/remote-workers/" aria-label="クラウドワークス風クラウドソーシングマッチングサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/remote-workers-cover.webp" alt="クラウドワークス風クラウドソーシングマッチングサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / WORK MARKETPLACE</p><div class="project-title"><h3>クラウドワークス風クラウドソーシングマッチングサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">仕事の募集と応募をつなぐクラウドソーシングサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/remote-workers/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mokudai" data-category-order="19" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/mokudai/" aria-label="日英翻訳付伝統工芸サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/mokudai-cover.webp" alt="日英翻訳付伝統工芸サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / BRAND &amp; CORPORATE</p><div class="project-title"><h3>日英翻訳付伝統工芸サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">漆と木の仕事を日本語と英語で伝える伝統工芸サイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/mokudai/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="agrimatch" data-category-order="2" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/agrimatch/" aria-label="外国人求人マッチングサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/agrimatch-cover.webp" alt="外国人求人マッチングサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / AGRI JOB MATCHING</p><div class="project-title"><h3>外国人求人マッチングサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">外国人材と農業分野の求人をつなぐマッチングサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/agrimatch/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tsugutte" data-category-order="3" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/tsugutte/" aria-label="事業承継M&amp;Aマッチングサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/tsugutte-cover.webp" alt="事業承継M&amp;Aマッチングサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / M&amp;A MATCHING</p><div class="project-title"><h3>事業承継M&amp;Aマッチングサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">事業の譲り手と引き継ぎ手をつなぐM&amp;Aマッチングサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/tsugutte/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="oshibit" data-category-order="4" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/oshibit/" aria-label="クラウドファンディングサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/oshibit-cover.webp" alt="クラウドファンディングサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / OSHI CROWDFUNDING</p><div class="project-title"><h3>クラウドファンディングサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">プロジェクトの公開と支援をつなぐクラウドファンディングサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/oshibit/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="ez-crane" data-category-order="4" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/ez-crane/" aria-label="オンラインクレーンゲームサイトの紹介を見る">
+              <div class="project-image"><img src="./assets/ez-crane-cover.webp" alt="オンラインクレーンゲームサイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / ONLINE CRANE GAME</p><div class="project-title"><h3>オンラインクレーンゲームサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">ブラウザから遊べるオンラインクレーンゲームサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/ez-crane/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="q-match" data-category-order="5" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/q-match/" aria-label="求人マッチングサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/q-match-cover.webp" alt="求人マッチングサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / JOB MATCHING</p><div class="project-title"><h3>求人マッチングサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">求人の掲載と応募をつなぐマッチングサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/q-match/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kalimba" data-category-order="6" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/kalimba/" aria-label="レンタルスペースマッチングプラットフォームの紹介を見る">
+              <div class="project-image"><img src="./assets/kalimba-cover.webp" alt="レンタルスペースマッチングプラットフォームのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / RENTAL ROOM</p><div class="project-title"><h3>レンタルスペースマッチングプラットフォーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">目的に合うレンタルスペースを探して予約できるプラットフォーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/kalimba/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="cafe-mog" data-category-order="7" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/cafe-mog/" aria-label="カフェの動画投稿SNSの紹介を見る">
+              <div class="project-image"><img src="./assets/cafe-mog-cover.webp" alt="カフェの動画投稿SNSのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / CAFE DISCOVERY APP</p><div class="project-title"><h3>カフェの動画投稿SNS</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">カフェの席と雰囲気を7秒の動画で確かめて予約できるSNS。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/cafe-mog/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="staffy" data-category-order="8" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/staffy/" aria-label="飲食店スタッフ専門SNSの紹介を見る">
+              <div class="project-image"><img src="./assets/staffy-cover.webp" alt="飲食店スタッフ専門SNSのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / SOCIAL APP</p><div class="project-title"><h3>飲食店スタッフ専門SNS</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">飲食店スタッフ同士の発信と交流を支えるSNS。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/staffy/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="animaly" data-category-order="9" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/animaly/" aria-label="ペット同居OK不動産賃貸検索サービスの紹介を見る">
+              <div class="project-image"><img src="./assets/animaly-cover.webp" alt="ペット同居OK不動産賃貸検索サービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / REAL ESTATE APP</p><div class="project-title"><h3>ペット同居OK不動産賃貸検索サービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">ペットと暮らせる賃貸物件を探せる検索サービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/animaly/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="furimanbo" data-category-order="10" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/furimanbo/" aria-label="メルカリ風フリマプラットフォームの紹介を見る">
+              <div class="project-image"><img src="./assets/furimanbo-cover.webp" alt="メルカリ風フリマプラットフォームのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / MARKETPLACE APP</p><div class="project-title"><h3>メルカリ風フリマプラットフォーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">商品の出品と購入ができるフリマプラットフォーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/furimanbo/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="write-hub" data-category-order="11" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/write-hub/" aria-label="note風執筆プラットフォームの紹介を見る">
+              <div class="project-image"><img src="./assets/write-hub-cover.webp" alt="note風執筆プラットフォームのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / CREATOR PLATFORM</p><div class="project-title"><h3>note風執筆プラットフォーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">記事の執筆・公開・閲覧ができるプラットフォーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/write-hub/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="sushi-order-system" data-category-order="0" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/sushi-order-system/" aria-label="端末オーダーシステムの紹介を見る">
+              <div class="project-image"><img src="./assets/sushi-order-system-cover.webp" alt="端末オーダーシステムのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / SUSHI ORDER</p><div class="project-title"><h3>端末オーダーシステム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">店内端末から注文できる飲食店向けオーダーシステム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/apps/sushi-order-system/">デモを試す <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="garden" data-category-order="0" data-category="art">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/garden/" aria-label="重力の庭の紹介を見る">
+              <div class="project-image"><img src="./assets/garden-cover.webp" alt="紫色の光の軌跡が花のように巡る重力の庭の実画面" width="1440" height="900" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">ART / GENERATIVE WEBGL</p><div class="project-title"><h3>重力の庭</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">引力と反発の点を置き、光の粒子と残像から花や渦の構図を育て、ブラウザ保存やJSON移送まで試せる生成作品。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/garden/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="fossil" data-category-order="1" data-category="art">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/fossil/" aria-label="言葉の化石の紹介を見る">
+              <div class="project-image"><img src="./assets/fossil-cover.webp" alt="文字の石を積んだ立体盤面と見つかった単語を表示する言葉の化石" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">ART / TYPOGRAPHIC WEBGL</p><div class="project-title"><h3>言葉の化石</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">文字の石を積み、縦・横・斜めにつながる単語を発見。文字が消えた隙間から次の連鎖が生まれる生成作品。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/fossil/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="rain" data-category-order="2" data-category="art">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/rain/" aria-label="雨のない街の紹介を見る">
+              <div class="project-image"><img src="/assets/rain-cover.webp?v=20261006-alley" alt="夜の路地と提灯の灯り、雨で揺れる水面に浮かぶ別の街" width="1440" height="900" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">ART / REFRACTIVE WEBGL</p><div class="project-title"><h3>雨のない街</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Blenderで制作した夜の路地を探索。雨を強めると、水面と喫茶店の窓に、ここにはない別の街が現れる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/rain/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="open-porker" data-category-order="1" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/open-porker/" aria-label="オンラインポーカーゲームの紹介を見る">
+              <div class="project-image"><img src="./assets/open-porker-cover.webp" alt="オンラインポーカーゲームのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / P2P POKER</p><div class="project-title"><h3>オンラインポーカーゲーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">ブラウザで遊べるオンラインポーカーゲーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/open-porker/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kankindo" data-category-order="0" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/kankindo/" aria-label="貴金属買い取り店LPの紹介を見る">
+              <div class="project-image"><img src="./assets/kankindo-cover.webp" alt="貴金属買い取り店LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>貴金属買い取り店LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">貴金属の査定と買い取りの流れを案内する店舗LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/kankindo/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="clinic-reserve" data-category-order="5" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/clinic-reserve/" aria-label="クリニック予約・スケジュール管理サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/clinic-reserve-cover.webp" alt="クリニック予約・スケジュール管理サイトのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB APP / DENTAL CLINIC &amp; RESERVATION</p><div class="project-title"><h3>クリニック予約・スケジュール管理サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">診療予約と予定管理ができるクリニック向けサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/clinic-reserve/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="acne-care" data-category-order="1" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/acne-care/" aria-label="肌に優しい洗顔料LPの紹介を見る">
+              <div class="project-image"><img src="./assets/acne-care-cover.webp" alt="肌に優しい洗顔料LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>肌に優しい洗顔料LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">肌へのやさしさと洗顔料の特徴を伝える商品LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/acne-care/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="custom-bridal-rings" data-category-order="2" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/custom-bridal-rings/" aria-label="結婚指輪のカスタムリング製作工房LPの紹介を見る">
+              <div class="project-image"><img src="./assets/custom-bridal-rings-cover.webp" alt="結婚指輪のカスタムリング製作工房LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>結婚指輪のカスタムリング製作工房LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">素材や形を選んで作る結婚指輪の工房LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/custom-bridal-rings/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="entertainment-audition" data-category-order="3" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/entertainment-audition/" aria-label="新人発掘オーディションLPの紹介を見る">
+              <div class="project-image"><img src="./assets/entertainment-audition-cover.webp" alt="新人発掘オーディションLPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>新人発掘オーディションLP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">新人発掘オーディションの応募条件と選考の流れを伝えるLP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/entertainment-audition/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="estate-cleanout" data-category-order="4" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/estate-cleanout/" aria-label="遺品整理業者LPの紹介を見る">
+              <div class="project-image"><img src="./assets/estate-cleanout-cover.webp" alt="遺品整理業者LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>遺品整理業者LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">遺品整理の相談から作業までを案内するサービスLP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/estate-cleanout/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="fortune-telling" data-category-order="5" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/fortune-telling/" aria-label="占い相談室LPの紹介を見る">
+              <div class="project-image"><img src="./assets/fortune-telling-cover.webp" alt="占い相談室LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>占い相談室LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">鑑定内容と相談方法を紹介する占い相談室LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/fortune-telling/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="tell-me" data-category-order="12" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/tell-me/" aria-label="占い師マッチングプラットフォームの紹介を見る">
+              <div class="project-image"><img src="./assets/tell-me-cover.webp" alt="占い師マッチングプラットフォームのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / ONLINE CONSULTATION</p><div class="project-title"><h3>占い師マッチングプラットフォーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">相談内容に合う占い師を探して予約できるプラットフォーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/tell-me/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="call2book" data-category-order="6" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/call2book/" aria-label="AIによる自動電話予約サービスの紹介を見る">
+              <div class="project-image"><img src="./assets/call2book-cover.webp" alt="AIによる自動電話予約サービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / AI VOICE BOOKING</p><div class="project-title"><h3>AIによる自動電話予約サービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">AIが電話予約の受付を支援するサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/call2book/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="steakhouse" data-category-order="6" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/steakhouse/" aria-label="ステーキFC加盟店募集LPの紹介を見る">
+              <div class="project-image"><img src="./assets/steakhouse-cover.webp" alt="ステーキFC加盟店募集LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>ステーキFC加盟店募集LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">ステーキ店のFC加盟と開業までの流れを伝える募集LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/steakhouse/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="lalala-q4" data-category-order="7" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/lalala-q4/" aria-label="給与計算代行会社LPの紹介を見る">
+              <div class="project-image"><img src="./assets/lalala-q4-cover.webp" alt="給与計算代行会社LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>給与計算代行会社LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">給与計算代行のサービスと導入までの流れを紹介するLP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/lalala-q4/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="miranage" data-category-order="8" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/miranage/" aria-label="光美容器の紹介LPの紹介を見る">
+              <div class="project-image"><img src="./assets/miranage-cover.webp" alt="光美容器の紹介LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>光美容器の紹介LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">家庭用光美容器の特徴と使い方を紹介する商品LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/miranage/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="used-fishing-gear" data-category-order="9" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/used-fishing-gear/" aria-label="中古釣具の買い取りLPの紹介を見る">
+              <div class="project-image"><img src="./assets/used-fishing-gear-cover.webp" alt="中古釣具の買い取りLPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>中古釣具の買い取りLP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">中古釣具の査定・買い取りの流れを案内するLP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/used-fishing-gear/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="night-bra" data-category-order="10" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/night-bra/" aria-label="ナイトブラのセールスLPの紹介を見る">
+              <div class="project-image"><img src="./assets/night-bra-cover.webp" alt="ナイトブラのセールスLPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>ナイトブラのセールスLP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">着け心地と商品の特徴を伝えるナイトブラの販売LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/night-bra/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pilates-studio" data-category-order="11" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pilates-studio/" aria-label="マシンピラティススタジオ会員募集LPの紹介を見る">
+              <div class="project-image"><img src="./assets/pilates-studio-cover.webp" alt="マシンピラティススタジオ会員募集LPのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>マシンピラティススタジオ会員募集LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">マシンピラティスのレッスンと入会方法を紹介する募集LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pilates-studio/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="fitstudion" data-category-order="2" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/fitstudion/" aria-label="スタジオ予約システムの紹介を見る">
+              <div class="project-image"><img src="./assets/fitstudion-cover.webp" alt="スタジオ予約システムのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / STUDIO BOOKING</p><div class="project-title"><h3>スタジオ予約システム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">スタジオの空き時間を探して予約できるシステム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/apps/fitstudion/">デモを試す <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="moving-up" data-category-order="13" data-category="web_service">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/moving-up/" aria-label="業者比較サイトサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/moving-up-cover.webp" alt="業者比較サイトサービスのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / MOVING COMPARISON</p><div class="project-title"><h3>業者比較サイトサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">条件から業者を比較して依頼先を探せるサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/moving-up/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hyperchat" data-category-order="3" data-category="app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/hyperchat/" aria-label="課金付きライブ配信システムの紹介を見る">
+              <div class="project-image"><img src="./assets/hyperchat-cover.webp" alt="課金付きライブ配信システムのトップページ画面" width="1440" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">APP / LIVE STREAMING</p><div class="project-title"><h3>課金付きライブ配信システム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">課金機能を備えたライブ配信システム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/hyperchat/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="roguelike-dungeon" data-category-order="4" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/roguelike-dungeon/" aria-label="深層の灯の紹介を見る">
+              <div class="project-image"><img src="./assets/roguelike-dungeon-cover.webp" alt="大きな明朝体の「深層の灯」の題字と、石のアーチの奥の階段へ灯を提げた探索士が向かう挿絵を並べたタイトル画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / ROGUELIKE DUNGEON</p><div class="project-title"><h3>深層の灯</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">一手ごとに敵も動く迷宮を潜り、空腹と道具をやりくりして収穫を持ち帰る一人用ローグライク。2Dと3Dを切り替えて遊べます。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/roguelike-dungeon/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="dating-sim" data-category-order="5" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/dating-sim/" aria-label="放課後、きみと未来図の紹介を見る">
+              <div class="project-image"><img src="./assets/dating-sim-cover.webp" alt="海の見える教室で、本を抱えた眼鏡の生徒とカメラを提げた生徒が並ぶ一枚絵に、明朝体の「放課後、きみと未来図」の題字を重ねたタイトル画面" width="1440" height="900" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / SCHOOL LIFE SIM</p><div class="project-title"><h3>放課後、きみと未来図</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">海の見える街の高校で3年間の放課後を過ごし、6人との恋愛と友情を卒業まで描く学園シミュレーション。週ごとに予定を組んで遊べます。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/dating-sim/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="rpg" data-category-order="6" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/rpg/" aria-label="灰冠のレクイエムの紹介を見る">
+              <div class="project-image"><img src="./assets/rpg-cover.webp" alt="金色の王冠の印と明朝体の「灰冠のレクイエム」の題字を、夜の村を斜めに見下ろした立体のマップに重ねたタイトル画面" width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / FANTASY RPG</p><div class="project-title"><h3>灰冠のレクイエム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">妹を追って4人の仲間と全6章を旅する、ブラウザで遊ぶRPG。敵の予告を見て全員の行動を決める戦闘と、3つの結末を収録しています。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/rpg/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="real-estate" data-category-order="20" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/real-estate/" aria-label="東京の賃貸物件検索サイトの紹介を見る">
+              <div class="project-image"><img src="./assets/real-estate-cover.webp" alt="東京の賃貸物件検索サイトのトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / REAL ESTATE</p><div class="project-title"><h3>東京の賃貸物件検索サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">条件に合う部屋の窓が夜景に灯る物件検索と、窓から街へ出るスクロール動画で案内する賃貸不動産会社のサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/real-estate/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="outdoor" data-category-order="21" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/outdoor/" aria-label="キャンプ用品ブランドの公式オンラインストアの紹介を見る">
+              <div class="project-image"><img src="./assets/outdoor-cover.webp" alt="キャンプ用品ブランドの公式オンラインストアのトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / OUTDOOR STORE</p><div class="project-title"><h3>キャンプ用品ブランドの公式オンラインストア</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">夜明けの谷を川沿いに上るスクロール動画と、カートから購入手続きの完了まで試せるストアで見せる、刃物の町のキャンプ用品ブランドのサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/outdoor/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="driver-recruit" data-category-order="12" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/driver-recruit/" aria-label="トラックドライバー採用LPの紹介を見る">
+              <div class="project-image"><img src="./assets/driver-recruit-cover.webp" alt="トラックドライバー採用LPのトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>トラックドライバー採用LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">夜間の定期便のドライバーの仕事と、LINEで応募するまでを案内する採用LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/driver-recruit/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="nursery-recruit" data-category-order="13" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/nursery-recruit/" aria-label="保育士採用LPの紹介を見る">
+              <div class="project-image"><img src="./assets/nursery-recruit-cover.webp" alt="保育士採用LPのトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LANDING PAGE</p><div class="project-title"><h3>保育士採用LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">保育園の働き方と、LINEで見学を予約するまでを案内する採用LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/nursery-recruit/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="raku-press" data-category-order="0" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/raku-press/" aria-label="楽Pressの紹介を見る">
+              <div class="project-image"><img src="./assets/raku-press-cover.webp" alt="赤い放射状の背景に、黄色い大きな文字で「楽 PRESS」と書かれた黒いケース入りのパッケージ。笑顔の買い物かごが商品でいっぱいになっている" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WORDPRESS PLUGIN</p><div class="project-title"><h3>楽Press</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">楽天の商品を検索し、ショートコードで記事に表示するWordPressプラグイン。条件を登録して商品記事を自動投稿もできます。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/raku-press/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="reins-press" data-category-order="1" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/reins-press/" aria-label="REINS PRESSの紹介を見る">
+              <div class="project-image"><img src="./assets/reins-press-cover.webp" alt="紺色の放射状の背景に、黄色い大きな文字で「REINS PRESS」と書かれた黒いケース入りのパッケージ。虫めがねを添えた笑顔の家の絵がある" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WORDPRESS PLUGIN</p><div class="project-title"><h3>REINS PRESS</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">外部から届く売買物件のデータを受け取り、不動産テーマへ自動で登録するWordPressプラグイン。古い物件の自動削除も備えています。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/reins-press/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="carimellow" data-category-order="2" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/carimellow/" aria-label="カリメロの紹介を見る">
+              <div class="project-image"><img src="./assets/carimellow-cover.webp" alt="水色の放射状の背景に、黄色い大きな文字で「カリメロ」と書かれた黒いケース入りのパッケージ。笑顔の虹色の傘とショッピングバッグの絵がある" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WINDOWS APP</p><div class="project-title"><h3>カリメロ</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">メルカリの検索結果を自動で見張り、条件に合う新着を音と小窓で知らせるWindowsアプリ。購入手続きまで進める設定もあります。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/carimellow/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pine" data-category-order="3" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pine/" aria-label="パインの紹介を見る">
+              <div class="project-image"><img src="./assets/pine-cover.webp" alt="紫の放射状の背景に、黄色い大きな文字で「パイン」と書かれた黒いケース入りのパッケージ。ハートのサングラスをかけた笑顔のパイナップルの絵がある" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WINDOWS APP</p><div class="project-title"><h3>パイン</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Instagramのインフルエンサー検索・フォロワー収集・DM送信を自動で行うWindowsアプリ。手動実行と定期実行を選べます。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pine/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pyzon" data-category-order="4" data-category="other">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pyzon/" aria-label="PYZONの紹介を見る">
+              <div class="project-image"><img src="./assets/pyzon-cover.webp" alt="緑の放射状の背景に、黄色い大きな文字で「PYZON」と書かれた黒いケース入りのパッケージ。金貨の山にとぐろを巻く笑顔のヘビの絵がある" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">OTHER / WINDOWS APP</p><div class="project-title"><h3>PYZON</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">Amazonの在庫と価格を定期的に見張り、条件に合えば注文確定画面まで進めるWindowsアプリ。最後の確定は設定でONにしたときだけです。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pyzon/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kaitai" data-category-order="22" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/kaitai/" aria-label="解体工事と解体用品の専門店の紹介を見る">
+              <div class="project-image"><img src="./assets/kaitai-cover.webp" alt="解体工事と解体用品の専門店「解体キング」のトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / DEMOLITION &amp; TOOLS</p><div class="project-title"><h3>解体工事と解体用品の専門店</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">10カットの早回しをスクロールで進めるヒーローと、解体費の概算・まとめ買い・請求書払いまで試せるショップで見せる、解体工事の会社と解体用品の通販を一つにしたサイト。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/kaitai/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="kart-race" data-category-order="7" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/kart-race/" aria-label="PIXEL KART CIRCUITの紹介を見る">
+              <div class="project-image"><img src="./assets/kart-race-cover.webp" alt="夕暮れのスタートのゲートと観客席の前に4台のカートが並び、左に「PIXEL KART CIRCUIT」の題字とクイックレース・タイムアタックのボタンが並ぶタイトル画面" width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / KART RACING</p><div class="project-title"><h3>PIXEL KART CIRCUIT</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">夕暮れの海沿いのコースを8台のカートで3周して競う3Dカートレース。ドリフトを溜めて加速し、アイテムで抜きつ抜かれつの勝負をします。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/kart-race/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="shooting" data-category-order="8" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/shooting/" aria-label="Space Saberの紹介を見る">
+              <div class="project-image"><img src="./assets/shooting-cover.webp" alt="紫の空の下に青緑の草原が広がり、赤紫の実を付けた植物と岩が並ぶ中央に「SPACE SABER」の題字と「ミッション開始」などのボタンが並ぶタイトル画面" width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / RAIL SHOOTER</p><div class="project-title"><h3>Space Saber</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">異星の草原から洞窟・宇宙・小惑星帯を抜けて母艦の奥まで、全6面で敵とボスを撃ち落とす3Dレールシューティング。ロックして連射すると、弾の音と撃破の光が曲の拍にそろいます。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/shooting/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="turn-based-strategy" data-category-order="9" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/turn-based-strategy/" aria-label="王冠戦記の紹介を見る">
+              <div class="project-image"><img src="./assets/turn-based-strategy-cover.webp" alt="夕焼けの山並みと崖の上の城を背に、左に「CROWN BOUND 王冠戦記」の題字と「はじめから」などのボタンが並ぶタイトル画面" width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / TURN-BASED STRATEGY</p><div class="project-title"><h3>王冠戦記</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">王を守りながら兵を雇い、町を占領し、地形と兵種の相性を読んで進むターン制の戦略ゲーム。全12章のキャンペーン、2〜4勢力の対戦、マップエディタを備えています。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/turn-based-strategy/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="escape-game" data-category-order="10" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/escape-game/" aria-label="霧灯観測所の紹介を見る">
+              <div class="project-image"><img src="./assets/escape-game-cover.webp" alt="嵐の夜の観測所のロビー。雨の窓の向こうに灯台が立ち、壁灯が灯る部屋の左に「霧灯観測所」の題字と「新しく始める」などのボタンが並ぶタイトル画面" width="1408" height="792" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / ESCAPE ROOM</p><div class="project-title"><h3>霧灯観測所</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">嵐の夜の灯台の観測所に閉じ込められ、残された記録と古い装置から、鍵・電力・光の順に灯台を取り戻す3D脱出ゲーム。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/escape-game/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mining-adventure" data-category-order="11" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/mining-adventure/" aria-label="深層採掘譚 DEEP VEIN の紹介を見る">
+              <div class="project-image"><img src="./assets/mining-adventure-cover.webp" alt="夕方の地上の町を横から見た2.5Dのゲーム画面。倉庫・無料補給・赤い鉄塔の昇降機が並び、補給所の前に小さな採掘機がいて、左上にHP・燃料・熱の針のメーター、右上に深度と貨物の表示が出ている" width="1408" height="792" style="object-position:50% 45%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / MINING ADVENTURE</p><div class="project-title"><h3>深層採掘譚 DEEP VEIN</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">小さな採掘機で地下を掘り進み、鉱石を持ち帰って装備を育て、6つの層のボスを越えて地下1200mを目指す2.5Dの採掘アドベンチャー。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/mining-adventure/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="farming-life-sim" data-category-order="12" data-category="game">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/farming-life-sim/" aria-label="えちごライフ の紹介を見る">
+              <div class="project-image"><img src="./assets/farming-life-sim-cover.webp" alt="ドット絵のタイトルの背景。雪の残る山並みを背に、水を張った田んぼと石垣の用水路が広がり、右に瓦屋根の木造の農家と満開の桜が立っている" width="1408" height="792" style="object-position:55% 55%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">GAME / FARMING LIFE</p><div class="project-title"><h3>えちごライフ</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">雪国の集落で畑と水田を育て、家畜や12人の住民と暮らす2Dの農村ライフゲーム。稲作・四季の祭り・旧坑道まで遊べる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/farming-life-sim/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="line-safety-check" data-category-order="7" data-category="web_app">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/line-safety-check/" aria-label="LINEの高齢者見守りサービスの紹介を見る">
+              <div class="project-image"><img src="./assets/line-safety-check-cover.webp" alt="高齢者見守りサービス「アンシニア」のトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / LINE CHECK-IN</p><div class="project-title"><h3>LINEの高齢者見守りサービス</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">離れて暮らす親のLINEに毎朝メッセージを届け、返信が無ければご家族へ知らせる見守りサービス。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/line-safety-check/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="mens-esthetic" data-category-order="23" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/mens-esthetic/" aria-label="メンズエステの完全予約制サロンの紹介を見る">
+              <div class="project-image"><img src="./assets/mens-esthetic-cover.webp" alt="メンズエステ「ベビーフェイス・プレイス 静岡」のトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / RELAXATION SALON</p><div class="project-title"><h3>メンズエステの完全予約制サロン</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">静岡市のメンズエステのサイト。黒い絹の幕が落ちてスクロールで夜の映像が進み、セラピスト12人を雑誌の表紙のように並べる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/mens-esthetic/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="hvac" data-category-order="24" data-category="web_site">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/hvac/" aria-label="地域の空調設備会社の紹介を見る">
+              <div class="project-image"><img src="./assets/hvac-cover.webp" alt="地域の空調設備会社「ブルースカイ空調設備」のトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WEB / AIR CONDITIONING</p><div class="project-title"><h3>地域の空調設備会社</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">スクロールで室温が34℃から24℃へ下がっていく、住宅と店舗のエアコン工事を手がける空調設備会社のサイト。空から部屋へ入る映像と、エアコン買い替え診断を試せる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/hvac/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pillow" data-category-order="14" data-category="lp">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pillow/" aria-label="横向き枕の応援購入LPの紹介を見る">
+              <div class="project-image"><img src="./assets/pillow-cover.webp" alt="横向き枕の応援購入LPのトップページ画面" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / MAKUAKE LP</p><div class="project-title"><h3>横向き枕の応援購入LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">いびきが気になる人へ横向き寝の枕のしくみを伝え、リターンを選んで申し込むまでを案内する応援購入LP。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pillow/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pillow-figma" data-category-order="0" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pillow-figma/" aria-label="横向き枕の応援購入LP（Figma）の紹介を見る">
+              <div class="project-image"><img src="./assets/pillow-figma-cover.webp" alt="横向き枕の応援購入LPのFigmaの板" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / CROWDFUNDING LP</p><div class="project-title"><h3>横向き枕の応援購入LP</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">応援購入のLPを、Figmaで幅1080の板に25ブロックで組み直した作品。板のボタンから申し込みの5画面へ進むプロトタイプつき。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pillow-figma/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="lighting-design" data-category-order="0" data-category="studio">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/lighting-design/" aria-label="照明事務所の企業サイト（Studio）の紹介を見る">
+              <div class="project-image"><img src="./assets/lighting-design-cover.webp" alt="照明事務所の企業サイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">STUDIO / CORPORATE SITE</p><div class="project-title"><h3>照明事務所の企業サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">照明デザイン事務所の会社のサイトを、Figmaで組んでStudioで仕上げた作品。暗い画面に光が灯るトップと、CMSで足せる実績とお知らせ。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/lighting-design/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="steel-recruit" data-category-order="0" data-category="wix">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/steel-recruit/" aria-label="鉄鋼商社の採用サイト（Wix Studio）の紹介を見る">
+              <div class="project-image"><img src="./assets/steel-recruit-cover.webp" alt="鉄鋼商社の採用サイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WIX / RECRUIT SITE</p><div class="project-title"><h3>鉄鋼商社の採用サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">岡山の鉄鋼商社の新卒・中途の採用サイトを、Wix Studioの白紙から作った作品。職種と社員インタビューはCMS、お知らせはWixブログで更新できる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/steel-recruit/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="bosai-association" data-category-order="1" data-category="wix">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/bosai-association/" aria-label="防災の協会のサイト（Wix Studio）の紹介を見る">
+              <div class="project-image"><img src="./assets/bosai-association-cover.webp" alt="防災の協会のサイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WIX / ASSOCIATION SITE</p><div class="project-title"><h3>防災の協会のサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">日本の災害の経験をアジアの都市とつなぐ協会の日英のサイトを、Wix Studioの白紙から作った作品。フォーラムはCMS、お知らせ・催し・刊行物はWixのアプリで更新できる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/bosai-association/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="animal-hospital" data-category-order="0" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/animal-hospital/" aria-label="町の動物病院のサイト（WordPress）の紹介を見る">
+              <div class="project-image"><img src="./assets/animal-hospital-cover.webp" alt="町の動物病院のサイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / CORPORATE SITE</p><div class="project-title"><h3>町の動物病院のサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">千葉県流山市の町の動物病院の会社HPを、WordPressのマルチサイトで組んだ作品。8ページの文と写真はページごとの部品、お知らせは投稿で、病院が自分で直せる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/animal-hospital/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="deco-tune" data-category-order="1" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/deco-tune/" aria-label="デコケースの通販サイト（WordPress）の紹介を見る">
+              <div class="project-image"><img src="./assets/deco-tune-cover.webp" alt="デコケースの通販サイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / EC SITE</p><div class="project-title"><h3>デコケースの通販サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">若者向けの爆盛りデコのスマホケースの通販サイトを、WordPressのWooCommerceで組んだ作品。商品40点から注文の完了までゲストで試せ、商品とお知らせはお店が自分で直せる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/deco-tune/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="lighting-design-figma" data-category-order="1" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/lighting-design-figma/" aria-label="照明事務所の企業サイト（Figma）の紹介を見る">
+              <div class="project-image"><img src="./assets/lighting-design-figma-cover.webp" alt="照明事務所の企業サイトのFigmaの板" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / CORPORATE SITE</p><div class="project-title"><h3>照明事務所の企業サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">照明事務所の企業サイトを、Figmaで幅1440の13枠に組んだ作品。Studioにそのまま取り込める形で、枠の名前・Auto Layout・写真の入れ方を決めた。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/lighting-design-figma/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="esthetic-salon" data-category-order="2" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/esthetic-salon/" aria-label="個人エステのサイト（WordPress）の紹介を見る">
+              <div class="project-image"><img src="./assets/esthetic-salon-cover.webp" alt="個人エステのサイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / SALON SITE</p><div class="project-title"><h3>個人エステのサイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">目黒区のマンションの一室のフェイシャルサロンのサイトを、WordPressのマルチサイトで組んだ作品。メニューと料金・キャンペーン・お客様の声・ブログ・空き状況を、オーナーが入力欄で直せる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/esthetic-salon/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="auto-parts" data-category-order="0" data-category="shopify">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/auto-parts/" aria-label="車部品の日英ECストア（Shopify）の紹介を見る">
+              <div class="project-image"><img src="./assets/auto-parts-cover.webp" alt="車部品の日英ECストアのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">SHOPIFY / BILINGUAL EC</p><div class="project-title"><h3>車部品の日英ECストア</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">日本の中古の車部品と中古車・新品の部品を、日本語と英語の2言語・日本円で売るストアを、ShopifyのHorizonテーマで組んだ作品。新品はカートまで動き、中古は見積もりだけでカートに入らず、販売状況は管理画面で変えられる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/auto-parts/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="pet-hotel" data-category-order="3" data-category="wordpress">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/pet-hotel/" aria-label="犬のホテルと老犬ホーム（WordPress）の紹介を見る">
+              <div class="project-image"><img src="./assets/pet-hotel-cover.webp" alt="犬のホテルと老犬ホームのサイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">WORDPRESS / PET HOTEL</p><div class="project-title"><h3>犬のホテルと老犬ホーム</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">東京都青梅市の一軒家で営む犬のホテルと老犬ホームのサイトを、WordPressのマルチサイトで組んだ作品。空きは部屋の数と予約からサイトが数え、管理画面の1つの画面を直すと、料金表・空きのカレンダー・予約の料金の目安がそろって変わる。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/pet-hotel/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="insurance-recruit" data-category-order="1" data-category="studio">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/insurance-recruit/" aria-label="損害保険の採用サイト（Studio）の紹介を見る">
+              <div class="project-image"><img src="./assets/insurance-recruit-cover.webp" alt="損害保険の採用サイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">STUDIO / RECRUIT SITE</p><div class="project-title"><h3>損害保険の採用サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">損害保険会社の中途採用のサイトを、Figmaで組んでStudioで仕上げた作品。送るにつれて星座が灯るトップと、CMSで足せる社員のキャリア事例。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/insurance-recruit/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="family-funeral" data-category-order="2" data-category="studio">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/family-funeral/" aria-label="葬儀社の企業サイト（Studio）の紹介を見る">
+              <div class="project-image"><img src="./assets/family-funeral-cover.webp" alt="葬儀社の企業サイトのトップページ" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">STUDIO / FUNERAL HOME</p><div class="project-title"><h3>葬儀社の企業サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">家族葬の葬儀社の企業サイトを、Figmaで組んでStudioで仕上げた作品。夜から朝へ明るくなるトップと、CMSで足せる式場のページ。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/family-funeral/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="family-funeral-figma" data-category-order="2" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/family-funeral-figma/" aria-label="葬儀社の企業サイト（Figma）の紹介を見る">
+              <div class="project-image"><img src="./assets/family-funeral-figma-cover.webp" alt="葬儀社の企業サイトのFigmaの板" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / FUNERAL HOME</p><div class="project-title"><h3>葬儀社の企業サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">家族葬の葬儀社の企業サイトを、Studioに取り込む前提でFigmaの10の枠に組んだ作品。公開した後に替えたヒーロー・ロゴ・見出しの罫もFigmaに戻した。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/family-funeral-figma/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+          <article class="project" data-project-id="insurance-recruit-figma" data-category-order="3" data-category="figma">
+            <a class="project-link" target="_blank" rel="noopener noreferrer" href="/works/insurance-recruit-figma/" aria-label="損害保険の採用サイト（Figma）の紹介を見る">
+              <div class="project-image"><img src="./assets/insurance-recruit-figma-cover.webp" alt="損害保険の採用サイトのFigmaの板" width="1409" height="763" style="object-position:50% 50%" loading="lazy" decoding="async"><span class="image-action">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div>
+              <div class="project-info"><p class="project-category">FIGMA / RECRUIT SITE</p><div class="project-title"><h3>損害保険の採用サイト</h3><span class="circle"><svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></span></div><p class="project-description">損害保険の中途採用のサイトを、Studioに取り込む前提でFigmaの11の枠に組んだ作品。星座の星と線は、Studioで1つずつ灯せるよう枠で作った。</p></div>
+            </a>
+            <a class="demo-link" target="_blank" rel="noopener noreferrer" href="/works/insurance-recruit-figma/">作品の紹介を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></a>
+          </article>
+<!-- PORTFOLIO_PROJECTS_END -->
+        </div>
+        <div class="empty-state" hidden><p class="empty-label" id="empty-category">Apps</p><h3>次の体験を、準備中。</h3><p>このカテゴリの作品は、公開に向けて制作しています。<br>まずは、公開中のWebサイトをお楽しみください。</p><button type="button" class="text-button" id="show-all">すべての作品を見る <svg class="icon" aria-hidden="true"><use href="#arrow-diagonal"/></svg></button></div>
+      </section>
+
+      <section class="about wrap" id="about" aria-labelledby="about-title">
+        <h2 id="about-title">About</h2>
+        <p class="about-statement"><span>見るだけで終わらない。</span><br><span>触れて、試せる</span><wbr><span>ポートフォリオ。</span></p>
+        <div class="about-description"><p>ポートフォリオ作品は発注を受けた作品を独自にアレンジしたものです。デザインだけでなく、予約などの操作も実際に体験できます。</p><p>デモのため、実際の予約・決済は発生しません。</p></div>
+      </section>
+    </main>
+    <footer class="site-footer wrap"><a class="footer-wordmark" href="#top">proworks.</a><p>© 2026 proworks</p><a class="back-top" href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#arrow-up"/></svg></a></footer>
+  </body>
+</html>

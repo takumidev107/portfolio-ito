@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ノクチルカ照明設計（Studio） — 作品紹介 | proworks</title>
+  <meta name="description" content="東京・江東区の照明デザイン事務所「ノクチルカ照明設計」の会社のサイトを、Figma で組んで Studio（studio.design）で仕上げた制作例。暗い画面に円い光が灯るトップ、CMS の実績とお知らせ、モーダルのメニュー、送らないお問い合わせのフォームを、公開した画面とエディタの画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shots.with-phone { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+      .tour-shots.with-phone { grid-template-columns: minmax(0, 1fr); }
+      .tour-shots.with-phone .tour-shot:first-child { max-width: 220px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Studio <span>／</span> コーポレートサイト</p>
+        <h1 aria-label="ノクチルカ照明設計"><span style="white-space: nowrap">ノクチルカ</span><wbr><span style="white-space: nowrap">照明設計</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">暗い画面に光が灯り</span><br><span style="white-space:nowrap">実績は表から増やせる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>東京・江東区でホテル・飲食店・物販・公共施設の照明を設計する「株式会社ノクチルカ照明設計」という設定の、会社のサイトです。デスクトップの形を Figma で組み、Studio（studio.design）の公式のプラグイン「Figma to Studio」で取り込んで、スマホの組み・CMS・動き・メニュー・お問い合わせを Studio のエディタで足しました。私たちについて・業務・実績・暗室ラボ・メンバー・お知らせ・採用・お問い合わせのページがあり、実績とお知らせは CMS から表示します。動きは Studio に備わった機能だけで作り、自作のコードは入れていません。公開した画面とエディタの画面を並べて解説します（お問い合わせは送信されません）。</p>
+        <a class="work-link" href="https://noctiluca-lighting.studio.site/" target="_blank" rel="noopener">Studio のサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。Studio の無料プランのため、画面の左下に Studio の小さなバナーが出ます。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">形は Figma で決め</span><wbr><span style="white-space:nowrap">動きと更新は Studio で</span></h2>
+        <p>照明の事務所なので、暗い地に写真の光だけが浮かぶ見た目にしました。デスクトップの13画面を Figma で組み、Figma to Studio の複数ページの取り込みで、1回で13ページの Studio のプロジェクトにしています。</p>
+        <p>取り込んだ後は Studio のエディタで仕上げました。ヘッダー・フッター・相談の帯は部品（コンポーネント）にして全ページに置き、実績とお知らせは CMS へ移し、動き・メニュー・フォームを足しています。</p>
+        <p>動きは Studio の条件スタイル（出現時・ホバー・スクロール）だけで作りました。カスタムコードは有料プランの機能なので、無料プランのまま、コードを読めない人でもエディタで直せる形にしています。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 更新のしかた</p>
+        <h2 id="design-title"><span style="white-space:nowrap">表に1件足せば</span><wbr><span style="white-space:nowrap">一覧と詳細が増える</span></h2>
+        <p>CMS のモデルは、実績（8件）・実績の区分（5件）・お知らせ（6件）の3つです。実績を1件足すと、/works の一覧と区分ごとのページにカードが並び、/works/〈スラッグ〉の詳細のページができます。お知らせは、/news とトップの一覧の先頭に並びます。</p>
+        <p>エディタで直すのは、固定のページの文と写真と、トップの実績の4枚です。トップの4枚は大きさと位置が1枚ずつ違うので CMS のリストにせず、それぞれの実績の詳細へつないだカードにしました。</p>
+        <p>Studio の無料プランは、CMS のモデルが3つ・公開アイテムが100件までです。この作品は3つ・19件を使っています。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — スマホの組み</p>
+        <h2 id="feature-title">4つの幅で並びを決め直す</h2>
+        <p>Studio の画面幅は、基準のパソコンにタブレットとスマホを加えた3つから始まります。% の幅を基準に入れると広い画面で列が広がりすぎるので、ブレークポイント「スモール」を足し、% はそこにだけ入れました。公開したサイトでは 540px 以下・541〜840px・841〜1140px・1141px 以上の4つで切り替わります。</p>
+        <p>ヒーローの高さは画面の 85% にして、ノートパソコンやスマホでも題字が最初の画面に入るようにしました。見出しは文の切れ目で改行を入れ、スマホ・タブレット・パソコンの主な幅で、語の途中の折れと横のはみ出しを確かめています。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 公開と SEO</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">題の型をそろえ</span><wbr><span style="white-space:nowrap">見出しの順を整える</span></h2>
+        <p>ページの題は「ページ名 | ノクチルカ照明設計」の型です。実績・区分・お知らせの詳細のページは、CMS の欄から題と説明文を作ります。Studio の文字は既定で段落（p）なので、各ページの題字を h1 に、章の見出しを h2・h3 に変えました。</p>
+        <p>写真49枚は、Studio に上げる前に横1536px の JPEG にそろえました（メンバーは縦長の 900×1125）。作品なので全ページに noindex を入れ、Studio の無料の URL で公開しています。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>Figma でのデザインと Studio での構築</dd></div>
+          <div><dt>使用ツール</dt><dd>Figma・Figma to Studio・Studio・Studio CMS</dd></div>
+          <div><dt>ページ</dt><dd>固定のページ10、動的なページ3（実績8件・区分5件・お知らせ6件）、モーダル2</dd></div>
+          <div><dt>画面幅</dt><dd>540px 以下・541〜840px・841〜1140px・1141px 以上</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Studio ／ ノクチルカ照明設計 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="ノクチルカ照明設計のトップ。暗い部屋の木の壁を琥珀の光が照らし、ソファと花器の卓が浮かぶ写真に、題字「光より先に暗さを設計する」、上にロゴ・CONTACT・MENU、左下に Studio の小さなバナー" fetchpriority="high">
+        </a>
+        <figcaption><span>暗い部屋に琥珀の光が灯るトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="エディタのページの一覧を拡大">
+          <img src="./images/design.webp" width="1527" height="660" alt="Studio のエディタで Home を開いた画面。左のページの一覧に Home・Menu modal・About・Service、/works のフォルダの Works・Works-category（CMS｜実績の区分）・Works-item（CMS｜実績）、Lab・Members、/news のフォルダの News・News-item（CMS｜お知らせ）、Thanks modal・Recruit・Contact、下に公開ページ数 15/50" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">固定のページと動的なページと</span><wbr><span style="white-space:nowrap">モーダルを1つの一覧で</span></span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="CMS の実績の1件を開いた画面を拡大">
+          <img src="./images/feature.webp" width="880" height="585" alt="ダッシュボードの CMS で実績「NUIME 表参道」を開いた窓。スラッグ nuime、区分 物販（実績の区分を参照）、年 2025、所在地 東京都渋谷区神宮前、写真、写真の説明の欄" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">実績の1件は</span><wbr><span style="white-space:nowrap">区分・年・所在地・写真などの欄を持つ</span></span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。上にロゴ・CONTACT・MENU、暗い部屋の花器と卓に光が落ちる写真に、題字「光より先に暗さを設計する」と SCROLL・TOKYO KOTO SINCE 2011、左下に Studio のバナー" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span><span style="white-space:nowrap">スマートフォンでは花器と</span><wbr><span style="white-space:nowrap">卓の上から光が出る</span></span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 仕組みごとのポイント</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">エディタを並べて</span></h2>
+      <p>主な仕組みを8つ、公開したサイトの画面と、Studio のエディタやダッシュボードの画面を並べて紹介します。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>光が灯るトップ</h3>
+            <p>開くと暗い画面に小さな円い光が灯り、2.4秒かけて写真全体へ広がります。Studio のグラデーションは線形だけで円い暗幕を作れないので、直径200px の円に地と同じ色の大きな外側の影（広がり3000）を付けて暗幕にしました。普段は3000%に拡大した形で、条件スタイルの「出現時」を100%にしています。</p>
+            <p>円は幅と高さを % で決めた外枠の中央に置き、パソコンでは琥珀に光る壁、タブレットとスマホでは花器と卓の上から光が出るように、幅ごとに位置を変えました。Studio の出現時の動きは、端末で動きを減らす設定にしていても止まりません。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/hero.webp" data-enlarge><img src="./images/tour/hero.webp" width="1280" height="800" alt="公開したサイトで、開いた直後のトップ。暗い地の右上の円の中にだけ木の壁と琥珀の光が見え、左に題字「光より先に暗さを設計する」" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/hero-editor.webp" data-enlarge><img src="./images/tour/hero-editor.webp" width="1527" height="660" alt="エディタでヒーローの円 light-hole を選び、条件スタイルの「出現時」を開いた画面。拡大・縮小 100%、イージングの曲線、時間 2.4 秒、遅延 0.3 秒" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>送ると灯る実績の写真</h3>
+            <p>トップの実績の写真は、画面の下から入るときは暗く、送るにつれて元の明るさに戻ります。条件スタイルの「スクロール」でタイムラインを「ビュー」にし、0% の位置のフィルターを明るさ 25%、100% をなしにしました。</p>
+            <p>写真に当てると 0.6 秒で 103% に拡大し、枠の外は隠します。章や文は、画面に入ると 12px 下から浮かびながら 0.8 秒で現れます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/glow.webp" data-enlarge><img src="./images/tour/glow.webp" width="1280" height="800" alt="公開したサイトのトップの「実績」。左の大きな写真（宿の中庭と行灯）は明るく灯り、右下の寿司店のカウンターの写真はまだ暗い" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/glow-editor.webp" data-enlarge><img src="./images/tour/glow-editor.webp" width="1527" height="660" alt="エディタで実績の写真 photo-honokage-main を選び、条件スタイルの「スクロール」を開いた画面。タイムライン「ビュー」で、0% のフィルターが明るさ 25%、100% がなし" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>実績</h3>
+            <p>実績は CMS のモデル「実績」の8件で、1件ごとに区分・年・所在地・写真4枚とその説明・計画の考え・用途や規模などの欄を持ちます。/works の一覧は「並び順」の小さい順に並び、カードを押すと動的なページ /works/〈スラッグ〉の詳細が開きます。</p>
+            <p>区分は別のモデル「実績の区分」（ホテル・飲食・物販・公共・オフィス）を参照しています。上のタブから /works/category/〈区分〉へ移ると、リストのフィルターの「Dynamic」で、その区分の実績だけが並びます。CMS の写真の代替テキストは「写真の説明」の欄につないでいます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/works.webp" data-enlarge><img src="./images/tour/works.webp" width="1280" height="800" alt="公開したサイトの実績の一覧。すべて・ホテル・飲食・物販・公共・オフィスのタブと、宿 仄影・HOTEL 宵間 京橋・鮨 汐澄のカード" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/works-cms.webp" data-enlarge><img src="./images/tour/works-cms.webp" width="1164" height="635" alt="ダッシュボードの CMS で実績のモデルを開いた画面。左にモデル 実績8・実績の区分5・お知らせ6、表に公開中の5件（ミズナラ計測 本社・澪浜駅前 北広場・青嶺市立中央図書館・NUIME 表参道・Bar Ash &amp; Amber）、左下にアクティブモデル数 3/3・公開アイテム数 19/100" loading="lazy" decoding="async"></a><figcaption>ダッシュボード（CMS）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>お知らせ</h3>
+            <p>お知らせは記事タイプのモデルで、題と本文（リッチテキスト）・日付・区分を持ちます。/news は公開日時の新しい順に6件、トップは新しい3件を並べ、行を押すと /news/〈スラッグ〉の詳細が開きます。</p>
+            <p>ダッシュボードで記事を書いて公開すると、どちらの一覧にも先頭に並びます。エディタを開く必要はありません。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/news.webp" data-enlarge><img src="./images/tour/news.webp" width="1280" height="800" alt="公開したサイトのお知らせの一覧。2026.10.20 から 2025.12.15 までの6件の日付・区分・題が並ぶ" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/news-cms.webp" data-enlarge><img src="./images/tour/news-cms.webp" width="1164" height="635" alt="ダッシュボードでお知らせの記事「宿 仄影が開業しました」を開いた画面。本文のリッチテキストと、右のプロパティにスラッグ・カバー画像・日付 2026.07.14・区分 竣工" loading="lazy" decoding="async"></a><figcaption>ダッシュボード（CMS）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>メニュー</h3>
+            <p>ヘッダーの MENU は、ページの種類「モーダル」で作ったメニューを開きます。モーダルは今のページの上に重なるので、閉じると元のページに戻ります。MENU はリンクの先を「Menu modal」に、CLOSE は「モーダルを閉じる」にしてあり、どちらもボタン（button）になります。Esc でも閉じます。</p>
+            <p>ヘッダーは部品なので、1か所に付けたリンクが全ページに効きます。低い画面ではメニューの中だけがスクロールし、住所まで見られます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/menu.webp" data-enlarge><img src="./images/tour/menu.webp" width="1280" height="800" alt="公開したサイトでメニューを開いた画面。左に TOP から CONTACT までの9つのリンクと事務所と暗室ラボの住所、右にバーの棚の写真" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/menu-editor.webp" data-enlarge><img src="./images/tour/menu-editor.webp" width="1527" height="660" alt="エディタで Menu modal を開き、CLOSE（close）を選んだ画面。右の「設定」タブのリンクが「モーダルを閉じる」、タグが button" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>お問い合わせ</h3>
+            <p>フォームは Studio のフォームの部品で組んだ7項目（お名前・会社名・メールアドレス・電話番号・ご用件・計画の用途と所在地・ご相談の内容）で、実際に打ち込めます。作品なので送信のボタンは置かず、「送信する」の箱のリンクを完了のモーダル「Thanks」にして、どこにも送らずに完了の表示だけを出します。</p>
+            <p>本番では送信のボタンに替えれば、回答がダッシュボードのフォームの一覧に届きます。無料プランで見られる回答は100件までです。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/contact.webp" data-enlarge><img src="./images/tour/contact.webp" width="1280" height="800" alt="公開したサイトのお問い合わせで「送信する」を押した後。入力したフォームの上に、THANK YOU・ご相談を受け付けました・閉じるのボタンの窓" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/contact-editor.webp" data-enlarge><img src="./images/tour/contact-editor.webp" width="1161" height="660" alt="エディタでフォームの「送信する」の箱（button）を選んだ画面。右の「設定」タブのリンクが「Thanks modal」" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>07</span>スマホの組み</h3>
+            <p>エディタの下のバーで幅を切り替えると、その幅だけの値を入れられ、変えた欄はオレンジになります。お知らせの行はスマホで方向を折り返しにし、1行目に日付と区分、2行目に題を置きました。右の矢印はスマホだけ隠しています。</p>
+            <p>Figma to Studio で取り込んだ横並びの箱には、タブレットで子の幅 100% などの上書きが入っていたので、1つずつ外して並びを決め直しました。エディタに出る幅の範囲（モバイル 361〜690px など）は、公開したサイトで切り替わる幅（540px 以下など）と数字が違います。</p>
+          </div>
+          <div class="tour-shots with-phone">
+            <figure class="tour-shot"><a href="./images/tour/sp.webp" data-enlarge><img src="./images/tour/sp.webp" width="375" height="812" alt="スマートフォンで開いたトップのお知らせ。日付 2026.10.20 と区分 竣工後の調整の下の行に題「HOTEL 宵間 京橋の冬の調光シーンを更新しました」、その下に相談の帯" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/sp-editor.webp" data-enlarge><img src="./images/tour/sp-editor.webp" width="1527" height="660" alt="エディタの幅をモバイル（540px）にして、お知らせの行 news-row を選んだ画面。パディング・方向（折り返し）・ギャップ 14 の欄がオレンジ" loading="lazy" decoding="async"></a><figcaption>エディタ（幅540）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>08</span>公開の設定</h3>
+            <p>ページの設定で、題・説明文・ソーシャルカバー・言語・noindex をページごとに決めます。実績の詳細は、CMS の「タイトル」から題を、「計画の考え」から説明文を、「写真」からソーシャルカバーを作ります。</p>
+            <p>作品なので13ページすべてに noindex を入れています（モーダルの2つには欄がありません）。本番ではこれを切れば検索の対象になります。左下の Studio のバナーと文字が重ならないよう、スマホとタブレットではフッターとメニューの下に余白を足しました。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/publish-editor.webp" data-enlarge><img src="./images/tour/publish-editor.webp" width="1161" height="660" alt="エディタで Contact のページの設定を開いた画面。ソーシャルカバー・ファビコン・言語「日本語 - Japanese」・オンにした「noindexを設定する」・有料プランのカスタムコード" loading="lazy" decoding="async"></a><figcaption>エディタ（ページの設定）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="https://noctiluca-lighting.studio.site/" target="_blank" rel="noopener">ノクチルカ照明設計を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,97 @@
+{
+  "frames": {
+    "fx_water__00": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "fx_water__01": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "fx_water__02": {
+      "frame": {
+        "x": 84,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_effect_0.003d6659348d.png",
+    "size": {
+      "w": 120,
+      "h": 40
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "fx_water__00",
+        "source": "effect/fx_water/00.png",
+        "sha256": "342c180ac5860f24f28db88af95eda135112e2f737324c4e08be16e1aed7f267"
+      },
+      {
+        "id": "fx_water__01",
+        "source": "effect/fx_water/01.png",
+        "sha256": "76ebf1ddecd9a034765b20f952e97e007e32dc5f5c0d40e39906a353cd4adb4d"
+      },
+      {
+        "id": "fx_water__02",
+        "source": "effect/fx_water/02.png",
+        "sha256": "ebd504ea533c3da7cf703c568489a1e5a583f58a87418656637e3047472626cd"
+      }
+    ]
+  }
+}

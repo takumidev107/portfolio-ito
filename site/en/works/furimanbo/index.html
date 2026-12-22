@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Furimanbo — Project details | proworks</title>
+  <meta name="description" content="A resale marketplace with a rotatable packing simulator that calculates shipping tiers from three dimensions and weight, product pages pairing photos with shipping labels, and a diagram of how payments are held and released.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Web Services <span>/</span> Peer-to-peer resale marketplace</p>
+        <h1>Furimanbo</h1>
+        <p class="case-lead">Measure the box.<br>Know the shipping cost.</p>
+      </div>
+      <div class="case-overview">
+        <p>A peer-to-peer resale marketplace for a fictional operator. A rotatable cardboard box on the homepage calculates one of seven nationwide flat-rate shipping tiers from the packed item&#x27;s three dimensions and weight. Measuring the box starts a continuous flow through listing, purchase, transaction completion and operator support.</p>
+        <a class="work-link" href="/web-services/furimanbo/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">This work is an original adaptation of a commissioned project. Payments, shipping and transfers are simulated; no real transactions take place.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">No shipping surprises<br>after the sale.</h2>
+        <p>The starting point was a common frustration: discovering after listing that shipping costs more than expected. Because rates depend on box size and weight, sellers are prompted to measure the box before setting a price.</p>
+        <p>There are seven tiers, from Nekopos, a compact parcel delivery service in Japan, to size 160. The shipping label shows the current tier and the remaining margin before the next one, updating with each entry so sellers can see how many more centimeters will fit within their current rate.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">White space, red bands<br>and blue markers.</h2>
+        <p>White backgrounds and light gray borders keep color focused on red listing and purchase buttons, red label bands and blue selection markers. This familiar marketplace palette leaves the illustrated cardboard box in its natural brown. Sans-serif headings and monospaced dimensions and prices give the layout the clarity of shipping labels and measurement charts.</p>
+        <p>A measuring tape marked in centimeters runs along the header&#x27;s lower edge. Its scale moves as the page scrolls, with a central tag showing positions such as 42cm. Product pages place the price and shipping label beside the photo, with a small box diagram showing packed dimensions.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Rotate the box.<br>Resize it to fit a tier.</h2>
+        <p>The packing simulator uses CSS 3D transforms and pointer controls, without three.js. Dragging rotates the box; pulling edge handles updates its shape and length, width and height fields together. Edges snap at tier boundaries, and the label explains limits such as a combined 80cm, beyond which size 100 applies.</p>
+        <p>Listing has three steps: measure the box, add photos, then set the price and description. A homepage diagram follows payment from purchase to the operator&#x27;s holding stage, shipment, receipt and buyer feedback, then release to the seller. Money and parcels travel along separate lines. Switch between buyer, seller and operator to try purchasing, confirming receipt and handling reports. Payments, shipping and transfers are simulated; no goods or money move.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">The same rotating box<br>on a smaller screen.</h2>
+        <p>On mobile, search moves below the logo and listing button. The heading and buttons sit below the measuring tape, followed by the rotating box. Horizontal swipes rotate the box while vertical swipes scroll the page, avoiding interruptions to scrolling.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>0.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Fictional service</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, architecture, visual design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Next.js<br>Node.js / SQLite</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/furimanbo/images/desktop.webp" data-enlarge aria-label="Enlarge the homepage">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Furimanbo <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/furimanbo/images/desktop.webp" width="1409" height="763" alt="A homepage with a heading about knowing shipping costs by measuring, a red listing button, and a panel containing a rotatable cardboard box and nested tier guides, beneath a gray measuring tape." fetchpriority="high">
+        </a>
+        <figcaption><span>Measure the box to know the shipping cost upfront.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/furimanbo/images/item.webp" data-enlarge aria-label="Enlarge the product details">
+          <img src="/works/furimanbo/images/item.webp" width="1409" height="763" alt="A product page with a square coat photo and image selectors 1, 2 and 3 on the left; the price, a size 100 shipping label, a small packed-box diagram, shipping cost and payment total on the right." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Photos beside the shipping label and total cost.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/furimanbo/images/sell.webp" data-enlarge aria-label="Enlarge the listing screen">
+          <img src="/works/furimanbo/images/sell.webp" width="1409" height="763" alt="A listing screen with a rotating cardboard box, nested guides, length, width, height and weight fields, a pale blue size 80 label priced at ¥800, and a shipping scale from Nekopos to size 160." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Three dimensions and a weight determine the tier and price.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/furimanbo/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile screen">
+            <img src="/works/furimanbo/images/mobile.webp" width="375" height="812" alt="A mobile homepage with search and a measuring tape below the logo and listing button, followed by a heading, buttons and cardboard box diagram." loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>A heading and rotating box below the measuring tape.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/web-services/furimanbo/en/">Open Furimanbo <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

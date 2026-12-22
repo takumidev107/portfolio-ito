@@ -1,0 +1,2 @@
+// Semi-implicit Euler spring, shared by the visual responses.
+export function spring(value=0,{mass=1,stiffness=135,damping=18}={}){return {value,velocity:0,target:value,step(dt){dt=Math.min(dt,1/30);if(Math.abs(this.target-this.value)<.0001&&Math.abs(this.velocity)<.001){this.value=this.target;this.velocity=0;return this.value;}this.velocity+=((this.target-this.value)*stiffness-damping*this.velocity)/mass*dt;this.value+=this.velocity*dt;return this.value;}};}

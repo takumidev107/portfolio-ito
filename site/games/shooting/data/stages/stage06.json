@@ -1,0 +1,533 @@
+{
+  "schemaVersion": 1,
+  "id": "stage06",
+  "name": {
+    "ja": "母艦の深奥",
+    "en": "THE INNER SANCTUM"
+  },
+  "place": {
+    "ja": "母艦の発進口から中枢へ",
+    "en": "FROM THE HANGAR TO THE CORE"
+  },
+  "nameKey": "stage.stage05.name",
+  "worldSpeed": 48,
+  "enemyAttackStartZ": -125,
+  "bossTriggerSec": 90,
+  "bossId": "mneme-cortex",
+  "environment": {
+    "ground": "hull",
+    "theme": "carrier",
+    "fog": "#0a1822",
+    "ambient": "#7e91a0",
+    "hud": "#8cceca"
+  },
+  "spawnBands": [
+    {
+      "startSec": 0,
+      "endSec": 15,
+      "everySec": 0.85,
+      "count": 7,
+      "formation": "chevron",
+      "choices": [
+        "rail-sentinel",
+        "cable-leech",
+        "lens-wisp",
+        "virel-scout"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 15,
+      "endSec": 30,
+      "everySec": 0.85,
+      "count": 7,
+      "formation": "arc",
+      "choices": [
+        "rail-sentinel",
+        "cable-leech",
+        "lens-wisp",
+        "virel-scout"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 30,
+      "endSec": 45,
+      "everySec": 0.85,
+      "count": 7,
+      "formation": "line",
+      "choices": [
+        "rail-sentinel",
+        "cable-leech",
+        "lens-wisp",
+        "virel-scout"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 45,
+      "endSec": 60,
+      "everySec": 0.85,
+      "count": 7,
+      "formation": "chevron",
+      "choices": [
+        "rail-sentinel",
+        "cable-leech",
+        "lens-wisp",
+        "virel-scout"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 60,
+      "endSec": 75,
+      "everySec": 0.85,
+      "count": 7,
+      "formation": "arc",
+      "choices": [
+        "rail-sentinel",
+        "cable-leech",
+        "lens-wisp",
+        "virel-scout"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 75,
+      "endSec": 90,
+      "everySec": 0.85,
+      "count": 7,
+      "formation": "line",
+      "choices": [
+        "rail-sentinel",
+        "cable-leech",
+        "lens-wisp",
+        "virel-scout"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 2.5,
+      "spawnZ": -150
+    },
+    {
+      "startSec": 8,
+      "endSec": 85,
+      "everySec": 9,
+      "count": 1,
+      "formation": "line",
+      "choices": [
+        "seam-turret"
+      ],
+      "xCenter": -7,
+      "yCenter": 2.8,
+      "gapX": 1,
+      "spawnZ": -145
+    },
+    {
+      "startSec": 8,
+      "endSec": 85,
+      "everySec": 9,
+      "count": 1,
+      "formation": "line",
+      "choices": [
+        "seam-turret"
+      ],
+      "xCenter": 7,
+      "yCenter": 2.8,
+      "gapX": 1,
+      "spawnZ": -145
+    },
+    {
+      "startSec": 5,
+      "endSec": 85,
+      "everySec": 9,
+      "count": 1,
+      "formation": "line",
+      "choices": [
+        "vault-emitter"
+      ],
+      "xCenter": 0,
+      "yCenter": 5.8,
+      "gapX": 1,
+      "spawnZ": -145
+    },
+    {
+      "startSec": 43,
+      "endSec": 43.1,
+      "everySec": 10,
+      "count": 1,
+      "formation": "line",
+      "choices": [
+        "bulkhead-warden"
+      ],
+      "xCenter": 0,
+      "yCenter": 2.5,
+      "gapX": 1,
+      "spawnZ": -90,
+      "elite": true,
+      "warningSec": 2.5
+    }
+  ],
+  "obstacles": [
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 20.0,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": -1.2,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 20.6,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": 0.0,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 21.2,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": 1.2,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 55.0,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": -1.2,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 55.6,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": 0.0,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 56.2,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": 1.2,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 75.0,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": -1.2,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 75.6,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": 0.0,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "door",
+      "shape": "hull-door",
+      "atSec": 76.2,
+      "x": 0,
+      "y": 2.25,
+      "z": -90,
+      "halfExtents": [
+        8.2,
+        4.4,
+        1
+      ],
+      "warningSec": 2.5,
+      "door": {
+        "closeStartSec": 2.25,
+        "closeSec": 0.55,
+        "gap": {
+          "x": 1.2,
+          "y": 2.25,
+          "halfW": 4.5,
+          "halfH": 4
+        }
+      }
+    },
+    {
+      "type": "building",
+      "shape": "bulkhead",
+      "atSec": 12,
+      "x": 6.5,
+      "y": 0.5,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        2.5,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": -0.6,
+        "vy": 0
+      }
+    },
+    {
+      "type": "building",
+      "shape": "bulkhead",
+      "atSec": 35,
+      "x": -6.5,
+      "y": 0.5,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        2.5,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": 0.6,
+        "vy": 0
+      }
+    },
+    {
+      "type": "building",
+      "shape": "bulkhead",
+      "atSec": 65,
+      "x": 6.5,
+      "y": 0.5,
+      "z": -110,
+      "halfExtents": [
+        1.1,
+        2.5,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "motion": {
+        "vx": -0.6,
+        "vy": 0
+      }
+    },
+    {
+      "type": "building",
+      "shape": "machinery",
+      "atSec": 8,
+      "x": 4,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        0.8,
+        1.6,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 90
+    },
+    {
+      "type": "building",
+      "shape": "machinery",
+      "atSec": 28,
+      "x": -4,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        0.8,
+        1.6,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 90
+    },
+    {
+      "type": "building",
+      "shape": "machinery",
+      "atSec": 49,
+      "x": 4,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        0.8,
+        1.6,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 90
+    },
+    {
+      "type": "building",
+      "shape": "machinery",
+      "atSec": 69,
+      "x": -4,
+      "y": 1,
+      "z": -110,
+      "halfExtents": [
+        0.8,
+        1.6,
+        1.2
+      ],
+      "warningSec": 2.6,
+      "hp": 90
+    }
+  ],
+  "rankThresholds": {
+    "S": 42000,
+    "A": 31000,
+    "B": 21000
+  },
+  "parSec": 135,
+  "transition": {
+    "id": "carrier-entry",
+    "sec": 5
+  },
+  "assets": {
+    "models": "stage06",
+    "music": "stage06",
+    "bossMusic": "lastboss"
+  }
+}

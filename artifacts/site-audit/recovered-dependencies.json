@@ -1,0 +1,86 @@
+[
+  {
+    "url": "/LP/driver-recruit/line/line.css",
+    "status": 200,
+    "type": "text/css",
+    "saved": true,
+    "bytes": 7433
+  },
+  {
+    "url": "/LP/driver-recruit/line/line.js",
+    "status": 200,
+    "type": "application/javascript",
+    "saved": true,
+    "bytes": 9522
+  },
+  {
+    "url": "/LP/nursery-recruit/line/line.css",
+    "status": 200,
+    "type": "text/css",
+    "saved": true,
+    "bytes": 7384
+  },
+  {
+    "url": "/LP/nursery-recruit/line/line.js",
+    "status": 200,
+    "type": "application/javascript",
+    "saved": true,
+    "bytes": 11588
+  },
+  {
+    "url": "/LP/pillow/order/order.css",
+    "status": 200,
+    "type": "text/css",
+    "saved": true,
+    "bytes": 6719
+  },
+  {
+    "url": "/LP/pillow/order/order.js",
+    "status": 200,
+    "type": "application/javascript",
+    "saved": true,
+    "bytes": 13641
+  },
+  {
+    "url": "/web-services/tell-me/app/app.css",
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "saved": true,
+    "bytes": 20400
+  },
+  {
+    "url": "/web-services/tell-me/app/app.js",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "saved": true,
+    "bytes": 16474
+  },
+  {
+    "url": "/web-services/tell-me/shared/interior.css",
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "saved": true,
+    "bytes": 6656
+  },
+  {
+    "url": "/web-services/tell-me/shared/interior.js",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "saved": true,
+    "bytes": 1294
+  },
+  {
+    "url": "/web-services/tell-me/service/service.css",
+    "status": 200,
+    "type": "text/css; charset=utf-8",
+    "saved": true,
+    "bytes": 9470
+  },
+  {
+    "url": "/web-services/tell-me/service/service.js",
+    "status": 200,
+    "type": "text/javascript; charset=utf-8",
+    "saved": true,
+    "bytes": 957895
+  }
+]

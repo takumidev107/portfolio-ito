@@ -1,0 +1,322 @@
+{
+  "frames": {
+    "festival_banner": {
+      "frame": {
+        "x": 4,
+        "y": 4,
+        "w": 32,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 64
+      }
+    },
+    "festival_bench": {
+      "frame": {
+        "x": 44,
+        "y": 4,
+        "w": 64,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 32
+      }
+    },
+    "festival_card_board": {
+      "frame": {
+        "x": 116,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "festival_food_table": {
+      "frame": {
+        "x": 188,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "festival_lanterns": {
+      "frame": {
+        "x": 260,
+        "y": 4,
+        "w": 96,
+        "h": 64
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 64
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 64
+      }
+    },
+    "festival_reception": {
+      "frame": {
+        "x": 364,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "festival_seedling_box": {
+      "frame": {
+        "x": 436,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "festival_snow_lantern": {
+      "frame": {
+        "x": 476,
+        "y": 4,
+        "w": 32,
+        "h": 32
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 32
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 32
+      }
+    },
+    "festival_taiko": {
+      "frame": {
+        "x": 516,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "festival_tool_mat": {
+      "frame": {
+        "x": 556,
+        "y": 4,
+        "w": 64,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 64,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 48
+      }
+    },
+    "festival_wind_chime": {
+      "frame": {
+        "x": 628,
+        "y": 4,
+        "w": 32,
+        "h": 48
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 32,
+        "h": 48
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 32,
+        "h": 48
+      }
+    },
+    "festival_yagura": {
+      "frame": {
+        "x": 668,
+        "y": 4,
+        "w": 96,
+        "h": 128
+      },
+      "rotated": false,
+      "trimmed": false,
+      "sourceSize": {
+        "w": 96,
+        "h": 128
+      },
+      "spriteSourceSize": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 128
+      }
+    }
+  },
+  "meta": {
+    "image": "approved_festival_0.76d6e5564d48.png",
+    "size": {
+      "w": 768,
+      "h": 136
+    },
+    "scale": "1",
+    "packing": {
+      "version": "echigo-atlas-v1",
+      "maxSize": 2048,
+      "extrude": 2,
+      "padding": 2,
+      "rotate": false,
+      "trim": false
+    },
+    "inputs": [
+      {
+        "id": "festival_banner",
+        "source": "object/festival_banner/main.png",
+        "sha256": "e7284b501b2afc47cdf3c98bf5140ae0e467966e5ef53a0e8d005e875b3cd6dc"
+      },
+      {
+        "id": "festival_bench",
+        "source": "object/festival_bench/main.png",
+        "sha256": "89b3ca3879208aae14b4bd0d0f6c8067256c4dc641a50a84ea4a7f6a402a8adf"
+      },
+      {
+        "id": "festival_card_board",
+        "source": "object/festival_card_board/main.png",
+        "sha256": "36a5c68f64fd1da3d78fe6eee4e75b47973dd493864309f7818bf17185664c2c"
+      },
+      {
+        "id": "festival_food_table",
+        "source": "object/festival_food_table/main.png",
+        "sha256": "99d4ff2e923d12738df1ba1d136d79583b4ec4d178dc6f32053447e39394e340"
+      },
+      {
+        "id": "festival_lanterns",
+        "source": "object/festival_lanterns/main.png",
+        "sha256": "313633b2b40d05280abf10477a5f3e21653fa52b7471bf3b02a9279d770b3e27"
+      },
+      {
+        "id": "festival_reception",
+        "source": "object/festival_reception/main.png",
+        "sha256": "b8215c2a5f0da7e865b7591351e1d8e9b3354daf6cbb5c166c4a41b882000302"
+      },
+      {
+        "id": "festival_seedling_box",
+        "source": "object/festival_seedling_box/main.png",
+        "sha256": "5995b576c27b479e9edc4761c2b5969fc1aec00fa40533ab86c0da6206a8074c"
+      },
+      {
+        "id": "festival_snow_lantern",
+        "source": "object/festival_snow_lantern/main.png",
+        "sha256": "0b1f7b2cd1929552d534423a6482874ead1eb72033faad6f89c70022f130caba"
+      },
+      {
+        "id": "festival_taiko",
+        "source": "object/festival_taiko/main.png",
+        "sha256": "647226c4beada51f078ba5b4e0d652b681f6aaa172ab9d00d2f9ee558dde4572"
+      },
+      {
+        "id": "festival_tool_mat",
+        "source": "object/festival_tool_mat/main.png",
+        "sha256": "e44f08e18898643657338bfa2a7e9fed58cccbc01537f65968571621f1906591"
+      },
+      {
+        "id": "festival_wind_chime",
+        "source": "object/festival_wind_chime/main.png",
+        "sha256": "308cea3dbc678aabf6962456aba9651dd2d19f4a39d459fa32998927a5d785a5"
+      },
+      {
+        "id": "festival_yagura",
+        "source": "object/festival_yagura/main.png",
+        "sha256": "727b0e36fe3ead587ca67c0c0820e1912ab3d61e485816e1d8d417968b016520"
+      }
+    ]
+  }
+}

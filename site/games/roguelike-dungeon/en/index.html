@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <base href="../">
+  <meta http-equiv="Content-Security-Policy" content="default-src &#39;self&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src &#39;self&#39;; media-src &#39;self&#39;; object-src &#39;none&#39;; base-uri &#39;self&#39;; form-action &#39;none&#39;">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b20">
+  <meta name="description" content="One turn at a time, into the lantern light. Explore a changing dungeon, gather supplies and find your way home in this turn-based roguelike.">
+  <link rel="icon" type="image/svg+xml" href="./lantern.svg">
+  <title>ENDLESS LANTERN</title>
+  <script type="module" crossorigin src="./assets/index-C5Vky6rW.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-BUq8Nzuq.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./en/" aria-label="ENDLESS LANTERN title screen"><span class="brand-mark" aria-hidden="true">◈</span><span>ENDLESS LANTERN<small>ENDLESS LANTERN</small></span></a>
+    <div class="topbar-right"><span id="save-indicator" role="status">Lighting the lantern</span><button class="icon-button" id="global-settings" aria-label="Settings">⚙</button><button class="icon-button" id="global-help" aria-label="How to play">?</button></div>
+  </header>
+  <main>
+    <section id="title-scene" class="scene title-scene" aria-labelledby="title-heading">
+      <div class="title-copy">
+        <p class="eyebrow"><span></span> DUNGEON EXPEDITION LOG</p>
+        <h1 id="title-heading">ENDLESS <span>LANTERN</span></h1>
+        <p class="english-title">ENDLESS LANTERN</p>
+        <p class="title-lead">One turn at a time,<br>into the lantern light.</p>
+        <p class="title-description">No one has reached the bottom.<br>Gather supplies, stave off hunger and venture deeper.<br>Keep descending, or bring today's finds home?</p>
+        <div class="title-actions"><button id="continue" class="primary" hidden>Continue expedition <span>→</span></button><button id="new-game" class="primary">Visit Lantern Market <span>→</span></button><button id="records" class="text-button">Expedition records <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></button></div>
+        <p class="local-note">Saved in this browser after every action.</p>
+      </div>
+      <div class="cave-art" role="img" aria-label="A mossy stone arch underground. An explorer's lantern lights the stairs leading deeper.">
+        <div class="cave-haze"></div><div class="cave-arch arch-back"></div><div class="cave-arch arch-front"></div><div class="cave-path"></div>
+        <div class="cave-steps"><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="cave-columns"><i></i><i></i><i></i><i></i></div>
+        <div class="hero-art"><span class="hero-hat"></span><span class="hero-face"></span><span class="hero-coat"></span><span class="hero-boots"></span><span class="hero-lantern"></span></div>
+        <div class="cave-caption"><span class="tiny-label">FIELD NOTE — 001</span><p>Keep one light<br>to guide you home.</p><span class="caption-line"></span></div>
+        <span class="cave-coordinate">B1 / Moss Caves</span>
+      </div>
+      <div class="title-foot"><p><b>01</b> A new dungeon on every expedition.</p><p><b>02</b> Your turn is their turn.</p><p><b>03</b> Return, prepare and descend again.</p></div>
+    </section>
+
+    <section id="hub-scene" class="scene hub-scene" hidden aria-labelledby="hub-heading">
+      <div class="scene-heading"><div><p class="eyebrow">LANTERN MARKET / EXPLORER'S REST</p><h1 id="hub-heading">Lantern Market<span>Prepare for the journey</span></h1></div><button id="hub-title" class="text-button">← Title</button></div>
+      <div class="hub-layout">
+        <aside class="departure-panel"><span class="tiny-label">EXPLORER</span><h2>Light the next lantern.</h2>
+          <label>Explorer name<input id="hero-name" maxlength="16" value="Lantern Keeper" autocomplete="off"></label>
+          <label>Cloak color<select id="hero-appearance"><option value="amber">Amber</option><option value="sage">Moss green</option><option value="blue">Pale blue</option></select></label>
+          <label>Expedition seed <small>Optional</small><input id="seed" maxlength="64" placeholder="Leave blank for a new dungeon" autocomplete="off"></label>
+          <div class="starter-kit"><h3>Expedition supplies</h3><p>Lantern-Iron Dagger / Dried Bread × 2 / Return Scroll × 1</p><small>Supplied free on every expedition.<br>All carried items are lost on defeat.</small></div>
+          <p id="loadout-count">Loadout: 3 / 10 slots, including supplies</p><button id="depart" class="primary">Enter the dungeon <span>↓</span></button>
+          <div id="depart-help" class="depart-help" hidden><p id="depart-reason" role="status"></p><button id="store-all" class="secondary wide">Store all cargo</button></div>
+        </aside>
+        <div class="hub-facilities"><div class="hub-currency"><span>Lumen</span><b id="lumen">0</b><small>LM</small></div>
+          <nav class="facility-tabs" aria-label="Lantern Market facilities"><button data-facility="cargo" class="active">Cargo<span id="cargo-count" class="tab-count"></span></button><button data-facility="warehouse">Storage</button><button data-facility="shop">Shop</button><button data-facility="codex">Records</button></nav>
+          <div id="facility-content"></div>
+          <p class="hub-tip">Store or sell your cargo before your next expedition.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="dungeon-scene" class="scene dungeon-scene" hidden aria-label="Dungeon exploration">
+      <div class="board-frame"><canvas id="board" tabindex="0" aria-label="Dungeon board. Move with arrow keys or WASD; move into an enemy to attack. Details appear below."></canvas></div>
+      <div id="edge-marks" class="edge-marks"></div>
+      <div class="hud-top">
+        <div class="dungeon-heading"><div class="floor-label"><span id="biome-label">Moss Caves</span><h1><span id="depth">1</span><small>F</small></h1></div><div class="dungeon-record"><span class="best">Best <span id="best-depth">1</span>F</span> <span class="divider">/</span> <span id="world-turn">0</span> turns</div><button id="pause" class="text-button">Menu <kbd>Esc</kbd></button></div>
+        <div class="hud"><div class="vital"><div><span>HP</span><b id="hp">32 / 32</b></div><meter id="hp-meter" min="0" max="32" value="32">32</meter></div><div class="vital hunger"><div><span>Fullness</span><b id="hunger">100 / 100</b></div><meter id="hunger-meter" min="0" max="100" value="100">100</meter></div><div class="combat-stat">Lv <b id="level">1</b><small id="xp">0 / 24 EXP</small></div><div class="combat-stat">ATK <b id="attack">9</b> <span>DEF</span> <b id="defense">3</b></div><div id="status-list" class="status-list">No ailments</div></div>
+        <div class="board-label"><span class="light-dot"></span> Lantern range</div>
+      </div>
+      <aside class="exploration-panel"><div class="panel-heading"><span class="tiny-label">FIELD MAP</span><button id="map-button" class="text-button">Expand <kbd>M</kbd></button></div><canvas id="minimap" width="280" height="180" aria-label="Explored map"></canvas><div class="map-legend"><span>◆ Explorer</span><span>▤ Stairs</span><span>● Enemy</span></div><div class="panel-heading bag-heading"><span class="tiny-label">EQUIPMENT</span><span id="bag-count">3 / 20</span></div><div id="equipment-summary"></div><button id="inventory-button" class="secondary wide">Inventory <kbd>I</kbd></button><div class="field-note"><span>Expedition advice</span><p>Knowing when to turn back is part of exploring.<br>Use a return scroll from your inventory.</p></div></aside>
+      <div class="dungeon-bottom">
+        <div class="log-panel"><div class="tiny-label"><span class="log-title">EXPLORATION LOG</span> <span id="turn-notice" aria-live="polite"></span></div><ol id="game-log"></ol><p id="tile-info" class="tile-info" aria-live="polite">Explore your surroundings and find the stairs.</p></div>
+        <div class="action-row"><button data-action="WAIT">Wait <kbd>Space</kbd></button><button data-action="PICKUP">Pick up <kbd>G</kbd></button><button data-action="DESCEND">Stairs <kbd>Enter</kbd></button><button data-action="INTERACT">Inspect <kbd>E</kbd></button><button data-action="INVENTORY" class="compact-bag">Bag <kbd>I</kbd></button><button data-action="MAP" class="compact-bag">Map <kbd>M</kbd></button></div>
+        <div class="direction-pad" aria-label="Movement"><button data-action="N" aria-label="Move north">↑</button><button data-action="W" aria-label="Move west">←</button><span aria-hidden="true">◈</span><button data-action="E" aria-label="Move east">→</button><button data-action="S" aria-label="Move south">↓</button></div>
+      </div>
+      <p class="keyboard-hint">Move / attack <kbd>↑ ↓ ← →</kbd> / <kbd>W A S D</kbd> <span>Each action advances the dungeon by one turn.</span></p>
+    </section>
+
+    <section id="result-scene" class="scene result-scene" hidden aria-labelledby="result-heading"><div class="result-seal" aria-hidden="true">◈</div><p id="result-eyebrow" class="eyebrow">EXPLORATION REPORT</p><h1 id="result-heading">Back in the daylight.</h1><p id="result-description"></p><div id="result-stats" class="result-stats"></div><p id="result-cause"></p><button id="result-hub" class="primary">Return to Lantern Market <span>→</span></button></section>
+    <details id="floor-reports" class="floor-reports" hidden></details>
+  </main>
+  <footer class="site-footer"><span>ENDLESS LANTERN</span><span>Lantern Expedition Society — Field Records</span><span>v2.0</span></footer>
+  <dialog id="dialog" aria-labelledby="dialog-title"><div class="dialog-heading"><h2 id="dialog-title"></h2><button id="dialog-close" class="icon-button" aria-label="Close">×</button></div><div id="dialog-content"></div></dialog>
+  <div id="toast" role="status" hidden></div>
+  <noscript>Enable JavaScript to play this game.</noscript>
+</body>
+</html>

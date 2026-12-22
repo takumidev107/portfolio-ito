@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ENDLESS LANTERN — Project details | proworks</title>
+  <meta name="description" content="ENDLESS LANTERN 2.0.0 is a solo browser roguelike. Enemies move with every turn as players explore an ever-changing dungeon and use a return scroll to bring their finds home.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> Turn-based roguelike</p>
+        <h1>ENDLESS LANTERN</h1>
+        <p class="case-lead">One turn at a time,<br>into the lantern light.</p>
+      </div>
+      <div class="case-overview">
+        <p>A solo browser roguelike where each player action gives enemies a turn. Choose an explorer&#x27;s name and cloak color, then leave Lantern Market with equipment, food and a return scroll. The bottomless dungeon changes on every expedition. Gather items, manage hunger and descend deeper; each run ends by returning with your finds or falling and losing what you carry.</p>
+        <a class="work-link" href="/games/roguelike-dungeon/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Keep descending,<br>or bring today&#x27;s finds home?</h2>
+        <p>The key decision is how to end a run. A return scroll takes collected items home, while defeat loses everything carried, including starting supplies. Fullness drops by one every 10 turns; at zero, HP begins to drain. Each turn helps determine when to turn back.</p>
+        <p>At Lantern Market, store, sell or identify recovered items and buy supplies for the next expedition. Departure allows up to 10 inventory slots, including three supplied items. There are 22 item types, and unidentified items reveal their effect only when used.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">A quiet world,<br>within reach of the light.</h2>
+        <p>Deep moss-cave green is accented by a single amber light. Serif titles and headings contrast with sans-serif numbers and controls. The title illustration of a lantern-carrying explorer approaching stairs beyond a stone arch is drawn entirely with CSS shapes.</p>
+        <p>The 3D view follows the explorer from an angled overhead camera. Terrain uses Poly Haven CC0 textures, lit within the lantern&#x27;s reach. Explorer, enemy and item models are low-poly forms assembled in code; the 2D view uses Canvas shapes. Music and effects are synthesized with Web Audio. Every 12 floors, the dungeon cycles through six terrains: moss caves, basalt caverns, frost hollows, watercourse caves, ash layers and star-remnant halls. Hazards vary, from slippery frost floors to burning hot tiles.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Enemy attacks,<br>signaled a turn ahead.</h2>
+        <p>There are eight enemy types. An exclamation mark and orange area warn of attacks, including ranged shots, one turn in advance. Move out of range or behind a pillar or wall to evade them. Unseen enemies are absent from both the map and sound cues. Staying on a floor too long brings a warning, then a powerful pursuer. Shrine trials, treasure vaults and record monuments every 12 floors offer reasons to explore further.</p>
+        <p>The default 3D view uses three.js and can switch to 2D Canvas in settings. 3D quality and camera distance are adjustable, while switching preserves the board, random state and save data. Devices without 3D support fall back to 2D and continue the expedition. Key bindings, volume, display scale, contrast, reduced effects and key-repeat interval are adjustable. Entering an expedition seed before departure recreates the same dungeon layout.</p>
+        <p>Every action automatically saves in the browser, so reloading lets players continue from the title screen. Restoring a save cannot revive a defeated explorer. If two tabs are open in the same browser, only one can control the game. There are no accounts or network features, and saves are not shared across devices or browsers.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">Controls move<br>with the screen width.</h2>
+        <p>The board fills the screen, with health and fullness in a top strip and six buttons for wait, pick up, stairs, inspect, inventory and map, plus directional controls, overlaid below. Overlays leave the explorer&#x27;s tile clear, and edge markers indicate off-screen enemies. Arrow keys or WASD move and attack, Space waits, G picks up items and Enter descends stairs. Layouts have been checked for horizontal overflow from 360px to 1280px wide.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>2.0.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>JavaScript / Canvas 2D / three.js / Vite / IndexedDB</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/roguelike-dungeon/images/desktop.webp?v=20261017" data-enlarge aria-label="Enlarge 3D exploration view">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> ENDLESS LANTERN <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/roguelike-dungeon/images/desktop.webp?v=20261017" width="1440" height="900" alt="3D view on the fourth moss-cave floor, with four enemies ahead of a lantern-carrying explorer, health and fullness above, and a minimap and equipment panel on the right" fetchpriority="high">
+        </a>
+        <figcaption><span>Every player turn gives enemies a turn.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/roguelike-dungeon/images/title.webp?v=20261017" data-enlarge aria-label="Enlarge title screen">
+          <img src="/works/roguelike-dungeon/images/title.webp?v=20261017" width="1409" height="763" alt="ENDLESS LANTERN title screen with a large serif title and an illustration of a lantern-carrying explorer approaching stairs beyond a stone arch" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The title illustration is drawn without image files.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/roguelike-dungeon/images/view2d.webp?v=20261017" data-enlarge aria-label="Enlarge 2D exploration view">
+          <img src="/works/roguelike-dungeon/images/view2d.webp?v=20261017" width="1440" height="900" alt="The same scene as the first image in 2D, with enemies and the explorer drawn as flat shapes and unchanged health, fullness and turn count" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>The same scene in 2D, with its state preserved.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/roguelike-dungeon/images/mobile.webp?v=20261017" data-enlarge aria-label="Enlarge mobile view">
+            <img src="/works/roguelike-dungeon/images/mobile.webp?v=20261017" width="375" height="812" alt="Mobile exploration view with six buttons for wait, pick up, stairs, inspect, inventory and map, plus four-way directional controls below the board" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Buttons and directional controls for mobile play.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/roguelike-dungeon/en/">Open ENDLESS LANTERN <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

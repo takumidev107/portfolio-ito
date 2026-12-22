@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HyperChat — Project details | proworks</title>
+  <meta name="description" content="A live streaming app for idol performers using camera video or VRM avatars, with paid cheers and gifts. Viewer, streamer and operator screens connect with on-device avatar, audio and sticker compositing.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Apps <span>/</span> Live streaming for idol performers</p>
+        <h1>HyperChat</h1>
+        <p class="case-lead">On camera or as an avatar.<br>Let the cheers reach you.</p>
+      </div>
+      <div class="case-overview">
+        <p>A live streaming app for idols, the pop performers at the heart of Japan&#x27;s fan culture. Visitors can try public broadcasts using either camera video or a VRM avatar. Viewers support performers with comments, Super Cheers and gifts, while streamers send video and audio from a studio. Three sets of screens connect broadcast setup, earnings and platform management.</p>
+        <a class="work-link" href="/apps/hyperchat/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Connecting viewers,<br>streamers and operators.</h2>
+        <p>Streams use WebRTC peer-to-peer video, with a dedicated relay server when a direct connection is unavailable. Guest broadcasts default to 15 minutes per session, with up to three concurrent slots. A viewer report stops a stream immediately, and no recording is retained.</p>
+        <p>The operator interface covers broadcasts, reports, sales and payout requests. Guest operators can stop broadcasts or suspend streamers only for their own streams and featured videos. Only the owner can manage other visitors or change the platform-wide broadcast duration.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Portrait video,<br>layered with sound and motion.</h2>
+        <p>Every screen defaults to dark mode, with a light-mode option. The public homepage hero overlays generated footage with the same comment, Super Cheer and gift components used in the viewing screen. Text remains readable page content rather than being baked into the video.</p>
+        <p>The streamer studio places settings and comments on either side of a central 9:16 preview. VRM avatars respond to head direction, blinking, mouth movement and voice, with keyboard controls for hand poses. Camera footage used for face tracking stays on the device; sound effects and stickers are also composited into the outgoing video and audio locally.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">From cheering effects<br>to earnings and payouts.</h2>
+        <p>Super Cheers have five tiers, with color, display duration and full-screen effects varying by amount. Eight gifts include bouquets, cakes and fireworks. Test payments cover coin top-ups, streamer payout requests and transfers after operator approval.</p>
+        <p>When no one is live, featured camera and avatar videos appear; the listing changes when public broadcasts begin. Automated comments and cheering effects can demonstrate an active conversation. These effects do not enter coin or revenue ledgers and remain separate from support sent by members.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Mobile experience</p>
+        <h2 id="responsive-title">Watch and cheer<br>in the same view.</h2>
+        <p>The viewing screen overlays comments and controls on portrait video and stays at mobile width even on desktop. Super Cheers, gifts and top-ups open in bottom sheets. On smaller screens, the studio separates settings and comments into tabs, while the admin navigation collapses.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>0.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project / fictional service</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, architecture, visual design &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>TypeScript / React / Vite<br>Fastify / SQLite / WebRTC<br>three.js / VRM / MediaPipe</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop, tablet &amp; mobile</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/hyperchat/images/desktop.webp" data-enlarge aria-label="Enlarge the dark homepage and Super Cheer effects">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> HyperChat <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/hyperchat/images/desktop.webp" width="1440" height="900" alt="A deep-purple homepage with a heading about cheers turning a stream into a stage, beside portrait video overlaid with an aurora-style Super Cheer and gifts." fetchpriority="high">
+        </a>
+        <figcaption><span>Generated footage with the viewing screen&#x27;s live components.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/hyperchat/images/studio.webp" data-enlarge aria-label="Enlarge the streamer studio with a VRM avatar">
+          <img src="/works/hyperchat/images/studio.webp" width="1440" height="900" alt="The dark-mode streamer studio shows a purple-haired VRM avatar at the center, model selection and stream settings on the left, comments on the right, and sound-effect and sticker controls below." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>An avatar preview with sound and sticker controls.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/hyperchat/images/ops.webp" data-enlarge aria-label="Enlarge the operator screen showing the available management permissions">
+          <img src="/works/hyperchat/images/ops.webp" width="1440" height="900" alt="A stream monitoring screen with totals for public broadcasts, viewers and reports, two featured videos, and a notice limiting controls to the operator&#x27;s own broadcasts and featured videos." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>An overview of activity, with controls matched to permissions.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="/works/hyperchat/images/mobile.webp" data-enlarge aria-label="Enlarge the mobile viewing screen with Super Cheers and gifts">
+            <img src="/works/hyperchat/images/mobile.webp" width="390" height="844" alt="A mobile viewing screen with Hasumi Hino&#x27;s featured video, a Super Cheer banner, gift effects and automated comments, plus support controls at the bottom." loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">Mobile<br>view <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>Send comments and cheers while watching portrait video.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/apps/hyperchat/en/">Open HyperChat <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

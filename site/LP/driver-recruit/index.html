@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex">
+  <title>ドライバー採用｜サンライズ運送 — 夜明けを運ぶ仕事。</title>
+  <meta name="description" content="今夜積んだ荷物を、明日の朝いちばんに。サンライズ運送は、夜間の定期便で食品・日用品・部品を届ける運送会社です。中型・大型ドライバーを募集。未経験歓迎、免許取得支援あり。応募はLINEで、履歴書は要りません。">
+  <meta name="theme-color" content="#0E1B2E">
+  <meta property="og:title" content="ドライバー採用｜サンライズ運送 — 夜明けを運ぶ仕事。">
+  <meta property="og:description" content="今夜積んだ荷物を、明日の朝いちばんに。中型・大型ドライバー募集、未経験歓迎。応募はLINEで、履歴書は要りません。">
+  <meta property="og:image" content="https://portfolio.asura-works.info/LP/driver-recruit/og.jpg">
+  <meta property="og:url" content="https://portfolio.asura-works.info/LP/driver-recruit/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="preload" href="fonts/dela-gothic-one.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/noto-sans-jp.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="images/hero-wide-1672.webp" as="image" media="(min-width: 768px)">
+  <link rel="preload" href="images/hero-tall-941.webp" as="image" media="(max-width: 767px)">
+  <link rel="stylesheet" href="vendor/lenis-1.3.26/lenis.css">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="vendor/gsap-3.15.0/gsap.min.js"></script>
+  <script defer src="vendor/gsap-3.15.0/ScrollTrigger.min.js"></script>
+  <script defer src="vendor/lenis-1.3.26/lenis.min.js"></script>
+  <script type="module" src="main.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">本文へ移動</a>
+
+  <header class="site-header" data-header>
+    <div class="site-header__inner">
+      <a class="site-header__logo" href="#top" aria-label="サンライズ運送 ドライバー採用 トップへ">
+        <img src="logo.svg" alt="サンライズ運送" width="282" height="64">
+      </a>
+      <nav class="site-nav" aria-label="ページ内の案内">
+        <ul>
+          <li><a href="#job">仕事内容</a></li>
+          <li><a href="#night">ある夜の運行</a></li>
+          <li><a href="#pay">給与・待遇</a></li>
+          <li><a href="#voices">先輩の声</a></li>
+          <li><a href="#faq">よくある質問</a></li>
+        </ul>
+      </nav>
+      <a class="btn btn--line btn--sm site-header__cta" href="line/">
+        <svg class="i-bubble" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5.3 21l4.2-2.4c.8.2 1.6.3 2.5.3 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>
+        <span>LINEで応募</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ヒーロー：夜から夜明けへ -->
+    <section class="hero" id="top" aria-labelledby="hero-title" data-hero>
+      <div class="hero__media" aria-hidden="true">
+        <picture>
+          <source media="(max-width: 767px)" srcset="images/hero-tall-720.webp 720w, images/hero-tall-941.webp 941w" sizes="100vw">
+          <img class="hero__img" src="images/hero-wide-1672.webp" srcset="images/hero-wide-1280.webp 1280w, images/hero-wide-1672.webp 1672w" sizes="100vw" alt="" width="1672" height="941" fetchpriority="high">
+        </picture>
+        <div class="hero__night"></div>
+        <div class="hero__stars"></div>
+        <div class="hero__sun"></div>
+        <div class="hero__lamp"></div>
+        <div class="hero__shade"></div>
+      </div>
+
+      <div class="hero__clock" aria-hidden="true" data-hero-clock>
+        <span class="hero__clock-label">NIGHT ROUTE</span>
+        <span class="hero__time" data-hero-time>05:40</span>
+        <span class="hero__route"><i data-hero-route></i></span>
+      </div>
+
+      <p class="hero__night-lines" aria-hidden="true" data-hero-lines>
+        <span>今夜積んだ荷物を</span>
+        <span>明日の朝いちばんに。</span>
+      </p>
+
+      <div class="hero__content container" data-hero-content>
+        <p class="hero__kicker">今夜積んだ荷物を明日の朝いちばんに。</p>
+        <h1 class="hero__title" id="hero-title"><span>夜明けを</span><span>運ぶ仕事。</span></h1>
+        <p class="hero__sub">大型・中型ドライバー募集<span class="sep" aria-hidden="true">｜</span><br class="sp-only">未経験歓迎・免許取得支援あり</p>
+        <ul class="hero__badges">
+          <li><span class="badge__label">月収</span><b>35</b><span class="badge__unit">万円〜</span></li>
+          <li><span class="badge__label">年間休日</span><b>110</b><span class="badge__unit">日</span></li>
+          <li><span class="badge__label">免許取得費</span><span class="badge__text">会社負担</span></li>
+        </ul>
+        <div class="hero__actions">
+          <a class="btn btn--line btn--lg" href="line/">
+            <svg class="i-bubble" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5.3 21l4.2-2.4c.8.2 1.6.3 2.5.3 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>
+            <span>LINEで応募する<small>（履歴書不要）</small></span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="line/#ask"><span>まずはLINEで質問</span><svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+      </div>
+
+      <a class="qr-card hero__qr" href="line/">
+        <img src="images/qr-240.webp" srcset="images/qr-240.webp 1x, images/qr-480.webp 2x" alt="LINE公式アカウントの友だち追加用QRコード" width="104" height="104">
+        <span>スマホで読み取って<br>友だち追加</span>
+      </a>
+      <p class="hero__scroll" aria-hidden="true"><span>SCROLL</span></p>
+    </section>
+
+    <!-- LINEで、かんたん3ステップ -->
+    <section class="section section--navy steps" id="line-steps" aria-labelledby="steps-title" data-steps>
+      <div class="steps__pin">
+        <div class="container steps__grid">
+          <div class="steps__text">
+            <p class="eyebrow">HOW TO APPLY</p>
+            <h2 class="h2" id="steps-title"><span class="slash" aria-hidden="true"></span><span class="h2__line"><em>LINE</em>でかんたん<br><em>3</em>ステップ</span></h2>
+            <p class="lead">面倒な書類はいりません。スマホから、思い立ったときに応募できます。</p>
+            <ol class="steps__list">
+              <li class="step" data-step="0">
+                <span class="step__no">1</span>
+                <div><h3 class="step__title">友だち追加</h3><p>ボタンかQRコードから、LINE公式アカウント「サンライズ運送 採用」を友だち追加。</p></div>
+              </li>
+              <li class="step" data-step="1">
+                <span class="step__no">2</span>
+                <div><h3 class="step__title">質問に3つ答える</h3><p>免許・運転経験・連絡のつきやすい時間を、ボタンで選ぶだけ。</p></div>
+              </li>
+              <li class="step" data-step="2">
+                <span class="step__no">3</span>
+                <div><h3 class="step__title">面接日をえらぶ</h3><p>候補の日時から選ぶと、その場で予約が完了。前日にLINEでお知らせします。</p></div>
+              </li>
+            </ol>
+            <p class="steps__note">面接の日に、トラックの助手席での同乗体験もできます。</p>
+          </div>
+
+          <div class="phone" aria-label="LINEでの応募のやりとりの例" role="img">
+            <div class="phone__frame">
+              <div class="phone__bar"><span class="phone__back" aria-hidden="true">‹</span><span class="phone__name">サンライズ運送 採用</span></div>
+              <div class="phone__talk" data-talk>
+                <div class="phone__log" data-log>
+                <div class="msg msg--in" data-msg="0"><img src="favicon.svg" alt="" width="28" height="28"><p>友だち追加ありがとうございます！サンライズ運送の採用担当です。応募は3つの質問に答えるだけ。下のメニューからどうぞ。</p></div>
+                <div class="msg msg--out" data-msg="0"><p>応募する</p></div>
+                <div class="msg msg--in" data-msg="1"><img src="favicon.svg" alt="" width="28" height="28"><p>お持ちの運転免許は？</p></div>
+                <div class="chips" data-msg="1"><span>普通</span><span>準中型</span><span class="is-on">中型</span><span>大型</span></div>
+                <div class="msg msg--in" data-msg="1"><img src="favicon.svg" alt="" width="28" height="28"><p>トラックの運転経験は？</p></div>
+                <div class="chips" data-msg="1"><span class="is-on">なし</span><span>1年未満</span><span>1年以上</span></div>
+                <div class="msg msg--in" data-msg="2"><img src="favicon.svg" alt="" width="28" height="28"><p>ありがとうございます。面接の日時を選んでください。</p></div>
+                <div class="chips chips--date" data-msg="2" data-dates><span>10/22（水）14:00</span><span class="is-on">10/23（木）10:00</span><span>10/24（金）15:00</span></div>
+                <div class="msg msg--in" data-msg="2"><img src="favicon.svg" alt="" width="28" height="28"><p><b data-booked>10月23日（木）10:00</b>で予約しました。前日にお知らせします。</p></div>
+                </div>
+              </div>
+              <div class="phone__menu" aria-hidden="true">
+                <span class="is-hot">応募する</span><span>仕事内容</span><span>給与・待遇</span><span>質問する</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 数字で見る -->
+    <section class="section section--paper numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <div class="numbers__head">
+          <h2 class="h2 h2--ink" id="numbers-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">数字で見るサンライズ運送</span></h2>
+          <p class="lead lead--ink">未経験からでも、安心して始められる環境が整っています。</p>
+        </div>
+        <ul class="numbers__list">
+          <li><p class="numbers__label">未経験から入社</p><p class="numbers__value"><b data-count="72">72</b><span>%</span></p><p class="numbers__note">ドライバー56名のうち</p></li>
+          <li><p class="numbers__label">平均勤続</p><p class="numbers__value"><b data-count="8.6">8.6</b><span>年</span></p><p class="numbers__note">2026年10月・ドライバー全体</p></li>
+          <li><p class="numbers__label">翌朝までのお届け</p><p class="numbers__value"><b data-count="98">98</b><span>%</span></p><p class="numbers__note">2025年度・定期便の実績</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 仕事内容 -->
+    <section class="section section--white job" id="job" aria-labelledby="job-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--ink">JOB</p>
+          <h2 class="h2 h2--ink" id="job-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">決まった道を<br>決まった時間に。</span></h2>
+          <p class="lead lead--ink">サンライズ運送の仕事は、夜間の定期便です。毎晩おなじルートで、食品や日用品、自動車部品を、お客さまの物流センターへ届けます。</p>
+        </div>
+        <div class="job__cards">
+          <article class="truck-card" data-lane="left">
+            <figure class="truck-card__photo frame" data-frame><img src="images/truck-medium-1200.webp" srcset="images/truck-medium-700.webp 700w, images/truck-medium-1200.webp 1200w" sizes="(min-width: 960px) 46vw, 100vw" alt="夕方の車庫にとまる、白い4トンのウイング車" width="1200" height="900" loading="lazy" data-parallax-img></figure>
+            <div class="truck-card__body">
+              <p class="truck-card__tag">4t WING</p>
+              <h3 class="truck-card__title">中型ドライバー</h3>
+              <dl class="spec">
+                <div><dt>車両</dt><dd>4tウイング（車両総重量7.5t以上・中型免許）</dd></div>
+                <div><dt>ルート</dt><dd>厚木 ⇄ 浜松の物流センター（夜間の定期便・日帰り）</dd></div>
+                <div><dt>片道</dt><dd>約200km（高速で約3時間）</dd></div>
+                <div><dt>荷物</dt><dd>行きは食品・日用品、帰りは自動車部品（どちらもパレット）</dd></div>
+              </dl>
+            </div>
+          </article>
+          <article class="truck-card" data-lane="right">
+            <figure class="truck-card__photo frame" data-frame><img src="images/truck-large-1200.webp" srcset="images/truck-large-700.webp 700w, images/truck-large-1200.webp 1200w" sizes="(min-width: 960px) 46vw, 100vw" alt="夜明け前の車庫で、ライトをつけた白い10トンのウイング車" width="1200" height="900" loading="lazy" data-parallax-img></figure>
+            <div class="truck-card__body">
+              <p class="truck-card__tag">10t WING</p>
+              <h3 class="truck-card__title">大型ドライバー</h3>
+              <dl class="spec">
+                <div><dt>車両</dt><dd>10tウイング（大型免許）</dd></div>
+                <div><dt>ルート</dt><dd>厚木 ⇄ 浜松の中継拠点。名古屋行きの幹線便を、浜松で別のドライバーと交替（中継輸送）</dd></div>
+                <div><dt>片道</dt><dd>約200km（中継輸送で日帰り）</dd></div>
+                <div><dt>荷物</dt><dd>自動車部品・日用品（パレット）</dd></div>
+              </dl>
+            </div>
+          </article>
+        </div>
+        <ul class="job__points">
+          <li><b>手積み・手降ろしなし</b><span>積み下ろしはフォークリフト。</span></li>
+          <li><b>毎晩おなじルート</b><span>道と納品先を早く覚えられます。</span></li>
+          <li><b>最初の1か月は同乗</b><span>先輩が助手席から教えます。</span></li>
+          <li><b>毎朝家に帰れる</b><span>大型も中継輸送で日帰り。</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ある夜の運行（横に流れる） -->
+    <section class="night" id="night" aria-labelledby="night-title" data-night>
+      <div class="night__pin">
+        <div class="night__sky" aria-hidden="true"><div class="night__dawn"></div><div class="night__stars"></div><div class="night__sun"></div></div>
+        <div class="night__head container">
+          <p class="eyebrow">ONE NIGHT</p>
+          <h2 class="h2" id="night-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">ある夜の運行</span></h2>
+          <p class="night__caption">中型ドライバー・浜松便の一晩（例）。片道約200km、日帰り</p>
+          <div class="night__clock" aria-hidden="true"><span data-night-time>6:30</span><span class="night__bar"><i data-night-bar></i></span></div>
+        </div>
+        <ol class="night__track" data-night-track>
+          <li class="scene" data-time="19:00">
+            <figure class="scene__photo frame"><img src="images/night-2100-check-1400.webp" srcset="images/night-2100-check-800.webp 800w, images/night-2100-check-1400.webp 1400w" sizes="(min-width: 960px) 52vw, 100vw" alt="夜の車庫で、懐中電灯を手にタイヤを点検するドライバー" width="1400" height="933" loading="lazy" data-scene-img></figure>
+            <div class="scene__text"><p class="scene__time">19:00</p><h3 class="scene__title">点呼と点検</h3><p>乗務前の点呼で、アルコール検知器と体調を確認。タイヤ・灯火・荷台を点検します。</p></div>
+          </li>
+          <li class="scene" data-time="19:20">
+            <figure class="scene__photo frame"><img src="images/night-2230-loading-1400.webp" srcset="images/night-2230-loading-800.webp 800w, images/night-2230-loading-1400.webp 1400w" sizes="(min-width: 960px) 52vw, 100vw" alt="物流センターの夜のホームで、フォークリフトがウイング車にパレットを積み込む" width="1400" height="933" loading="lazy" data-scene-img></figure>
+            <div class="scene__text"><p class="scene__time">19:20</p><h3 class="scene__title">物流センターで積み込み</h3><p>荷物はパレットで、フォークリフトで積みます。手で積むことはありません。積んだ数は端末で確かめます。</p></div>
+          </li>
+          <li class="scene" data-time="21:00">
+            <figure class="scene__photo frame"><img src="images/night-0100-expressway-1400.webp" srcset="images/night-0100-expressway-800.webp 800w, images/night-0100-expressway-1400.webp 1400w" sizes="(min-width: 960px) 52vw, 100vw" alt="街の明かりの中、夜の高速道路を走るウイング車" width="1400" height="933" loading="lazy" data-scene-img></figure>
+            <div class="scene__text"><p class="scene__time">21:00</p><h3 class="scene__title">夜の高速道路へ</h3><p>浜松の物流センターまで約200km。運転は2時間ごとに区切って、サービスエリアで30分休みます。</p></div>
+          </li>
+          <li class="scene" data-time="23:00">
+            <figure class="scene__photo frame"><img src="images/night-0330-rest-1400.webp" srcset="images/night-0330-rest-800.webp 800w, images/night-0330-rest-1400.webp 1400w" sizes="(min-width: 960px) 52vw, 100vw" alt="夜のサービスエリアで、コーヒーを手に休憩するドライバー" width="1400" height="933" loading="lazy" data-scene-img></figure>
+            <div class="scene__text"><p class="scene__time">23:00</p><h3 class="scene__title">サービスエリアで休憩</h3><p>0時半に納品先へ着いて、荷下ろしと検品。仮眠をとってから、帰りの荷物を積みます。</p></div>
+          </li>
+          <li class="scene" data-time="5:40">
+            <figure class="scene__photo frame"><img src="images/night-0540-dawn-1400.webp" srcset="images/night-0540-dawn-800.webp 800w, images/night-0540-dawn-1400.webp 1400w" sizes="(min-width: 960px) 52vw, 100vw" alt="夜明けの高速道路を、朝日に向かって走るトラック" width="1400" height="933" loading="lazy" data-scene-img></figure>
+            <div class="scene__text"><p class="scene__time">5:40</p><h3 class="scene__title">夜明け</h3><p>帰りの便で、朝日に向かって走ります。一日でいちばん好きな時間、という先輩も多い景色です。</p></div>
+          </li>
+          <li class="scene" data-time="6:30">
+            <figure class="scene__photo frame"><img src="images/night-0700-delivery-1400.webp" srcset="images/night-0700-delivery-800.webp 800w, images/night-0700-delivery-1400.webp 1400w" sizes="(min-width: 960px) 52vw, 100vw" alt="朝の荷受け場で、ドライバーが受領書を渡し、スタッフが笑顔で受け取る" width="1400" height="933" loading="lazy" data-scene-img></figure>
+            <div class="scene__text"><p class="scene__time">6:30</p><h3 class="scene__title">朝いちばんのお届け</h3><p>帰りの荷物を、営業所の近くのお客さまへ。7時に乗務後の点呼をして、仕事はおしまい。次の勤務まで12時間あきます。</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 見守る人 -->
+    <section class="band" aria-labelledby="support-title">
+      <div class="band__media" aria-hidden="true"><img src="images/support-office-1672.webp" srcset="images/support-office-800.webp 800w, images/support-office-1280.webp 1280w, images/support-office-1672.webp 1672w" sizes="100vw" alt="" width="1920" height="1080" loading="lazy" data-band-img></div>
+      <div class="container band__inner">
+        <h2 class="band__title" id="support-title">夜を走るのは<br>ひとりじゃない。</h2>
+        <p class="band__text">運行管理者が夜通し事務所にいて、出庫前の点呼から帰庫まで、車両の位置と道路の状況を見守ります。全車にドライブレコーダーとデジタルタコグラフを搭載。休憩と休息の時間は、国の基準（改善基準告示）を守って運行計画を組んでいます。</p>
+      </div>
+    </section>
+
+    <!-- 給与・待遇 -->
+    <section class="section section--paper pay" id="pay" aria-labelledby="pay-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--ink">PAY &amp; BENEFITS</p>
+          <h2 class="h2 h2--ink" id="pay-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">給与・待遇</span></h2>
+        </div>
+        <div class="pay__cards">
+          <article class="pay-card">
+            <p class="pay-card__role">中型ドライバー（4t）</p>
+            <p class="pay-card__amount"><span>月収</span><b>35</b><span>万〜</span><b>42</b><span>万円</span></p>
+            <dl class="pay-card__list">
+              <div><dt>基本給</dt><dd>23万〜26万円</dd></div>
+              <div><dt>深夜手当</dt><dd>22時〜翌5時の勤務は、法定どおり25%増し</dd></div>
+              <div><dt>運行手当</dt><dd>1運行 2,500円</dd></div>
+              <div><dt>無事故手当</dt><dd>月1万円</dd></div>
+            </dl>
+            <p class="pay-card__example"><span>月収例</span><b>38.6</b><span>万円</span><small>中型ドライバーの平均（2025年度）</small></p>
+          </article>
+          <article class="pay-card">
+            <p class="pay-card__role">大型ドライバー（10t）</p>
+            <p class="pay-card__amount"><span>月収</span><b>40</b><span>万〜</span><b>52</b><span>万円</span></p>
+            <dl class="pay-card__list">
+              <div><dt>基本給</dt><dd>26万〜30万円</dd></div>
+              <div><dt>深夜手当</dt><dd>22時〜翌5時の勤務は、法定どおり25%増し</dd></div>
+              <div><dt>運行手当</dt><dd>1運行 3,000円</dd></div>
+              <div><dt>無事故手当</dt><dd>月1万円</dd></div>
+            </dl>
+            <p class="pay-card__example"><span>月収例</span><b>45.2</b><span>万円</span><small>大型ドライバーの平均（2025年度）</small></p>
+          </article>
+        </div>
+        <p class="pay__note">月収は、基本給と深夜手当・運行手当・無事故手当・時間外の手当を合わせた、月21日勤務の場合の額です。固定残業代はありません。時間外の手当は、働いた分をすべて支給します。</p>
+        <ul class="perks">
+          <li><b>年間休日110日</b><span>週休2日のシフト制。連休の相談もできます。</span></li>
+          <li><b>賞与 年2回</b><span>2025年度の実績は、あわせて基本給の2.0か月分。</span></li>
+          <li><b>免許の取得費は会社負担</b><span>準中型・中型・大型の教習費。返す必要はありません。</span></li>
+          <li><b>社会保険完備</b><span>健康・厚生年金・雇用・労災。退職金制度もあります。</span></li>
+          <li><b>健康診断 年2回</b><span>深夜の勤務があるので、半年ごとに受けます。</span></li>
+          <li><b>仮眠室・シャワー</b><span>男女別。制服と安全靴は貸与です。</span></li>
+        </ul>
+
+        <details class="terms" data-terms>
+          <summary><span>募集要項をすべて見る</span><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg></summary>
+          <dl class="terms__list">
+            <div><dt>募集職種</dt><dd>中型ドライバー（4tウイング）／大型ドライバー（10tウイング）。夜間の定期便</dd></div>
+            <div><dt>業務内容</dt><dd>（雇入れ直後）夜間の定期便の運転と、それに付随する点検・積み荷の確認<br>（変更の範囲）当社の運送業務全般</dd></div>
+            <div><dt>雇用形態</dt><dd>正社員（期間の定めなし）</dd></div>
+            <div><dt>試用期間</dt><dd>3か月（期間中の給与・待遇は本採用と同じです）</dd></div>
+            <div><dt>給与</dt><dd>中型：月収35万〜42万円（基本給23万〜26万円）／大型：月収40万〜52万円（基本給26万〜30万円）。月収は、基本給と深夜手当（22時〜翌5時、25%増し）・運行手当（中型1運行2,500円、大型3,000円）・無事故手当（月1万円）・時間外の手当を合わせた、月21日勤務の場合の額。月収例は中型38.6万円・大型45.2万円（同じ職種の平均、2025年度）。固定残業代なし。交通費は実費支給（上限月3万円）。昇給年1回、賞与年2回（2025年度の実績：あわせて基本給の2.0か月分）</dd></div>
+            <div><dt>勤務時間</dt><dd>19:00〜翌7:00（休憩2時間を含む）。勤務と勤務のあいだは12時間あけます</dd></div>
+            <div><dt>時間外労働</dt><dd>あり（月平均40時間）</dd></div>
+            <div><dt>休日・休暇</dt><dd>週休2日（シフト制）、年間休日110日、年次有給休暇、夏季・年末年始休暇、慶弔休暇</dd></div>
+            <div><dt>就業場所</dt><dd>（雇入れ直後）本社営業所（神奈川県厚木市）<br>（変更の範囲）当社の神奈川県内の営業所</dd></div>
+            <div><dt>応募資格</dt><dd>普通免許以上をお持ちの方（準中型・中型・大型の免許は、会社負担で取得できます）。大型ドライバーは大型免許をお持ちの方。トラックの運転が未経験の方も歓迎します</dd></div>
+            <div><dt>加入保険</dt><dd>健康保険・厚生年金・雇用保険・労災保険</dd></div>
+            <div><dt>福利厚生</dt><dd>退職金制度、免許取得支援、健康診断（年2回）、制服・安全靴貸与、仮眠室・シャワー（男女別）、マイカー通勤可（無料駐車場あり）</dd></div>
+            <div><dt>受動喫煙対策</dt><dd>屋内禁煙（屋外に喫煙所あり）</dd></div>
+            <div><dt>応募方法</dt><dd>LINE公式アカウント「サンライズ運送 採用」から応募してください。履歴書は要りません</dd></div>
+            <div><dt>募集者</dt><dd>株式会社サンライズ運送</dd></div>
+            <div><dt>情報の更新日</dt><dd>2026年10月19日</dd></div>
+          </dl>
+        </details>
+      </div>
+    </section>
+
+    <!-- 毎晩の車列 -->
+    <section class="fleet" aria-label="車庫に並ぶトラックの写真">
+      <div class="fleet__media"><img src="images/yard-fleet-1916.webp" srcset="images/yard-fleet-800.webp 800w, images/yard-fleet-1280.webp 1280w, images/yard-fleet-1916.webp 1916w" sizes="100vw" alt="夜明けの車庫に並ぶ8台の白いトラックと、トラックへ向かうドライバーたち" width="2100" height="900" loading="lazy" data-band-img></div>
+      <p class="fleet__copy" aria-hidden="true"><span>毎晩42台が</span><span>夜明けへ走りだす。</span></p>
+    </section>
+
+    <!-- 先輩の声 -->
+    <section class="section section--navy voices" id="voices" aria-labelledby="voices-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <h2 class="h2" id="voices-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">先輩の声</span></h2>
+          <p class="lead">未経験から始めた先輩たちが、サンライズ運送で見つけた働き方。</p>
+        </div>
+        <ul class="voices__list">
+          <li class="voice" data-speed="0.9">
+            <figure class="voice__photo"><img src="images/voice-1-900.webp" srcset="images/voice-1-600.webp 600w, images/voice-1-900.webp 900w" sizes="(min-width: 960px) 31vw, 90vw" alt="トラックの運転席で笑顔を見せる20代の男性ドライバー" width="900" height="1200" loading="lazy"></figure>
+            <blockquote class="voice__quote"><p>未経験でもここまでやれる自分に驚きました。</p></blockquote>
+            <p class="voice__text">飲食店から転職して2年。最初の1か月は先輩が助手席にいてくれたので、道も納品のやり方も安心して覚えられました。いまは4tで浜松便を担当しています。</p>
+            <p class="voice__profile">入社2年目<span>｜</span>中型ドライバー<span>｜</span>前職：飲食店</p>
+          </li>
+          <li class="voice" data-speed="1.15">
+            <figure class="voice__photo"><img src="images/voice-2-900.webp" srcset="images/voice-2-600.webp 600w, images/voice-2-900.webp 900w" sizes="(min-width: 960px) 31vw, 90vw" alt="夜明けのトラックのそばに立つ30代の女性ドライバー" width="900" height="1200" loading="lazy"></figure>
+            <blockquote class="voice__quote"><p>朝に届けて夕方には子どもと過ごせます。</p></blockquote>
+            <p class="voice__text">事務職から中型免許を取って入社しました。手積みがないので力の心配はいりません。朝に仕事を終えて仮眠をとり、夕方は子どもとの時間にしています。</p>
+            <p class="voice__profile">入社4年目<span>｜</span>中型ドライバー<span>｜</span>前職：事務</p>
+          </li>
+          <li class="voice" data-speed="1">
+            <figure class="voice__photo"><img src="images/voice-3-900.webp" srcset="images/voice-3-600.webp 600w, images/voice-3-900.webp 900w" sizes="(min-width: 960px) 31vw, 90vw" alt="夕方の車庫で大型トラックの前に腕を組んで立つ40代の男性ドライバー" width="900" height="1200" loading="lazy"></figure>
+            <blockquote class="voice__quote"><p>家族との時間が増えて毎日が充実しています。</p></blockquote>
+            <p class="voice__text">前の会社では長距離で、週に何日も家に帰れませんでした。いまは中継輸送の大型便なので、毎朝帰れます。会社で大型免許を取らせてもらいました。</p>
+            <p class="voice__profile">入社6年目<span>｜</span>大型ドライバー<span>｜</span>前職：製造業</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- お取引先の声 -->
+    <section class="section section--paper clients" id="clients" aria-labelledby="clients-title">
+      <div class="container">
+        <div class="section-head section-head--row">
+          <h2 class="h2 h2--ink" id="clients-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">お取引先の声</span></h2>
+          <p class="lead lead--ink"><span class="tag">CLIENTS</span>あなたが運ぶ荷物を、朝いちばんに待っている人がいます。</p>
+        </div>
+        <ul class="clients__list">
+          <li class="client" data-shutter>
+            <figure class="client__photo"><img src="images/client-1-1200.webp" srcset="images/client-1-700.webp 700w, images/client-1-1200.webp 1200w" sizes="(min-width: 960px) 44vw, 100vw" alt="早朝のスーパーのバックヤードで、野菜のケースに囲まれて笑う店舗担当の女性" width="1200" height="900" loading="lazy"></figure>
+            <div class="client__body">
+              <blockquote class="client__quote"><p>朝6時の品出しに毎日きっちり間に合う。だから安心してお店を開けられます。</p></blockquote>
+              <p class="client__name">食品スーパー 店舗運営担当 様</p>
+            </div>
+          </li>
+          <li class="client" data-shutter>
+            <figure class="client__photo"><img src="images/client-2-1200.webp" srcset="images/client-2-700.webp 700w, images/client-2-1200.webp 1200w" sizes="(min-width: 960px) 44vw, 100vw" alt="ヘルメットをかぶり、タブレットを持って工場の倉庫に立つ物流担当の男性" width="1200" height="900" loading="lazy"></figure>
+            <div class="client__body">
+              <blockquote class="client__quote"><p>夜に出した部品が翌朝にはラインの横にある。ドライバーさんの丁寧さに助けられています。</p></blockquote>
+              <p class="client__name">自動車部品メーカー 物流担当 様</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- よくある質問 -->
+    <section class="section section--white faq" id="faq" aria-labelledby="faq-title">
+      <div class="container container--narrow">
+        <div class="section-head">
+          <p class="eyebrow eyebrow--ink">FAQ</p>
+          <h2 class="h2 h2--ink" id="faq-title"><span class="slash" aria-hidden="true"></span><span class="h2__line">よくある質問</span></h2>
+        </div>
+        <div class="faq__list">
+          <details class="qa"><summary><span class="qa__q">Q</span>トラックの運転は未経験です。大丈夫ですか？</summary><div class="qa__a"><p>大丈夫です。ドライバーの7割は未経験から入社しています。最初の1か月は先輩が助手席に同乗し、点検のしかた、道、納品先でのやり方を一緒に覚えます。ひとりで走るのは、先輩と運行管理者が「もう大丈夫」と判断してからです。</p></div></details>
+          <details class="qa"><summary><span class="qa__q">Q</span>普通免許しか持っていません。</summary><div class="qa__a"><p>準中型・中型・大型の免許を取るための教習費は、会社が負担します。返す必要はありません。取得までのあいだは、助手として同乗しながら仕事を覚えられます。中型は20歳以上・免許を取って2年以上、大型は21歳以上・3年以上が受験の条件です（特例教習を受ければ19歳以上・1年以上）。面接でいっしょに確認しましょう。</p></div></details>
+          <details class="qa"><summary><span class="qa__q">Q</span>夜の仕事は体がきつくないですか？</summary><div class="qa__a"><p>毎晩おなじ時間・おなじルートの定期便なので、生活のリズムを作りやすい働き方です。運転は2時間ごとに区切って休憩をとり、勤務と勤務のあいだは12時間あけます。健康診断は年に2回受けます。</p></div></details>
+          <details class="qa"><summary><span class="qa__q">Q</span>荷物を手で積むことはありますか？</summary><div class="qa__a"><p>ありません。荷物はパレットに載っていて、積み込みも荷下ろしもフォークリフトで行います。ドライバーは積み荷の数と固定を確かめます。</p></div></details>
+          <details class="qa"><summary><span class="qa__q">Q</span>女性も働けますか？</summary><div class="qa__a"><p>女性のドライバーも働いています。仮眠室・シャワー・更衣室は男女別です。家庭の事情に合わせた勤務日の相談もできます。</p></div></details>
+          <details class="qa"><summary><span class="qa__q">Q</span>LINEで応募したあとはどうなりますか？</summary><div class="qa__a"><p>応募の内容を確認して、採用担当から翌営業日までにLINEでご連絡します。面接の日時もLINEで決められます。面接は約40分で、希望すればトラックの同乗体験もできます。履歴書は要りません。</p></div></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- 最後の呼びかけ -->
+    <section class="cta" id="apply" aria-labelledby="cta-title">
+      <div class="cta__media" aria-hidden="true"><img src="images/cta-dawn-1916.webp" srcset="images/cta-dawn-800.webp 800w, images/cta-dawn-1280.webp 1280w, images/cta-dawn-1916.webp 1916w" sizes="100vw" alt="" width="2100" height="900" loading="lazy" data-band-img><div class="cta__sun"></div></div>
+      <div class="container cta__inner">
+        <h2 class="cta__title" id="cta-title"><span>あしたの朝を</span><span>いっしょに運ぼう。</span></h2>
+        <div class="cta__actions">
+          <a class="btn btn--line btn--lg" href="line/">
+            <svg class="i-bubble" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5.3 21l4.2-2.4c.8.2 1.6.3 2.5.3 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>
+            <span>LINEで応募する<small>（履歴書不要）</small></span>
+          </a>
+          <a class="btn btn--ghost btn--lg" href="line/#ask"><span>まずはLINEで質問</span><svg class="i-arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></a>
+        </div>
+        <a class="qr-card cta__qr" href="line/">
+          <img src="images/qr-240.webp" srcset="images/qr-240.webp 1x, images/qr-480.webp 2x" alt="LINE公式アカウントの友だち追加用QRコード" width="104" height="104" loading="lazy">
+          <span>スマホで読み取って<br>友だち追加</span>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <img src="logo.svg" alt="サンライズ運送" width="282" height="64" loading="lazy">
+        <p>今夜積んだ荷物を明日の朝いちばんに。</p>
+      </div>
+      <dl class="company">
+        <div><dt>会社名</dt><dd>株式会社サンライズ運送</dd></div>
+        <div><dt>所在地</dt><dd>神奈川県厚木市（本社営業所）</dd></div>
+        <div><dt>事業内容</dt><dd>一般貨物自動車運送事業（夜間定期便・中継輸送）</dd></div>
+        <div><dt>車両</dt><dd>中型18台・大型24台</dd></div>
+      </dl>
+      <ul class="site-footer__links">
+        <li><a href="line/">LINE公式アカウント</a></li>
+        <li><a href="privacy/">プライバシーポリシー</a></li>
+      </ul>
+      <p class="site-footer__copy"><small>© サンライズ運送</small></p>
+    </div>
+  </footer>
+
+  <a class="dock" href="line/" data-dock>
+    <svg class="i-bubble" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3C6.5 3 2 6.6 2 11c0 2.6 1.6 4.9 4 6.4L5.3 21l4.2-2.4c.8.2 1.6.3 2.5.3 5.5 0 10-3.6 10-8S17.5 3 12 3z"/></svg>
+    <span>LINEで応募する</span><small>履歴書不要</small>
+  </a>
+</body>
+</html>

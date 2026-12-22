@@ -1,0 +1,53 @@
+Third-party notices
+
+Three.js 0.186.1
+https://threejs.org/
+License: MIT
+
+The MIT License
+
+Copyright © 2010-2026 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Audio sources for public/audio/*.m4a
+
+The music, effects, and ambience were rendered for DEEP VEIN with the
+gen-sound AudioForge CLI. The saved music projects are in assets-src/audio/.
+No SoundFont or sample library is redistributed with the game.
+
+- GeneralUser GS by S. Christian Collins: standard instrument presets.
+  GeneralUser GS License v2.0: https://github.com/mrbumpy409/GeneralUser-GS
+- VSCO 2 Community Edition by Versilian Studios / Sam Gossner and
+  contributors: orchestral presets. CC0 1.0:
+  https://github.com/sgossner/VSCO-2-CE
+- VCSL by Versilian Studios / Sam Gossner and contributors: harp and
+  percussion presets. CC0 1.0: https://github.com/sgossner/VCSL
+- Bass Guitar YR by Andrea Biasior / FreePats: hq-pick-bass. CC0 1.0:
+  https://freepats.zenvoid.org/ElectricGuitar/clean-electric-bass.html
+- FreePats electric guitar FSBS: guitar-distortion. CC0 1.0:
+  https://github.com/freepats/electric-guitar-FSBS-dist2
+- AVL Drumkits by Glen MacArthur and Robin Gareus: hq-acoustic-drums
+  (Black Pearl) and hq-rock-drums (Red Zeppelin). CC BY-SA 3.0 includes
+  the authors' exception for musical works made with the samples:
+  https://www.bandshed.net/avldrumkits/
+
+The ten saved BGM projects (surface, layer.1-6, boss.1-2, ending) were
+checked with `af inspect`. None uses hq-grand-piano, epiano-wurlitzer,
+or epiano-cp80, so no CC BY 3.0 piano-sample credit applies.

@@ -1,0 +1,11 @@
+.project-preview { position: absolute; inset: 0; overflow: hidden; isolation: isolate; }
+.project-preview > img { display: block; position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: opacity .18s ease; }
+.project-preview-scroll { opacity: 0; }
+.project-preview[data-preview-state='playing'] > .project-preview-scroll { opacity: 1; transform: none; }
+.project-preview[data-preview-state='playing'] > .project-preview-cover { opacity: 0; }
+.project-preview .project-preview-loading { position: absolute; z-index: 2; right: 12px; top: 12px; width: 18px; height: 18px; border: 2px solid #fff7; border-top-color: #fff; border-radius: 50%; background: #07334b33; animation: preview-loading .8s linear infinite; }
+@keyframes preview-loading { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) {
+  .project-preview > img { transition: none; }
+  .project-preview .project-preview-loading { animation: none; }
+}

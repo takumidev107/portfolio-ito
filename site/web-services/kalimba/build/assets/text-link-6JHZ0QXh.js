@@ -1,0 +1,1 @@
+import{j as t,L as o,k as a}from"./app-D7R4A8P6.js";function s({className:e="",children:r,...n}){return t.jsx(o,{className:a("text-foreground underline decoration-neutral-300 underline-offset-4 transition-colors duration-300 ease-out hover:decoration-current! dark:decoration-neutral-500",e),...n,children:r})}export{s as T};

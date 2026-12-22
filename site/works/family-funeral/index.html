@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>みんなのお葬式（Studio） — 作品紹介 | proworks</title>
+  <meta name="description" content="栃木県宇都宮市に3つの式場を持つ家族葬の葬儀社「みんなのお葬式」の企業サイトを、Figma で組んで Studio（studio.design）で仕上げた制作例。夜から朝へ明るくなる章の地、税込の料金を並べたプランの比較表、CMS の式場3館、つながらない電話の案内と送らないフォームを、公開した画面とエディタの画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Studio <span>／</span> 企業サイト</p>
+        <h1 aria-label="みんなのお葬式"><span style="white-space: nowrap">みんなの</span><wbr><span style="white-space: nowrap">お葬式</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">夜の紫紺から朝の白へ明るくなり</span><br><span style="white-space:nowrap">急ぐ人をまず電話へ案内する</span></p>
+      </div>
+      <div class="case-overview">
+        <p>栃木県宇都宮市で宝木・陽東・陽南の3つの式場を持つ、家族葬の葬儀社「みんなのお葬式」という設定の企業サイトです。デスクトップの形を Figma で組み、Studio（studio.design）の公式のプラグイン「Figma to Studio」で取り込んで、スマホの組み・CMS・動き・小窓・お問い合わせのフォームを Studio のエディタで足しました。トップ・プランと費用・式場・お問い合わせ・プライバシーポリシーのページがあり、式場の一覧と詳細は CMS から表示します。動きは Studio に備わった機能だけで作り、自作のコードは入れていません。公開した画面とエディタの画面を並べて解説します（電話はつながらず、お問い合わせは送信されません）。</p>
+        <a class="work-link" href="https://minna-no-osoushiki.studio.site/" target="_blank" rel="noopener">Studio のサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。Studio の無料プランのため、画面の左下に Studio の小さなバナーが出ます。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">夜中に電話する人を</span><wbr><span style="white-space:nowrap">迷わせない</span></h2>
+        <p>葬儀社のサイトを開く人の多くは、家族を亡くした直後に電話番号を探しています。そこでヘッダーとヒーローに「お急ぎの方 24時間」の電話の箱を置き、スマホでは画面の下に電話と資料請求のボタンを固定しました。ヒーローのすぐ下には「いますぐの方へ」「事前に相談したい方へ」の2つの入口を並べ、急ぐ人と前もって調べる人の道を分けています。</p>
+        <p>色は夜明けの空の紫紺・藤色・薄紅です。ヒーローの写真は夜明け前に式場の玄関でスタッフが着いたご家族を迎える場面です。トップの章の地はヒーローの夜の紫紺から藤色と薄紅を経て、下へ行くほど朝の白へ明るくなります。ロゴの印は薄紅の小さな人を藤色と紺の2人が両側から包む形で、屋号の「みんなの」を表します。見出しの左には藤色の細い縦の罫を引きました。見出しは BIZ UDP明朝、本文と料金の数字は BIZ UDPゴシックで、どちらも読み違えにくい UD 書体です。</p>
+        <p>料金はすべて税込で書き、割引前の価格と並べる二重価格や、会員の割引の帯は使っていません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 更新のしかた</p>
+        <h2 id="design-title"><span style="white-space:nowrap">式場は</span><wbr><span style="white-space:nowrap">表に1館足せば増える</span></h2>
+        <p>CMS のモデルは「式場」の1つで、3館が入っています。1館ごとに名前・スラッグ・並び順・紹介・説明・席数・安置室・控室・水まわり・駐車場・バリアフリー・住所・アクセス・写真3枚とその説明の欄を持ちます。1館足すと /halls/〈スラッグ〉の詳細のページができ、式場のページの一覧に並び順の小さい順で並びます。一覧は3件までを出す設定なので、4館目を足すときは件数の上限も上げます。</p>
+        <p>トップの式場のカード3枚は CMS のリストではなく、それぞれの詳細のページへつないだカードです。</p>
+        <p>Studio の無料プランは CMS のモデルが3つ・公開アイテムが100件までです。この作品は1つ・3件を使っています。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — スマホの組み</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">スマホでは</span><wbr><span style="white-space:nowrap">電話のボタンを下に固定する</span></h2>
+        <p>公開したサイトの組みは 540px 以下・541〜840px・841〜1140px・1141px 以上の4つで切り替わります。ヘッダーはタブレットの幅から文字のリンクをメニューのボタンにまとめ、電話の箱は残します。スマホは画面の下の帯に「24時間 電話」と「資料請求」を固定し、ヘッダーの電話の箱を隠します。左下の Studio のバナーに重ならないよう、帯の下に余白を取り、フッターの下も 120px 空けました。</p>
+        <p>プランのカードはタブレットとスマホで1列、式場のカードはタブレットで2列、スマホで1列にします。1141px 以上では、よくある質問・会社案内・含まれないもの・お問い合わせのフォームを、左に見出しの列、右に本文の2列に並べます。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 公開と SEO</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">題の型をそろえ</span> <span style="white-space:nowrap">CMS の欄から題を作る</span></h2>
+        <p>ページの題は「ページ名 ｜ みんなのお葬式」の型で、トップだけ「みんなのお葬式 ｜ 宇都宮の家族葬と火葬式」です。式場の詳細のページは CMS の「タイトル」から題を、「紹介」から説明文を作ります。Studio の文字は既定で段落（p）なので、各ページの題字を h1 に、章の見出しを h2・h3 に変えました。</p>
+        <p>作品なので全ページに noindex を入れ、Studio の無料の URL で公開しています。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.1.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>Figma でのデザインと Studio での構築</dd></div>
+          <div><dt>使用ツール</dt><dd>Figma・Figma to Studio・Studio・Studio CMS</dd></div>
+          <div><dt>ページ</dt><dd>固定のページ5、動的なページ1（式場3館）、モーダル3</dd></div>
+          <div><dt>画面幅</dt><dd>540px 以下・541〜840px・841〜1140px・1141px 以上</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> Studio ／ みんなのお葬式 <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="みんなのお葬式のトップ。夜明けの紫の空の下、式場の玄関の前で黒い服のスタッフがおじぎをして、着いたご家族2人を迎える写真に、題字「夜明けまでそばにいます」と説明、「お急ぎの方 24時間 0120-000-000」の電話の箱。上に3人が寄り添う印のロゴ・プランと費用・式場・お問い合わせ・紺の電話の箱、左下に Studio の小さなバナー" fetchpriority="high">
+        </a>
+        <figcaption><span>夜明けの式場の前に24時間の電話を置くトップ</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="章の地のグラデーションの設定を拡大">
+          <img src="./images/design.webp" width="1320" height="778" alt="Studio のエディタで Home の式場の章 halls を選んだ画面。右の欄の背景色が linear-gradient(180deg, #F0EAF0 0%, …)、キャンバスにプランのカードと3つの式場のカード" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">章の地は</span><wbr><span style="white-space:nowrap">下へ行くほど明るくする</span></span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="CMS の式場のアイテムを拡大">
+          <img src="./images/feature.webp" width="878" height="500" alt="Studio の CMS で式場のアイテム「宝木ホール」を開いた画面。スラッグ hougi・並び順 1・紹介・説明・席数 40席の欄" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">式場の設備は</span><wbr><span style="white-space:nowrap">CMS の欄に1つずつ入れる</span></span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。ロゴとメニューのボタン、夜明けの式場の写真に題字「夜明けまでそばにいます」と説明と電話の箱、画面の下に「24時間 電話」「資料請求」の固定のボタン、左下に Studio のバナー" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>スマートフォンは電話のボタンを下に固定する</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 仕組みごとのポイント</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">エディタを並べて</span></h2>
+      <p>主な仕組みを6つ、公開したサイトの画面と、Studio のエディタの画面を並べて紹介します。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>時刻の違う空の帯</h3>
+            <p>下層ページの題字の帯は同じ町の空を時刻を変えて写した写真です。お問い合わせは夜、プランと費用は明け方、式場は朝で、急ぎの連絡から下調べへ進むほど空が明るくなります。プライバシーポリシーだけは写真を使わず、藤色の線形グラデーションにしました。</p>
+            <p>白い文字を読みやすくするため、写真の左ほど濃い紫紺の幕を画像そのものに焼き込んでいます。帯は画像の箱で、エディタの画像タブから写真を差し替えられます。トップの7つの章の地も前の章の終わりの色から始まる線形グラデーションにして、夜の紫紺から朝の白へつなげました。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/band.webp" data-enlarge><img src="./images/tour/band.webp" width="1280" height="800" alt="公開したサイトの式場のページの最初の画面。朝焼けの空と山並み、郊外の家並みの写真に、題字「式場」と説明、下に3つの式場の外観の写真" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/band-editor.webp" data-enlarge><img src="./images/tour/band-editor.webp" width="1320" height="778" alt="エディタでプランと費用（Plans）の題字の帯 title を選んだ画面。右の画像タブに明け方の空の写真、背景サイズ cover、キャンバスの下に3つのプランの比較表" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>押すと開く電話の案内</h3>
+            <p>電話番号の箱はヘッダー・トップのヒーロー・ページの下の帯などにあり、どれもリンクの先をモーダル「電話の案内」にしています。作品なので 0120-000-000 はつながらず、押すと「このサイトは見本のため、電話はつながりません。」の小窓が開きます。スマホの下に固定した「24時間 電話」も同じです。</p>
+            <p>リンクの先にモーダルを選ぶと、箱はボタン（button）になります。本番ではリンクの先を電話をかける URL（tel:）に替えます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/phone.webp" data-enlarge><img src="./images/tour/phone.webp" width="1280" height="800" alt="公開したサイトでトップの電話の箱を押した後。ページの上に重なる小窓に「お電話について」「このサイトは見本のため、電話はつながりません。」と閉じるのボタン" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/phone-editor.webp" data-enlarge><img src="./images/tour/phone-editor.webp" width="1320" height="778" alt="エディタでトップのヒーローの電話の箱 phone-box を選んだ画面。右の「設定」タブのリンクが「電話の案内」、タグが button" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>3つのプランを比べる表</h3>
+            <p>プランと費用のページの最初に、火葬式・一日葬・家族葬を比べる表を置きました。料金（税込）・通夜・告別式・参列・生花の祭壇・控室の宿泊・マイクロバス・安置の8行です。Studio には表の部品が無いので、行ごとに横並びの箱を作り、列の幅をそろえています。</p>
+            <p>表の下には3つのプランのカード・含まれないもの・総額の例・安置の日数・宗派とお布施・見積もりとお支払いの節が続きます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/compare.webp" data-enlarge><img src="./images/tour/compare.webp" width="1280" height="800" alt="公開したサイトのプランと費用の「3つのプランを比べる」。火葬式・一日葬・家族葬の列に、料金（税込）198,000円・429,000円・594,000円と、通夜から安置までの行" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/compare-editor.webp" data-enlarge><img src="./images/tour/compare-editor.webp" width="1320" height="778" alt="エディタでプランと費用の比較表の章 compare を選んだ画面。右の欄に方向が横並び、ギャップ 80、キャンバスに見出しの列と比較表" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>式場の詳細のページ</h3>
+            <p>式場の詳細は動的なページ /halls/〈スラッグ〉で、名前・紹介・写真3枚・設備の表・所在地とアクセスを CMS の欄につないでいます。設備の表の6行（式場・安置室・控室・水まわり・駐車場・バリアフリー）も、それぞれ CMS の文字の欄です。「この式場の見学を申し込む」はお問い合わせのページへつなぎます。</p>
+            <p>ページの下の「ほかの式場」は同じモデルのリストで、今の式場を除いた2館を並び順に並べます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/hall.webp" data-enlarge><img src="./images/tour/hall.webp" width="1280" height="800" alt="公開したサイトの宝木ホールの詳細の設備の表。式場 40席、安置室 4室（面会は9時から18時）、控室、水まわり、駐車場 24台、バリアフリー、右に所在地とアクセスと「この式場の見学を申し込む」" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/hall-editor.webp" data-enlarge><img src="./images/tour/hall-editor.webp" width="1320" height="778" alt="Studio の CMS で式場のアイテム「宝木ホール」を開いた画面。スラッグ・並び順・紹介・説明・席数・安置室・控室・水まわり・駐車場の欄" loading="lazy" decoding="async"></a><figcaption>CMS</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>送らないお問い合わせのフォーム</h3>
+            <p>お問い合わせは Studio のフォームの部品で組んだ11項目で、実際に打ち込めます。最初にご用件（事前相談・資料請求・式場の見学）を選び、名前・ふりがな・電話番号・メールアドレス・郵便番号・住所・見学したい式場・見学の希望日・相談の内容・個人情報の取り扱いへの同意と続きます。フォームの上には「お急ぎの方はお電話で」の箱を置き、急ぐ人をフォームより先に電話へ案内します。</p>
+            <p>作品なので、「送信する」の箱のリンクを完了の小窓にし、どこにも送らずに完了の表示だけを出します。本番では「送信する」を送信のボタンに替えれば、回答がダッシュボードのフォームの一覧に届きます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/form.webp" data-enlarge><img src="./images/tour/form.webp" width="1280" height="800" alt="公開したサイトのお問い合わせで「送信する」を押した後。フォームの上に「お申し込みを受け付けました」「このサイトは見本のため、入力した内容は送信していません。」と閉じるのボタンの小窓" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/form-editor.webp" data-enlarge><img src="./images/tour/form-editor.webp" width="1320" height="778" alt="エディタでお問い合わせのフォーム form-mock を選んだ画面。右の「フォーム」タブにフォーム名 contact と、名前から同意までの項目、下に「通知先が未設定です」" loading="lazy" decoding="async"></a><figcaption>エディタ</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>06</span>公開の設定</h3>
+            <p>ページの設定で、題・説明文・ソーシャルカバー・noindex をページごとに決めます。式場の詳細は CMS の「タイトル」の欄から「〈式場の名前〉 ｜ みんなのお葬式」という題を、「紹介」の欄から説明文を作ります。</p>
+            <p>作品なので、固定と動的の6ページすべてに noindex を入れています（小窓の3つには欄がありません）。本番ではこれを切れば検索の対象になります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/settings-editor.webp" data-enlarge><img src="./images/tour/settings-editor.webp" width="1320" height="778" alt="エディタで式場の詳細のページの設定を開いた画面。パス /halls/:slug、タイプ 動的ページ、CMS Model 式場、ページタイトルに「タイトル」のチップと「｜ みんなのお葬式」、ページ説明文に「紹介」のチップ" loading="lazy" decoding="async"></a><figcaption>エディタ（ページの設定）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="https://minna-no-osoushiki.studio.site/" target="_blank" rel="noopener">みんなのお葬式を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

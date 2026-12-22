@@ -1,0 +1,1 @@
+(function(){"use strict";function o(e,n=128){const t=e.length/4;if(!t)return 0;let s=0;for(let r=3;r<e.length;r+=4)e[r]<n&&s++;return s/t}self.onmessage=e=>{const{id:n,buffer:t}=e.data;self.postMessage({id:n,coverage:o(new Uint8ClampedArray(t))})}})();

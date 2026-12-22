@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>デコラボTune 通販サイト（WordPress） — 作品紹介 | proworks</title>
+  <meta name="description" content="若者向けの爆盛りデコのスマホケースを売る「デコラボTune」の通販サイトを、WordPress のマルチサイトの子サイトに WooCommerce を載せて組んだ制作例。商品40点の一覧から注文の完了までゲストで本当に試せ、公開したあともお店の方が管理画面で商品とお知らせを自分で直せる仕組みを、公開した画面と管理画面を並べて解説します。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+  <style>
+    .site-tour { grid-column: 1 / -1; }
+    .site-tour > p:not(.section-number) { max-width: 760px; }
+    .tour-list { list-style: none; margin: 56px 0 0; padding: 0; display: grid; gap: 96px; }
+    .tour-item { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); column-gap: 56px; align-items: start; padding-top: 56px; border-top: 1px solid #262824; }
+    .tour-item:first-child { padding-top: 0; border-top: 0; }
+    .tour-text { position: sticky; top: 32px; }
+    .tour-text h3 { margin: 0 0 18px; font-size: 20px; font-weight: 500; line-height: 1.6; letter-spacing: .02em; }
+    .tour-text h3 span { margin-right: 14px; color: var(--accent); font-size: 13px; letter-spacing: .1em; }
+    .tour-text p { margin: 0 0 14px; color: #c4c6bd; font-size: 15px; line-height: 1.95; }
+    .tour-text p:last-child { margin-bottom: 0; }
+    .tour-shots { display: grid; gap: 28px; min-width: 0; align-items: start; }
+    .tour-shots.with-phone { grid-template-columns: minmax(0, 220px) minmax(0, 1fr); }
+    .tour-shot { margin: 0; min-width: 0; }
+    .tour-shot a { display: block; border: 1px solid #42453c; cursor: zoom-in; }
+    .tour-shot a:hover { border-color: var(--accent); }
+    .tour-shot img { display: block; width: 100%; height: auto; }
+    .tour-shot figcaption { margin-top: 10px; color: var(--muted); font-size: 12px; letter-spacing: .04em; }
+    .footer-visit { overflow-wrap: anywhere; }
+    @media (max-width: 900px) {
+      .site-tour { grid-row: 12; }
+      .tour-list { margin-top: 36px; gap: 56px; }
+      .tour-item { grid-template-columns: minmax(0, 1fr); row-gap: 24px; padding-top: 36px; }
+      .tour-text { position: static; }
+      .tour-text h3 { font-size: 18px; }
+      .tour-shots.with-phone { grid-template-columns: minmax(0, 1fr); }
+      .tour-shots.with-phone .tour-shot:first-child { max-width: 220px; }
+    }
+  </style>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">WordPress <span>／</span> 通販サイト</p>
+        <h1 aria-label="デコラボTune"><span style="white-space: nowrap">デコラボ</span><wbr><span style="white-space: nowrap">Tune</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">注文の完了まで試せて</span><br><span style="white-space:nowrap">商品はお店が直せる</span></p>
+      </div>
+      <div class="case-overview">
+        <p>若者向けのオリジナルの爆盛りデコのスマホケースを売る「デコラボTune」という設定の通販サイトです。WordPress のマルチサイトの子サイトに WooCommerce を載せ、トップ・商品一覧・商品詳細・注文（カート・ご注文の入力・完了）の4つの画面と、お知らせ・マイページ・LINE でログインの見本を組みました。商品は10デザイン×4機種の40点です。訪問者は会員登録なしで注文の完了まで本当に試せ、注文は24時間で消えます。公開したあとにお店の方が管理画面で商品とお知らせを自分で直せることを軸に、公開した画面と管理画面を並べて解説します（決済・発送・メールはありません）。</p>
+        <a class="work-link" href="/wp/deco-tune/" target="_blank" rel="noopener">サイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">この作品は発注を受けた作品を独自にアレンジしたものです。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">ピンクとシルバーで</span><wbr><span style="white-space:nowrap">ケースを盛っていく</span></h2>
+        <p>店舗を持たずネットだけで売る、東京の小さなアトリエという設定です。同業の通販サイト5件の構成を比べ、上の細いお知らせの帯・丸い札・スマホ2列とパソコン4列の商品の格子の型を採りました。見た目は Y2K のギャルに寄せ、地はほんのりピンクの白、文字は濃い紫、強調とボタンは濃いピンクにしています。LINE のボタンだけが LINE の緑です。見出し・値段・ボタンは丸ゴシックです。</p>
+        <p>トップの最初の画面は「盛られていくケース」です。何も付いていない透明のケースに、スクロールにつれてストーン・パール・ハート・リボン・チャームが1つずつ飛んできて付き、最後に爆盛りのケースが完成して題字が出ます。動かすのは位置と透明度だけにし、動きを減らす設定の端末では完成したケースを止めて見せます。</p>
+        <p>写真は78枚です。商品の40枚は機種ごとにカメラの穴の形を変え、デザインごとに寄りの写真と手に持った写真を2枚ずつ添えました。トップの写真は手もと・ネイル・鏡の自撮りで、顔は写していません。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — 更新のしかた</p>
+        <h2 id="design-title"><span style="white-space:nowrap">商品は商品の画面で</span><wbr><span style="white-space:nowrap">お知らせは投稿で直す</span></h2>
+        <p>40点は WooCommerce の商品で、機種ごとに別の商品にしました。値段・説明・写真は商品の編集画面で直します。どの商品も「デザイン」と「機種」の属性を持ち、一覧の機種の絞り込みと、詳細の「このデザインの機種」はこの属性から作ります。</p>
+        <p>お知らせは WordPress の投稿で、見本を6件置きました。投稿の画面で書いて公開すれば、お知らせの一覧とトップの新着の欄（新しい3件）に並びます。</p>
+        <p>画面の組みはウェブパーツ（HTML の部品）で、ヘッダー・フッター・トップ・一覧・詳細・カート・注文など全部で15です。一覧と詳細も部品の中から WooCommerce の商品を読むので、商品を直しても見た目はそろったままです。中身は作品のリポジトリから WP-CLI でいつでも作り直せる形にし、管理画面で直した商品・お知らせ・部品はリポジトリへ書き戻します。書き戻す前に配備しようとすると、配備の道具が止まります。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 注文の流れ</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">注文は本当に入り</span><wbr><span style="white-space:nowrap">24時間で消える</span></h2>
+        <p>一覧から商品を選び、カート・ご注文の入力・完了まで、会員登録なしで最後まで進めます。注文はサーバーに本当に入って管理画面の注文の一覧に出て、作られて24時間で消えます。支払いは銀行振込と代金引換を選ぶだけで、送料は全国一律600円です。注文のメールはどこにも送りません。</p>
+        <p>「LINE でログイン」は見本の画面です。LINE 風の同意の画面で許可すると「デコ子さん」としてログインしたように見え、ご注文の入力にお届け先が入ります。本物の LINE にはつながらず、ID やパスワードを打つ欄も、WordPress のユーザーもありません。マイページには、このブラウザで出した注文だけが出ます。注文の受け口は、同じ IP アドレスから1分に3回までに絞りました。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — スマホの組み</p>
+        <h2 id="responsive-title">スマホの幅から先に組んだ</h2>
+        <p>スマートフォンで見る人が中心なので、幅390px の組みを先に作りました。商品の格子はスマホで2列、600px から3列、1280px から4列です。960px からヘッダーにメニューを並べ、それより狭い幅ではメニューのボタンにまとめます。</p>
+        <p>カートとご注文の入力は WooCommerce のブロックのまま、子テーマの CSS で丸いピンクの形に寄せました。数量のボタン・削除・お届け先の編集は、指で押しやすい44px 以上の大きさにしています。作品なので、どのページも検索には載せない設定です。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>1.0.0</dd></div>
+          <div><dt>種別</dt><dd>架空サイト</dd></div>
+          <div><dt>制作範囲</dt><dd>WordPress の子テーマと通販の設計・構築</dd></div>
+          <div><dt>使用ツール</dt><dd>WordPress（マルチサイト）・WooCommerce・SQLite・WP-CLI・ウェブパーツのプラグイン</dd></div>
+          <div><dt>ページ</dt><dd>トップ・商品一覧・商品詳細・注文の4画面と、お知らせ・マイページ・LINE でログインの見本・特商法・プライバシー</dd></div>
+          <div><dt>商品</dt><dd>40点（10デザイン×4機種）、お知らせの投稿6件</dd></div>
+          <div><dt>言語</dt><dd>日本語</dd></div>
+          <div><dt>画面幅</dt><dd>599px 以下・600〜959px・960px 以上</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/main.webp" data-enlarge aria-label="トップの最初の画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> WordPress ／ デコラボTune <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/main.webp" width="1409" height="763" alt="デコラボTune のトップ。上に「送料は全国一律600円・ご注文から7〜10営業日で発送します」の帯、ロゴとケース一覧・お知らせ・マイページのメニュー、緑の LINE でログインのボタンとカート。左に完成したデコケース（ピンクのストーンとパール、白いリボン、ピンクのハート、銀の星）、右に HANDMADE DECO CASE、題字「デコラボTune」と「スマホも全力で盛ってこ。」、デザインを見るのボタン" fetchpriority="high">
+        </a>
+        <figcaption><span><span style="white-space:nowrap">スクロールでケースが盛られていく</span><wbr><span style="white-space:nowrap">トップ（完成した姿）</span></span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/design.webp" data-enlarge aria-label="商品の編集画面を拡大">
+          <img src="./images/design.webp" width="1280" height="900" alt="管理画面の商品の編集で「ハートキャンディ iPhone 17」を開いた画面。題の下にパーマリンク、商品説明の本文、右に公開の欄とピンクのハートとパールのケースの商品画像、下に商品データの標準価格 6980" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>値段も説明も写真も商品の画面で直す</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/feature.webp" data-enlarge aria-label="ご注文の入力の画面を拡大">
+          <img src="./images/feature.webp" width="1280" height="960" alt="ご注文手続きの画面。上に「デコ子さんでログインしています お届け先は入力してあります」の帯、連絡先のメールアドレス、入力済みのお届け先、配送の全国一律600円、支払いで選んだ銀行振込と振込の案内、代金引換。右に注文概要（ハートキャンディ iPhone 17 6,980円、送料600円、合計7,580円）" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span><span style="white-space:nowrap">LINE の見本でお届け先が入った</span><wbr><span style="white-space:nowrap">ご注文の入力</span></span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" href="./images/mobile.webp" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp" width="375" height="812" alt="スマートフォンのトップ。上に送料と発送の目安の帯、メニューのボタン・ロゴ・LINE のボタン・カート、完成したデコケース、HANDMADE DECO CASE、題字「デコラボTune」と「スマホも全力で盛ってこ。」、デザインを見るのボタン" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">スマートフォン<br>での見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span>スマートフォンの組みを先に作った</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+    <section class="case-section site-tour" aria-labelledby="tour-title">
+      <p class="section-number" aria-hidden="true">05 — 仕組みごとのポイント</p>
+      <h2 id="tour-title"><span style="white-space:nowrap">公開した画面と</span><wbr><span style="white-space:nowrap">管理画面を並べて</span></h2>
+      <p>主な仕組みを5つ、公開したサイトの画面と WordPress の管理画面を並べて紹介します。</p>
+      <ol class="tour-list">
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>01</span>商品の一覧</h3>
+            <p>一覧には40点が1ページに20点ずつ並び、上のボタンで機種を絞り込めます。並べ替えはおすすめ・新着・価格の安い順と高い順の4つです。おすすめの順は商品の並び順の値で決まり、同じデザインの4機種が続けて並ばないように散らしました。</p>
+            <p>管理画面の商品の一覧では、名前や SKU で探し、金額や日付で並べ替えて開けます。新しい商品も同じ画面の「新商品を追加」から足せます。SKU を入れ、デザインと機種を「属性」で選ぶと、一覧の絞り込みにも出ます。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/shop.webp" data-enlarge><img src="./images/tour/shop.webp" width="1280" height="800" alt="公開したサイトの商品一覧。機種の絞り込みのボタン（すべて・iPhone 17・iPhone 16・Galaxy S26・AQUOS sense10）とおすすめの並べ替え、4列の商品の札（ハートキャンディ iPhone 17 6,980円・ミルクリボン iPhone 16 7,480円・シルバースター Galaxy S26 8,480円・ホロバタフライ AQUOS sense10 8,980円 など）" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/products.webp" data-enlarge><img src="./images/tour/products.webp" width="1280" height="740" alt="管理画面の商品の一覧。40個の項目に、画像・名前・SKU・金額・日付の列（レインボーフル iPhone 17 12,800円、ブラックチェーン AQUOS sense10 8,980円、グリッターリップ Galaxy S26 8,480円 など）" loading="lazy" decoding="async"></a><figcaption>管理画面（商品）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>02</span>商品の値段と説明</h3>
+            <p>詳細のページは、写真・名前・機種・税込の値段・カートに入れるボタン・短い説明の下に、このデザインの機種・デザインについて・ご注文の前に・ほかのデザインが続きます。値段は商品データの標準価格に税込の額を入れ、そのまま税込で見せます。</p>
+            <p>短い説明と「デザインについて」の文、写真も同じ商品の編集画面で直します。値段や写真を変えて保存すれば、一覧の札も変わります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/item.webp" data-enlarge><img src="./images/tour/item.webp" width="1280" height="800" alt="公開したサイトの商品の詳細「ハートキャンディ」iPhone 17。左に大きなケースの写真、右に 6,980円（税込）、発送の目安と送料、数量とカートに入れるのボタン、説明の文" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/product-data.webp" data-enlarge><img src="./images/tour/product-data.webp" width="940" height="318" alt="管理画面の商品データの欄。基本的な商品、一般のタブに標準価格 6980 とセール価格の欄、左に在庫・配送・関連商品・属性・高度な設定のタブ" loading="lazy" decoding="async"></a><figcaption>管理画面（商品データ）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>03</span>注文</h3>
+            <p>注文を確定すると、完了の画面に注文番号・合計・支払いの方法が出ます。銀行振込を選んだときは見本の振込先も出ます。届いた注文は管理画面の注文の一覧に「保留中」で並び、お店の方が入金を確かめて状態を変える流れです。</p>
+            <p>作品では、注文は作られて24時間で消えます。1時間ごとの予定が古い注文を探して消すので、試した人の名前や住所は長くは残りません（入力した内容の一時的な記録も2日ほどで消えます）。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/received.webp" data-enlarge><img src="./images/tour/received.webp" width="1280" height="800" alt="公開したサイトの注文の完了の画面。カート・ご注文の入力・完了の3段の印、見出し「注文を完了しました」、注文番号・日付・合計金額 7,580円・決済方法 銀行振込、見本の振込先の口座" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/orders.webp" data-enlarge><img src="./images/tour/orders.webp" width="1280" height="360" alt="管理画面の注文の一覧。盛野 デコ子さんの注文1件が保留中、合計 7,580円" loading="lazy" decoding="async"></a><figcaption>管理画面（注文）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>04</span>お知らせ</h3>
+            <p>お知らせは WordPress の投稿です。投稿の画面で題と本文と写真を書いて公開すると、お知らせの一覧の先頭とトップの新着の欄に並びます。新作・年末の発送の目安・対応機種の追加など、見本を6件置きました。</p>
+            <p>一覧は新しい日付から順に並ぶので、公開の日を変えれば並びも変わります。</p>
+          </div>
+          <div class="tour-shots">
+            <figure class="tour-shot"><a href="./images/tour/news.webp" data-enlarge><img src="./images/tour/news.webp" width="1280" height="800" alt="公開したサイトのお知らせの一覧。見出し「お知らせ」の下に、写真と日付と題の行（2026.11.10 冬の新作エンジェルハローを出しました・2026.11.04 年末の発送の目安・2026.10.24 AQUOS sense10 に対応しました）" loading="lazy" decoding="async"></a><figcaption>公開したサイト</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/news-admin.webp" data-enlarge><img src="./images/tour/news-admin.webp" width="1280" height="560" alt="管理画面の投稿の一覧。公開済み6件（冬の新作エンジェルハローを出しました・年末の発送の目安・AQUOS sense10 に対応しました・郵便の運賃の改定と送料・ストーンが取れたときは・LINE でログインできるようになりました）の題・カテゴリー・日付" loading="lazy" decoding="async"></a><figcaption>管理画面（投稿）</figcaption></figure>
+          </div>
+        </li>
+        <li class="tour-item">
+          <div class="tour-text">
+            <h3><span>05</span>LINE でログインの見本とマイページ</h3>
+            <p>ヘッダーの「LINE でログイン」を押すと、LINE 風の緑の同意の画面が出ます。受け取る情報の一覧と「許可する」「キャンセル」だけで、ID やパスワードの欄は置かず、「見本の画面のため LINE にはつながりません」の1行を添えました。</p>
+            <p>許可するとヘッダーが「デコ子さん」に変わり、マイページにこのブラウザで出した注文の番号・日時・商品・合計・状態が並びます。別のブラウザから出した注文は見えません。本番では LINE のログインの仕組みにつなぎ替える形です。</p>
+          </div>
+          <div class="tour-shots with-phone">
+            <figure class="tour-shot"><a href="./images/tour/line-sp.webp" data-enlarge><img src="./images/tour/line-sp.webp" width="375" height="812" alt="スマートフォンで開いた LINE でログインの見本の画面。緑の枠の中にデコラボTune のアイコン、デコ子の名前、「デコラボTune が次の情報を受け取ります」と名前・お届け先の住所・電話番号・メールアドレスの一覧、許可するとキャンセルのボタン、「見本の画面のため LINE にはつながりません。」" loading="lazy" decoding="async"></a><figcaption>公開したサイト（スマートフォン）</figcaption></figure>
+            <figure class="tour-shot"><a href="./images/tour/mypage.webp" data-enlarge><img src="./images/tour/mypage.webp" width="1280" height="800" alt="パソコンで開いたマイページ。ヘッダーにデコ子さん、見出し「マイページ」の下に注文番号・日時・商品（ハートキャンディ iPhone 17 × 1）・合計 7,580円・状態 保留中の札と「注文は24時間で消えます。」、ログアウトのボタン" loading="lazy" decoding="async"></a><figcaption>公開したサイト（パソコン）</figcaption></figure>
+          </div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/wp/deco-tune/" target="_blank" rel="noopener">デコラボTune のサイトを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

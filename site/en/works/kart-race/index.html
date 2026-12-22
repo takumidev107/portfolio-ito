@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PIXEL KART CIRCUIT — Project details | proworks</title>
+  <meta name="description" content="A single-player 3D browser kart racer with eight karts competing over three laps of a seaside course at dusk.">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20261028-en"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/en/">proworks<span>.</span></a>
+    <a class="index-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">Games <span>/</span> 3D kart racing</p>
+        <h1 aria-label="PIXEL KART CIRCUIT">PIXEL KART CIRCUIT</h1>
+        <p class="case-lead">Eight karts.<br>One sunset coastline.</p>
+      </div>
+      <div class="case-overview">
+        <p>A single-player browser kart racer set on Sunset Bay, a seaside course at dusk, with eight karts racing over three laps. Choose one of four kart types for a quick race against seven CPU opponents, or chase a better time alone in time attack. Build drift boosts and use collected items to trade places.</p>
+        <a class="work-link" href="/games/kart-race/en/">View the live project <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">An independent project.</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — Project goals</p>
+        <h2 id="intent-title">Console racing feel<br>in the browser.</h2>
+        <p>The first version drew karts as flat images. This revision rebuilt the rendering, interface and audio to approach the look of a home-console kart racer. Each phase has its own presentation: sunset-lit asphalt, reflections on the sea, boost flames and sparks, a camera circling the course during the countdown, and a front-facing camera after the finish.</p>
+        <p>Driving, lap tracking, CPU decisions and item rules remain unchanged from the previous version; only the visuals and sound were replaced.</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — Design decisions</p>
+        <h2 id="design-title">Karts built in Blender.<br>Sunsets built from light.</h2>
+        <p>Four kart types and their drivers, the starting gate, grandstands, palm trees, parasols and other props were made in Blender for this project. The sky models atmospheric light scattering and generates reflection lighting once, reflecting the sunset in the kart paint and sea. Road, sand, curb and sign textures are procedural, with bloom limited to bright highlights and anti-aliasing to soften jagged edges.</p>
+        <p>Twenty-two music, jingle, engine and sound-effect assets were created with music and sound generation tools. The race track uses rock instrumentation and speeds up slightly on the final lap.</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — Features &amp; interactions</p>
+        <h2 id="feature-title">Build a drift boost.<br>Battle with items.</h2>
+        <p>Holding a drift through a turn changes the sparks through three levels: blue, orange and purple. Releasing gives a boost matched to that level. Item boxes supply five items: Boost Cell, Slip Gel, Homing Drone, Pulse Wave and Guard Shield. Racers farther back are more likely to receive comeback items, and CPU drivers collect and use them too.</p>
+        <p>The results screen lists position, total time, best lap and each lap time. Personal bests are saved in the browser.</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — Controls &amp; display</p>
+        <h2 id="responsive-title">The same race<br>on desktop and mobile.</h2>
+        <p>On desktop, W or Up Arrow accelerates; A/D or Left/Right Arrow steers; Space drifts; Shift uses an item; and Esc pauses. The same actions are available on a gamepad.</p>
+        <p>On phones and tablets, swipe left or right on the left half of the screen to steer. Steering strength follows swipe distance, and acceleration is automatic. Bottom-right buttons handle drift, items and braking, with pause at the top right. The map and speedometer move clear of fingers and controls. Landscape is recommended, but portrait play is supported.</p>
+        <p>Quality options are Auto, Low, Standard, High and Retro (320×180). Auto lowers quality when performance drops; environments without GPU support switch to a lightweight display.</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">Project details</h2>
+        <dl>
+          <div data-work-version><dt>Version</dt><dd>1.1.0</dd></div>
+          <div><dt>Project type</dt><dd>Independent project</dd></div>
+          <div><dt>Scope of work</dt><dd>Planning, design, 3D models, audio &amp; development</dd></div>
+          <div><dt>Technologies</dt><dd>JavaScript / three.js / Vite / Web Audio / Blender</dd></div>
+          <div><dt>Supported screen sizes</dt><dd>Desktop (keyboard or gamepad), phones &amp; tablets (touch)</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="/works/kart-race/images/race.webp?v=20261021" data-enlarge aria-label="Enlarge the race screen">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> PIXEL KART CIRCUIT <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="/works/kart-race/images/race.webp?v=20261021" width="1408" height="792" alt="A yellow kart follows a blue kart around a seaside bend at dusk, bordered by palms and sand. The top left shows 2nd / 8 and Slip Gel in the item slot; laps and time are at the top right, a course map below left and a 90 km/h speedometer below right." fetchpriority="high">
+        </a>
+        <figcaption><span>Eight karts race along the coast at dusk.</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="/works/kart-race/images/select.webp?v=20261021" data-enlarge aria-label="Enlarge the kart selection screen">
+          <img src="/works/kart-race/images/select.webp?v=20261021" width="1408" height="792" alt="A close view of the starting grid with the yellow Balancer kart and driver at the center. Four kart types—Sprinter, Comet, Balancer and Guardian—appear on the left, with performance bars, difficulty and a start-race button on the right." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Choose a kart built in Blender.</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="/works/kart-race/images/drift.webp?v=20261021" data-enlarge aria-label="Enlarge the drift screen">
+          <img src="/works/kart-race/images/drift.webp?v=20261021" width="1408" height="792" alt="Purple sparks trail a drifting kart&#x27;s rear wheels, while a nearby kart in a Guard Shield bubble emits boost flames. The bottom-right speedometer reads DRIFT Lv.3." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Purple sparks signal the strongest boost.</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <a class="visual-link" href="/works/kart-race/images/coast.webp?v=20261021" data-enlarge aria-label="Enlarge the coastal course">
+          <img src="/works/kart-race/images/coast.webp?v=20261021" width="1408" height="792" alt="A kart fires a Pulse Wave on a straight beside the sunset-lit sea, sending a purple ring outward. A lighthouse, yacht, palms and grandstands appear in the distance." loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">Enlarge <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>Fire a Pulse Wave against the sunset.</span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/en/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> Back to projects</a>
+    <a class="footer-visit" href="/games/kart-race/en/">Open PIXEL KART CIRCUIT <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>

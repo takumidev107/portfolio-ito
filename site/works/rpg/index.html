@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>灰冠のレクイエム — 作品紹介 | proworks</title>
+  <meta name="description" content="灰冠のレクイエムの制作例。妹を追って4人の仲間と全6章を旅し、敵の予告を見て全員の行動を決める戦闘と、3つの結末を持つ、ブラウザで遊ぶ1人用のRPGです。">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/works/style.css?v=20261019-arrow-svg">
+  <script type="module" src="/works/gallery.js?v=20260919-template1"></script>
+</head>
+<body class="work-detail">
+  <a class="skip-link" href="#main">本文へ</a>
+  <header class="detail-header">
+    <a class="wordmark" href="/proworks/#hero">proworks<span>.</span></a>
+    <a class="index-link" href="/works/"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+  </header>
+  <main id="main" class="case-layout">
+    <div class="case-copy">
+      <div class="case-heading">
+        <p class="case-category">ゲーム <span>／</span> ファンタジーRPG</p>
+        <h1 aria-label="灰冠のレクイエム"><span style="white-space: nowrap">灰冠の</span><wbr><span style="white-space: nowrap">レクイエム</span></h1>
+        <p class="case-lead"><span style="white-space:nowrap">人々の帰る場所を</span><br><span style="white-space:nowrap">ひとつずつ取り戻す</span></p>
+      </div>
+      <div class="case-overview">
+        <p>灰の降る村で育ったアレンが、護送されていく妹リナを追って旅に出る、ブラウザで遊ぶ1人用のRPGです。副題は「勇者のいない夜明け」。村から城塞都市、魔女の暮らす森、鉱山都市、聖都、そして灰の王墓へと、序章・全6章・終章を32のマップで進みます。仲間はセラ・ブラム・イリスの3人。土地ごとの事件を解きながら、人々の帰る場所と地方の誓いを取り戻していきます。</p>
+        <a class="work-link" href="/games/rpg/">作品を開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+        <p class="case-note">自主制作の作品です。</p>
+      </div>
+      <section class="case-section case-intent" aria-labelledby="intent-title">
+        <p class="section-number" aria-hidden="true">01 — 制作のねらい</p>
+        <h2 id="intent-title"><span style="white-space:nowrap">勝って終わりではない</span><wbr><span style="white-space:nowrap">三つの夜明け</span></h2>
+        <p>最終戦のあと、灰冠をどう扱うかを自分で選びます。共誓・断冠・継承の3つの結末にはそれぞれ代価があり、選ぶ前に読み比べられます。地上へ戻って仲間と相談してから決めることもできます。クリア記録には選ぶ直前の状態が残るため、最終戦をやり直さずに別の結末も見られます。</p>
+        <p>各地には任意の依頼が16件あり、4人それぞれの個人的な依頼も含みます。依頼を残しても結末は選べ、最終戦のあとも各地を行き来できます。章ごとに推奨レベルを示し、通常の戦いを一度ずつ進めれば、繰り返し稼がなくても届くように調整しました。</p>
+      </section>
+      <section class="case-section case-design" aria-labelledby="design-title">
+        <p class="section-number" aria-hidden="true">02 — デザインの工夫</p>
+        <h2 id="design-title"><span style="white-space:nowrap">灰の夜の紺に</span><wbr><span style="white-space:nowrap">王冠の金を一点だけ</span></h2>
+        <p>夜明け前の深い紺と灰色に、王冠の金色を差し色として重ねました。題字と地名は明朝体、数値と操作はゴシック体で分けています。マップはthree.jsで斜めに見下ろす立体にし、建物・木・柱を低ポリゴンの形から組みました。</p>
+        <p>人物と敵は画像を使わず、プログラムで描いています。音楽と効果音も外部の音源を使わず、Web Audioで合成しています。</p>
+      </section>
+      <section class="case-section case-feature" aria-labelledby="feature-title">
+        <p class="section-number" aria-hidden="true">03 — 機能・操作の工夫</p>
+        <h2 id="feature-title"><span style="white-space:nowrap">敵の次の一手を見てから</span><wbr><span style="white-space:nowrap">全員の行動を決める</span></h2>
+        <p>戦闘は前衛3人の行動をすべて予約してから始めます。敵は次に使う技と狙う相手を予告し、弱点を突けば体勢を崩せます。かばう、6組の誓約連携、控えとの交代を組み合わせて戦い、交代は探索中にも戦闘中にもできます。負けても、その戦闘から挑み直せます。</p>
+        <p>探索では、Qの「魔痕視」で手掛かりを読み取り、聖印・導光石・水門・換気などの仕掛けを解きます。詰まったときは「旅の記録」から仕掛けのヒントを開けます。ボスは6体で、最終戦は2つの形態を1戦で戦います。</p>
+        <p>記録は手動3枠・自動3世代・中断1枠で、前の記録からの復旧と、JSONでの書き出し・取り込みもできます。戦闘中にページを閉じても、戦闘の直前から再開します。</p>
+      </section>
+      <section class="case-section case-responsive" aria-labelledby="responsive-title">
+        <p class="section-number" aria-hidden="true">04 — 操作と表示の対応</p>
+        <h2 id="responsive-title"><span style="white-space:nowrap">キーボードと</span><wbr><span style="white-space:nowrap">パッドと</span><wbr><span style="white-space:nowrap">タッチのどれでも</span></h2>
+        <p>キーボードではWASDか矢印キーで移動し、Eで調べる、Qで魔痕視、Tabでメニューを開きます。ゲームパッドでは左スティックとA・B・Yなどのボタンで同じ操作ができます。スマートフォンは横向きで遊ぶ想定で、左下に仮想スティック、右下に魔痕視と走るボタンを置きました。縦向きのときはゲーム画面を90度回して表示するので、画面の回転をロックしたままでも、端末を横に持てばそのまま遊べます。</p>
+      </section>
+      <section class="case-section case-info" aria-labelledby="info-title">
+        <h2 id="info-title">制作情報</h2>
+        <dl>
+          <div data-work-version><dt>バージョン</dt><dd>0.1.1</dd></div>
+          <div><dt>種別</dt><dd>自主制作</dd></div>
+          <div><dt>制作範囲</dt><dd>企画・設計・実装</dd></div>
+          <div><dt>使用技術</dt><dd>JavaScript / three.js / Canvas 2D / Vite / Web Audio / IndexedDB</dd></div>
+          <div><dt>対応画面</dt><dd>PC・タブレット・スマートフォン（横向き）</dd></div>
+        </dl>
+      </section>
+    </div>
+    <div class="case-gallery">
+      <figure class="case-visual visual-main">
+        <a class="visual-link" href="./images/battle.webp?v=20261017" data-enlarge aria-label="戦闘画面を拡大">
+          <span class="screen-bar" aria-hidden="true"><span class="screen-dots">● ● ●</span> 灰冠のレクイエム <span class="expand-mark"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+          <img src="./images/battle.webp?v=20261017" width="1408" height="792" alt="灰の王墓の最終戦。左に前衛のアレン・セラ・イリス、右に灰冠竜が立ち、右上に敵の予告「灰爪 → 前衛1・アレン」と弱点「氷・聖」、右下にアレンの技の一覧が並ぶ戦闘画面" fetchpriority="high">
+        </a>
+        <figcaption><span>敵の予告を見て3人の行動を決める</span><span class="figure-index">01 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-design">
+        <a class="visual-link" href="./images/title.webp?v=20261017" data-enlarge aria-label="タイトル画面を拡大">
+          <img src="./images/title.webp?v=20261017" width="1408" height="792" alt="金色の王冠の印と明朝体の「灰冠のレクイエム」の題字、はじめから・続きから・記録を開く・設定のボタンを、夜の村を斜めに見下ろした立体のマップに重ねたタイトル画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>夜の村を見下ろす紺と金のタイトル</span><span class="figure-index">02 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-feature">
+        <a class="visual-link" href="./images/field.webp?v=20261017" data-enlarge aria-label="探索画面を拡大">
+          <img src="./images/field.webp?v=20261017" width="1408" height="792" alt="第3章のエルム・隠れ里。斜めに見下ろした森の広場にアレンが立ち、左上に章と目的、下に3人の体力と「近くの対象　里の薬草と装備」の調べるボタンが並ぶ探索画面" loading="lazy" decoding="async">
+          <span class="image-expand" aria-hidden="true">拡大する <svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span>
+        </a>
+        <figcaption><span>近くの人や仕掛けは画面の下から調べる</span><span class="figure-index">03 / 04</span></figcaption>
+      </figure>
+      <figure class="case-visual visual-responsive">
+        <div class="mobile-stage">
+          <a class="visual-link mobile-screen" style="width: 70%; max-width: 440px; border-radius: 14px" href="./images/mobile.webp?v=20261017" data-enlarge aria-label="スマートフォン画面を拡大">
+            <img src="./images/mobile.webp?v=20261017" width="844" height="390" alt="横向きのスマートフォンの探索画面。左下に仮想スティック、右下に魔痕視と走るのボタン、中央下に調べるボタンが並ぶ" loading="lazy" decoding="async">
+          </a>
+          <span class="mobile-label" aria-hidden="true">横向きでの<br>見え方 <span><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></span>
+        </div>
+        <figcaption><span><span style="white-space:nowrap">スマートフォンは横向きで</span><wbr><span style="white-space:nowrap">スティックとボタンで遊ぶ</span></span><span class="figure-index">04 / 04</span></figcaption>
+      </figure>
+    </div>
+  </main>
+  <footer class="detail-footer">
+    <a class="back-link" href="/#works"><span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M12 12 4 4M10.5 4H4v6.5"/></svg></span> 作品一覧へ</a>
+    <a class="footer-visit" href="/games/rpg/">灰冠のレクイエムを開く <span aria-hidden="true"><svg class="arrow-icon" width="1em" height="1em" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.75" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></span></a>
+  </footer>
+</body>
+</html>
