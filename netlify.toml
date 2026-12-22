@@ -1,0 +1,13 @@
+# Netlify: the whole mirrored site/ folder is published. The React landing page
+# is built into site/proworks/, the project pages live beside it (/works/, /LP/ ...).
+[build]
+  command = "npm run build && node scripts/netlify-redirects.mjs"
+  publish = "site"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Next.js exports request images through /_next/image?url=/path; serve the file directly.
+[[edge_functions]]
+  path = "/_next/image"
+  function = "next-image"

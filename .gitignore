@@ -4,3 +4,4 @@ playwright-report/
 *.tsbuildinfo
 site/proworks/
 .runtime/
+site/_redirects
