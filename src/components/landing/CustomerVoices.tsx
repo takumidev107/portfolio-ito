@@ -17,7 +17,7 @@ function VoiceCard({ voice, index, copy }: { voice: CustomerVoice; index: number
       <h4>{voice.title}</h4>
       {published ? <blockquote className="feedback-body">{voice.text}</blockquote> : <p className="feedback-body">{voice.text}</p>}
     </div>
-    <footer>{published && <span className="feedback-status feedback-status--published"><i aria-hidden="true" />匿名のご感想</span>}<span className="feedback-footer-label">{published ? 'CUSTOMER VOICE' : '写真はイメージ・コメントはサンプル'}</span></footer>
+    {published && <footer><span className="feedback-status feedback-status--published"><i aria-hidden="true" />匿名のご感想</span><span className="feedback-footer-label">CUSTOMER VOICE</span></footer>}
   </article>;
 }
 
