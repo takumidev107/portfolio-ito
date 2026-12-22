@@ -57,6 +57,9 @@ button { cursor: pointer; }
 /* The canvas fills the section; content can grow past a viewport. */
 .hero { position: relative; isolation: isolate; overflow: hidden; min-height: 100svh; display: flex; flex-direction: column; background: #142c43; }
 .hero-landscape { position: absolute; inset: 0; z-index: -5; pointer-events: none; }
+.hero-landscape picture { display: block; width: 100%; height: 100%; }
+.hero-living { position: absolute; inset: 0; width: 100%; height: 100%; display: block; opacity: 0; transition: opacity 1.8s ease; }
+.hero-living.is-live { opacity: 1; }
 .hero-landscape img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 62% 55%; }
 .canvas-layer { position: absolute; inset: 0; z-index: -4; mix-blend-mode: screen; }
 .canvas-layer canvas { display: block; width: 100%; height: 100%; }
@@ -103,7 +106,17 @@ h1 { margin: 0; font-family: var(--serif); font-weight: 800; font-size: clamp(34
 .hero-information { position: absolute; right: 48px; top: 145px; bottom: 100px; width: 192px; display: flex; flex-direction: column; align-items: flex-end; justify-content: space-between; z-index: 3; }
 .hero-information :is(.clock-date, .clock-zone, .shape-index, .shape-number, .shape-english, .shape-caption) { color: #d5e3f4; text-shadow: 0 1px 8px #142c4380; }
 .japanese-clock { display: flex; align-items: center; gap: 13px; width: 218px; }
-.japanese-clock > svg { flex-shrink: 0; filter: drop-shadow(0 0 13px #48b2f51c); }
+.japanese-clock { perspective: 420px; }
+.japanese-clock > svg { flex-shrink: 0; filter: drop-shadow(0 0 13px #48b2f51c); transform: var(--clock-transform, none); transform-style: preserve-3d; will-change: transform; animation: clock-glow 4.2s ease-in-out infinite; }
+.clock-breath { opacity: .1; transform-origin: 52px 52px; animation: clock-breath 4.2s ease-in-out infinite; }
+.clock-second-tip { filter: drop-shadow(0 0 2px #ff8a72); }
+.clock-seconds { display: inline-block; animation: clock-second .45s cubic-bezier(.2,.9,.3,1.3); }
+.clock-zone i { animation: clock-pulse 2s ease-in-out infinite; }
+@keyframes clock-glow { 50% { filter: drop-shadow(0 0 20px #48b2f540) drop-shadow(0 6px 14px #03060b66); } }
+@keyframes clock-breath { 50% { opacity: .38; transform: scale(1.012); } }
+@keyframes clock-second { from { opacity: .2; transform: translateY(-5px); } }
+@keyframes clock-pulse { 50% { box-shadow: 0 0 0 3px #ff8a7233; } }
+@media (prefers-reduced-motion: reduce) { .japanese-clock > svg, .clock-breath, .clock-seconds, .clock-zone i { animation: none; } }
 .clock-numeral { font-family: var(--serif); font-size: 8px; font-weight: 600; }
 .clock-digital { white-space: nowrap; padding-top: 3px; }
 .clock-date { display: block; font: 700 6px var(--english); color: #738ca4; letter-spacing: .12em; }

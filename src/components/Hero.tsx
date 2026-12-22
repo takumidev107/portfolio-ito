@@ -8,6 +8,7 @@ import { FloatingContact, LandingFooter } from './landing/LandingFooter';
 import { SHAPES } from '../three/settings';
 import { workCategories, type WorkCategory } from '../data/categories';
 import type { SceneController } from '../three/scene';
+import { createLivingLandscape } from '../three/landscape';
 
 interface HeroProps {
   categories?: WorkCategory[];
@@ -36,6 +37,8 @@ export function Hero({ categories = workCategories, acceptingInquiries = true, i
   const assetBase = import.meta.env.DEV ? '' : '/proworks';
   const heroRef = useRef<HTMLElement>(null);
   const canvasRef = useRef<HTMLCanvasElement>(null);
+  const landscapeRef = useRef<HTMLCanvasElement>(null);
+  const photoRef = useRef<HTMLImageElement>(null);
   const controller = useRef<SceneController | null>(null);
   const [progress, setProgress] = useState(0);
   const [stage, setStage] = useState('準備しています');
@@ -98,6 +101,13 @@ export function Hero({ categories = workCategories, acceptingInquiries = true, i
     };
   }, []);
 
+  useEffect(() => {
+    // Start after the loader so the particle build does not compete for the GPU.
+    const canvas = landscapeRef.current, photo = photoRef.current, hero = heroRef.current;
+    if (!ready || !canvas || !photo || !hero) return;
+    const landscape = createLivingLandscape(canvas, photo, hero);
+    return () => landscape?.dispose();
+  }, [ready]);
   useEffect(() => { controller.current?.setNavigating(isNavigating); }, [isNavigating, ready]);
   useEffect(() => {
     const hero = heroRef.current;
@@ -151,10 +161,10 @@ export function Hero({ categories = workCategories, acceptingInquiries = true, i
 
       <main inert={!ready}>
         <section ref={heroRef} id="hero" className={`hero ${ready ? 'is-ready' : ''} ${fallback ? 'has-fallback' : ''}`} aria-labelledby="hero-title">
-          <picture className="hero-landscape" aria-hidden="true">
+          <div className="hero-landscape" aria-hidden="true"><picture>
             <source media="(max-width: 980px) and (orientation: portrait)" srcSet={`${assetBase}/landing/hero-dream-lake-960.webp`} />
-            <img src={`${assetBase}/landing/hero-dream-lake.webp`} alt="" width="1672" height="941" fetchPriority="high" decoding="async" />
-          </picture>
+            <img src={`${assetBase}/landing/hero-dream-lake.webp`} alt="" width="1672" height="941" fetchPriority="high" decoding="async" ref={photoRef} />
+          </picture><canvas ref={landscapeRef} className="hero-living" /></div>
           <div className="canvas-layer"><canvas ref={canvasRef} aria-hidden="true" />{fallback && <div className="fallback-art" aria-hidden="true"><div className="fallback-flower">{Array.from({ length: 5 }, (_, i) => <i key={i} style={{ '--petal': i } as CSSProperties} />)}<b /></div></div>}</div>
           <div className="hero-shade" aria-hidden="true" />
           <div className="hero-ornaments" aria-hidden="true"><span className="orbit orbit--one" /><span className="orbit orbit--two" /><span className="orbit-axis" /><span className="coordinate coordinate--top">35°40′ N&nbsp; 139°45′ E</span><span className="coordinate coordinate--left">CRAFTED WITH PRECISION, MADE WITH HEART.</span></div>

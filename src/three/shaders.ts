@@ -87,6 +87,15 @@ void main(){
   }
   target.xy=turn2(target.xy,uModelTilt);n.xy=turn2(n.xy,uModelTilt);
   target=target*uModelScale+vec3(0.,uModelOffset,0.);
+  if(uReduced<.5){
+    float gust=.5+.5*sin(uTime*.21)*sin(uTime*.57+1.3);
+    gust*=gust;
+    float height=smoothstep(-2.6,2.2,target.y);
+    float sway=(.45+.55*snoise(vec3(target.y*.32,uTime*.28,1.7)))*gust;
+    target.x+=sway*.16*height;
+    target.z+=sin(uTime*1.25+target.y*1.6+aSeed*.6)*.035*(.3+gust)*height;
+    target.y+=sin(uTime*.9+target.x*1.3)*.018;
+  }
   vec4 field=vec4(0.,0.,0.,1.);
   if(shape<.9999)field=stormField(uTime);
   vec3 p=mix(field.xyz,target,shape);
@@ -94,7 +103,8 @@ void main(){
   float vortex=(1.-shape)*(1.-uReduced*.85);
   p+=vec3(sin(aSeed*32.+uTime*.8),cos(aSeed*19.+uTime),sin(aSeed*23.-uTime*.7))*arc*.70;
   vec3 delta=p-uPointer;
-  p+=normalize(delta+vec3(.0001))*exp(-dot(delta,delta)*4.)*.12*shape*(1.-uReduced);
+  float near=exp(-dot(delta,delta)*2.6);
+  p+=(normalize(delta+vec3(.0001))*.22+vec3(-delta.y,delta.x,0.)*.35)*near*shape*(1.-uReduced);
   vParticlePosition=p;
   vec4 mv=modelViewMatrix*vec4(p,1.);
   gl_Position=projectionMatrix*mv;

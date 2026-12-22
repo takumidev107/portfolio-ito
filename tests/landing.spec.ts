@@ -101,8 +101,8 @@ test('production landing: split 3D modules, fonts and landing assets render with
   await page.goto('http://localhost:8080/proworks/', { waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('progressbar')).toBeHidden();
   await expect(page.locator('#hero')).not.toHaveClass(/has-fallback/);
-  await expect(page.locator('canvas')).toHaveAttribute('data-rendering', 'points');
-  await expect(page.locator('canvas')).toHaveAttribute('data-phase', 'holding');
+  await expect(page.locator('.canvas-layer canvas')).toHaveAttribute('data-rendering', 'points');
+  await expect(page.locator('.canvas-layer canvas')).toHaveAttribute('data-phase', 'holding');
   await page.locator('#services .lp-heading').scrollIntoViewIfNeeded();
   await expect(page.locator('.site-header')).toHaveClass(/is-light/);
   await expect(page.locator('[data-landing-section]')).toHaveCount(11);

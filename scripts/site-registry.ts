@@ -22,6 +22,10 @@ function text(value = '') {
   }).trim();
 }
 
+// Projects whose live site is hosted on an asura-works domain (Wix / Shopify).
+// They stay in site/ but are left out of every project list.
+export const excludedWorkIds: ReadonlySet<string> = new Set(['steel-recruit', 'bosai-association', 'auto-parts']);
+
 /** The existing portfolio is the source of truth, not a second hand-written list. */
 export function readSiteRegistry(workspaceRoot: string): RegistryWork[] {
   const siteRoot = path.join(workspaceRoot, 'site');
@@ -48,8 +52,9 @@ export function readSiteRegistry(workspaceRoot: string): RegistryWork[] {
       imageAlt: text(imageTag.match(/alt="([^"]*)"/)?.[1]) || title,
     };
   });
-  if (!works.length || new Set(works.map(work => work.id)).size !== works.length) {
+  const listed = works.filter(work => !excludedWorkIds.has(work.id));
+  if (!listed.length || new Set(listed.map(work => work.id)).size !== listed.length) {
     throw new Error('Site registry must contain unique project entries.');
   }
-  return works;
+  return listed;
 }

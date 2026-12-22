@@ -26,8 +26,8 @@ test('desktop: real WebGL, all seven finite point clouds, clock, and shape selec
   await expect(page.getByRole('progressbar')).toBeHidden({ timeout: 60_000 });
   await expect(page.locator('.hero')).toHaveClass(/is-ready/);
   await expect(page.locator('.hero')).not.toHaveClass(/has-fallback/);
-  await expect(page.locator('canvas')).toHaveAttribute('data-rendering', 'points');
-  await expect(page.locator('canvas')).toHaveAttribute('data-particles', '110000');
+  await expect(page.locator('.canvas-layer canvas')).toHaveAttribute('data-rendering', 'points');
+  await expect(page.locator('.canvas-layer canvas')).toHaveAttribute('data-particles', '110000');
   await expect(page.locator('.category-card')).toHaveCount(11);
   await expect(page.locator('.shape-dots button')).toHaveCount(7);
   await expect(page.locator('.button--primary')).toHaveAttribute('href', '/contact');
@@ -98,7 +98,7 @@ test('mobile: portrait layout, no horizontal overflow, menu and keyboard access'
     width: document.documentElement.scrollWidth,
     viewport: innerWidth,
     top: document.querySelector('.hero-copy')!.getBoundingClientRect().top,
-    canvasHeight: document.querySelector('canvas')!.getBoundingClientRect().height,
+    canvasHeight: document.querySelector('.canvas-layer canvas')!.getBoundingClientRect().height,
     columns: getComputedStyle(document.querySelector('.category-grid')!).gridTemplateColumns.split(' ').length,
     count: getComputedStyle(document.querySelector('.category-count')!).display,
     fontSize: getComputedStyle(document.querySelector('h1')!).fontSize,
@@ -149,7 +149,7 @@ test('reduced motion: instant CSS entrances and working shorter 3D transition', 
 test('shape changes disperse fully into a storm before the last requested form gathers', async ({ page }) => {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   await expect(page.getByRole('progressbar')).toBeHidden({ timeout: 60_000 });
-  const canvas = page.locator('canvas');
+  const canvas = page.locator('.canvas-layer canvas');
   await expect(canvas).toHaveAttribute('data-phase', 'holding');
   await page.getByRole('button', { name: '扇（OUGI）を表示' }).click();
   await expect(canvas).toHaveAttribute('data-phase', 'dissolving');
