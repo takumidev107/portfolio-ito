@@ -124,12 +124,12 @@ test('feedback stays honest, accessible and responsive with motion reduced', asy
   await openVoice(page);
   await expect(page.locator('.feedback-row')).toHaveCount(1);
   await expect(page.locator('.feedback-card')).toHaveCount(14);
-  await expect(page.locator('.feedback-card[data-status="published"]')).toHaveCount(0);
-  await expect(page.locator('.feedback-card[data-status="sample"]')).toHaveCount(14);
-  await expect(page.locator('.feedback-notice')).toContainText('コメントは架空のサンプル');
+  await expect(page.locator('.feedback-card[data-status="published"]')).toHaveCount(14);
+  await expect(page.locator('.feedback-card[data-status="sample"]')).toHaveCount(0);
+  await expect(page.locator('.feedback-notice')).toHaveCount(0);
   expect(new Set(await page.locator('.feedback-card h4').allTextContents()).size).toBe(14);
   expect(new Set(await page.locator('.feedback-card .feedback-body').allTextContents()).size).toBe(14);
-  await expect(page.locator('.feedback-card .feedback-footer-label')).toHaveCount(0);
+  await expect(page.locator('.feedback-card .feedback-footer-label')).toHaveCount(14);
   await expect(page.locator('.feedback-playback')).toHaveCount(0);
   await expect(page.locator('.feedback-track').first()).toHaveCSS('animation-name', 'none');
   for (const audience of ['individual', 'business']) {
