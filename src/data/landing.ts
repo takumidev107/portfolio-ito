@@ -1,4 +1,4 @@
-const chatworkId = 'pikachu107';
+const chatworkId = 'amaoto96';
 
 export const studio = {
   name: 'proworks',
